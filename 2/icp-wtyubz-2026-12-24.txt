@@ -1,0 +1,9 @@
+ICP filing lead for wtyubz.top (third-party aggregator; not a registry record)
+Collected 2026-12-24 UTC.
+
+- Aggregator page: https://www.aichaicp.com/cd-1c301f87a073d2bc64c2bf932ce80501.html
+- Company shown: 天津市余建科技有限公司
+- ICP filing: 津ICP备2023008896号
+- Record shown for wtyubz.top: review date 2026-08-13, website/domain wtyubz.top / www.wtyubz.top
+- The same company page reports 14 ICP-filed sites; the site's public list API returned gklate.cn (review 2026-12-17) and a total count of 14. gklate.cn had no A record at collection time.
+- This is an attribution lead (use of a Chinese corporate ICP filing), not proof that the company itself operates the campaign. A filing can be purchased, borrowed, or fraudulently obtained.

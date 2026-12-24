@@ -1,0 +1,14 @@
+deployment_host,channel,ip_2026-12-24,status,evidence,notes
+qd.scriptcachehub.com,A.M.GX; Z.M.LI,186.241.66.37,active (URLScan); direct fetch timed out,"URLScan 2026-12-23/16; certificates for wildcard, adm, qd, aj, nav issued 2026-11-27",Root returns 403; adm.scriptcachehub.com is on the same IP. Same weifile/next-chain naming but different channel and host.
+qd.cloudfff.com,R.Q.AQ,103.112.97.105,active,Fetched 2026-12-24,iOS18 branch targets https://aj.cloudfff.com/next-chain/frame.html (same IP); visitor token vt= forwarded.
+qd.typescripthub.com,G.W.IR,no A at collection,not resolving,URLScan 2026-12-01,Hosted on 103.112.97.105 at time of scan; Shodan InternetDB lists adm.typescripthub.com on that IP.
+woyao1688.top,L.A.OJ,47.246.38.237 (Google DoH),active,Fetched 2026-12-24 (weifile 2026-12-06 build 20261206-234253),Build includes a Chinese customer-service overlay; index.js is byte-identical to 0/index.js; iOS18 uses location.replace instead of a hidden iframe.
+auuabuub.top,L.A.OJ,38.76.181.136,active,Fetched 2026-12-24,iOS18 branch loads config.js and boot.js as cross-origin scripts from https://9ncqaz4ofzqaup7.icu/next-chain (same IP); code comment says cross-site iframes are blocked by Safari tracking prevention.
+f3dlvbk5edo5s57.icu,Q.J.09,104.21.90.239 / 172.67.162.204,HTTP 522 on 2026-12-24,URLScan 2026-12-20,Cloudflare 522; origin not answering at collection.
+0nfbrjhtnxogiho.icu,R.A.UA,no A at collection,not resolving,URLScan 2026-12-15,No current DNS answer.
+supleaderkim.click,PBMP2E,182.16.54.20,active,Fetched 2026-12-24,Weifile (24 KB) loads /thumbmark.js and contains fingerprint/gating logic; C2_DOMAIN is supleaderkim.click; builds /channel/<code>/next-chain/frame.html.
+asdf3.xyz,8TZ41S,104.238.141.119,resolves; direct fetch failed,URLScan 2026-12-09,Weifile path /channel/8TZ41S/weifile.html.
+trxusdtvip.com,8.X.6Q,8.216.40.189,active (loading page),Fetched 2026-12-24,Loading page overlays; no chain target extracted from the HTML retrieved.
+seddatao.shop,V.L.X9,156.254.20.148,resolves; direct fetch failed,URLScan 2026-11-26,Weifile path /channel/V.L.X9/weifile/weifile.html.
+9ncqaz4ofzqaup7.icu,(chain host for L.A.OJ on auuabuub.top),38.76.181.136,active,Referenced in auuabuub.top weifile; resolves to same IP as landing host,Referenced as the source for /next-chain/config.js and /next-chain/boot.js (cross-origin script chain).
+aj.cloudfff.com,(chain host for R.Q.AQ on qd.cloudfff.com),103.112.97.105,active,Referenced in qd.cloudfff.com weifile; resolves to same IP as landing host,Referenced as /next-chain/frame.html of the weifile.

@@ -1,0 +1,43 @@
+Delivery mapping snapshot collected 2026-12-24 (UTC).
+Method: unauthenticated static HTTP GET with an iPhone iOS 18.7 User-Agent; no JavaScript executed, no admin panels or authenticated areas accessed.
+Each line shows the retrieved page/asset and the embedded iframe or redirect target extracted from its HTML.
+
+Status summary: the active landing pages listed below returned HTTP 200. baoz3.top and www.hsylc888.com returned no response; the www.jx9adrpc5z8094di7.net root returned 404; dkj84dkfgljf74.vip returned 200 but had no injection in the HTML retrieved. Direct fetches of qd.scriptcachehub.com timed out, so its entries rely on the URLScan snapshot.
+
+== Pages recorded in the previous report ==
+gepvh.com/49646/video.html -> https://tf.dzhkfz.cn/channel/O.E.KI/weifile/weifile.html  [channel O.E.KI]
+www.99vv82.com/ -> https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html  [channel O.E.KI]
+99vv89.com/ -> https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html  [channel O.E.KI]
+qyul30.com/ -> https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html  [channel O.E.KI]
+99jj16.com/ -> https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html  [channel O.E.KI]
+qyl0016.com/ -> https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html  [channel O.E.KI]
+baoz3.top/ -> (no iframe/redirect observed)
+dkj84dkfgljf74.vip/ -> (no iframe/redirect observed)
+www.jx9adrpc5z8094di7.net/ (root) -> (no iframe/redirect observed)
+www.hsylc888.com/ -> (no iframe/redirect observed)
+
+== Additional injection sites found in this refresh ==
+99re.me/ -> https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html  [channel O.E.KI]
+zgg77.com/ -> https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html  [channel O.E.KI]
+
+== Current weifile and chain ==
+tf.dzhkfz.cn/channel/O.E.KI/weifile/weifile.html -> chain /next-chain/frame.html (iOS 18); index.js (iOS <18); no action iOS 19+/26+
+ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html -> same chain; identical weifile hash to tf.dzhkfz.cn (see samples/SHA256SUMS.txt)
+
+== J.I.N2 delivery host (www.jx9adrpc5z8094di7.net) ==
+The /channel/J.I.N2/weifile/weifile.html endpoint still returns 200. Its iOS 18 branch creates a full-page iframe to https://kfsdljlows.com/next-chain/frame.html?c=J.I.N2 and the page loads /t.js.
+unlockbrieff.com/ -> https://www.jx9adrpc5z8094di7.net/channel/B.A.IL/weifile/weifile.html  [channel B.A.IL]
+coinexbig.com/ -> https://www.jx9adrpc5z8094di7.net/channel/H.E.I8/weifile/weifile.html  [channel H.E.I8]
+kklinkedin.com/ -> https://www.jx9adrpc5z8094di7.net/channel/J.U.N5/weifile/weifile.html  [channel J.U.N5]
+claim-eth.test6688.net/ -> https://www.jx9adrpc5z8094di7.net/channel/X.H.X2/weifile/weifile.html  [channel X.H.X2]
+www.linkedin5.com/ -> https://www.jx9adrpc5z8094di7.net/channel/J.U.N5/weifile/weifile.html  [channel J.U.N5]
+ov.mncs01.com/ -> https://www.jx9adrpc5z8094di7.net/web/5a88be9e19ce544570d71d45736ed845/support.html  [channel web/5a88be9e19ce544570d71d45736ed845]
+sfdflkjjsklfjskdf.icu/ -> https://www.jx9adrpc5z8094di7.net/channel/D.I.TE/weifile/weifile.html  [channel D.I.TE]
+
+== Adjacent same-kit deployment pages sampled (unattributed) ==
+qd.cloudfff.com/channel/R.Q.AQ/weifile/weifile.html -> iOS18 branch targets https://aj.cloudfff.com/next-chain/frame.html?c=R.Q.AQ (visitor token vt= forwarded)
+supleaderkim.click/channel/PBMP2E/weifile.html -> weifile includes /thumbmark.js fingerprinting/gating; constructs https://supleaderkim.click/channel/PBMP2E/next-chain/frame.html
+auuabuub.top/channel/L.A.OJ/weifile/weifile.html -> iOS18 branch loads config.js and boot.js via cross-origin <script> from https://9ncqaz4ofzqaup7.icu/next-chain (comment says cross-site iframes are blocked by Safari tracking prevention)
+trxusdtvip.com/channel/8.X.6Q/weifile/weifile.html -> loading page only; no chain target extracted in this sample
+
+URLScan search snapshots (see 2/urlscan/) show additional /channel/<X.Y.ZZ>/weifile/weifile.html URLs on qd.scriptcachehub.com, qd.cloudfff.com, qd.typescripthub.com, woyao1688.top, auuabuub.top, f3dlvbk5edo5s57.icu, 0nfbrjhtnxogiho.icu, supleaderkim.click and asdf3.xyz. These share the weifile/next-chain naming but use different channels/hosts; they are not attributed to the tracked actor.

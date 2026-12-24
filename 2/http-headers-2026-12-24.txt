@@ -1,0 +1,182 @@
+HTTP HEAD snapshot collected 2026-12-24 05:47 UTC
+iPhone iOS 18.7 User-Agent; no JavaScript executed.
+
+===== https://tf.dzhkfz.cn/channel/O.E.KI/weifile/weifile.html =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: text/html
+Content-Length: 2619
+ETag: "6aec40b8-a3b"
+Last-Modified: Thu, 05 Nov 2026 08:39:20 GMT
+
+===== https://tf.dzhkfz.cn/next-chain/frame.html =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: text/html
+Content-Length: 3186
+ETag: "6ab63509-c72"
+Last-Modified: Fri, 25 Sep 2026 08:47:05 GMT
+
+===== https://tf.dzhkfz.cn/next-chain/rce_loader.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 15698
+ETag: "6acfb5b7-3d52"
+Last-Modified: Wed, 14 Oct 2026 17:02:47 GMT
+
+===== https://tf.dzhkfz.cn/next-chain/rce_module.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 467374
+ETag: "6acfb5b7-721ae"
+Last-Modified: Wed, 14 Oct 2026 17:02:47 GMT
+
+===== https://tf.dzhkfz.cn/next-chain/pe_worker.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 878811
+ETag: "6b2ba6ab-d68db"
+Last-Modified: Wed, 23 Dec 2026 10:47:07 GMT
+
+===== https://tf.dzhkfz.cn/next-chain/rce_worker_18.4.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 49120
+ETag: "6acab01c-bfe0"
+Last-Modified: Sat, 10 Oct 2026 21:37:32 GMT
+
+===== https://tf.dzhkfz.cn/next-chain/rce_module_18.6.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 85
+ETag: "6ab63509-55"
+Last-Modified: Fri, 25 Sep 2026 08:47:05 GMT
+
+===== https://tf.dzhkfz.cn/next-chain/rce_module_18.7.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 222
+ETag: "6ab63507-de"
+Last-Modified: Fri, 25 Sep 2026 08:47:03 GMT
+
+===== https://tf.dzhkfz.cn/next-chain/rce_worker_18.6.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 612104
+ETag: "6acaac9c-95708"
+Last-Modified: Sat, 10 Oct 2026 21:22:36 GMT
+
+===== https://tf.dzhkfz.cn/next-chain/rce_worker_18.7.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 1301753
+ETag: "6acaac9c-13dcf9"
+Last-Modified: Sat, 10 Oct 2026 21:22:36 GMT
+
+===== https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: text/html
+Content-Length: 2619
+ETag: "6aec40b8-a3b"
+Last-Modified: Thu, 05 Nov 2026 08:39:20 GMT
+
+===== https://ttfs.wtyubz.top/next-chain/frame.html =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: text/html
+Content-Length: 3186
+ETag: "6ab63509-c72"
+Last-Modified: Fri, 25 Sep 2026 08:47:05 GMT
+
+===== https://ttfs.wtyubz.top/next-chain/rce_loader.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 15698
+ETag: "6acfb5b7-3d52"
+Last-Modified: Wed, 14 Oct 2026 17:02:47 GMT
+
+===== https://ttfs.wtyubz.top/next-chain/rce_module.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 467374
+ETag: "6acfb5b7-721ae"
+Last-Modified: Wed, 14 Oct 2026 17:02:47 GMT
+
+===== https://ttfs.wtyubz.top/next-chain/pe_worker.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 878811
+ETag: "6b2ba6ab-d68db"
+Last-Modified: Wed, 23 Dec 2026 10:47:07 GMT
+
+===== https://ttfs.wtyubz.top/next-chain/rce_worker_18.4.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 49120
+ETag: "6acab01c-bfe0"
+Last-Modified: Sat, 10 Oct 2026 21:37:32 GMT
+
+===== https://ttfs.wtyubz.top/next-chain/rce_module_18.6.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 85
+ETag: "6ab63509-55"
+Last-Modified: Fri, 25 Sep 2026 08:47:05 GMT
+
+===== https://ttfs.wtyubz.top/next-chain/rce_module_18.7.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 222
+ETag: "6ab63507-de"
+Last-Modified: Fri, 25 Sep 2026 08:47:03 GMT
+
+===== https://ttfs.wtyubz.top/next-chain/rce_worker_18.6.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 612104
+ETag: "6acaac9c-95708"
+Last-Modified: Sat, 10 Oct 2026 21:22:36 GMT
+
+===== https://ttfs.wtyubz.top/next-chain/rce_worker_18.7.js =====
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 1301753
+ETag: "6acaac9c-13dcf9"
+Last-Modified: Sat, 10 Oct 2026 21:22:36 GMT
+
+===== https://kfsdljlows.com/next-chain/frame.html =====
+HTTP/2 200
+content-type: text/html
+server: cloudflare
+last-modified: Fri, 11 Sep 2026 19:50:24 GMT
+
+===== https://kfsdljlows.com/next-chain/rce_loader.js =====
+HTTP/2 200
+content-type: application/javascript
+server: cloudflare
+last-modified: Fri, 11 Sep 2026 19:50:24 GMT
+etag: W/"6aa45b80-30ac"
+
+===== https://kfsdljlows.com/next-chain/pe_worker.js =====
+HTTP/2 200
+content-type: application/javascript
+server: cloudflare
+last-modified: Fri, 11 Sep 2026 20:37:13 GMT
+etag: W/"6aa46679-c0afd"

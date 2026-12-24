@@ -1,0 +1,129 @@
+WHOIS snapshot collected 2026-12-24 05:39 UTC
+Source: live port-43 WHOIS queries (Registrar/Registry). Selected fields only; values reproduced as returned.
+
+===== dzhkfz.cn =====
+Domain Name: dzhkfz.cn
+Domain Status: ok
+Registrant: 随州市东健电子商务有限公司
+Registrant Contact Email: 477454251@qq.com
+Sponsoring Registrar: 阿里云计算有限公司（万网）
+Name Server: aoraki.ns.atrustdns.com
+Name Server: caribbean.ns.atrustdns.com
+Expiration Time: 2027-07-08 05:50:07
+
+===== hsykfz.cn =====
+Domain Name: hsykfz.cn
+Domain Status: ok
+Registrant: 武汉市莱昌奕商贸有限公司
+Registrant Contact Email: 477454251@qq.com
+Sponsoring Registrar: 阿里云计算有限公司（万网）
+Name Server: aoraki.ns.atrustdns.com
+Name Server: caribbean.ns.atrustdns.com
+Expiration Time: 2027-06-16 17:26:29
+
+===== shebvb.cn =====
+Domain Name: shebvb.cn
+Domain Status: ok
+Registrant: 武汉市佳林弘商贸有限公司
+Registrant Contact Email: 477454251@qq.com
+Sponsoring Registrar: 阿里云计算有限公司（万网）
+Name Server: aoraki.ns.atrustdns.com
+Name Server: caribbean.ns.atrustdns.com
+Expiration Time: 2027-06-16 17:26:29
+
+===== wtyubz.top =====
+Domain Name: wtyubz.top
+Updated Date: 2026-12-17T07:46:19Z
+Creation Date: 2026-08-04T05:35:34Z
+Registry Expiry Date: 2027-08-04T05:35:34Z
+Registrar: Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)
+Domain Status: ok https://icann.org/epp#OK
+Name Server: aoraki.ns.atrustdns.com
+Name Server: caribbean.ns.atrustdns.com
+
+===== sddfgth.top =====
+Domain Name: sddfgth.top
+Updated Date: 2026-09-15T07:03:54Z
+Creation Date: 2025-12-24T01:17:35Z
+Registry Expiry Date: 2026-12-24T01:17:35Z
+Registrar: Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)
+Domain Status: ok https://icann.org/epp#OK
+Name Server: taurus.ns.atrustdns.com
+Name Server: murray.ns.atrustdns.com
+
+===== hsylc888.com =====
+Domain Name: HSYLC888.COM
+Updated Date: 2026-11-18T14:38:22Z
+Creation Date: 2026-07-29T16:07:55Z
+Registry Expiry Date: 2027-07-29T16:07:55Z
+Registrar: Realtime Register B.V.
+Domain Status: clientHold https://icann.org/epp#clientHold
+Name Server: A10.SHARE-DNS.COM
+Name Server: B10.SHARE-DNS.NET
+
+===== kjd-ptd.com =====
+Domain Name: KJD-PTD.COM
+Updated Date: 2026-10-20T14:07:57Z
+Creation Date: 2026-08-20T02:34:01Z
+Registry Expiry Date: 2027-08-20T02:34:01Z
+Registrar: Gransy, s.r.o.
+Domain Status: ok https://icann.org/epp#ok
+Name Server: A6.SHARE-DNS.COM
+Name Server: B6.SHARE-DNS.NET
+
+===== 37ole7no82xtgse.icu =====
+Domain Name: 37OLE7NO82XTGSE.ICU
+Updated Date: 2026-10-28T05:49:56.0Z
+Creation Date: 2026-10-23T05:48:17.0Z
+Registry Expiry Date: 2027-10-23T23:59:59.0Z
+Registrar: Gname.com Pte. Ltd.
+Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+Name Server: A12.SHARE-DNS.COM
+Name Server: B12.SHARE-DNS.NET
+
+===== ryh0o60i5lem3xs.icu =====
+Domain Name: RYH0O60I5LEM3XS.ICU
+Updated Date: 2026-10-28T05:49:56.0Z
+Creation Date: 2026-10-23T05:48:17.0Z
+Registry Expiry Date: 2027-10-23T23:59:59.0Z
+Registrar: Gname.com Pte. Ltd.
+Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+Name Server: A11.SHARE-DNS.COM
+Name Server: B11.SHARE-DNS.NET
+
+===== kfsdljlows.com =====
+Domain Name: KFSDLJLOWS.COM
+Updated Date: 2026-09-11T19:02:26Z
+Creation Date: 2026-09-11T19:00:54Z
+Registry Expiry Date: 2027-09-11T19:00:54Z
+Registrar: NameSilo, LLC
+Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+Name Server: COLEMAN.NS.CLOUDFLARE.COM
+Name Server: YOLANDA.NS.CLOUDFLARE.COM
+
+===== jx9adrpc5z8094di7.net =====
+Domain Name: JX9ADRPC5Z8094DI7.NET
+Updated Date: 2026-08-09T20:01:33Z
+Creation Date: 2026-08-09T19:57:53Z
+Registry Expiry Date: 2027-08-09T19:57:53Z
+Registrar: NameSilo, LLC
+Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+Name Server: COLEMAN.NS.CLOUDFLARE.COM
+Name Server: YOLANDA.NS.CLOUDFLARE.COM
+
+Notes:
+- dzhkfz.cn, hsykfz.cn and shebvb.cn share registrant contact email 477454251@qq.com despite different registrant company names, and share the atrustdns nameserver pair.
+- wtyubz.top uses privacy-redacted registrant data; see icp-wtyubz-2026-12-24.txt for the third-party ICP filing association.
+- hsylc888.com status is clientHold (WHOIS updated 2026-11-18T14:38:22Z); its DNS no longer resolves.
+- sddfgth.top registry expiry was 2026-12-24T01:17:35Z and it had no NS/A records at collection time.
+- kjd-ptd.com is a newly discovered domain whose asfdgf subdomain resolves to the same IP as the tracked C2 domains.
+- A reverse search on 477454251@qq.com also surfaces zqykfz.cn (registrant 湖北省鹿卧屿网络科技有限公司) with standard Alibaba nameservers and app/CDN subdomains; it looks unrelated and is not classified as campaign infrastructure. This suggests the email is a shared registrant/agency contact rather than a unique operator identity.
+
+===== zqykfz.cn (additional reverse-WHOIS lead; not classified as campaign infrastructure) =====
+Domain Name: zqykfz.cn
+Registrant: 湖北省鹿卧屿网络科技有限公司
+Registrant Contact Email: 477454251@qq.com
+Sponsoring Registrar: 阿里云计算有限公司（万网）
+Name Server: dns25.hichina.com
+Name Server: dns26.hichina.com
+Expiration Time: 2028-06-05 19:15:57

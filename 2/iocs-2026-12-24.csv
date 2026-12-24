@@ -1,0 +1,61 @@
+type,indicator,role,status,scope,confidence,first_observed,last_checked,note
+domain,37ole7no82xtgse.icu,c2,active,tracked,high,2026-10-23,2026-12-24,A=3.0.239.81. Shared Let's Encrypt cert issued 2026-12-22 (serial 055BE2...0856; SAN includes ryh0o60i5lem3xs.icu). Agent config uses /beacon and /result on this host.
+domain,ryh0o60i5lem3xs.icu,c2,active,tracked,high,2026-10-23,2026-12-24,A=3.0.239.81. Same certificate as 37ole7no82xtgse.icu (shared SAN).
+domain,asfdgf.kjd-ptd.com,c2_hostname,active,tracked,high,2026-10-31,2026-12-24,A=3.0.239.81 (same as both C2 domains). Cert issued 2026-10-31. Shodan InternetDB also lists this hostname on 3.0.239.81. Role inferred as C2-edge/replacement hostname.
+ipv4,3.0.239.81,c2_ip,active,tracked,high,2026-10-29,2026-12-24,"PTR ec2-3-0-239-81.ap-southeast-1.compute.amazonaws.com; Shodan InternetDB hostnames include asfdgf.kjd-ptd.com, ports 80/443 nginx."
+ipv4,54.254.139.54,historical_c2_ip,unverified,tracked,low,2026-10-29,2026-12-24,Recorded in the previous README as the earlier C2 IP (54.254.139.54 -> 3.0.239.81). No current passive data returned by InternetDB; no current resolution observed.
+domain,kjd-ptd.com,probable_shell_domain,active_apex_no_A,tracked,medium,2026-08-20,2026-12-24,"Registrar Gransy; NS a6.share-dns.com/b6.share-dns.net; certificates for asfdgf, back-sh-d, file-sh-d, merww-sh-d. Only asfdgf resolves, to the C2 IP. Treated as probable new C2/shell company domain."
+domain,ttfs.wtyubz.top,delivery_host,active,tracked,high,2026-12-17,2026-12-24,Current iframe target for channel O.E.KI on 99vv89/99vv82/qyul30/99jj16/qyl0016/99re.me/zgg77.com. Serves the same current weifile and pe_worker as tf.dzhkfz.cn.
+domain,tf.dzhkfz.cn,delivery_host,active,tracked,high,pre-2026-11-06,2026-12-24,Still active; used by gepvh.com. Serves the identical current pe_worker (hash ba3ff872...) and weifile.
+domain,dzhkfz.cn,shell_company,active,tracked,high,2025-07-08,2026-12-24,Registrant 随州市东健电子商务有限公司; shared registrant email 477454251@qq.com; NS atrustdns. Root resolves via Alibaba Cloud ESA. New wildcard cert 2026-12-13.
+domain,hsykfz.cn,shell_company,active,tracked,high,pre-2026-11-06,2026-12-24,Registrant 武汉市莱昌奕商贸有限公司; shared registrant email 477454251@qq.com; NS atrustdns. New admin/back/file subdomains and certs Nov-Dec.
+domain,shebvb.cn,shell_company,active,tracked,high,pre-2026-11-06,2026-12-24,Registrant 武汉市佳林弘商贸有限公司; shared registrant email 477454251@qq.com; NS atrustdns. New admin/back/file subdomains and certs Dec.
+domain,zxcmnbd.top,shell_company,active,tracked,high,2025-10-24,2026-12-24,New wildcard cert 2026-11-14 and 2026-12-13; beian cert 2026-12-06. Root resolves via Alibaba Cloud ESA.
+domain,wewrt.top,shell_company,active,tracked,high,2025-12-24,2026-12-24,New wildcard certs 2026-11-14/12-13; new sqcdn.wewrt.top subdomain (cert 2026-12-17).
+domain,ajhsftee.top,shell_company,active,tracked,high,2025-12-18,2026-12-24,New wildcard cert 2026-11-15; beian cert 2026-12-06. Root resolves via Alibaba Cloud ESA.
+domain,wtyubz.top,shell_company,active,tracked,high,2026-08-04,2026-12-24,Previously struck through in the repo; now active and used as the primary delivery domain. New wildcard and beian certs 2026-12-17; ICP filing record points to 天津市余建科技有限公司 (津ICP备2023008896号).
+domain,sddfgth.top,shell_company,lapsed,tracked,high,2025-12-24,2026-12-24,Registry expiry 2026-12-24T01:17:35Z; DNS returns SERVFAIL/no A/NS at collection; xzt.sddfgth.top does not resolve. Cert renewed 2026-12-05 before lapse.
+domain,hsylc888.com,shell_company,suspended,tracked,high,2026-07-29,2026-12-24,WHOIS status clientHold (updated 2026-11-18T14:38:22Z); apex and subdomains do not resolve. New cert had been issued 2026-11-01 (SAN admin/c2/hsylc888/www).
+subdomain,admin-main.hsykfz.cn,backend_host,active,tracked,medium,2026-11-16,2026-12-24,Huawei Cloud (ecs-119-13-90-233.compute.hwclouds-dns.com); nginx; open ports 80/443/33060 per InternetDB.
+subdomain,back-main.hsykfz.cn,backend_host,active,tracked,medium,2026-11-16,2026-12-24,Same IP as admin-main.hsykfz.cn.
+subdomain,admin-sh-a.hsykfz.cn,backend_host,active,tracked,medium,2026-11-16,2026-12-24,"Huawei Cloud; InternetDB lists nginx, MySQL 8.0.33 (3306), MinIO (9000/9001), ports 80/82/83/443/8090/9000/9001."
+subdomain,back-sh-a.hsykfz.cn,backend_host,active,tracked,medium,2026-11-16,2026-12-24,Same IP as admin-sh-a.hsykfz.cn.
+subdomain,file-sh-a.hsykfz.cn,backend_host,active,tracked,medium,2026-11-16,2026-12-24,Same IP as admin-sh-a.hsykfz.cn.
+subdomain,sgx.hsykfz.cn,backend_host,active,tracked,medium,2026-11-20,2026-12-24,"AWS ap-east-1 (Hong Kong); nginx on 80. Reverse IP shows many unrelated/other-suspicious co-hosted names, so this is likely shared hosting rather than a dedicated campaign node."
+subdomain,admin-main.shebvb.cn,backend_host,active,tracked,medium,2026-12-17,2026-12-24,Huawei Cloud (ecs-119-13-125-119.compute.hwclouds-dns.com); nginx; InternetDB ports 80/8888.
+subdomain,back-main.shebvb.cn,backend_host,active,tracked,medium,2026-12-17,2026-12-24,Same IP as admin-main.shebvb.cn.
+subdomain,admin-sh-a.shebvb.cn,backend_host,active,tracked,medium,2026-12-17,2026-12-24,"Huawei Cloud; InternetDB hostname admin-sh-a.shebvb.cn; nginx, MinIO (9000/9001), port 8090."
+subdomain,back-sh-a.shebvb.cn,backend_host,active,tracked,medium,2026-12-17,2026-12-24,Same IP as admin-sh-a.shebvb.cn.
+subdomain,file-sh-a.shebvb.cn,backend_host,active,tracked,medium,2026-12-17,2026-12-24,Same IP as admin-sh-a.shebvb.cn.
+subdomain,sqcdn.wewrt.top,backend_host,active,tracked,medium,2026-12-17,2026-12-24,Resolves via Alibaba Cloud ESA; certificate issued 2026-12-17. Likely CDN edge.
+subdomain,xzt.sddfgth.top,backend_host,inactive,tracked,medium,2026-11-14,2026-12-24,Certificate issued 2026-11-14 but no A record at collection; parent domain lapsed.
+ipv4,119.13.90.233,backend_ip,active,tracked,high,2026-11-16,2026-12-24,Huawei Cloud; hosts admin-main/back-main.hsykfz.cn.
+ipv4,94.74.105.12,backend_ip,active,tracked,high,2026-11-16,2026-12-24,Huawei Cloud; hosts admin-sh-a/back-sh-a/file-sh-a.hsykfz.cn; passive InternetDB data shows MySQL/MinIO/nginx.
+ipv4,119.13.125.119,backend_ip,active,tracked,high,2026-11-16,2026-12-24,Huawei Cloud; hosts admin-main/back-main.shebvb.cn.
+ipv4,94.74.125.84,backend_ip,active,tracked,high,2026-11-16,2026-12-24,Huawei Cloud; hosts admin-sh-a/back-sh-a/file-sh-a.shebvb.cn; passive InternetDB data shows MinIO/nginx.
+ipv4,18.162.152.59,backend_ip,active,tracked,high,2026-11-16,2026-12-24,AWS ap-east-1; hosts sgx.hsykfz.cn; reverse IP shows shared hosting with many unrelated names.
+domain,c2.hsylc888.com,delivery_host,inactive,tracked,high,2026-11-01,2026-12-24,Parent domain is clientHold and does not resolve; previous report mapped www.hsylc888.com -> c2.hsylc888.com/next-chain.
+domain,baoz3.top,old_landing_site,inactive,tracked,high,2026-11-03,2026-12-24,Returned only a CNAME to usdt-1063893959.ap-southeast-1.elb.amazonaws.com; the ELB name has no A record and the host is unreachable.
+domain,dkj84dkfgljf74.vip,old_landing_site,active_no_injection_observed,tracked,medium,2026-11-03,2026-12-24,Page resolves (156.225.81.133) but no iframe or weifile reference found in the retrieved HTML on 2026-12-24.
+domain,99vv89.com,landing_site,active,tracked,high,pre-2026-11-06,2026-12-24,"Hidden 1px iframe -> https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html. IP 64.32.9.195 (Sharktech, Los Angeles); cert renewed 2026-11-28."
+domain,www.99vv82.com,landing_site,active,tracked,high,pre-2026-11-06,2026-12-24,Hidden iframe -> ttfs.wtyubz.top channel O.E.KI; Cloudflare front.
+domain,gepvh.com,landing_site,active,tracked,high,pre-2026-11-06,2026-12-24,https://gepvh.com/49646/video.html still embeds https://tf.dzhkfz.cn/channel/O.E.KI/weifile/weifile.html; cert renewed 2026-11-05.
+domain,qyul30.com,landing_site,active,tracked,high,pre-2026-11-06,2026-12-24,Hidden iframe -> ttfs.wtyubz.top channel O.E.KI; Cloudflare front.
+domain,99jj16.com,landing_site,active,tracked,high,pre-2026-11-06,2026-12-24,Hidden iframe -> ttfs.wtyubz.top channel O.E.KI; Cloudflare front.
+domain,qyl0016.com,landing_site,active,tracked,high,pre-2026-11-06,2026-12-24,Hidden iframe -> ttfs.wtyubz.top channel O.E.KI; Cloudflare front.
+domain,99re.me,compromised_injection_site,active,tracked,high,2026-12-24,2026-12-24,"Long-standing adult-video site; page contains hidden 1px iframe to https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html. URLScan scan of 2026-12-07 for this page matched tf.dzhkfz.cn, consistent with a delivery-host rotation. Not attacker-owned; do not block the whole site without verification."
+domain,zgg77.com,compromised_injection_site,active,tracked,high,2026-12-24,2026-12-24,Forum-style page with hidden 1px iframe to ttfs.wtyubz.top channel O.E.KI. URLScan scan 2026-12-19. Not attacker-owned.
+email,477454251@qq.com,attribution_pivot,active,tracked,medium,2026-12-24,2026-12-24,"Shared registrant contact email in WHOIS for dzhkfz.cn, hsykfz.cn and shebvb.cn despite different registrant company names. Also found in WHOIS of zqykfz.cn, which otherwise looks unrelated (hosts app/CDN subdomains); may be a shared registrant/agent contact."
+sha256,ba3ff8722274748ab8bf6fdaa0bcb8efbe75c0b862099bd11f89c0e3b59f746a,pe_worker_current,current,tracked,high,2026-12-23,2026-12-24,Current pe_worker.js served by tf.dzhkfz.cn and ttfs.wtyubz.top; Last-Modified 2026-12-23 10:47:07 GMT. C2_AGENT_VERSION 1.0.56; only change vs 0/pe_worker.js is expanded imToken sandbox paths.
+sha256,cbd2c4cd48e0f1ed78b598274ffcf82884886d160a6b1c8d7fecb1861ffd6182,weifile_current,current,tracked,high,2026-11-05,2026-12-24,Current O.E.KI weifile served by tf.dzhkfz.cn and ttfs.wtyubz.top; hit logging now /hit?t=...&k=html. Last-Modified 2026-11-05 08:39:20 GMT.
+domain,jx9adrpc5z8094di7.net,jin2_delivery_host,active,associated-jin2,high,2026-11-03,2026-12-24,Root returns 404 but /channel/J.I.N2/weifile/weifile.html is live. Its iOS18 branch redirects to kfsdljlows.com/next-chain/frame.html and loads /t.js. Same Cloudflare NS pair as kfsdljlows.com.
+domain,kfsdljlows.com,jin2_chain_and_c2,active,associated-jin2,high,2026-09-11,2026-12-24,"Cloudflare front; serves /next-chain/frame.html, rce_loader.js and pe_worker.js (Sep 11 build) and acts as C2 (kfsdljlows.com/beacon, /result). WHOIS created 2026-09-11, same day as chain files; shares Cloudflare NS pair with jx9adrpc5z8094di7.net."
+domain,unlockbrieff.com,jin2_landing,active,associated-jin2,high,2026-12-24,2026-12-24,Page embeds www.jx9adrpc5z8094di7.net (channel B.A.IL).
+domain,coinexbig.com,jin2_landing,active,associated-jin2,high,2026-12-24,2026-12-24,Page embeds www.jx9adrpc5z8094di7.net (channel H.E.I8).
+domain,kklinkedin.com,jin2_landing,active,associated-jin2,high,2026-12-24,2026-12-24,Page embeds www.jx9adrpc5z8094di7.net (channel J.U.N5).
+domain,claim-eth.test6688.net,jin2_landing,active,associated-jin2,high,2026-12-24,2026-12-24,Page embeds www.jx9adrpc5z8094di7.net (channel X.H.X2).
+domain,www.linkedin5.com,jin2_landing,active,associated-jin2,high,2026-12-24,2026-12-24,Page embeds www.jx9adrpc5z8094di7.net (channel J.U.N5).
+domain,ov.mncs01.com,jin2_landing,active,associated-jin2,high,2026-12-24,2026-12-24,Page embeds www.jx9adrpc5z8094di7.net (channel /web/5a88be9e19ce544570d71d45736ed845/).
+domain,sfdflkjjsklfjskdf.icu,jin2_landing,active,associated-jin2,high,2026-12-24,2026-12-24,Page embeds www.jx9adrpc5z8094di7.net (channel D.I.TE).
+sha256,0175ff21b9c5471b590c758afada070ede14eba1f7521a0eb826c4e84ce29fd0,jin2_pe_worker,current,associated-jin2,high,2026-09-11,2026-12-24,Served by kfsdljlows.com; C2_BEACON_URL/C2_RESULT_URL point to kfsdljlows.com. Older/smaller (789245 bytes) than the O.E.KI pe_worker.
+sha256,f1ee5cadb5a625422e82b63bcc16394a07633328f9d9ba857cf07532bf37b6e6,jin2_t_js,current,associated-jin2,high,2026-12-24,2026-12-24,"Tracking script served by jx9adrpc; uses __CORUNA_CHANNEL__/__CORUNA_STAT_ORIGIN__ and posts to /statistic/t with channel, uid, path and referrer."

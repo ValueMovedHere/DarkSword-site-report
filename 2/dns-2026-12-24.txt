@@ -1,0 +1,96 @@
+DNS snapshot collected 2026-12-24 (UTC) using Google Public DNS and Cloudflare DoH; A records only.
+Source: https://dns.google/resolve and https://cloudflare-dns.com/dns-query
+
+== C2 and chain infrastructure ==
+37ole7no82xtgse.icu | A google=3.0.239.81 | A cloudflare=3.0.239.81
+ryh0o60i5lem3xs.icu | A google=3.0.239.81 | A cloudflare=3.0.239.81
+asfdgf.kjd-ptd.com | A google=3.0.239.81 | A cloudflare=3.0.239.81
+kjd-ptd.com | A google= | A cloudflare=
+ttfs.wtyubz.top | A google=47.246.38.185 | A cloudflare=163.181.78.172
+tf.dzhkfz.cn | A google=47.246.38.241 | A cloudflare=163.181.78.223
+kfsdljlows.com | A google=172.67.136.244,104.21.7.162 | A cloudflare=104.21.7.162,172.67.136.244
+www.jx9adrpc5z8094di7.net | A google=172.67.129.86,104.21.2.152 | A cloudflare=172.67.129.86,104.21.2.152
+
+== Tracked shell-company roots ==
+dzhkfz.cn | A google=47.246.38.171 | A cloudflare=163.181.78.199
+hsykfz.cn | A google=47.246.38.234 | A cloudflare=163.181.78.172
+shebvb.cn | A google=47.246.38.171 | A cloudflare=163.181.78.144
+sddfgth.top | A google= | A cloudflare=
+zxcmnbd.top | A google=47.246.38.175 | A cloudflare=163.181.78.207
+wtyubz.top | A google=47.246.38.168 | A cloudflare=163.181.78.147
+wewrt.top | A google=47.246.38.168 | A cloudflare=163.181.78.222
+ajhsftee.top | A google=47.246.38.202 | A cloudflare=163.181.78.193
+
+== Shell-company backend hosts ==
+admin-main.hsykfz.cn | A google=119.13.90.233 | A cloudflare=119.13.90.233
+back-main.hsykfz.cn | A google=119.13.90.233 | A cloudflare=119.13.90.233
+admin-sh-a.hsykfz.cn | A google=94.74.105.12 | A cloudflare=94.74.105.12
+back-sh-a.hsykfz.cn | A google=94.74.105.12 | A cloudflare=94.74.105.12
+file-sh-a.hsykfz.cn | A google=94.74.105.12 | A cloudflare=94.74.105.12
+sgx.hsykfz.cn | A google=18.162.152.59 | A cloudflare=18.162.152.59
+admin-main.shebvb.cn | A google=119.13.125.119 | A cloudflare=119.13.125.119
+back-main.shebvb.cn | A google=119.13.125.119 | A cloudflare=119.13.125.119
+admin-sh-a.shebvb.cn | A google=94.74.125.84 | A cloudflare=94.74.125.84
+back-sh-a.shebvb.cn | A google=94.74.125.84 | A cloudflare=94.74.125.84
+file-sh-a.shebvb.cn | A google=94.74.125.84 | A cloudflare=94.74.125.84
+sqcdn.wewrt.top | A google=47.246.38.225 | A cloudflare=163.181.78.195
+xzt.sddfgth.top | A google= | A cloudflare=
+
+== No longer resolving (selected) ==
+back-main.dzhkfz.cn | A google= | A cloudflare=
+back-main-hk.dzhkfz.cn | A google= | A cloudflare=
+back-sh-e.dzhkfz.cn | A google= | A cloudflare=
+ymx-a.dzhkfz.cn | A google= | A cloudflare=
+ymx-g.dzhkfz.cn | A google= | A cloudflare=
+merww-sh-d.kjd-ptd.com | A google= | A cloudflare=
+back-sh-d.kjd-ptd.com | A google= | A cloudflare=
+file-sh-d.kjd-ptd.com | A google= | A cloudflare=
+hsylc888.com | A google= | A cloudflare=
+c2.hsylc888.com | A google= | A cloudflare=
+www.hsylc888.com | A google= | A cloudflare=
+baoz3.top | A google= | A cloudflare=
+sddfgth.top | A google= | A cloudflare=
+xzt.sddfgth.top | A google= | A cloudflare=
+
+== Current / recent landing sites ==
+99vv89.com | A google=64.32.9.195 | A cloudflare=64.32.9.195
+www.99vv82.com | A google=104.21.10.29,172.67.189.222 | A cloudflare=172.67.189.222,104.21.10.29
+gepvh.com | A google=104.21.81.200,172.67.146.65 | A cloudflare=172.67.146.65,104.21.81.200
+qyul30.com | A google=104.21.63.138,172.67.146.16 | A cloudflare=104.21.63.138,172.67.146.16
+99jj16.com | A google=172.67.147.180,104.21.11.42 | A cloudflare=172.67.147.180,104.21.11.42
+qyl0016.com | A google=172.67.148.222,104.21.47.156 | A cloudflare=104.21.47.156,172.67.148.222
+99re.me | A google=170.178.180.235 | A cloudflare=170.178.180.235
+zgg77.com | A google=172.67.170.32,104.21.28.7 | A cloudflare=104.21.28.7,172.67.170.32
+dkj84dkfgljf74.vip | A google=156.225.81.133 | A cloudflare=156.225.81.133
+jx9adrpc5z8094di7.net | A google=172.67.129.86,104.21.2.152 | A cloudflare=104.21.2.152,172.67.129.86
+
+== Adjacent / same-kit deployments (unattributed) ==
+qd.scriptcachehub.com | A google=186.241.66.37 | A cloudflare=186.241.66.37
+qd.cloudfff.com | A google=103.112.97.105 | A cloudflare=103.112.97.105
+qd.typescripthub.com | A google= | A cloudflare=
+woyao1688.top | A google=47.246.38.210 | A cloudflare=163.181.78.184
+auuabuub.top | A google=38.76.181.136 | A cloudflare=38.76.181.136
+supleaderkim.click | A google=182.16.54.20 | A cloudflare=182.16.54.20
+asdf3.xyz | A google=104.238.141.119 | A cloudflare=104.238.141.119
+trxusdtvip.com | A google=8.216.40.189 | A cloudflare=8.216.40.189
+seddatao.shop | A google=156.254.20.148 | A cloudflare=156.254.20.148
+solidgatedomain.com | A google= | A cloudflare=
+aeg-apim-prd-001.azure-api.net | A google=20.13.41.108 | A cloudflare=20.13.41.108
+
+== NS records (tracked roots) ==
+dzhkfz.cn | NS=caribbean.ns.atrustdns.com.,aoraki.ns.atrustdns.com.
+hsykfz.cn | NS=caribbean.ns.atrustdns.com.,aoraki.ns.atrustdns.com.
+shebvb.cn | NS=caribbean.ns.atrustdns.com.,aoraki.ns.atrustdns.com.
+zxcmnbd.top | NS=caribbean.ns.atrustdns.com.,aoraki.ns.atrustdns.com.
+wtyubz.top | NS=caribbean.ns.atrustdns.com.,aoraki.ns.atrustdns.com.
+wewrt.top | NS=aoraki.ns.atrustdns.com.,caribbean.ns.atrustdns.com.
+ajhsftee.top | NS=brooks-range.ns.atrustdns.com.,nasser.ns.atrustdns.com.
+kjd-ptd.com | NS=a.share-dns.com.,b.share-dns.net.
+37ole7no82xtgse.icu | NS=a.share-dns.com.,b.share-dns.net.
+kfsdljlows.com | NS=coleman.ns.cloudflare.com.,yolanda.ns.cloudflare.com.
+jx9adrpc5z8094di7.net | NS=coleman.ns.cloudflare.com.,yolanda.ns.cloudflare.com.
+
+Notes: hsylc888.com, c2.hsylc888.com and www.hsylc888.com have no A records; WHOIS status is clientHold (updated 2026-11-18).
+sddfgth.top and xzt.sddfgth.top have no A/NS records; registry expiry was 2026-12-24 01:17:35Z.
+asfdgf.kjd-ptd.com resolves to the same IP as the two tracked C2 domains; the other kjd-ptd.com certificate names did not resolve at collection time.
+baoz3.top returns only a CNAME to a dead AWS ELB name (usdt-1063893959.ap-southeast-1.elb.amazonaws.com).

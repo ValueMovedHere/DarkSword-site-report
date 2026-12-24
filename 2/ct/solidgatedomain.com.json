@@ -1,0 +1,102 @@
+[
+	{
+		"id": "17944075363",
+		"tbs_sha256": "0695b8260d6ca7b1a32b1225f9a2ffead8b68bab6461ffdb67e7f1bcbbea9c9a",
+		"cert_sha256": "9879e912b57451310458b584451972d4d2a03a32b409d5d7ebd219ee33708676",
+		"dns_names": [
+			"*.solidgatedomain.com",
+			"solidgatedomain.com"
+		],
+		"pubkey_sha256": "067eb134cd93bc535f68fce339e67b67cedd5a91e24e34d08564a83058266fcf",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-10-23T14:04:42Z",
+		"not_after": "2027-01-21T14:04:41Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17949515522",
+		"tbs_sha256": "1446111876cf070a1d7b07ad411450df07f09c5c21d49445dcb74990fe1fdfe1",
+		"cert_sha256": "fabecbb8beabb1ab5be81be2777e50dcc5922f6d65b13bfca5381dc6630d2c97",
+		"dns_names": [
+			"*.solidgatedomain.com",
+			"solidgatedomain.com"
+		],
+		"pubkey_sha256": "d17f87690f6bac957baf4a14fe20d85ed85214ba3ac8bcc8cd551a2c6d7be025",
+		"issuer": {
+			"friendly_name": "SSL.com",
+			"pubkey_sha256": "1959e38fb7d3fc16bee5e20e834e2c6667bf0e9e6b9806b86bd40a6d66c716d0",
+			"name": "C=US, O=SSL Corporation, CN=Cloudflare TLS Issuing ECC CA 4"
+		},
+		"not_before": "2026-10-23T21:38:56Z",
+		"not_after": "2027-01-21T19:41:18Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19157015729",
+		"tbs_sha256": "6a5fecc2007d3ad3132168a4bbffc8bbd1fdade44f2b2e6202b179034ae35942",
+		"cert_sha256": "6e95537947936e4b1ba768e1241717e78c96a5c0e8b19964c97ba1d630882787",
+		"dns_names": [
+			"*.solidgatedomain.com",
+			"solidgatedomain.com"
+		],
+		"pubkey_sha256": "8084af19709d5aec73998e524de3cab3da4051ff50c3e3d47b1565d84b685d72",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-12-21T15:00:07Z",
+		"not_after": "2027-03-21T15:00:06Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19157053864",
+		"tbs_sha256": "b0cb615a5492ede63439d3fa4c2c7ccbf22e7de278475aaaec2effb10a316fb8",
+		"cert_sha256": "adf49b505fb04fb7bd986c9668b31a985aa37ad908e1b6dff73b78e2fcc975a9",
+		"dns_names": [
+			"*.solidgatedomain.com",
+			"solidgatedomain.com"
+		],
+		"pubkey_sha256": "f297cb97f10ce673d31b0855db90ca691e72087ef2f2709e90f1deb06998422e",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-12-21T14:57:45Z",
+		"not_after": "2027-03-21T14:57:44Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19158660153",
+		"tbs_sha256": "f7a0a63e40dee344d24817c9947dcd613edfdae8bc6fddecdcbaed881d33fa14",
+		"cert_sha256": "9966dfb81bbaee1b4086623ab983d9c369229f6125cbce5d6db46ad12d2ec5aa",
+		"dns_names": [
+			"*.solidgatedomain.com",
+			"solidgatedomain.com"
+		],
+		"pubkey_sha256": "6e9c5e3b18a5bf826e5206d10f64bee92492fad9b68191e9b923bd99fc5606f0",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-12-21T16:37:21Z",
+		"not_after": "2027-03-21T16:37:20Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]
