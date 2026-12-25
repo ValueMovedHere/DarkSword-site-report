@@ -1,0 +1,194 @@
+{
+  "obs_id": "gepvh_49646_mp4_head",
+  "phase": "lure",
+  "timestamp_utc": "2026-12-25T15:50:33Z",
+  "request": {
+    "method": "HEAD",
+    "url": "https://gepvh.com/49646/49646.mp4",
+    "follow_redirects": false,
+    "user_agent_profile": "iphone_18_7",
+    "referer": null,
+    "notes": "HEAD metadata for og:video mp4"
+  },
+  "hops": [
+    {
+      "hop": 0,
+      "timestamp_utc_start": "2026-12-25T15:50:33Z",
+      "timestamp_utc_end": "2026-12-25T15:50:34Z",
+      "request_url": "https://gepvh.com/49646/49646.mp4",
+      "method": "HEAD",
+      "status": 200,
+      "status_line": "HTTP/2 200",
+      "headers_file": "3/evidence/http/lure/headers/gepvh_49646_mp4_head.hdr",
+      "headers": {
+        "date": [
+          "Fri, 25 Dec 2026 15:50:34 GMT"
+        ],
+        "content-type": [
+          "video/mp4"
+        ],
+        "content-length": [
+          "146337562"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "last-modified": [
+          "Mon, 26 Oct 2026 13:43:38 GMT"
+        ],
+        "etag": [
+          "\"6adf590a-8b8ef1a\""
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "age": [
+          "368"
+        ],
+        "cache-control": [
+          "max-age=14400"
+        ],
+        "cf-cache-status": [
+          "HIT"
+        ],
+        "server-timing": [
+          "cfCacheStatus;desc=\"HIT\"",
+          "cfEdge;dur=34,cfOrigin;dur=0"
+        ],
+        "report-to": [
+          "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AI6o4oXA%2FA38x%2F%2FxcI2y7BtCxClnlsrLZRc89zp844J07Lsn3ywi3zquKDryE87wF3jXy2nwO4ElOyH4%2BzUIzx%2BDuOWNYK032P8AQ22DeE2js3kgqQ5hQ0Tqpsy0%3D\"}]}"
+        ],
+        "nel": [
+          "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+        ],
+        "cf-ray": [
+          "a6f900902b2f848a-HKG"
+        ],
+        "alt-svc": [
+          "h3=\":443\"; ma=86400"
+        ]
+      },
+      "http_version": "2",
+      "remote_ip": "104.21.81.200",
+      "remote_port": "443",
+      "ssl_verify_result": "0",
+      "wire_size_download": "0",
+      "body_wire_or_tmp_size": 747,
+      "body_size": 747,
+      "body_sha256": "f695e4fc2404417ce9d1db508c44917031c5424c25a48d420cf11fd3d85b0dda",
+      "content_type": "video/mp4",
+      "location": null,
+      "etag": "\"6adf590a-8b8ef1a\"",
+      "last_modified": "Mon, 26 Oct 2026 13:43:38 GMT",
+      "server": "cloudflare",
+      "via": null,
+      "set_cookie": [],
+      "curl": {
+        "curl_rc": 0,
+        "curl_stderr": "",
+        "elapsed_s": 0.673,
+        "method": "HEAD",
+        "sent_headers": {
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+          "Accept-Language": "en-US,en;q=0.9",
+          "Accept-Encoding": "gzip, deflate, br",
+          "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+        }
+      },
+      "body_file": null,
+      "body_saved": false
+    }
+  ],
+  "final": {
+    "hop": 0,
+    "timestamp_utc_start": "2026-12-25T15:50:33Z",
+    "timestamp_utc_end": "2026-12-25T15:50:34Z",
+    "request_url": "https://gepvh.com/49646/49646.mp4",
+    "method": "HEAD",
+    "status": 200,
+    "status_line": "HTTP/2 200",
+    "headers_file": "3/evidence/http/lure/headers/gepvh_49646_mp4_head.hdr",
+    "headers": {
+      "date": [
+        "Fri, 25 Dec 2026 15:50:34 GMT"
+      ],
+      "content-type": [
+        "video/mp4"
+      ],
+      "content-length": [
+        "146337562"
+      ],
+      "server": [
+        "cloudflare"
+      ],
+      "last-modified": [
+        "Mon, 26 Oct 2026 13:43:38 GMT"
+      ],
+      "etag": [
+        "\"6adf590a-8b8ef1a\""
+      ],
+      "accept-ranges": [
+        "bytes"
+      ],
+      "age": [
+        "368"
+      ],
+      "cache-control": [
+        "max-age=14400"
+      ],
+      "cf-cache-status": [
+        "HIT"
+      ],
+      "server-timing": [
+        "cfCacheStatus;desc=\"HIT\"",
+        "cfEdge;dur=34,cfOrigin;dur=0"
+      ],
+      "report-to": [
+        "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AI6o4oXA%2FA38x%2F%2FxcI2y7BtCxClnlsrLZRc89zp844J07Lsn3ywi3zquKDryE87wF3jXy2nwO4ElOyH4%2BzUIzx%2BDuOWNYK032P8AQ22DeE2js3kgqQ5hQ0Tqpsy0%3D\"}]}"
+      ],
+      "nel": [
+        "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+      ],
+      "cf-ray": [
+        "a6f900902b2f848a-HKG"
+      ],
+      "alt-svc": [
+        "h3=\":443\"; ma=86400"
+      ]
+    },
+    "http_version": "2",
+    "remote_ip": "104.21.81.200",
+    "remote_port": "443",
+    "ssl_verify_result": "0",
+    "wire_size_download": "0",
+    "body_wire_or_tmp_size": 0,
+    "body_size": 0,
+    "body_sha256": null,
+    "content_type": "video/mp4",
+    "location": null,
+    "etag": "\"6adf590a-8b8ef1a\"",
+    "last_modified": "Mon, 26 Oct 2026 13:43:38 GMT",
+    "server": "cloudflare",
+    "via": null,
+    "set_cookie": [],
+    "curl": {
+      "curl_rc": 0,
+      "curl_stderr": "",
+      "elapsed_s": 0.673,
+      "method": "HEAD",
+      "sent_headers": {
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Encoding": "gzip, deflate, br",
+        "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+      }
+    },
+    "body_file": null,
+    "body_saved": false,
+    "head_note": "curl --head with -o writes headers to the body temp; discarded; headers are in the .hdr file"
+  },
+  "redirect_chain": [
+    "https://gepvh.com/49646/49646.mp4"
+  ],
+  "final_url": "https://gepvh.com/49646/49646.mp4"
+}

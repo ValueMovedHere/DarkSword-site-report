@@ -1,0 +1,62 @@
+[
+	{
+		"id": "17528544881",
+		"tbs_sha256": "737f8db6567662838767d65f7f2c5a92bb9e9b61dc45449679d4fe0ae11515c5",
+		"cert_sha256": "504b5a3ba47ecb8c1889cc0594fad4f0aea5057493bd6de5c95c6a45b3e1f2a8",
+		"dns_names": [
+			"*.99jj16.com",
+			"99jj16.com"
+		],
+		"pubkey_sha256": "2ade2437d990ec0aac4915c4958324a50b1e7240efaf1a61c5bdbba3de111869",
+		"issuer": {
+			"friendly_name": "Sectigo",
+			"pubkey_sha256": "6526a0bc3ce396d2e47b05c406e0f1233a56fdda55c3526ebef99dd21864cdd6",
+			"name": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+		},
+		"not_before": "2026-10-01T00:00:00Z",
+		"not_after": "2026-12-29T14:28:24Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18196285450",
+		"tbs_sha256": "01d23dcd58ffdfa45ef80b73fb29e3de25b4ee5bd19465250a4b55de4b6f47eb",
+		"cert_sha256": "ea3fe98e579e56ed04ff846e8a022b29b11aa2e92d713735a9fa483071d579d1",
+		"dns_names": [
+			"*.99jj16.com",
+			"99jj16.com"
+		],
+		"pubkey_sha256": "bdeb7a820e9cb2b95bd9416e61628bfd5c9a8d2ad802c551213e18d573ff1d5a",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-11-05T20:14:13Z",
+		"not_after": "2027-02-03T21:13:05Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18196599247",
+		"tbs_sha256": "23c5595a1837e289fe817bd36e0dff1a2ec354f583379eca5b915e785402e070",
+		"cert_sha256": "e5a13786e15b9cc8460d5da460a25277ce1334a7ccc28f91e07fa11ef9b20738",
+		"dns_names": [
+			"*.99jj16.com",
+			"99jj16.com"
+		],
+		"pubkey_sha256": "8b51edfe8714f15fc47099c003213a3ebe20d77c2d6f8d52134c35490b51d9cc",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-11-05T20:34:58Z",
+		"not_after": "2027-02-03T21:34:55Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

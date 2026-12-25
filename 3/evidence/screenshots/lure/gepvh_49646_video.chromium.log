@@ -1,0 +1,2 @@
+[7:7:1225/105941.066161:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.DBus.Error.InvalidArgs: Process 7 is a kernel thread, refusing.
+105289 bytes written to file /home/kali/cybersec-test/darksword-site-report/3/evidence/screenshots/lure/gepvh_49646_video.png

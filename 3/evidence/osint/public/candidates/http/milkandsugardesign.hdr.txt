@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Date: Fri, 25 Dec 2026 15:55:13 GMT
+Server: Apache
+Link: <https://milkandsugardesign.com/wp-json/>; rel="https://api.w.org/", <https://milkandsugardesign.com/wp-json/wp/v2/pages/514>; rel="alternate"; title="JSON"; type="application/json", <https://milkandsugardesign.com/>; rel=shortlink
+Cache-Control: max-age=7200
+Expires: Fri, 25 Dec 2026 17:55:13 GMT
+Vary: Accept-Encoding
+host-header: c2hhcmVkLmJsdWVob3N0LmNvbQ==
+Transfer-Encoding: chunked
+Content-Type: text/html; charset=UTF-8
+

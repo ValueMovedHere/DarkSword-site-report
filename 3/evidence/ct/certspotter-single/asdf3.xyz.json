@@ -1,0 +1,101 @@
+[
+	{
+		"id": "15501689274",
+		"tbs_sha256": "f8a847ac46500c5bd9f7d14a706e0faf15f18b0c9c096bf333b3a7c34f32cd2e",
+		"cert_sha256": "88056df77899757939a653789dfdb916726c7d32c5ba6d174c79b595acdf05af",
+		"dns_names": [
+			"asdf3.xyz"
+		],
+		"pubkey_sha256": "c9edc0d496da730527a079a3cb1ab8a4de4270199ed416ae01272e175cc278a8",
+		"issuer": {
+			"friendly_name": "GoDaddy",
+			"pubkey_sha256": "6357bfdc3aac2ffc96238448689e0e7e12c45b926226834a15517503116a9220",
+			"name": "C=US, O=GoDaddy.com, CN=GoDaddy TLS Intermediate CA DV - R1v1"
+		},
+		"not_before": "2026-06-21T17:05:27Z",
+		"not_after": "2027-01-05T17:05:27Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18320122593",
+		"tbs_sha256": "96de7a629a5371c56a314f5146fd1053fe5897ea01395ec2125ba36a1d8de377",
+		"cert_sha256": "12f665b41aed93f8b5e30b46799f0e5ea45e06052f3e3620da3c925b1e950cec",
+		"dns_names": [
+			"asdf3.xyz",
+			"www.asdf3.xyz"
+		],
+		"pubkey_sha256": "b1235670146d33238e7b7244bb1c13d1584a3864122468289de3c5aaef151630",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-11-11T22:19:41Z",
+		"not_after": "2027-02-09T22:19:40Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18653282174",
+		"tbs_sha256": "4d6bf13884d2c4ca1cac1bd040ee822050003e85ee54b94d3c23c0c9a3938d3f",
+		"cert_sha256": "b5089698db9db1b50d92a2dfa7ca3f69bf316c30ae5cc43a533be95fd3cbccb2",
+		"dns_names": [
+			"asdf3.xyz",
+			"www.asdf3.xyz"
+		],
+		"pubkey_sha256": "d162da00390fc9eeedb513e1139de055b91e274f6da9a74697d9d6b91901c55e",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-11-27T04:27:33Z",
+		"not_after": "2027-02-25T04:27:32Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18709148454",
+		"tbs_sha256": "a016d3df910d26934e1ecef4204567016271c0b0aff4144a03ff43cdbe411a56",
+		"cert_sha256": "4aaf6961c6175c338257ccfa027a7929e920c1c23dfc93840a10177087ed3b81",
+		"dns_names": [
+			"asdf3.xyz",
+			"www.asdf3.xyz"
+		],
+		"pubkey_sha256": "42fb17ea11fe17bcffc8aebbaabaf7fa439810ee07bf099daeae23f56931182b",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-11-29T21:08:22Z",
+		"not_after": "2027-02-27T21:08:21Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18837115480",
+		"tbs_sha256": "991bb164776741206f97b8cb9e41414368618c9814463154d8dd3e7f8ff52161",
+		"cert_sha256": "3393bd2a74f1f61e70a6ddbeae74fd3ff87ca77457bc39195a972e2fcbee899e",
+		"dns_names": [
+			"asdf3.xyz",
+			"www.asdf3.xyz"
+		],
+		"pubkey_sha256": "62ea104fb5f47cae16179bb25b01ef001bf58ec11ea34f5b6bac85e683e1d0d1",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-12-05T18:15:11Z",
+		"not_after": "2027-03-05T18:15:10Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

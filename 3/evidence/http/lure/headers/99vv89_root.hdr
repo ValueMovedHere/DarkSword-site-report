@@ -1,0 +1,12 @@
+HTTP/2 200 
+server: nginx
+date: Fri, 25 Dec 2026 15:50:19 GMT
+content-type: text/html; charset=utf-8
+vary: Accept-Encoding
+x-powered-by: PHP/7.4.33
+set-cookie: PHPSESSID=ogc7438v9cghk201fevg81l8fh; path=/; domain=.99vv89.com; SameSite=Lax
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+content-encoding: gzip
+

@@ -1,0 +1,106 @@
+subject=CN=sgx.hsykfz.cn
+issuer=C=US, O=Let's Encrypt, CN=YR2
+serial=0662A43AA955C712D611D3D7B414CC6415D9
+notBefore=Nov 20 05:49:46 2026 GMT
+notAfter=Feb 18 05:49:45 2027 GMT
+sha256 Fingerprint=49:6F:C0:37:E5:2B:24:F2:7D:1D:11:73:77:49:CA:97:2A:C7:A3:DA:EE:18:3D:27:88:1D:B2:09:85:79:DB:D3
+X509v3 Subject Alternative Name: 
+    DNS:sgx.hsykfz.cn
+
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            06:62:a4:3a:a9:55:c7:12:d6:11:d3:d7:b4:14:cc:64:15:d9
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=US, O=Let's Encrypt, CN=YR2
+        Validity
+            Not Before: Nov 20 05:49:46 2026 GMT
+            Not After : Feb 18 05:49:45 2027 GMT
+        Subject: CN=sgx.hsykfz.cn
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:96:a9:6f:7f:df:dd:0d:a7:2c:17:4c:41:82:4b:
+                    87:d6:3a:1d:76:f6:d9:7b:6c:d1:70:10:f3:d7:0f:
+                    96:b1:de:6d:1d:6c:a4:00:ba:d7:f7:df:54:45:31:
+                    c3:2d:43:f5:3b:ac:14:d6:f7:aa:9a:eb:f5:90:59:
+                    f1:39:01:4a:57:7a:3d:cb:1f:be:53:a3:87:30:dc:
+                    e3:b6:58:ed:ad:cc:d6:82:15:a4:68:92:97:4f:46:
+                    37:33:9c:db:82:3a:10:bb:0e:b3:31:d5:84:57:c0:
+                    60:e1:f2:59:16:2b:fe:4d:51:8a:38:7d:ea:05:5e:
+                    28:e5:2f:42:b0:87:4e:2c:67:25:67:1c:44:e3:0d:
+                    19:2e:e6:a8:cf:45:73:99:49:12:36:b8:9b:93:c6:
+                    52:d4:e8:da:88:75:0f:dc:fe:fc:9e:ec:30:79:d2:
+                    5b:7a:5c:22:8e:38:cd:d2:99:b6:cd:ce:4e:f3:c3:
+                    b8:68:e3:47:37:d2:a2:e0:b1:0e:de:7e:aa:8e:66:
+                    f8:67:85:f0:a4:40:3c:27:f4:82:67:e9:d9:61:5b:
+                    27:ee:66:1c:dc:6f:5c:9f:03:73:c2:78:2f:95:f2:
+                    af:68:9a:9e:3f:7a:a4:ee:89:67:4b:19:fe:76:b1:
+                    ce:bf:cf:13:07:d9:d8:ad:c0:7c:18:28:4b:60:f1:
+                    74:cf
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                59:2B:21:C5:2F:1F:AF:1B:EC:BA:89:71:56:74:FE:F3:85:6C:89:FA
+            X509v3 Authority Key Identifier: 
+                40:15:2D:26:79:ED:32:20:9E:DF:9A:72:1D:D6:32:1F:81:0C:81:0C
+            Authority Information Access: 
+                CA Issuers - URI:http://yr2.i.lencr.org/
+            X509v3 Subject Alternative Name: 
+                DNS:sgx.hsykfz.cn
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://yr2.c.lencr.org/90.crl
+
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 59:6E:6C:33:86:94:B2:59:72:A2:56:C8:A0:E8:DD:90:
+                                4A:76:E8:08:3D:DA:87:3B:01:08:38:28:14:3C:EE:59
+                    Timestamp : Nov 20 06:48:16.698 2026 GMT
+                    Extensions: 00:00:05:00:2A:DE:DB:48
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:21:00:ED:51:47:B1:EC:2D:E4:6E:75:8E:D2:
+                                8F:98:49:1C:CE:D4:11:FD:D4:EF:39:44:BD:4F:DE:BF:
+                                02:EC:86:94:4F:02:20:6A:35:F2:D3:71:38:5D:87:6E:
+                                8B:1E:A5:AF:42:B2:E0:F1:EC:DF:44:B9:9E:5A:03:11:
+                                C5:74:17:98:63:9D:D4
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : A2:81:00:18:73:4E:17:6E:1D:47:E0:95:40:F3:81:BA:
+                                54:66:97:CD:63:A8:43:50:71:6E:B8:09:4E:DA:F1:0D
+                    Timestamp : Nov 20 06:48:17.531 2026 GMT
+                    Extensions: 00:00:05:00:4C:74:D9:6B
+                    Signature : ecdsa-with-SHA256
+                                30:44:02:20:4C:4A:02:14:C0:14:12:49:AB:78:4A:88:
+                                F5:A4:29:9D:0A:31:FD:03:7E:EA:BA:F5:11:2B:B2:82:
+                                4D:97:20:35:02:20:02:C1:34:8E:96:1E:FE:54:A7:78:
+                                21:28:E3:53:AB:02:D2:08:02:2F:09:2D:DB:56:D5:25:
+                                F2:DE:56:47:62:AC
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        25:5d:19:5d:2a:74:43:91:04:b5:2a:b2:ea:c3:46:a9:65:70:
+        49:21:18:9e:df:36:bf:00:3e:be:d1:3d:a0:c0:44:d1:d2:19:
+        04:1d:58:b6:d5:bc:6a:35:c9:35:51:84:f5:bc:b8:dc:47:ed:
+        86:8a:92:c2:66:bd:9e:12:ca:d1:f5:3a:d4:c6:d5:f3:ec:b9:
+        b7:c1:b6:60:a1:52:5c:e8:f7:60:2a:ad:6d:94:99:83:73:7f:
+        c6:f7:83:d3:44:49:a5:9a:60:75:b6:9f:bc:08:27:ff:8c:9e:
+        25:d5:aa:bd:19:22:d2:f5:ee:70:84:7d:ee:d6:38:a9:3d:80:
+        3b:e7:33:b3:ad:3d:03:66:ad:db:ed:12:c3:d4:32:27:95:58:
+        1e:e9:20:92:6f:a3:88:62:c0:3f:a0:62:a5:31:a1:87:4a:d4:
+        43:ef:5e:26:0a:3f:ab:1a:e2:1f:b6:43:89:6d:05:47:9d:d5:
+        2e:18:d5:a5:42:ec:84:5e:79:ad:84:14:25:91:51:0b:61:23:
+        93:ec:5c:06:d9:58:ec:5c:0c:98:b4:26:c9:46:51:6c:b9:3f:
+        56:f8:c4:4f:22:1b:14:fc:eb:ab:85:f1:ff:ee:a7:63:a9:80:
+        67:b1:cb:50:f2:79:45:22:ea:17:c5:59:6c:a1:15:dc:25:ec:
+        9d:01:aa:07

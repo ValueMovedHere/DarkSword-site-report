@@ -1,0 +1,25 @@
+HTTP/2 302 
+date: Fri, 25 Dec 2026 15:59:03 GMT
+content-type: text/html
+location: https://rdap.verisign.com/com/v1/domain/i9top.com
+access-control-allow-origin: *
+server: cloudflare
+expires: Sat, 26 Dec 2026 03:59:02 GMT
+cache-control: public, max-age=28800
+referrer-policy: origin
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+via: 1.1 fly.io, 1.1 fly.io
+fly-request-id: 01MAPYTP38GDJDDJ0B3FQFSKE7-nrt
+cf-cache-status: MISS
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=43IycYezncQvpHp9HpcIYySEjrBC8Sa87DfvS0U7BUWhqWhTZjBz0%2B2VJHK14vZU460X16KF5tN2y%2Fspqxl5wZmzR6TEughHcyKNkU3mUQ19IUAPonn%2BdCAFvJaNq5%2FNwmb%2BJ%2FO01w%3D%3D"}]}
+cf-ray: a6f90cfa0af90960-HKG
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 200 OK
+Content-Length: 2533
+Content-Type: application/rdap+json
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+

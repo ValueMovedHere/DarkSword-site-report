@@ -1,0 +1,238 @@
+{
+  "collected_utc": "2026-12-25T16:01:30Z",
+  "records": [
+    {
+      "tag": "gepvh_49646_video",
+      "url": "https://gepvh.com/49646/video.html",
+      "description": "gepvh.com 49646 video landing page",
+      "timestamp_utc_start": "2026-12-25T15:59:40Z",
+      "timestamp_utc_end": "2026-12-25T15:59:53Z",
+      "elapsed_s": 12.61,
+      "chromium_rc": 0,
+      "screenshot_file": "3/evidence/screenshots/lure/gepvh_49646_video.png",
+      "screenshot_sha256": "3ad1ee90ea9cbe5e3181334ad239099a706c42385b2b2c1adeb7cd29feda6f31",
+      "screenshot_size": 105289,
+      "dimensions": [
+        390,
+        844
+      ],
+      "log_file": "3/evidence/screenshots/lure/gepvh_49646_video.chromium.log",
+      "log_tail": [
+        "[7:7:1225/105941.066161:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.DBus.Error.InvalidArgs: Process 7 is a kernel thread, refusing.",
+        "105289 bytes written to file /home/kali/cybersec-test/darksword-site-report/3/evidence/screenshots/lure/gepvh_49646_video.png"
+      ],
+      "flags": {
+        "headless": true,
+        "window_size": "390x844",
+        "timeout_ms": 12000,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+        "host_resolver_rules_blocked": "MAP tf.dzhkfz.cn ~NOTFOUND,MAP ttfs.wtyubz.top ~NOTFOUND,MAP *.dzhkfz.cn ~NOTFOUND,MAP *.wtyubz.top ~NOTFOUND,MAP 37ole7no82xtgse.icu ~NOTFOUND,MAP ryh0o60i5lem3xs.icu ~NOTFOUND,MAP kjd-ptd.com ~NOTFOUND,MAP *.kjd-ptd.com ~NOTFOUND,MAP hsykfz.cn ~NOTFOUND,MAP *.hsykfz.cn ~NOTFOUND,MAP shebvb.cn ~NOTFOUND,MAP *.shebvb.cn ~NOTFOUND,MAP zxcmnbd.top ~NOTFOUND,MAP *.zxcmnbd.top ~NOTFOUND,MAP wewrt.top ~NOTFOUND,MAP *.wewrt.top ~NOTFOUND,MAP ajhsftee.top ~NOTFOUND,MAP *.ajhsftee.top ~NOTFOUND,MAP sddfgth.top ~NOTFOUND,MAP *.sddfgth.top ~NOTFOUND"
+      },
+      "opsec_note": "Delivery/C2/shell hosts null-routed in Chromium so hidden iframe chain was not fetched/executed; landing page third-party scripts may have run during rendering."
+    },
+    {
+      "tag": "99re_me",
+      "url": "https://99re.me/",
+      "description": "99re.me root landing",
+      "timestamp_utc_start": "2026-12-25T15:59:54Z",
+      "timestamp_utc_end": "2026-12-25T16:00:07Z",
+      "elapsed_s": 12.55,
+      "chromium_rc": 0,
+      "screenshot_file": "3/evidence/screenshots/lure/99re_me.png",
+      "screenshot_sha256": "35ae1bfef01baf93f45e4ae5707e29399be178c8000c0827c562fd79435b3799",
+      "screenshot_size": 124787,
+      "dimensions": [
+        390,
+        844
+      ],
+      "log_file": "3/evidence/screenshots/lure/99re_me.chromium.log",
+      "log_tail": [
+        "[206:206:1225/105954.869928:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process",
+        "124787 bytes written to file /home/kali/cybersec-test/darksword-site-report/3/evidence/screenshots/lure/99re_me.png"
+      ],
+      "flags": {
+        "headless": true,
+        "window_size": "390x844",
+        "timeout_ms": 12000,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+        "host_resolver_rules_blocked": "MAP tf.dzhkfz.cn ~NOTFOUND,MAP ttfs.wtyubz.top ~NOTFOUND,MAP *.dzhkfz.cn ~NOTFOUND,MAP *.wtyubz.top ~NOTFOUND,MAP 37ole7no82xtgse.icu ~NOTFOUND,MAP ryh0o60i5lem3xs.icu ~NOTFOUND,MAP kjd-ptd.com ~NOTFOUND,MAP *.kjd-ptd.com ~NOTFOUND,MAP hsykfz.cn ~NOTFOUND,MAP *.hsykfz.cn ~NOTFOUND,MAP shebvb.cn ~NOTFOUND,MAP *.shebvb.cn ~NOTFOUND,MAP zxcmnbd.top ~NOTFOUND,MAP *.zxcmnbd.top ~NOTFOUND,MAP wewrt.top ~NOTFOUND,MAP *.wewrt.top ~NOTFOUND,MAP ajhsftee.top ~NOTFOUND,MAP *.ajhsftee.top ~NOTFOUND,MAP sddfgth.top ~NOTFOUND,MAP *.sddfgth.top ~NOTFOUND"
+      },
+      "opsec_note": "Delivery/C2/shell hosts null-routed in Chromium so hidden iframe chain was not fetched/executed; landing page third-party scripts may have run during rendering."
+    },
+    {
+      "tag": "zgg77_com",
+      "url": "https://zgg77.com/",
+      "description": "zgg77.com root (redirects to www.zgg77.com)",
+      "timestamp_utc_start": "2026-12-25T16:00:08Z",
+      "timestamp_utc_end": "2026-12-25T16:00:21Z",
+      "elapsed_s": 12.6,
+      "chromium_rc": 0,
+      "screenshot_file": "3/evidence/screenshots/lure/zgg77_com.png",
+      "screenshot_sha256": "5c890a20f82eab9b30aaa4b48bd85e116a91a2ea8700655cf034a5de43e42f0b",
+      "screenshot_size": 210047,
+      "dimensions": [
+        390,
+        844
+      ],
+      "log_file": "3/evidence/screenshots/lure/zgg77_com.chromium.log",
+      "log_tail": [
+        "[401:401:1225/110008.642895:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process",
+        "210047 bytes written to file /home/kali/cybersec-test/darksword-site-report/3/evidence/screenshots/lure/zgg77_com.png"
+      ],
+      "flags": {
+        "headless": true,
+        "window_size": "390x844",
+        "timeout_ms": 12000,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+        "host_resolver_rules_blocked": "MAP tf.dzhkfz.cn ~NOTFOUND,MAP ttfs.wtyubz.top ~NOTFOUND,MAP *.dzhkfz.cn ~NOTFOUND,MAP *.wtyubz.top ~NOTFOUND,MAP 37ole7no82xtgse.icu ~NOTFOUND,MAP ryh0o60i5lem3xs.icu ~NOTFOUND,MAP kjd-ptd.com ~NOTFOUND,MAP *.kjd-ptd.com ~NOTFOUND,MAP hsykfz.cn ~NOTFOUND,MAP *.hsykfz.cn ~NOTFOUND,MAP shebvb.cn ~NOTFOUND,MAP *.shebvb.cn ~NOTFOUND,MAP zxcmnbd.top ~NOTFOUND,MAP *.zxcmnbd.top ~NOTFOUND,MAP wewrt.top ~NOTFOUND,MAP *.wewrt.top ~NOTFOUND,MAP ajhsftee.top ~NOTFOUND,MAP *.ajhsftee.top ~NOTFOUND,MAP sddfgth.top ~NOTFOUND,MAP *.sddfgth.top ~NOTFOUND"
+      },
+      "opsec_note": "Delivery/C2/shell hosts null-routed in Chromium so hidden iframe chain was not fetched/executed; landing page third-party scripts may have run during rendering."
+    },
+    {
+      "tag": "99vv89_com",
+      "url": "https://99vv89.com/",
+      "description": "99vv89.com root landing",
+      "timestamp_utc_start": "2026-12-25T16:00:22Z",
+      "timestamp_utc_end": "2026-12-25T16:00:34Z",
+      "elapsed_s": 12.6,
+      "chromium_rc": 0,
+      "screenshot_file": "3/evidence/screenshots/lure/99vv89_com.png",
+      "screenshot_sha256": "f0e0fdcb872054805e5714187b62ee3a2bd61fb1472dd0f19941f7f891cf400c",
+      "screenshot_size": 155594,
+      "dimensions": [
+        390,
+        844
+      ],
+      "log_file": "3/evidence/screenshots/lure/99vv89_com.chromium.log",
+      "log_tail": [
+        "[598:598:1225/110022.446061:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process",
+        "155594 bytes written to file /home/kali/cybersec-test/darksword-site-report/3/evidence/screenshots/lure/99vv89_com.png"
+      ],
+      "flags": {
+        "headless": true,
+        "window_size": "390x844",
+        "timeout_ms": 12000,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+        "host_resolver_rules_blocked": "MAP tf.dzhkfz.cn ~NOTFOUND,MAP ttfs.wtyubz.top ~NOTFOUND,MAP *.dzhkfz.cn ~NOTFOUND,MAP *.wtyubz.top ~NOTFOUND,MAP 37ole7no82xtgse.icu ~NOTFOUND,MAP ryh0o60i5lem3xs.icu ~NOTFOUND,MAP kjd-ptd.com ~NOTFOUND,MAP *.kjd-ptd.com ~NOTFOUND,MAP hsykfz.cn ~NOTFOUND,MAP *.hsykfz.cn ~NOTFOUND,MAP shebvb.cn ~NOTFOUND,MAP *.shebvb.cn ~NOTFOUND,MAP zxcmnbd.top ~NOTFOUND,MAP *.zxcmnbd.top ~NOTFOUND,MAP wewrt.top ~NOTFOUND,MAP *.wewrt.top ~NOTFOUND,MAP ajhsftee.top ~NOTFOUND,MAP *.ajhsftee.top ~NOTFOUND,MAP sddfgth.top ~NOTFOUND,MAP *.sddfgth.top ~NOTFOUND"
+      },
+      "opsec_note": "Delivery/C2/shell hosts null-routed in Chromium so hidden iframe chain was not fetched/executed; landing page third-party scripts may have run during rendering."
+    },
+    {
+      "tag": "99vv82_com",
+      "url": "https://www.99vv82.com/",
+      "description": "www.99vv82.com root landing",
+      "timestamp_utc_start": "2026-12-25T16:00:36Z",
+      "timestamp_utc_end": "2026-12-25T16:00:48Z",
+      "elapsed_s": 12.6,
+      "chromium_rc": 0,
+      "screenshot_file": "3/evidence/screenshots/lure/99vv82_com.png",
+      "screenshot_sha256": "c79971b28d437886436dbd64bb69e484bc2918369649e2f57af6a3d45d3a6ba3",
+      "screenshot_size": 157686,
+      "dimensions": [
+        390,
+        844
+      ],
+      "log_file": "3/evidence/screenshots/lure/99vv82_com.chromium.log",
+      "log_tail": [
+        "[794:794:1225/110036.213372:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process",
+        "157686 bytes written to file /home/kali/cybersec-test/darksword-site-report/3/evidence/screenshots/lure/99vv82_com.png"
+      ],
+      "flags": {
+        "headless": true,
+        "window_size": "390x844",
+        "timeout_ms": 12000,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+        "host_resolver_rules_blocked": "MAP tf.dzhkfz.cn ~NOTFOUND,MAP ttfs.wtyubz.top ~NOTFOUND,MAP *.dzhkfz.cn ~NOTFOUND,MAP *.wtyubz.top ~NOTFOUND,MAP 37ole7no82xtgse.icu ~NOTFOUND,MAP ryh0o60i5lem3xs.icu ~NOTFOUND,MAP kjd-ptd.com ~NOTFOUND,MAP *.kjd-ptd.com ~NOTFOUND,MAP hsykfz.cn ~NOTFOUND,MAP *.hsykfz.cn ~NOTFOUND,MAP shebvb.cn ~NOTFOUND,MAP *.shebvb.cn ~NOTFOUND,MAP zxcmnbd.top ~NOTFOUND,MAP *.zxcmnbd.top ~NOTFOUND,MAP wewrt.top ~NOTFOUND,MAP *.wewrt.top ~NOTFOUND,MAP ajhsftee.top ~NOTFOUND,MAP *.ajhsftee.top ~NOTFOUND,MAP sddfgth.top ~NOTFOUND,MAP *.sddfgth.top ~NOTFOUND"
+      },
+      "opsec_note": "Delivery/C2/shell hosts null-routed in Chromium so hidden iframe chain was not fetched/executed; landing page third-party scripts may have run during rendering."
+    },
+    {
+      "tag": "qyul30_com",
+      "url": "https://qyul30.com/",
+      "description": "qyul30.com root landing",
+      "timestamp_utc_start": "2026-12-25T16:00:49Z",
+      "timestamp_utc_end": "2026-12-25T16:01:02Z",
+      "elapsed_s": 12.6,
+      "chromium_rc": 0,
+      "screenshot_file": "3/evidence/screenshots/lure/qyul30_com.png",
+      "screenshot_sha256": "4197c2ba6074ea46286a1d49e593d6ca8b286b9462a0a14c6cf6bee65a9639b2",
+      "screenshot_size": 244507,
+      "dimensions": [
+        390,
+        844
+      ],
+      "log_file": "3/evidence/screenshots/lure/qyul30_com.chromium.log",
+      "log_tail": [
+        "[998:998:1225/110050.052927:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process",
+        "244507 bytes written to file /home/kali/cybersec-test/darksword-site-report/3/evidence/screenshots/lure/qyul30_com.png"
+      ],
+      "flags": {
+        "headless": true,
+        "window_size": "390x844",
+        "timeout_ms": 12000,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+        "host_resolver_rules_blocked": "MAP tf.dzhkfz.cn ~NOTFOUND,MAP ttfs.wtyubz.top ~NOTFOUND,MAP *.dzhkfz.cn ~NOTFOUND,MAP *.wtyubz.top ~NOTFOUND,MAP 37ole7no82xtgse.icu ~NOTFOUND,MAP ryh0o60i5lem3xs.icu ~NOTFOUND,MAP kjd-ptd.com ~NOTFOUND,MAP *.kjd-ptd.com ~NOTFOUND,MAP hsykfz.cn ~NOTFOUND,MAP *.hsykfz.cn ~NOTFOUND,MAP shebvb.cn ~NOTFOUND,MAP *.shebvb.cn ~NOTFOUND,MAP zxcmnbd.top ~NOTFOUND,MAP *.zxcmnbd.top ~NOTFOUND,MAP wewrt.top ~NOTFOUND,MAP *.wewrt.top ~NOTFOUND,MAP ajhsftee.top ~NOTFOUND,MAP *.ajhsftee.top ~NOTFOUND,MAP sddfgth.top ~NOTFOUND,MAP *.sddfgth.top ~NOTFOUND"
+      },
+      "opsec_note": "Delivery/C2/shell hosts null-routed in Chromium so hidden iframe chain was not fetched/executed; landing page third-party scripts may have run during rendering."
+    },
+    {
+      "tag": "99jj16_com",
+      "url": "https://99jj16.com/",
+      "description": "99jj16.com root landing",
+      "timestamp_utc_start": "2026-12-25T16:01:03Z",
+      "timestamp_utc_end": "2026-12-25T16:01:16Z",
+      "elapsed_s": 12.61,
+      "chromium_rc": 0,
+      "screenshot_file": "3/evidence/screenshots/lure/99jj16_com.png",
+      "screenshot_sha256": "da59ded2af7b0deda021f17471a80fd929c8a25412c2403e9141a8eea1d2e2de",
+      "screenshot_size": 152311,
+      "dimensions": [
+        390,
+        844
+      ],
+      "log_file": "3/evidence/screenshots/lure/99jj16_com.chromium.log",
+      "log_tail": [
+        "[1197:1197:1225/110103.873156:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.DBus.Error.FileNotFound: Failed to set unit properties: No such file or directory",
+        "[1197:1197:1225/110116.104864:ERROR:components/headless/command_handler/headless_command_handler.cc:409] Page load timed out.",
+        "152311 bytes written to file /home/kali/cybersec-test/darksword-site-report/3/evidence/screenshots/lure/99jj16_com.png"
+      ],
+      "flags": {
+        "headless": true,
+        "window_size": "390x844",
+        "timeout_ms": 12000,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+        "host_resolver_rules_blocked": "MAP tf.dzhkfz.cn ~NOTFOUND,MAP ttfs.wtyubz.top ~NOTFOUND,MAP *.dzhkfz.cn ~NOTFOUND,MAP *.wtyubz.top ~NOTFOUND,MAP 37ole7no82xtgse.icu ~NOTFOUND,MAP ryh0o60i5lem3xs.icu ~NOTFOUND,MAP kjd-ptd.com ~NOTFOUND,MAP *.kjd-ptd.com ~NOTFOUND,MAP hsykfz.cn ~NOTFOUND,MAP *.hsykfz.cn ~NOTFOUND,MAP shebvb.cn ~NOTFOUND,MAP *.shebvb.cn ~NOTFOUND,MAP zxcmnbd.top ~NOTFOUND,MAP *.zxcmnbd.top ~NOTFOUND,MAP wewrt.top ~NOTFOUND,MAP *.wewrt.top ~NOTFOUND,MAP ajhsftee.top ~NOTFOUND,MAP *.ajhsftee.top ~NOTFOUND,MAP sddfgth.top ~NOTFOUND,MAP *.sddfgth.top ~NOTFOUND"
+      },
+      "opsec_note": "Delivery/C2/shell hosts null-routed in Chromium so hidden iframe chain was not fetched/executed; landing page third-party scripts may have run during rendering."
+    },
+    {
+      "tag": "qyl0016_com",
+      "url": "https://qyl0016.com/",
+      "description": "qyl0016.com root landing",
+      "timestamp_utc_start": "2026-12-25T16:01:17Z",
+      "timestamp_utc_end": "2026-12-25T16:01:30Z",
+      "elapsed_s": 12.6,
+      "chromium_rc": 0,
+      "screenshot_file": "3/evidence/screenshots/lure/qyl0016_com.png",
+      "screenshot_sha256": "b8f14912405c313d89bf024733f1898db5c848a9562a39d3424879eecdc497f9",
+      "screenshot_size": 246339,
+      "dimensions": [
+        390,
+        844
+      ],
+      "log_file": "3/evidence/screenshots/lure/qyl0016_com.chromium.log",
+      "log_tail": [
+        "[1400:1400:1225/110117.654271:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process",
+        "246339 bytes written to file /home/kali/cybersec-test/darksword-site-report/3/evidence/screenshots/lure/qyl0016_com.png"
+      ],
+      "flags": {
+        "headless": true,
+        "window_size": "390x844",
+        "timeout_ms": 12000,
+        "user_agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+        "host_resolver_rules_blocked": "MAP tf.dzhkfz.cn ~NOTFOUND,MAP ttfs.wtyubz.top ~NOTFOUND,MAP *.dzhkfz.cn ~NOTFOUND,MAP *.wtyubz.top ~NOTFOUND,MAP 37ole7no82xtgse.icu ~NOTFOUND,MAP ryh0o60i5lem3xs.icu ~NOTFOUND,MAP kjd-ptd.com ~NOTFOUND,MAP *.kjd-ptd.com ~NOTFOUND,MAP hsykfz.cn ~NOTFOUND,MAP *.hsykfz.cn ~NOTFOUND,MAP shebvb.cn ~NOTFOUND,MAP *.shebvb.cn ~NOTFOUND,MAP zxcmnbd.top ~NOTFOUND,MAP *.zxcmnbd.top ~NOTFOUND,MAP wewrt.top ~NOTFOUND,MAP *.wewrt.top ~NOTFOUND,MAP ajhsftee.top ~NOTFOUND,MAP *.ajhsftee.top ~NOTFOUND,MAP sddfgth.top ~NOTFOUND,MAP *.sddfgth.top ~NOTFOUND"
+      },
+      "opsec_note": "Delivery/C2/shell hosts null-routed in Chromium so hidden iframe chain was not fetched/executed; landing page third-party scripts may have run during rendering."
+    }
+  ]
+}

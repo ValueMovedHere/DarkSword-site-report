@@ -1,0 +1,21 @@
+[
+	{
+		"id": "18763655505",
+		"tbs_sha256": "4edae1913e879a209c02ba83e553c8ca3d93bdc95553d530c479c6a383d38151",
+		"cert_sha256": "6513054daad52ab8c62eafea61ea1b8319eb0af4f330ca1babc50a1364dd0ca9",
+		"dns_names": [
+			"supleaderkim.click"
+		],
+		"pubkey_sha256": "d87da7227a207e0ca37d6cd2294080a7bac4028e64afc8201b40104144ee3245",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-12-02T08:30:17Z",
+		"not_after": "2027-03-02T08:30:16Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

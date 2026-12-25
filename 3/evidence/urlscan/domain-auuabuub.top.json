@@ -1,0 +1,344 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "auuabuub.top"
+        },
+        "page": {
+          "url": "auuabuub.top"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "auuabuub.top",
+        "apexDomain": "auuabuub.top",
+        "time": "2026-12-24T09:15:39.305Z",
+        "uuid": "01a2a755-7a40-717b-9ee2-1fa8de48a064",
+        "url": "http://auuabuub.top/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 79463,
+        "encodedDataLength": 57975,
+        "requests": 4
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "redirected": "https-only",
+        "ip": "38.76.181.136",
+        "apexDomainAgeDays": 20,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Secure Verification",
+        "url": "https://auuabuub.top/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 20,
+        "domainAgeDays": 20,
+        "tlsValidFrom": "2026-12-03T13:20:55.000Z",
+        "domain": "auuabuub.top",
+        "apexDomain": "auuabuub.top",
+        "asnname": "COGNETCLOUD-2 - cognetcloud INC, US",
+        "asn": "AS401701",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a755-7a40-717b-9ee2-1fa8de48a064",
+      "_score": null,
+      "sort": [
+        1798103739305,
+        "01a2a755-7a40-717b-9ee2-1fa8de48a064"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a755-7a40-717b-9ee2-1fa8de48a064/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a755-7a40-717b-9ee2-1fa8de48a064.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "auuabuub.top"
+        },
+        "page": {
+          "url": "auuabuub.top"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "auuabuub.top",
+        "apexDomain": "auuabuub.top",
+        "time": "2026-12-23T13:11:43.769Z",
+        "uuid": "01a2a307-444b-77dc-b922-97b7a2acaaac",
+        "url": "http://auuabuub.top/",
+        "tags": [
+          "demotag1"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 79463,
+        "encodedDataLength": 57975,
+        "requests": 4
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "redirected": "https-only",
+        "ip": "38.76.181.136",
+        "apexDomainAgeDays": 19,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Secure Verification",
+        "url": "https://auuabuub.top/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 19,
+        "domainAgeDays": 19,
+        "tlsValidFrom": "2026-12-03T13:20:55.000Z",
+        "domain": "auuabuub.top",
+        "apexDomain": "auuabuub.top",
+        "asnname": "COGNETCLOUD-2 - cognetcloud INC, US",
+        "asn": "AS401701",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a307-444b-77dc-b922-97b7a2acaaac",
+      "_score": null,
+      "sort": [
+        1798031503769,
+        "01a2a307-444b-77dc-b922-97b7a2acaaac"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a307-444b-77dc-b922-97b7a2acaaac/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a307-444b-77dc-b922-97b7a2acaaac.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "auuabuub.top/channel/L.A.OJ/weifile/weifile.html"
+        },
+        "page": {
+          "url": "auuabuub.top/channel/L.A.OJ/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "auuabuub.top",
+        "apexDomain": "auuabuub.top",
+        "time": "2026-12-05T17:16:41.020Z",
+        "uuid": "01a24735-1750-72ca-8e19-da66652a888c",
+        "url": "https://auuabuub.top/channel/L.A.OJ/weifile/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 196208,
+        "encodedDataLength": 187279,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "ip": "38.76.181.136",
+        "apexDomainAgeDays": 2,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://auuabuub.top/channel/L.A.OJ/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 2,
+        "domainAgeDays": 2,
+        "tlsValidFrom": "2026-12-03T13:20:55.000Z",
+        "domain": "auuabuub.top",
+        "apexDomain": "auuabuub.top",
+        "asnname": "COGNETCLOUD-2 - cognetcloud INC, US",
+        "asn": "AS401701",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24735-1750-72ca-8e19-da66652a888c",
+      "_score": null,
+      "sort": [
+        1796491001020,
+        "01a24735-1750-72ca-8e19-da66652a888c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24735-1750-72ca-8e19-da66652a888c/",
+      "screenshot": "https://urlscan.io/screenshots/01a24735-1750-72ca-8e19-da66652a888c.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "auuabuub.top/channel/L.A.OJ/weifile/weifile.html"
+        },
+        "page": {
+          "url": "auuabuub.top/channel/L.A.OJ/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "auuabuub.top",
+        "apexDomain": "auuabuub.top",
+        "time": "2026-12-05T17:16:11.177Z",
+        "uuid": "01a24734-b12d-74df-9047-71db36b13aef",
+        "url": "https://auuabuub.top/channel/L.A.OJ/weifile/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50777,
+        "encodedDataLength": 49651,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "ip": "38.76.181.136",
+        "apexDomainAgeDays": 2,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://auuabuub.top/channel/L.A.OJ/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 2,
+        "domainAgeDays": 2,
+        "tlsValidFrom": "2026-12-03T13:20:55.000Z",
+        "domain": "auuabuub.top",
+        "apexDomain": "auuabuub.top",
+        "asnname": "COGNETCLOUD-2 - cognetcloud INC, US",
+        "asn": "AS401701",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24734-b12d-74df-9047-71db36b13aef",
+      "_score": null,
+      "sort": [
+        1796490971177,
+        "01a24734-b12d-74df-9047-71db36b13aef"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24734-b12d-74df-9047-71db36b13aef/",
+      "screenshot": "https://urlscan.io/screenshots/01a24734-b12d-74df-9047-71db36b13aef.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "chetechpower.com"
+        },
+        "page": {
+          "url": "chetechpower.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "chetechpower.com",
+        "apexDomain": "chetechpower.com",
+        "time": "2026-12-05T17:14:58.040Z",
+        "uuid": "01a24733-71f9-71bc-bb53-26421d722c9f",
+        "url": "https://chetechpower.com/"
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 3,
+        "dataLength": 3266283,
+        "encodedDataLength": 3085847,
+        "requests": 22
+      },
+      "page": {
+        "country": "DE",
+        "server": "Apache",
+        "ip": "92.205.175.143",
+        "apexDomainAgeDays": 190,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "CHETECH | Power Without Limits",
+        "url": "https://chetechpower.com/",
+        "tlsValidDays": 197,
+        "tlsAgeDays": 24,
+        "ptr": "143.175.205.92.host.secureserver.net",
+        "domainAgeDays": 190,
+        "tlsValidFrom": "2026-11-11T09:34:48.000Z",
+        "domain": "chetechpower.com",
+        "apexDomain": "chetechpower.com",
+        "asnname": "GODADDY-SXB Host Europe GmbH, DE",
+        "asn": "AS21499",
+        "tlsIssuer": "GoDaddy TLS Intermediate CA DV - R1v1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24733-71f9-71bc-bb53-26421d722c9f",
+      "_score": null,
+      "sort": [
+        1796490898040,
+        "01a24733-71f9-71bc-bb53-26421d722c9f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24733-71f9-71bc-bb53-26421d722c9f/",
+      "screenshot": "https://urlscan.io/screenshots/01a24733-71f9-71bc-bb53-26421d722c9f.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "chetechpower.com"
+        },
+        "page": {
+          "url": "chetechpower.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "chetechpower.com",
+        "apexDomain": "chetechpower.com",
+        "time": "2026-12-05T17:12:56.515Z",
+        "uuid": "01a24731-a82f-7239-8b59-a9a2caf92844",
+        "url": "https://chetechpower.com/"
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 3,
+        "dataLength": 3002725,
+        "encodedDataLength": 2838782,
+        "requests": 22
+      },
+      "page": {
+        "country": "DE",
+        "server": "Apache",
+        "ip": "92.205.175.143",
+        "apexDomainAgeDays": 190,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "CHETECH | Power Without Limits",
+        "url": "https://chetechpower.com/",
+        "tlsValidDays": 197,
+        "tlsAgeDays": 24,
+        "ptr": "143.175.205.92.host.secureserver.net",
+        "domainAgeDays": 190,
+        "tlsValidFrom": "2026-11-11T09:34:48.000Z",
+        "domain": "chetechpower.com",
+        "apexDomain": "chetechpower.com",
+        "asnname": "GODADDY-SXB Host Europe GmbH, DE",
+        "asn": "AS21499",
+        "tlsIssuer": "GoDaddy TLS Intermediate CA DV - R1v1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24731-a82f-7239-8b59-a9a2caf92844",
+      "_score": null,
+      "sort": [
+        1796490776515,
+        "01a24731-a82f-7239-8b59-a9a2caf92844"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24731-a82f-7239-8b59-a9a2caf92844/",
+      "screenshot": "https://urlscan.io/screenshots/01a24731-a82f-7239-8b59-a9a2caf92844.png"
+    }
+  ],
+  "total": 6,
+  "took": 110,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

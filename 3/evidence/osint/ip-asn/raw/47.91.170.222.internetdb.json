@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T15:52:49Z url=https://internetdb.shodan.io/47.91.170.222 http_status=200
+{"cpes":[],"hostnames":["inbounds.trafficmanager.net"],"ip":"47.91.170.222","ports":[80],"tags":["cloud"],"vulns":[]}

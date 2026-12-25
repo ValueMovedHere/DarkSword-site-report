@@ -1,0 +1,2 @@
+[4:4:1225/110330.325682:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.DBus.Error.InvalidArgs: Process 4 is a kernel thread, refusing.
+21091 bytes written to file /home/kali/cybersec-test/darksword-site-report/3/evidence/screenshots/c2-backend/c2-asfdgf-login.png

@@ -1,0 +1,40 @@
+=== email dmarc start 2026-12-25T16:03:32Z tasks_per_source=58 roots=58 ===
+2026-12-25T16:03:57Z dmarc dig_1.1.1.1: 25/58 last=_dmarc.unlockbrieff.com
+2026-12-25T16:03:59Z dmarc doh_google: 25/58 last=_dmarc.unlockbrieff.com
+2026-12-25T16:03:59Z dmarc doh_cloudflare: 25/58 last=_dmarc.unlockbrieff.com
+2026-12-25T16:04:25Z dmarc doh_google: 50/58 last=_dmarc.gklate.cn
+2026-12-25T16:04:27Z dmarc doh_cloudflare: 50/58 last=_dmarc.gklate.cn
+2026-12-25T16:04:30Z dmarc dig_1.1.1.1: 50/58 last=_dmarc.gklate.cn
+2026-12-25T16:04:34Z dmarc doh_google: 58/58 last=_dmarc.ymxim-shd.com
+2026-12-25T16:04:36Z dmarc doh_cloudflare: 58/58 last=_dmarc.ymxim-shd.com
+2026-12-25T16:04:38Z dmarc dig_1.1.1.1: 58/58 last=_dmarc.ymxim-shd.com
+=== email dmarc done 2026-12-25T16:04:39Z ===
+=== email selectors start 2026-12-25T16:06:57Z tasks_per_source=204 roots=58 ===
+2026-12-25T16:07:23Z selectors dig_1.1.1.1: 25/204 last=_domainkey.hsykfz.cn
+2026-12-25T16:07:25Z selectors doh_google: 25/204 last=_domainkey.hsykfz.cn
+2026-12-25T16:07:25Z selectors doh_cloudflare: 25/204 last=_domainkey.hsykfz.cn
+2026-12-25T16:07:50Z selectors dig_1.1.1.1: 50/204 last=_mta-sts.zxcmnbd.top
+2026-12-25T16:07:52Z selectors doh_google: 50/204 last=_mta-sts.zxcmnbd.top
+2026-12-25T16:07:54Z selectors doh_cloudflare: 50/204 last=_mta-sts.zxcmnbd.top
+2026-12-25T16:08:18Z selectors doh_google: 75/204 last=mta-sts.ajhsftee.top
+2026-12-25T16:08:22Z selectors doh_cloudflare: 75/204 last=mta-sts.ajhsftee.top
+2026-12-25T16:08:22Z selectors dig_1.1.1.1: 75/204 last=mta-sts.ajhsftee.top
+2026-12-25T16:08:45Z selectors doh_google: 100/204 last=mail.kjd-ptd.com
+2026-12-25T16:08:49Z selectors dig_1.1.1.1: 100/204 last=mail.kjd-ptd.com
+2026-12-25T16:08:49Z selectors doh_cloudflare: 100/204 last=mail.kjd-ptd.com
+2026-12-25T16:09:13Z selectors doh_google: 125/204 last=default._domainkey.ryh0o60i5lem3xs.icu
+2026-12-25T16:09:16Z selectors doh_cloudflare: 125/204 last=default._domainkey.ryh0o60i5lem3xs.icu
+2026-12-25T16:09:21Z selectors dig_1.1.1.1: 125/204 last=default._domainkey.ryh0o60i5lem3xs.icu
+2026-12-25T16:09:40Z selectors doh_google: 150/204 last=google._domainkey.i9top.com
+2026-12-25T16:09:44Z selectors doh_cloudflare: 150/204 last=google._domainkey.i9top.com
+2026-12-25T16:09:52Z selectors dig_1.1.1.1: 150/204 last=google._domainkey.i9top.com
+2026-12-25T16:10:07Z selectors doh_google: 175/204 last=mail._domainkey.unlockbrieff.com
+2026-12-25T16:10:12Z selectors doh_cloudflare: 175/204 last=mail._domainkey.unlockbrieff.com
+2026-12-25T16:10:19Z selectors dig_1.1.1.1: 175/204 last=mail._domainkey.unlockbrieff.com
+2026-12-25T16:10:34Z selectors doh_google: 200/204 last=selector1._domainkey.sddfgth.top
+2026-12-25T16:10:41Z selectors doh_google: 204/204 last=dkim._domainkey.sddfgth.top
+2026-12-25T16:10:43Z selectors doh_cloudflare: 200/204 last=selector1._domainkey.sddfgth.top
+2026-12-25T16:10:47Z selectors dig_1.1.1.1: 200/204 last=selector1._domainkey.sddfgth.top
+2026-12-25T16:10:48Z selectors doh_cloudflare: 204/204 last=dkim._domainkey.sddfgth.top
+2026-12-25T16:10:51Z selectors dig_1.1.1.1: 204/204 last=dkim._domainkey.sddfgth.top
+=== email selectors done 2026-12-25T16:10:51Z ===

@@ -1,0 +1,175 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "18comic.vip"
+        },
+        "page": {
+          "url": "18comic.vip"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "18comic.vip",
+        "apexDomain": "18comic.vip",
+        "time": "2026-11-28T16:51:37.083Z",
+        "uuid": "01a22311-952b-770e-9be8-60278ae33507",
+        "url": "http://18comic.vip/"
+      },
+      "stats": {
+        "uniqIPs": 22,
+        "uniqCountries": 5,
+        "dataLength": 28570042,
+        "encodedDataLength": 26011015,
+        "requests": 231
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "172.66.162.116",
+        "apexDomainAgeDays": 2574,
+        "mimeType": "text/html",
+        "title": "免費A漫 - 禁漫天堂",
+        "url": "https://18comic.vip/",
+        "tlsValidDays": 90,
+        "tlsAgeDays": 46,
+        "domainAgeDays": 2574,
+        "tlsValidFrom": "2026-10-13T10:55:04.000Z",
+        "domain": "18comic.vip",
+        "umbrellaRank": 263540,
+        "apexDomain": "18comic.vip",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "WE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a22311-952b-770e-9be8-60278ae33507",
+      "_score": null,
+      "sort": [
+        1795884697083,
+        "01a22311-952b-770e-9be8-60278ae33507"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a22311-952b-770e-9be8-60278ae33507/",
+      "screenshot": "https://urlscan.io/screenshots/01a22311-952b-770e-9be8-60278ae33507.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "seddatao.shop/channel/V.L.X9/weifile/weifile.html"
+        },
+        "page": {
+          "url": "seddatao.shop/channel/V.L.X9/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "seddatao.shop",
+        "apexDomain": "seddatao.shop",
+        "time": "2026-11-26T16:37:03.519Z",
+        "uuid": "01a218b7-a23d-773c-b4e6-457ad2bea326",
+        "url": "https://seddatao.shop/channel/V.L.X9/weifile/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 59008,
+        "encodedDataLength": 58153,
+        "requests": 6
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx/1.24.0 (Ubuntu)",
+        "ip": "156.254.20.148",
+        "apexDomainAgeDays": 28,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "加载中",
+        "url": "https://seddatao.shop/channel/V.L.X9/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 29,
+        "domainAgeDays": 28,
+        "tlsValidFrom": "2026-10-28T16:27:29.000Z",
+        "domain": "seddatao.shop",
+        "apexDomain": "seddatao.shop",
+        "asnname": "STACKNETWORK-AS-AP - Stack Network Sdn. Bhd., MY",
+        "asn": "AS153706",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a218b7-a23d-773c-b4e6-457ad2bea326",
+      "_score": null,
+      "sort": [
+        1795711023519,
+        "01a218b7-a23d-773c-b4e6-457ad2bea326"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a218b7-a23d-773c-b4e6-457ad2bea326/",
+      "screenshot": "https://urlscan.io/screenshots/01a218b7-a23d-773c-b4e6-457ad2bea326.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "seddatao.shop"
+        },
+        "page": {
+          "url": "seddatao.shop/channel/V.L.X9/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "seddatao.shop",
+        "apexDomain": "seddatao.shop",
+        "time": "2026-11-26T16:35:30.069Z",
+        "uuid": "01a218b6-2fca-728c-b96e-019b42487d9e",
+        "url": "http://seddatao.shop/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 59008,
+        "encodedDataLength": 58153,
+        "requests": 6
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx/1.24.0 (Ubuntu)",
+        "redirected": "same-domain",
+        "ip": "156.254.20.148",
+        "apexDomainAgeDays": 28,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "加载中",
+        "url": "https://seddatao.shop/channel/V.L.X9/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 29,
+        "domainAgeDays": 28,
+        "tlsValidFrom": "2026-10-28T16:27:29.000Z",
+        "domain": "seddatao.shop",
+        "apexDomain": "seddatao.shop",
+        "asnname": "STACKNETWORK-AS-AP - Stack Network Sdn. Bhd., MY",
+        "asn": "AS153706",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a218b6-2fca-728c-b96e-019b42487d9e",
+      "_score": null,
+      "sort": [
+        1795710930069,
+        "01a218b6-2fca-728c-b96e-019b42487d9e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a218b6-2fca-728c-b96e-019b42487d9e/",
+      "screenshot": "https://urlscan.io/screenshots/01a218b6-2fca-728c-b96e-019b42487d9e.png"
+    }
+  ],
+  "total": 3,
+  "took": 36,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

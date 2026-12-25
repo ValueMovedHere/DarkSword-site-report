@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+Server: nginx/1.18.0 (Ubuntu)
+Date: Fri, 25 Dec 2026 16:10:56 GMT
+Content-Type: application/javascript
+Content-Length: 879862
+Last-Modified: Sun, 27 Sep 2026 02:42:19 GMT
+Connection: keep-alive
+ETag: "6ab8828b-d6cf6"
+Accept-Ranges: bytes
+

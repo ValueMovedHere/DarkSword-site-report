@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T15:47:58Z url=https://internetdb.shodan.io/64.32.9.195 http_status=200
+{"cpes":["cpe:/a:pureftpd:pure-ftpd","cpe:/a:f5:nginx"],"hostnames":["customer.sharktech.net"],"ip":"64.32.9.195","ports":[21,80,161,443],"tags":["self-signed"],"vulns":[]}

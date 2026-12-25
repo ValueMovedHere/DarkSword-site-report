@@ -1,0 +1,25 @@
+HTTP/2 302 
+date: Fri, 25 Dec 2026 15:59:13 GMT
+content-type: text/html
+location: https://rdap.verisign.com/com/v1/domain/cloudfff.com
+access-control-allow-origin: *
+server: cloudflare
+expires: Sat, 26 Dec 2026 03:59:13 GMT
+cache-control: public, max-age=28800
+referrer-policy: origin
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+via: 1.1 fly.io, 1.1 fly.io
+fly-request-id: 01MAPYV026VT70EXSGY4MP8E1B-nrt
+cf-cache-status: MISS
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=o6GUmCAJmmzNkRXRYAK6GOJQglLOKpSgwjfhllMUmxhFO2I8BmiZdO29HrGcnpk65x8ERzQw%2FDIki6VI%2Fuw0EJrovSIwP6XVJB%2BketR7tJ3iOLV%2FMKFv86oByIuVU325cfpn%2Fxvk7Q%3D%3D"}]}
+cf-ray: a6f90d39dec3dd6e-HKG
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 200 OK
+Content-Length: 2557
+Content-Type: application/rdap+json
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+

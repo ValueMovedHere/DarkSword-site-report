@@ -1,0 +1,21 @@
+REQ ip54-default-https https://54.254.139.54/ GET 
+  hop 0 None  0 None curl: (28) Connection timed out after 5001 milliseconds
+REQ ip54-default-http http://54.254.139.54/ GET 
+  hop 0 None  0 None curl: (28) Connection timed out after 5001 milliseconds
+REQ ip54-37ole-https-resolve https://37ole7no82xtgse.icu/ GET ['37ole7no82xtgse.icu:443:54.254.139.54']
+  hop 0 None  0 None curl: (28) Connection timed out after 5001 milliseconds
+REQ ip54-asfdgf-https-resolve https://asfdgf.kjd-ptd.com/ GET ['asfdgf.kjd-ptd.com:443:54.254.139.54']
+  hop 0 None  0 None curl: (28) Connection timed out after 5001 milliseconds
+REQ ip54-37ole-http-resolve http://37ole7no82xtgse.icu/ GET ['37ole7no82xtgse.icu:80:54.254.139.54']
+  hop 0 None  0 None curl: (28) Connection timed out after 5001 milliseconds
+REQ kjd-apex-https https://kjd-ptd.com/ GET 
+  hop 0 None  0 None curl: (6) Could not resolve host: kjd-ptd.com
+REQ kjd-apex-http http://kjd-ptd.com/ GET 
+  hop 0 None  0 None curl: (6) Could not resolve host: kjd-ptd.com
+REQ ip-c2-kjd-back-sh-d-resolve-h11 https://back-sh-d.kjd-ptd.com/ GET ['back-sh-d.kjd-ptd.com:443:3.0.239.81']
+  hop 0 None 3.0.239.81 0 None curl: (56) OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+REQ ip-c2-kjd-file-sh-d-resolve-h11 https://file-sh-d.kjd-ptd.com/ GET ['file-sh-d.kjd-ptd.com:443:3.0.239.81']
+  hop 0 None 3.0.239.81 0 None curl: (56) OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+REQ ip-c2-kjd-merww-sh-d-resolve-h11 https://merww-sh-d.kjd-ptd.com/ GET ['merww-sh-d.kjd-ptd.com:443:3.0.239.81']
+  hop 0 None 3.0.239.81 0 None curl: (56) OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+DONE 2026-12-25T15:52:30.222642Z total_requests= 102

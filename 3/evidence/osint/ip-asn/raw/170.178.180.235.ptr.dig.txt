@@ -1,0 +1,11 @@
+# queried_at_utc=2026-12-25T15:47:55Z cmd=dig @1.1.1.1 -x 170.178.180.235
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 5075
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; ANSWER SECTION:
+235.180.178.170.in-addr.arpa. 28800 IN	PTR	slot5.whateverwhen.com.
+
+

@@ -1,0 +1,51 @@
+{
+ "generated_utc": "2026-12-25T16:15:00.000Z",
+ "bundle": "3/stix/oeki-infrastructure-bundle-2026-12-25.json",
+ "bundle_id": "bundle--d7fd8f49-5638-531c-b154-ce31afcc3ea0",
+ "counts": {
+  "objects": 1246,
+  "infrastructure": 35,
+  "relationships": 897,
+  "indicators": 56,
+  "x509": 47,
+  "files": 32,
+  "domains": 45,
+  "ips": 27,
+  "asns": 6
+ },
+ "type_counts": {
+  "marking-definition": 5,
+  "extension-definition": 2,
+  "identity": 1,
+  "attack-pattern": 43,
+  "infrastructure": 35,
+  "domain-name": 45,
+  "ipv4-addr": 24,
+  "ipv6-addr": 3,
+  "autonomous-system": 6,
+  "url": 41,
+  "x509-certificate": 47,
+  "file": 32,
+  "email-addr": 1,
+  "user-account": 1,
+  "malware": 3,
+  "threat-actor": 1,
+  "intrusion-set": 1,
+  "campaign": 1,
+  "indicator": 56,
+  "relationship": 897,
+  "report": 1
+ },
+ "indicator_categories": {
+  "blocklist": 39,
+  "watchlist": 17
+ },
+ "infrastructure_status_churn": {
+  "('active', 'reused')": 24,
+  "('active', 'added')": 9,
+  "('retired', 'retired')": 2
+ },
+ "validation_ok": true,
+ "errors": [],
+ "warnings": []
+}

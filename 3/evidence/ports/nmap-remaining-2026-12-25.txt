@@ -1,0 +1,123 @@
+===== 119.13.125.119 2026-12-25T15:50:24Z
+Nmap scan report for ecs-119-13-125-119.compute.hwclouds-dns.com (119.13.125.119)
+Host is up (0.20s latency).
+21/tcp   closed ftp
+22/tcp   open   ssh          OpenSSH 9.6p1 Ubuntu 3ubuntu13.18 (Ubuntu Linux; protocol 2.0)
+25/tcp   closed smtp
+53/tcp   closed domain
+80/tcp   open   http         nginx
+443/tcp  open   ssl/http     nginx
+3306/tcp open   mysql        MySQL 8.0.46
+8080/tcp closed http-proxy
+8090/tcp closed opsmessaging
+8443/tcp closed https-alt
+8888/tcp open   http         Golang net/http server
+9000/tcp closed cslistener
+9001/tcp closed tor-orport
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+Nmap done: 1 IP address (1 host up) scanned in 64.20 seconds
+===== 94.74.125.84 2026-12-25T15:51:31Z
+Nmap scan report for ecs-94-74-125-84.compute.hwclouds-dns.com (94.74.125.84)
+Host is up (0.19s latency).
+21/tcp   closed ftp
+22/tcp   open   ssh            OpenSSH 9.6p1 Ubuntu 3ubuntu13.18 (Ubuntu Linux; protocol 2.0)
+25/tcp   closed smtp
+53/tcp   closed domain
+80/tcp   open   http           nginx
+443/tcp  open   ssl/http       nginx
+3306/tcp open   mysql          MySQL 8.0.33
+8080/tcp closed http-proxy
+8090/tcp open   http           Golang net/http server
+8443/tcp closed https-alt
+8888/tcp closed sun-answerbook
+9000/tcp open   http           Golang net/http server
+9001/tcp open   http           Golang net/http server
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+Nmap done: 1 IP address (1 host up) scanned in 125.57 seconds
+===== 18.162.152.59 2026-12-25T15:53:38Z
+Nmap scan report for ec2-18-162-152-59.ap-east-1.compute.amazonaws.com (18.162.152.59)
+Host is up (0.18s latency).
+21/tcp   closed   ftp
+22/tcp   open     ssh            OpenSSH 9.6p1 Ubuntu 3ubuntu13.20 (Ubuntu Linux; protocol 2.0)
+25/tcp   closed   smtp
+53/tcp   closed   domain
+80/tcp   open     http           nginx
+443/tcp  open     ssl/http       nginx
+3306/tcp filtered mysql
+8080/tcp filtered http-proxy
+8090/tcp filtered opsmessaging
+8443/tcp filtered https-alt
+8888/tcp closed   sun-answerbook
+9000/tcp filtered cslistener
+9001/tcp filtered tor-orport
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+Nmap done: 1 IP address (1 host up) scanned in 31.73 seconds
+===== 64.32.9.195 2026-12-25T15:54:12Z
+Nmap scan report for customer.sharktech.net (64.32.9.195)
+Host is up (0.30s latency).
+21/tcp   open   ftp            Pure-FTPd (with SSL/TLS)
+22/tcp   open   ssh            OpenSSH 9.9 (protocol 2.0)
+25/tcp   closed smtp
+53/tcp   closed domain
+80/tcp   open   http           nginx
+443/tcp  open   ssl/http       nginx
+3306/tcp closed mysql
+8080/tcp closed http-proxy
+8090/tcp closed opsmessaging
+8443/tcp closed https-alt
+8888/tcp closed sun-answerbook
+9000/tcp closed cslistener
+9001/tcp closed tor-orport
+Nmap done: 1 IP address (1 host up) scanned in 27.90 seconds
+===== 170.178.180.235 2026-12-25T15:54:42Z
+Nmap scan report for slot5.whateverwhen.com (170.178.180.235)
+Host is up (0.28s latency).
+21/tcp   open   ftp            Pure-FTPd (with SSL/TLS)
+22/tcp   open   ssh            OpenSSH 9.9 (protocol 2.0)
+25/tcp   closed smtp
+53/tcp   closed domain
+80/tcp   open   http           nginx
+443/tcp  open   ssl/http       nginx
+3306/tcp closed mysql
+8080/tcp closed http-proxy
+8090/tcp closed opsmessaging
+8443/tcp closed https-alt
+8888/tcp closed sun-answerbook
+9000/tcp closed cslistener
+9001/tcp closed tor-orport
+Nmap done: 1 IP address (1 host up) scanned in 28.05 seconds
+===== 156.225.81.133 2026-12-25T15:55:12Z
+Nmap scan report for 156.225.81.133
+Host is up (0.30s latency).
+21/tcp   filtered ftp
+22/tcp   filtered ssh
+25/tcp   closed   smtp
+53/tcp   closed   domain
+80/tcp   open     http           OpenResty web app server
+443/tcp  open     ssl/http       OpenResty web app server
+3306/tcp closed   mysql
+8080/tcp filtered http-proxy
+8090/tcp filtered opsmessaging
+8443/tcp filtered https-alt
+8888/tcp filtered sun-answerbook
+9000/tcp filtered cslistener
+9001/tcp filtered tor-orport
+Nmap done: 1 IP address (1 host up) scanned in 44.00 seconds
+===== 54.254.139.54 2026-12-25T15:55:58Z
+Nmap scan report for ec2-54-254-139-54.ap-southeast-1.compute.amazonaws.com (54.254.139.54)
+Host is up (0.18s latency).
+21/tcp   filtered ftp
+22/tcp   filtered ssh
+25/tcp   closed   smtp
+53/tcp   closed   domain
+80/tcp   filtered http
+443/tcp  filtered https
+3306/tcp filtered mysql
+8080/tcp filtered http-proxy
+8090/tcp filtered opsmessaging
+8443/tcp filtered https-alt
+8888/tcp filtered sun-answerbook
+9000/tcp filtered cslistener
+9001/tcp filtered tor-orport
+Nmap done: 1 IP address (1 host up) scanned in 22.04 seconds
+ALL DONE 2026-12-25T15:56:22Z

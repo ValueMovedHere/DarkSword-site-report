@@ -1,0 +1,1 @@
+{"cpes":["cpe:/a:getbootstrap:bootstrap:5.3.8","cpe:/a:cloudflare:cloudflare"],"hostnames":["newshub.uk.com"],"ip":"172.67.212.243","ports":[80,443,2052,2053,2082,2083,2086,2087,2095,2096,8080,8443,8880],"tags":["cdn","pqc","http3"],"vulns":[]}

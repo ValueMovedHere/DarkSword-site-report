@@ -1,0 +1,82 @@
+[
+	{
+		"id": "18035427170",
+		"tbs_sha256": "083c2efa0756604f7af95197377e50ead778873923155dce4d8468c4e198e629",
+		"cert_sha256": "24d0999350f9c549d1933ec5b19ce3f4ffbe9022aba2fc8f861b582ffecea1a4",
+		"dns_names": [
+			"*.zgg77.com",
+			"zgg77.com"
+		],
+		"pubkey_sha256": "22d85d30500aa288acb5822567994f7618fb397dfcf29f74c98c1a9d9e468e22",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-28T14:27:44Z",
+		"not_after": "2027-01-26T15:26:24Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18050277956",
+		"tbs_sha256": "9c83cbe449c1cc7d457171b79a892784d9cc4598bb931f8f4904862d1303d472",
+		"cert_sha256": "1f98e4e79262fc3691eb0bd14b1022463556653b79e707b0724f683cdbad27ac",
+		"dns_names": [
+			"*.zgg77.com",
+			"zgg77.com"
+		],
+		"pubkey_sha256": "74c8250d817c97e00ad807d70e33ff247ae7c7b54976634e0edd83163744749a",
+		"issuer": {
+			"friendly_name": "Sectigo",
+			"pubkey_sha256": "6526a0bc3ce396d2e47b05c406e0f1233a56fdda55c3526ebef99dd21864cdd6",
+			"name": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+		},
+		"not_before": "2026-10-29T00:00:00Z",
+		"not_after": "2027-01-15T15:44:02Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18133265080",
+		"tbs_sha256": "49e8b75744fdbc0e4dfcccd4496b998baa07f3d5d713e853257e2305ef75042d",
+		"cert_sha256": "86b654c760dedaf7c885bc38810afc051ce0dcadc4149ec07a00558b289f8539",
+		"dns_names": [
+			"*.zgg77.com",
+			"zgg77.com"
+		],
+		"pubkey_sha256": "11f53276303ace952f54b296d3153c63c5983e69afd91189cbe03904cc3404ca",
+		"issuer": {
+			"friendly_name": "Sectigo",
+			"pubkey_sha256": "6526a0bc3ce396d2e47b05c406e0f1233a56fdda55c3526ebef99dd21864cdd6",
+			"name": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+		},
+		"not_before": "2026-11-02T00:00:00Z",
+		"not_after": "2027-01-29T17:13:14Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18384600964",
+		"tbs_sha256": "8810d5eed356b14955dadad0c28baca8c0b50748c4bcc1808bfc0a2b2a1c01b7",
+		"cert_sha256": "c1a0e25d2d97ffe1a3160e6ee776d942fd4e5ca7fd1a0edee3e91c82babef9d8",
+		"dns_names": [
+			"www.zgg77.com",
+			"zgg77.com"
+		],
+		"pubkey_sha256": "5b5f3a80eb7c11b7ba3727119e368a5573c68126daa8059dca671e773ba40c22",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-11-14T23:21:33Z",
+		"not_after": "2027-02-12T23:21:32Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

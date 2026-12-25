@@ -1,0 +1,4 @@
+# queried_at_utc=2026-12-25T16:04:43Z cmd=whois -h whois.cymru.com " -v 130.94.6.173" rc=0 duration_ms=777
+AS      | IP               | BGP Prefix          | CC | Registry | Allocated  | AS Name
+154177  | 130.94.6.173     | 130.94.6.0/23       | US | arin     | 1988-07-11 | LIGHT4-AS-AP - LIGHT NODE LIMITED, HK
+

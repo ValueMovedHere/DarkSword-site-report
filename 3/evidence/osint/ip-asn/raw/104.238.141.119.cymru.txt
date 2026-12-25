@@ -1,0 +1,4 @@
+# queried_at_utc=2026-12-25T15:47:22Z cmd=whois -h whois.cymru.com " -v 104.238.141.119" rc=0 duration_ms=761
+AS      | IP               | BGP Prefix          | CC | Registry | Allocated  | AS Name
+20473   | 104.238.141.119  | 104.238.140.0/22    | US | arin     | 2014-11-13 | AS-VULTR - The Constant Company, LLC, US
+

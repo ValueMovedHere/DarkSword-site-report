@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T16:04:32Z url=https://internetdb.shodan.io/104.21.53.192 http_status=200
+{"cpes":["cpe:/a:cloudflare:cloudflare"],"hostnames":["followupboss.presskithero.com","presskithero.com"],"ip":"104.21.53.192","ports":[80,443,2052,2053,2082,2083,2086,2087,8080,8443,8880],"tags":["http3","cdn","pqc"],"vulns":[]}

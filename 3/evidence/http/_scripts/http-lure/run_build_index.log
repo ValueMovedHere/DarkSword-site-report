@@ -1,0 +1,49 @@
+wrote 3/evidence/derived/http-lure-index.json observations: 112 landing_features: 9 tls: 11 jarm: 10 favicons: 11 screenshots: 8 files: 452
+
+=== delivery parity non-equal cases ===
+  HEAD /next-chain/pe_worker.js | equal: None | a:  0 | b:  0
+  HEAD /next-chain/rce_loader.js | equal: None | a:  0 | b:  0
+  HEAD /channel/O.E.KI/weifile/index.js | equal: None | a:  0 | b:  0
+
+=== UA matrix ===
+  gepvh_video distinct_hashes: 2 identical: False ['0c3955de7a7baa28e14d00278f6c90faeba3dc2aa726c658f180c4975ff22e40', 'a57499a32cacd5054eaa0922da2ff78ff228da4429e9b7dc319b0b44dad55087']
+  tf_weifile distinct_hashes: 1 identical: True ['cbd2c4cd48e0f1ed78b598274ffcf82884886d160a6b1c8d7fecb1861ffd6182']
+  tf_frame_c distinct_hashes: 1 identical: True ['62fd9708c4d651de502ac7aa2524d66bfe83ec081e60b6382343b38f6aeeb5d5']
+  tf_pe_worker distinct_hashes: 1 identical: True ['ba3ff8722274748ab8bf6fdaa0bcb8efbe75c0b862099bd11f89c0e3b59f746a']
+
+=== referer matrix all_equal? ===
+  frame.html?c=O.E.KI baseline (no referer) | equal: True | sha: 62fd9708c4d6
+  frame.html?c=O.E.KI + gepvh referer | equal: True | sha: 62fd9708c4d6
+  frame.html?c=O.E.KI + weifile referer | equal: True | sha: 62fd9708c4d6
+  frame.html?c=O.E.KI + wrong referer | equal: True | sha: 62fd9708c4d6
+  rce_loader.js + frame referer | equal: True | sha: ef401bdb3c11
+  rce_loader.js + wrong referer | equal: True | sha: ef401bdb3c11
+  pe_worker.js + frame referer | equal: True | sha: ba3ff8722274
+  pe_worker.js + wrong referer | equal: True | sha: ba3ff8722274
+  weifile.html + gepvh referer | equal: True | sha: cbd2c4cd48e0
+  weifile.html + wrong referer | equal: True | sha: cbd2c4cd48e0
+
+=== head vs get ===
+  gepvh 49646 video | GET sha: a57499a32cac | HEAD status: 200 | b_etag: None | b_sha: None
+  tf weifile | GET sha: cbd2c4cd48e0 | HEAD status: 200 | b_etag: W/"6aec40b8-a3b" | b_sha: None
+  tf frame+c | GET sha: 62fd9708c4d6 | HEAD status: 200 | b_etag: W/"6ab63509-c72" | b_sha: None
+  tf pe_worker | GET sha: ba3ff8722274 | HEAD status: 200 | b_etag: W/"6b2ba6ab-d68db" | b_sha: None
+  ttfs pe_worker | GET sha: ba3ff8722274 | HEAD status: 200 | b_etag: W/"6b2ba6ab-d68db" | b_sha: None
+  tf rce_loader | GET sha: ef401bdb3c11 | HEAD status: 200 | b_etag: W/"6acfb5b7-3d52" | b_sha: None
+  ttfs rce_loader | GET sha: ef401bdb3c11 | HEAD status: 200 | b_etag: W/"6acfb5b7-3d52" | b_sha: None
+
+=== session stability ===
+  gepvh 49646 video | equal: True | a: a57499a32cac | b: a57499a32cac | etags: None None
+  tf weifile | equal: True | a: cbd2c4cd48e0 | b: cbd2c4cd48e0 | etags: W/"6aec40b8-a3b" W/"6aec40b8-a3b"
+  ttfs weifile | equal: True | a: cbd2c4cd48e0 | b: cbd2c4cd48e0 | etags: W/"6aec40b8-a3b" W/"6aec40b8-a3b"
+  tf frame+c | equal: True | a: 62fd9708c4d6 | b: 62fd9708c4d6 | etags: W/"6ab63509-c72" W/"6ab63509-c72"
+  tf pe_worker HEAD | equal: None | a:  | b:  | etags: W/"6b2ba6ab-d68db" W/"6b2ba6ab-d68db"
+  tf rce_loader HEAD | equal: None | a:  | b:  | etags: W/"6acfb5b7-3d52" W/"6acfb5b7-3d52"
+  ttfs pe_worker HEAD | equal: None | a:  | b:  | etags: W/"6b2ba6ab-d68db" W/"6b2ba6ab-d68db"
+
+=== hit sequence ===
+  hitsq_1_weifile_before [cookie jar] | equal: True | a: cbd2c4cd48e0 | b: cbd2c4cd48e0 | b_status: 200
+  hitsq_2_hit_bare [cookie jar] | equal: True | a: ef1955ae757c | b: ef1955ae757c | b_status: 200
+  hitsq_3_weifile_after [same jar] | equal: True | a: cbd2c4cd48e0 | b: cbd2c4cd48e0 | b_status: 200
+  hitsq_4_frame_after [same jar] | equal: True | a: 62fd9708c4d6 | b: 62fd9708c4d6 | b_status: 200
+  hitsq_5_pe_worker_head_after [same jar] | equal: None | a:  | b:  | b_status: 200

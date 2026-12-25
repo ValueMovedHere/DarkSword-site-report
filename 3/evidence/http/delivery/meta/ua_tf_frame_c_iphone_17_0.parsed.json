@@ -1,0 +1,49 @@
+{
+  "parser": "FeatureParser (stdlib html.parser)",
+  "title": "",
+  "language": null,
+  "html_attrs": {},
+  "body_attrs": {},
+  "base_href": null,
+  "viewport": null,
+  "description": null,
+  "generator": null,
+  "meta_refresh": null,
+  "og": {},
+  "twitter": {},
+  "other_meta": [],
+  "iframes": [],
+  "frames": [],
+  "hidden_iframe_present": false,
+  "script_srcs": [],
+  "inline_script_count": 1,
+  "inline_scripts": [
+    {
+      "attrs": {},
+      "length": 3092,
+      "text": "\n(function () {\n  // Gofun-style gate (simplified for single-page delivery):\n  // - Soft attempts: up to MAX_TRIES per window (crash/fail can reload and retry)\n  // - PE lock: 10min TTL after success — blocks re-run after WebContent death\n  // - PE lock sources: localStorage (redirect) OR cookie set when pe_worker.js is served\n  // - ?force=1: clear state once, then strip from URL\n  var MAX_TRIES = 5;\n  var PE_TTL_MS = 10 * 60 * 1000;\n  var K_PE = '_x_pe_done';\n  var K_TRY = '_x_try';\n  var K_TRY_TS = '_x_try_ts';\n\n  function lsGet(k) {\n    try { return localStorage.getItem(k); } catch (e) { return null; }\n  }\n  function lsSet(k, v) {\n    try { localStorage.setItem(k, v); } catch (e) {}\n  }\n  function lsDel(k) {\n    try { localStorage.removeItem(k); } catch (e) {}\n  }\n  function cookieGet(name) {\n    try {\n      var m = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));\n      return m ? decodeURIComponent(m[1]) : null;\n    } catch (e) { return null; }\n  }\n  function cookieSet(name, val, maxAgeSec) {\n    try {\n      document.cookie = name + '=' + encodeURIComponent(val) +\n        '; Path=/; Max-Age=' + maxAgeSec + '; SameSite=Lax';\n    } catch (e) {}\n  }\n  function cookieDel(name) {\n    try { document.cookie = name + '=; Path=/; Max-Age=0; SameSite=Lax'; } catch (e) {}\n  }\n  function peDoneTs() {\n    var a = parseInt(lsGet(K_PE) || '0', 10) || 0;\n    var b = parseInt(cookieGet(K_PE) || '0', 10) || 0;\n    return Math.max(a, b);\n  }\n  function clearAll() {\n    lsDel(K_PE); lsDel(K_TRY); lsDel(K_TRY_TS); lsDel('_x_ok');\n    cookieDel(K_PE);\n  }\n\n  var force = false;\n  try {\n    // Drop legacy permanent gate so old sessions are not stuck forever.\n    lsDel('_x_ok');\n\n    var q = location.search || '';\n    force = /(?:^|[?&])force=1(?:&|$)/.test(q);\n    if (force) {\n      clearAll();\n      try {\n        var u = new URL(location.href);\n        u.searchParams.delete('force');\n        history.replaceState(null, '', u.pathname + (u.search || '') + (u.hash || ''));\n      } catch (eStrip) {}\n    }\n\n    var now = Date.now();\n    var peTs = peDoneTs();\n    if (peTs && (now - peTs) < PE_TTL_MS && !force) {\n      // Keep both stores in sync for the remaining TTL\n      lsSet(K_PE, String(peTs));\n      cookieSet(K_PE, String(peTs), Math.ceil((PE_TTL_MS - (now - peTs)) / 1000));\n      return; // PE success lock\n    }\n    if (peTs && (now - peTs) >= PE_TTL_MS) {\n      lsDel(K_PE);\n      cookieDel(K_PE);\n    }\n\n    var tryN = parseInt(lsGet(K_TRY) || '0', 10) || 0;\n    var tryTs = parseInt(lsGet(K_TRY_TS) || '0', 10) || 0;\n    // New attempt window after PE_TTL from first try in the batch\n    if (tryN > 0 && tryTs && (now - tryTs) >= PE_TTL_MS) {\n      tryN = 0;\n      lsDel(K_TRY);\n      lsDel(K_TRY_TS);\n    }\n    if (tryN >= MAX_TRIES && !force) {\n      return; // exhausted for this window\n    }\n\n    tryN += 1;\n    lsSet(K_TRY, String(tryN));\n    if (tryN === 1 || !tryTs) lsSet(K_TRY_TS, String(now));\n  } catch (e) {}\n\n  var s = document.createElement('script');\n  s.src = 'rce_loader.js?' + Date.now();\n  document.body.appendChild(s);\n})();\n"
+    }
+  ],
+  "analytics_hits": [],
+  "external_domains": [],
+  "forms": [],
+  "form_count": 0,
+  "password_field_count": 0,
+  "link_count": 0,
+  "image_count": 0,
+  "image_srcs_sample": [],
+  "video_count": 0,
+  "videos": [],
+  "sources": [],
+  "icon_links": [],
+  "text_length": 0,
+  "text_summary": "",
+  "cjk_char_ratio_sample": 0.0,
+  "keyword_hits": {
+    "location.href": 1
+  },
+  "suspicious_snippets": [],
+  "parse_errors": [],
+  "decoded_encoding": "utf-8",
+  "body_file": "3/evidence/http/delivery/ua/ua_tf_frame_c_iphone_17_0.html"
+}

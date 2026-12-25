@@ -1,0 +1,26 @@
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+vary: Sec-Fetch-Dest, Sec-Fetch-Mode, Sec-Fetch-Site
+x-ua-compatible: IE=edge
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+pragma: no-cache
+expires: Mon, 01 Jan 1990 00:00:00 GMT
+date: Fri, 25 Dec 2026 15:53:56 GMT
+p3p: CP="This is not a P3P policy! See g.co/p3phelp for more info."
+strict-transport-security: max-age=31536000
+cross-origin-opener-policy: same-origin
+content-security-policy: require-trusted-types-for 'script';report-uri /blog/_/TransformBlogUi/cspreport
+content-security-policy: script-src 'report-sample' 'nonce-WieglzuiAd7u1cBkKlQLiw' 'unsafe-inline';object-src 'none';base-uri 'self';report-uri /blog/_/TransformBlogUi/cspreport;worker-src 'self' blob:
+content-security-policy: script-src 'unsafe-inline' 'unsafe-eval' blob: data: 'self' https://apis.google.com https://ssl.gstatic.com https://www.google.com https://www.googletagmanager.com https://www.gstatic.com https://www.google-analytics.com https://ssl.google-analytics.com https://www.googleadservices.com/pagead/conversion_async.js https://www.youtube.com https://googleads.g.doubleclick.net https://www.googleadservices.com/pagead/ https://www.google.com/tools/feedback/ https://www.gstatic.com/feedback/js/ https://www.gstatic.com/inproduct_help/ https://www.gstatic.com/support/content/ https://www.gstatic.com/uservoice/feedback/client/web/live/ https://www.gstatic.com/uservoice/surveys/resources/prod/js/survey/ https://support.google.com/inapp/ https://maps.googleapis.com;report-uri /blog/_/TransformBlogUi/cspreport/allowlist
+cross-origin-resource-policy: same-site
+permissions-policy: ch-ua-arch=*, ch-ua-bitness=*, ch-ua-full-version=*, ch-ua-full-version-list=*, ch-ua-model=*, ch-ua-wow64=*, ch-ua-form-factors=*, ch-ua-platform=*, ch-ua-platform-version=*
+accept-ch: Sec-CH-UA-Arch, Sec-CH-UA-Bitness, Sec-CH-UA-Full-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Model, Sec-CH-UA-WoW64, Sec-CH-UA-Form-Factors, Sec-CH-UA-Platform, Sec-CH-UA-Platform-Version
+reporting-endpoints: default="/blog/_/TransformBlogUi/web-reports?context=eJzjKtHikmJw1JBiyHz6mIn90ROm1pvnWPuBuGTRedY6IO4C4ilAbKhwidUaiIskrrDWAPGnqhusPNU3WL8V-7IxlPiysbz1ZzMNCWSzB-KnrwPZQo8Hsd0LDGX72x3LVr8vke2UeDLbtzcpbEqdZexCPBxTFu-6ySbQsGvDMmYl7aT8wvjknPzSlArd8tQk3aSc_HTd0szi1KKy1KJ4IwMjM0MjQws9A4P4AgMAqGhB-A"
+document-policy: include-js-call-stacks-in-crash-reports
+server: ESF
+x-xss-protection: 0
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+set-cookie: NID=CuMBCAESlQEBktb8T4RPgELd4EDV-cLGpdCtKOivV_J5c-ks65NiNj4kuPlxiuxQqRuO-pcUtRQLNDN9G2Mz2Ryn5zzVxAbHhuRqGfuaaoTMmXXiTBIFijMzshm2AEUCT0BZSJwAWfawHo8ZOtP-os9-yatYaXwHwTcy0Z1cLrJHQ-QQVrTLB9J5gA4i5WQR4TFH81uyGfa3PLsImCgBMkUBRtaOH5zc5XBJpZtyWZpfjK3vwrSnK_Vxfs3Y-tUX8kPSZFRG-D-a63LLRjQ6pFD-wCKAvJAJME4n9aqT0PU2bDj5Ugw; expires=Sat, 26-Jun-2027 15:53:56 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=none
+alt-svc: h3=":443"; ma=2592000,h3-29=":443"; ma=2592000
+

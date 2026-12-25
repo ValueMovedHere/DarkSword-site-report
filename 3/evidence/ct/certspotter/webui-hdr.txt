@@ -1,0 +1,9 @@
+HTTP/2 307 
+content-type: text/html; charset=utf-8
+location: https://sslmate.com/certspotter/
+server: sslmatehttpd
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-content-type-options: nosniff
+content-length: 68
+date: Fri, 25 Dec 2026 15:43:40 GMT
+

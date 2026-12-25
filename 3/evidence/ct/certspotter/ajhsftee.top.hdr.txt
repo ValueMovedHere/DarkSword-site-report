@@ -1,0 +1,12 @@
+HTTP/2 200 
+access-control-allow-origin: *
+cache-control: public, max-age=14400, must-revalidate
+content-type: application/json
+link: <https://api.certspotter.com/issuances?after=18862266092&domain=ajhsftee.top&expand=dns_names&expand=issuer&expand=cert_der&include_subdomains=true>; rel="next"; results="false"
+server: sslmatehttpd
+vary: Authorization
+x-content-type-options: nosniff
+x-ratelimit-limit: 10
+x-ratelimit-remaining: 1
+date: Fri, 25 Dec 2026 16:01:16 GMT
+

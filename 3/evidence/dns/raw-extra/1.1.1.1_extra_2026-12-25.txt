@@ -1,0 +1,524 @@
+===== 2026-12-25T16:07:19Z | test6688.net A | @1.1.1.1 =====
+id 17763
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+test6688.net. IN A
+;ANSWER
+test6688.net. 600 IN A 130.94.6.173
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:07:20Z | test6688.net AAAA | @1.1.1.1 =====
+id 12544
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+test6688.net. IN AAAA
+;ANSWER
+;AUTHORITY
+test6688.net. 600 IN SOA a.share-dns.com. master.share-dns.com. 1797319677 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:21Z | test6688.net CNAME | @1.1.1.1 =====
+id 58256
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+test6688.net. IN CNAME
+;ANSWER
+;AUTHORITY
+test6688.net. 600 IN SOA a.share-dns.com. master.share-dns.com. 1797319677 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:22Z | test6688.net NS | @1.1.1.1 =====
+id 25935
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+test6688.net. IN NS
+;ANSWER
+test6688.net. 86400 IN NS a.share-dns.com.
+test6688.net. 86400 IN NS b.share-dns.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:07:23Z | test6688.net MX | @1.1.1.1 =====
+id 18977
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+test6688.net. IN MX
+;ANSWER
+;AUTHORITY
+test6688.net. 600 IN SOA a.share-dns.com. master.share-dns.com. 1797319677 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:24Z | test6688.net TXT | @1.1.1.1 =====
+id 47556
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+test6688.net. IN TXT
+;ANSWER
+;AUTHORITY
+test6688.net. 600 IN SOA a.share-dns.com. master.share-dns.com. 1797319677 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:25Z | test6688.net SOA | @1.1.1.1 =====
+id 23718
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+test6688.net. IN SOA
+;ANSWER
+test6688.net. 600 IN SOA a.share-dns.com. master.share-dns.com. 1797319677 3600 1200 86400 600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:07:26Z | test6688.net CAA | @1.1.1.1 =====
+id 43374
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+test6688.net. IN CAA
+;ANSWER
+;AUTHORITY
+test6688.net. 600 IN SOA a.share-dns.com. master.share-dns.com. 1797319677 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:27Z | mncs01.com A | @1.1.1.1 =====
+id 25571
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mncs01.com. IN A
+;ANSWER
+mncs01.com. 600 IN A 156.238.125.143
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:07:28Z | mncs01.com AAAA | @1.1.1.1 =====
+id 32030
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mncs01.com. IN AAAA
+;ANSWER
+;AUTHORITY
+mncs01.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1794548906 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:29Z | mncs01.com CNAME | @1.1.1.1 =====
+id 10953
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mncs01.com. IN CNAME
+;ANSWER
+;AUTHORITY
+mncs01.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1794548906 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:30Z | mncs01.com NS | @1.1.1.1 =====
+id 8551
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mncs01.com. IN NS
+;ANSWER
+mncs01.com. 86400 IN NS a.share-dns.com.
+mncs01.com. 86400 IN NS b.share-dns.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:07:31Z | mncs01.com MX | @1.1.1.1 =====
+id 9659
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mncs01.com. IN MX
+;ANSWER
+;AUTHORITY
+mncs01.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1794548906 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:32Z | mncs01.com TXT | @1.1.1.1 =====
+id 4806
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mncs01.com. IN TXT
+;ANSWER
+;AUTHORITY
+mncs01.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1794548906 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:33Z | mncs01.com SOA | @1.1.1.1 =====
+id 45820
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mncs01.com. IN SOA
+;ANSWER
+mncs01.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1794548906 3600 1200 86400 600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:07:34Z | mncs01.com CAA | @1.1.1.1 =====
+id 20025
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mncs01.com. IN CAA
+;ANSWER
+;AUTHORITY
+mncs01.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1794548906 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:35Z | walletc.me A | @1.1.1.1 =====
+id 25701
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+walletc.me. IN A
+;ANSWER
+;AUTHORITY
+me. 3600 IN SOA a0.nic.me. hostmaster.donuts.email. 1798214545 7200 900 1209600 3600
+;ADDITIONAL
+===== 2026-12-25T16:07:36Z | walletc.me AAAA | @1.1.1.1 =====
+id 31526
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+walletc.me. IN AAAA
+;ANSWER
+;AUTHORITY
+me. 3600 IN SOA a0.nic.me. hostmaster.donuts.email. 1798214545 7200 900 1209600 3600
+;ADDITIONAL
+===== 2026-12-25T16:07:37Z | walletc.me CNAME | @1.1.1.1 =====
+id 59614
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+walletc.me. IN CNAME
+;ANSWER
+;AUTHORITY
+me. 3600 IN SOA a0.nic.me. hostmaster.donuts.email. 1798214545 7200 900 1209600 3600
+;ADDITIONAL
+===== 2026-12-25T16:07:38Z | walletc.me NS | @1.1.1.1 =====
+id 35181
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+walletc.me. IN NS
+;ANSWER
+;AUTHORITY
+me. 3600 IN SOA a0.nic.me. hostmaster.donuts.email. 1798214545 7200 900 1209600 3600
+;ADDITIONAL
+===== 2026-12-25T16:07:39Z | walletc.me MX | @1.1.1.1 =====
+id 52249
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+walletc.me. IN MX
+;ANSWER
+;AUTHORITY
+me. 3600 IN SOA a0.nic.me. hostmaster.donuts.email. 1798214545 7200 900 1209600 3600
+;ADDITIONAL
+===== 2026-12-25T16:07:41Z | walletc.me TXT | @1.1.1.1 =====
+id 19888
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+walletc.me. IN TXT
+;ANSWER
+;AUTHORITY
+me. 3600 IN SOA a0.nic.me. hostmaster.donuts.email. 1798214545 7200 900 1209600 3600
+;ADDITIONAL
+===== 2026-12-25T16:07:42Z | walletc.me SOA | @1.1.1.1 =====
+id 90
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+walletc.me. IN SOA
+;ANSWER
+;AUTHORITY
+me. 0 IN SOA a0.nic.me. hostmaster.donuts.email. 1798214545 7200 900 1209600 3600
+;ADDITIONAL
+===== 2026-12-25T16:07:43Z | walletc.me CAA | @1.1.1.1 =====
+id 10293
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+walletc.me. IN CAA
+;ANSWER
+;AUTHORITY
+me. 3600 IN SOA a0.nic.me. hostmaster.donuts.email. 1798214545 7200 900 1209600 3600
+;ADDITIONAL
+===== 2026-12-25T16:07:44Z | zqykfz.cn A | @1.1.1.1 =====
+id 64095
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+zqykfz.cn. IN A
+;ANSWER
+;AUTHORITY
+zqykfz.cn. 600 IN SOA dns25.hichina.com. hostmaster.hichina.com. 2026082617 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:45Z | zqykfz.cn AAAA | @1.1.1.1 =====
+id 1915
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+zqykfz.cn. IN AAAA
+;ANSWER
+;AUTHORITY
+zqykfz.cn. 600 IN SOA dns25.hichina.com. hostmaster.hichina.com. 2026082616 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:46Z | zqykfz.cn CNAME | @1.1.1.1 =====
+id 36817
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+zqykfz.cn. IN CNAME
+;ANSWER
+;AUTHORITY
+zqykfz.cn. 600 IN SOA dns25.hichina.com. hostmaster.hichina.com. 2026082616 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:47Z | zqykfz.cn NS | @1.1.1.1 =====
+id 2948
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+zqykfz.cn. IN NS
+;ANSWER
+zqykfz.cn. 86400 IN NS dns26.hichina.com.
+zqykfz.cn. 86400 IN NS dns25.hichina.com.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:07:48Z | zqykfz.cn MX | @1.1.1.1 =====
+id 14750
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+zqykfz.cn. IN MX
+;ANSWER
+;AUTHORITY
+zqykfz.cn. 600 IN SOA dns25.hichina.com. hostmaster.hichina.com. 2026082617 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:49Z | zqykfz.cn TXT | @1.1.1.1 =====
+id 37444
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+zqykfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+zqykfz.cn. 600 IN SOA dns25.hichina.com. hostmaster.hichina.com. 2026082616 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:50Z | zqykfz.cn SOA | @1.1.1.1 =====
+id 44641
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+zqykfz.cn. IN SOA
+;ANSWER
+zqykfz.cn. 600 IN SOA dns25.hichina.com. hostmaster.hichina.com. 2026082617 3600 1200 86400 600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:07:52Z | zqykfz.cn CAA | @1.1.1.1 =====
+id 52140
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+zqykfz.cn. IN CAA
+;ANSWER
+;AUTHORITY
+zqykfz.cn. 600 IN SOA dns25.hichina.com. hostmaster.hichina.com. 2026082509 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:53Z | gklate.cn A | @1.1.1.1 =====
+id 53856
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+gklate.cn. IN A
+;ANSWER
+;AUTHORITY
+gklate.cn. 600 IN SOA ns1.julydns.com. master.jmdns.com. 1798026839 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:54Z | gklate.cn AAAA | @1.1.1.1 =====
+id 33765
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+gklate.cn. IN AAAA
+;ANSWER
+;AUTHORITY
+gklate.cn. 600 IN SOA ns1.julydns.com. master.jmdns.com. 1798026839 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:55Z | gklate.cn CNAME | @1.1.1.1 =====
+id 19936
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+gklate.cn. IN CNAME
+;ANSWER
+;AUTHORITY
+gklate.cn. 600 IN SOA ns1.julydns.com. master.jmdns.com. 1798026839 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:56Z | gklate.cn NS | @1.1.1.1 =====
+id 24185
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+gklate.cn. IN NS
+;ANSWER
+gklate.cn. 86400 IN NS ns1.julydns.com.
+gklate.cn. 86400 IN NS ns2.julydns.com.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:07:57Z | gklate.cn MX | @1.1.1.1 =====
+id 34163
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+gklate.cn. IN MX
+;ANSWER
+;AUTHORITY
+gklate.cn. 600 IN SOA ns1.julydns.com. master.jmdns.com. 1798026839 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:58Z | gklate.cn TXT | @1.1.1.1 =====
+id 63332
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+gklate.cn. IN TXT
+;ANSWER
+;AUTHORITY
+gklate.cn. 600 IN SOA ns1.julydns.com. master.jmdns.com. 1798026839 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:07:59Z | gklate.cn SOA | @1.1.1.1 =====
+id 64026
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+gklate.cn. IN SOA
+;ANSWER
+gklate.cn. 600 IN SOA ns1.julydns.com. master.jmdns.com. 1798026839 3600 1200 86400 600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:08:00Z | gklate.cn CAA | @1.1.1.1 =====
+id 2154
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+gklate.cn. IN CAA
+;ANSWER
+;AUTHORITY
+gklate.cn. 600 IN SOA ns1.julydns.com. master.jmdns.com. 1798026839 3600 1200 86400 600
+;ADDITIONAL

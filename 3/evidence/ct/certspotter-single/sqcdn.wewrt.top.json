@@ -1,0 +1,21 @@
+[
+	{
+		"id": "19070405914",
+		"tbs_sha256": "94662ff7a289a96f0435556461b239f102df4339b625371a09f03cd5c7e66448",
+		"cert_sha256": "08ce10a1a2595eddfe72623d7c02277ded41981ec7407b7c9d78f1f91322617e",
+		"dns_names": [
+			"sqcdn.wewrt.top"
+		],
+		"pubkey_sha256": "3db0919ffee182b54e83ee491350d18d546f77a83bd1454bdbda9f4fb0fb6699",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-12-17T08:11:36Z",
+		"not_after": "2027-03-17T08:11:35Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

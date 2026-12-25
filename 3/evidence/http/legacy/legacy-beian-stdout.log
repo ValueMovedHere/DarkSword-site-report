@@ -1,0 +1,63 @@
+DNS google|beian.ajhsftee.top|A status= 0 answers= [(1, '95.40.1.80')]
+DNS cloudflare|beian.ajhsftee.top|A status= 0 answers= [(1, '95.40.1.80')]
+DNS google|beian.ajhsftee.top|AAAA status= 0 answers= []
+DNS cloudflare|beian.ajhsftee.top|AAAA status= 0 answers= []
+DNS google|beian.ajhsftee.top|CNAME status= 0 answers= []
+DNS cloudflare|beian.ajhsftee.top|CNAME status= 0 answers= []
+DNS google|ajhsftee.top|A status= 0 answers= [(1, '43.109.129.200')]
+DNS cloudflare|ajhsftee.top|A status= 0 answers= [(1, '163.181.78.207')]
+DNS google|ajhsftee.top|NS status= 0 answers= [(2, 'nasser.ns.atrustdns.com.'), (2, 'brooks-range.ns.atrustdns.com.')]
+DNS cloudflare|ajhsftee.top|NS status= 0 answers= [(2, 'brooks-range.ns.atrustdns.com.'), (2, 'nasser.ns.atrustdns.com.')]
+DNS google|80.1.40.95.in-addr.arpa|PTR status= 0 answers= [(12, 'ec2-95-40-1-80.ap-east-1.compute.amazonaws.com.')]
+DNS cloudflare|80.1.40.95.in-addr.arpa|PTR status= 0 answers= [(12, 'ec2-95-40-1-80.ap-east-1.compute.amazonaws.com.')]
+OSINT {"collected_start_utc": "2026-12-25T16:02:44.000315Z", "internetdb": {"http_status": 200, "body": {"cpes": ["cpe:/a:f5:nginx"], "hostnames": ["ec2-95-40-1-80.ap-east-1.compute.amazonaws.com"], "ip": "95.40.1.80", "ports": [80], "tags": ["cloud"], "vulns": []}}, "hackertarget_reverseip": {"http_status": 200, "body": "API count exceeded - Increase Quota with Membership"}, "collected_end_utc": "2026-12-25T16:02:49.241655Z"}
+REQ beian-ajhsftee-root https://beian.ajhsftee.top/ GET
+  hop 0 200 95.40.1.80 8584 None 
+REQ beian-ajhsftee-head https://beian.ajhsftee.top/ HEAD
+  hop 0 200 95.40.1.80 0 None 
+REQ beian-ajhsftee-root-http http://beian.ajhsftee.top/ GET
+  hop 0 200 95.40.1.80 8584 None 
+REQ beian-ajhsftee-resolve-root https://beian.ajhsftee.top/ GET
+  hop 0 200 95.40.1.80 8584 None 
+REQ beian-ajhsftee-robots https://beian.ajhsftee.top/robots.txt GET
+  hop 0 404 95.40.1.80 548 None 
+REQ beian-ajhsftee-favicon https://beian.ajhsftee.top/favicon.ico GET
+  hop 0 404 95.40.1.80 548 None 
+REQ beian-ajhsftee-root-iphone https://beian.ajhsftee.top/ GET
+  hop 0 200 95.40.1.80 8584 None 
+REQ beian-ajhsftee-root-refchain https://beian.ajhsftee.top/ GET
+  hop 0 200 95.40.1.80 8584 None 
+REQ ip-95.40.1.80-default-https https://95.40.1.80/ GET
+  hop 0 200 95.40.1.80 8584 None 
+REQ ip-95.40.1.80-default-head https://95.40.1.80/ HEAD
+  hop 0 200 95.40.1.80 0 None 
+REQ ip-95.40.1.80-default-http http://95.40.1.80/ GET
+  hop 0 200 95.40.1.80 8584 None 
+TLS legacy-beian-ajhsftee subject=CN=beian.ajhsftee.top
+issuer=C=US, O=Let's Encrypt, CN=YR1
+serial=0524136AEE19CA24A4094CFA6A7C94C35A4E
+notBefore=Dec  6 23:29:48 2026 GMT
+notAfter=Mar  6 23:29:47 2027 GMT
+sha256 Fingerprint=90:55:EE:76:87:3E:68:C0:1F:D7:FB:9E:11:64:10:7A:FE:AD:F3:DA:79:B5:AB:79:8B:D5:E4:A7:C7:86:86:19
+X509v3 Subject Alternative Name: 
+    DNS:beian.ajhsftee.top
+ verify= /home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-beian-ajhsftee.pem: OK
+TLS legacy-ip-95.40.1.80-default subject=CN=beian.ajhsftee.top
+issuer=C=US, O=Let's Encrypt, CN=YR1
+serial=0524136AEE19CA24A4094CFA6A7C94C35A4E
+notBefore=Dec  6 23:29:48 2026 GMT
+notAfter=Mar  6 23:29:47 2027 GMT
+sha256 Fingerprint=90:55:EE:76:87:3E:68:C0:1F:D7:FB:9E:11:64:10:7A:FE:AD:F3:DA:79:B5:AB:79:8B:D5:E4:A7:C7:86:86:19
+X509v3 Subject Alternative Name: 
+    DNS:beian.ajhsftee.top
+ verify= /home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-ip-95.40.1.80-default.pem: OK
+TLS legacy-ip-95.40.1.80-sni-beian subject=CN=beian.ajhsftee.top
+issuer=C=US, O=Let's Encrypt, CN=YR1
+serial=0524136AEE19CA24A4094CFA6A7C94C35A4E
+notBefore=Dec  6 23:29:48 2026 GMT
+notAfter=Mar  6 23:29:47 2027 GMT
+sha256 Fingerprint=90:55:EE:76:87:3E:68:C0:1F:D7:FB:9E:11:64:10:7A:FE:AD:F3:DA:79:B5:AB:79:8B:D5:E4:A7:C7:86:86:19
+X509v3 Subject Alternative Name: 
+    DNS:beian.ajhsftee.top
+ verify= /home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-ip-95.40.1.80-sni-beian.pem: OK
+DONE 2026-12-25T16:03:08.625190Z

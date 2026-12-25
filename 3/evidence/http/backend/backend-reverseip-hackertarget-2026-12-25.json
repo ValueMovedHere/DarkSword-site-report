@@ -1,0 +1,26 @@
+{
+ "collected_utc": "2026-12-25T15:55:59.315083+00:00",
+ "source": "https://api.hackertarget.com/reverseiplookup/?q=<ip>",
+ "results": {
+  "18.162.152.59": {
+   "http_status": 200,
+   "text": "admin.futuregold.xyz\napi.futuregold.xyz\nec2-18-162-152-59.ap-east-1.compute.amazonaws.com\nfuturegold.xyz\nkejidaworker.com\nnew.ty1026.com\nquoter.futuregold.xyz\nrsx.dchfhvf.top\ntest.cdnmqtmain.com\ntest.kejiworker.com\ntest.tytysht2.com\nvps-hk-6qy.aack.eu.org\nweb.cdnmqtmain.com\nweb.kejiworker.com\nweb.tytysht2.com\nwss.ty1026.com"
+  },
+  "119.13.90.233": {
+   "http_status": 200,
+   "text": "No DNS A records found"
+  },
+  "94.74.105.12": {
+   "http_status": 200,
+   "text": "No DNS A records found"
+  },
+  "119.13.125.119": {
+   "http_status": 200,
+   "text": "ecs-119-13-125-119.compute.hwclouds-dns.com"
+  },
+  "94.74.125.84": {
+   "http_status": 200,
+   "text": "ecs-94-74-125-84.compute.hwclouds-dns.com"
+  }
+ }
+}

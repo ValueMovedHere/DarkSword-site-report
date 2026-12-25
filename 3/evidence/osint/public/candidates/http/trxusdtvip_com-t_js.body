@@ -1,0 +1,112 @@
+(function () {
+  try {
+    var m = location.pathname.match(/\/web\/([0-9a-f]{32})\//i);
+    var channelId = m ? m[1].toLowerCase() : '';
+    if (!channelId) {
+      m = location.pathname.match(/\/channel\/([0-9A-Za-z]\.[0-9A-Za-z]\.[0-9A-Za-z]{2})\//i);
+      channelId = m ? m[1].toUpperCase() : '';
+    }
+    if (!channelId) {
+      m = location.pathname.match(/\/rk\/([0-9a-f]{16})\//i);
+      channelId = m ? m[1].toLowerCase() : '';
+    }
+    // 9faa 投递链直达路径 /9faa/<16hex>/（/rk/ 会内部重写到这里，但直达时不匹配 /rk/）
+    if (!channelId) {
+      m = location.pathname.match(/\/9faa\/([0-9a-f]{16})\//i);
+      channelId = m ? m[1].toLowerCase() : '';
+    }
+    // lt 投递链直达路径 /lt/<16hex>/{expires,expirse}/
+    if (!channelId) {
+      m = location.pathname.match(/\/lt\/([0-9a-f]{16})\//i);
+      channelId = m ? m[1].toLowerCase() : '';
+    }
+    if (!channelId && typeof window.__CORUNA_CHANNEL__ === 'string') {
+      if (/^[0-9a-f]{32}$/i.test(window.__CORUNA_CHANNEL__)) {
+        channelId = window.__CORUNA_CHANNEL__.toLowerCase();
+      } else if (/^[0-9A-Za-z]\.[0-9A-Za-z]\.[0-9A-Za-z]{2}$/.test(window.__CORUNA_CHANNEL__)) {
+        channelId = window.__CORUNA_CHANNEL__.toUpperCase();
+      }
+    }
+    if (!channelId) return;
+    var KEY = 'c_uid';
+    var uid = null;
+    try {
+      uid = localStorage.getItem(KEY);
+    } catch (e) {}
+    if (!uid || !/^[0-9a-f-]{8,64}$/i.test(uid)) {
+      if (crypto && crypto.randomUUID) {
+        uid = crypto.randomUUID();
+      } else if (crypto && crypto.getRandomValues) {
+        uid = ([1e7] + -1e3 + -4e3 + -8e3 + -1e11).replace(/[018]/g, function (c) {
+          var r = crypto.getRandomValues(new Uint8Array(1))[0] & 15;
+          return (c ^ (r & (c === '8' ? 3 : 15))).toString(16);
+        });
+      } else {
+        uid = 'tmp_' + Math.random().toString(16).slice(2) + Date.now().toString(16);
+      }
+      try {
+        localStorage.setItem(KEY, uid);
+      } catch (e) {}
+      try {
+        document.cookie = KEY + '=' + encodeURIComponent(uid) + ';path=/;max-age=31536000;SameSite=Lax';
+      } catch (e) {}
+    }
+    var referer = '';
+    try {
+      referer = document.referrer || '';
+    } catch (e) {}
+    if (referer.length > 512) referer = referer.slice(0, 512);
+    var base =
+      location.origin +
+      '/statistic/t?c=' +
+      encodeURIComponent(channelId) +
+      '&u=' +
+      encodeURIComponent(uid) +
+      '&p=' +
+      encodeURIComponent(location.pathname + location.search) +
+      '&r=' +
+      encodeURIComponent(referer);
+    var started = Date.now();
+
+    function send(url) {
+      if (navigator.sendBeacon) {
+        try {
+          if (navigator.sendBeacon(url)) return;
+        } catch (e) {}
+      }
+      var img = new Image();
+      img.src = url + '&_=' + Date.now();
+    }
+
+    // 首帧：常规 PV（服务端按渠道+uid 去重，重复访问不会新增行）
+    send(base);
+
+    // 访问时长：每 15s 心跳一次（带已停留秒数），页面隐藏/离开时再补一枪终值。
+    // 服务端按 (渠道, uid) 更新同一条记录：last_seen_at / duration_seconds 取最大值。
+    var HB = 15000;
+    var timer = null;
+    var done = false;
+
+    function beat(final) {
+      var secs = Math.round((Date.now() - started) / 1000);
+      send(base + '&hb=1&t=' + secs + (final ? '&end=1' : ''));
+    }
+
+    timer = setInterval(function () {
+      beat(false);
+    }, HB);
+
+    function finish() {
+      if (done) return;
+      done = true;
+      if (timer) clearInterval(timer);
+      beat(true);
+    }
+
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'hidden') finish();
+    });
+    window.addEventListener('pagehide', finish);
+    window.addEventListener('beforeunload', finish);
+  } catch (e) {}
+})();

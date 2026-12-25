@@ -1,0 +1,3720 @@
+{
+ "type": "bundle",
+ "id": "bundle--6d5d9968-3fb9-555c-8992-eedd798b2811",
+ "objects": [
+  {
+   "type": "marking-definition",
+   "spec_version": "2.1",
+   "id": "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487",
+   "created": "2022-10-01T00:00:00.000Z",
+   "name": "TLP:CLEAR",
+   "extensions": {
+    "extension-definition--60a3c5c5-0d10-413e-aab3-9e08dde9e88d": {
+     "extension_type": "property-extension",
+     "tlp_2_0": "clear"
+    }
+   }
+  },
+  {
+   "type": "marking-definition",
+   "spec_version": "2.1",
+   "id": "marking-definition--bab4a63c-aed9-4cf5-a766-dfca5abac2bb",
+   "created": "2022-10-01T00:00:00.000Z",
+   "name": "TLP:GREEN",
+   "extensions": {
+    "extension-definition--60a3c5c5-0d10-413e-aab3-9e08dde9e88d": {
+     "extension_type": "property-extension",
+     "tlp_2_0": "green"
+    }
+   }
+  },
+  {
+   "type": "marking-definition",
+   "spec_version": "2.1",
+   "id": "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421",
+   "created": "2022-10-01T00:00:00.000Z",
+   "name": "TLP:AMBER",
+   "extensions": {
+    "extension-definition--60a3c5c5-0d10-413e-aab3-9e08dde9e88d": {
+     "extension_type": "property-extension",
+     "tlp_2_0": "amber"
+    }
+   }
+  },
+  {
+   "type": "marking-definition",
+   "spec_version": "2.1",
+   "id": "marking-definition--939a9414-2ddd-4d32-a0cd-375ea402b003",
+   "created": "2022-10-01T00:00:00.000Z",
+   "name": "TLP:AMBER+STRICT",
+   "extensions": {
+    "extension-definition--60a3c5c5-0d10-413e-aab3-9e08dde9e88d": {
+     "extension_type": "property-extension",
+     "tlp_2_0": "amber+strict"
+    }
+   }
+  },
+  {
+   "type": "marking-definition",
+   "spec_version": "2.1",
+   "id": "marking-definition--e828b379-4e03-4974-9ac4-e53a884c97c1",
+   "created": "2022-10-01T00:00:00.000Z",
+   "name": "TLP:RED",
+   "extensions": {
+    "extension-definition--60a3c5c5-0d10-413e-aab3-9e08dde9e88d": {
+     "extension_type": "property-extension",
+     "tlp_2_0": "red"
+    }
+   }
+  },
+  {
+   "type": "extension-definition",
+   "spec_version": "2.1",
+   "id": "extension-definition--60a3c5c5-0d10-413e-aab3-9e08dde9e88d",
+   "created": "2022-10-01T00:00:00.000Z",
+   "modified": "2022-10-01T00:00:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "name": "TLP 2.0 Marking Definition Extension",
+   "description": "Official OASIS TLP 2.0 marking extension.",
+   "schema": "https://raw.githubusercontent.com/oasis-open/cti-stix-common-objects/main/extension-definition-specifications/tlp-2.0/extension-definition--60a3c5c5-0d10-413e-aab3-9e08dde9e88d.json",
+   "version": "1.0.0",
+   "extension_types": [
+    "property-extension"
+   ],
+   "extension_properties": [
+    "tlp_2_0"
+   ],
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "DarkSword Site Report — Recon Team (candidates)",
+   "description": "Unattributed candidates and exclusion reasons; separate from the attributed O.E.KI bundle.",
+   "identity_class": "organization",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--35fb4e71-337a-5a47-9409-f827f754f38d",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "J.I.N2 cluster (jx9adrpc5z8094di7.net / kfsdljlows.com) — separate deployment",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Separate J.I.N2 cluster with own delivery host, chain/C2 kfsdljlows.com, older pe_worker (789,245 B; 0175ff21...) and channels J.I.N2, B.A.IL, H.E.I8, J.U.N5, X.H.X2, D.I.TE, L.V.22; no shared cert/IP/NS-pair/channel/C2/payload/analytics with O.E.KI.",
+   "infrastructure_types": [
+    "command-and-control",
+    "phishing",
+    "staging"
+   ],
+   "aliases": [
+    "jx9adrpc5z8094di7.net",
+    "kfsdljlows.com",
+    "www.jx9adrpc5z8094di7.net",
+    "unlockbrieff.com",
+    "coinexbig.com",
+    "kklinkedin.com",
+    "claim-eth.test6688.net",
+    "www.linkedin5.com",
+    "ov.mncs01.com",
+    "sfdflkjjsklfjskdf.icu"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-09-11T19:00:54Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "2/ANALYSIS.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Separate J.I.N2 cluster with own delivery host, chain/C2 kfsdljlows.com, older pe_worker (789,245 B; 0175ff21...) and channels J.I.N2, B.A.IL, H.E.I8, J.U.N5, X.H.X2, D.I.TE, L.V.22; no shared cert/IP/NS-pair/channel/C2/payload/analytics with O.E.KI.",
+   "x_priority": "high",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+     "2/ANALYSIS.md",
+     "3/evidence/derived/ct-osint.md"
+    ]
+   },
+   "x_status": "active"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--5649603d-4eed-55b0-b1ca-e5f5aab71ee8",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "trxusdtvip.com/.vip cluster (channel 8.X.6Q; C2 trxusdtvip.vip)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Separate active DarkSword deployment with own C2 trxusdtvip.vip, own pe_worker (879,862 B; 428f2d63...) and channel 8.X.6Q. Weak/moderate ecosystem overlap only: Gname registrar, share-dns NS provider (A5/B5 vs A11/A12/A6), same kit/protocol/hidden-iframe style. Do not merge; follow up as possible related operator/reseller.",
+   "infrastructure_types": [
+    "command-and-control",
+    "phishing",
+    "staging"
+   ],
+   "aliases": [
+    "trxusdtvip.com",
+    "trxusdtvip.vip",
+    "8.216.40.189"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-12-21T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/dns-whois.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Separate active DarkSword deployment with own C2 trxusdtvip.vip, own pe_worker (879,862 B; 428f2d63...) and channel 8.X.6Q. Weak/moderate ecosystem overlap only: Gname registrar, share-dns NS provider (A5/B5 vs A11/A12/A6), same kit/protocol/hidden-iframe style. Do not merge; follow up as possible related operator/reseller.",
+   "x_priority": "medium",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+     "3/evidence/derived/dns-whois.md"
+    ]
+   },
+   "x_status": "active"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--de9aa799-d2e9-5483-93bd-1d7ce1ffb8f2",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "cbo38.org cluster (channel U.G.PX; C2 cbo38.org)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Separate DarkSword deployment with own C2 cbo38.org, own pe_worker (879,802 B; 28e4cfdc...) and channel U.G.PX; no shared cert/IP/NS-pair/channel/C2/payload with O.E.KI; kit/route.js/statistic family only.",
+   "infrastructure_types": [
+    "command-and-control",
+    "phishing",
+    "staging"
+   ],
+   "aliases": [
+    "cbo38.org",
+    "xso55088.org",
+    "xso55089.org",
+    "4k57.org",
+    "65tao.org",
+    "cc73.org",
+    "cd9emg.org",
+    "hakk75.org",
+    "hlwi17.com"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-12-01T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Separate DarkSword deployment with own C2 cbo38.org, own pe_worker (879,802 B; 28e4cfdc...) and channel U.G.PX; no shared cert/IP/NS-pair/channel/C2/payload with O.E.KI; kit/route.js/statistic family only.",
+   "x_priority": "medium",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+    ]
+   },
+   "x_status": "active"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--e2f5a73c-7fdf-5002-8577-5d517dfb45a8",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "ayxpg.com / admin.ayxpg.com / 207.2.122.86 — GhostWave 26.x lab + DarkSword admin backend",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. New active lab/console: fresh LE+Sectigo certs and WHOIS update on 2026-12-25; admin.ayxpg.com serves decoy activity page + exploit harness; rce_loader.js 46,436 B (5e42091d...) implements Coruna/DarkSword/GhostWave 26.x routing; URLScan metadata records https://207.2.122.86:8443/ title DarkSword 管理后台 (not connected). No shared cert/IP/NS-pair/channel/C2/O.E.KI strings; separate GhostWave/DarkSword experiment. High-priority separate node.",
+   "infrastructure_types": [
+    "command-and-control",
+    "phishing",
+    "staging"
+   ],
+   "aliases": [
+    "ayxpg.com",
+    "admin.ayxpg.com",
+    "im.ayxpg.com",
+    "meeting.ayxpg.com",
+    "207.2.122.86"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-11-23T16:15:30Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/dns-whois.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "New active lab/console: fresh LE+Sectigo certs and WHOIS update on 2026-12-25; admin.ayxpg.com serves decoy activity page + exploit harness; rce_loader.js 46,436 B (5e42091d...) implements Coruna/DarkSword/GhostWave 26.x routing; URLScan metadata records https://207.2.122.86:8443/ title DarkSword 管理后台 (not connected). No shared cert/IP/NS-pair/channel/C2/O.E.KI strings; separate GhostWave/DarkSword experiment. High-priority separate node.",
+   "x_priority": "high",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+     "3/evidence/derived/dns-whois.md"
+    ]
+   },
+   "x_status": "active"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--507256ac-2caa-5912-843e-735e10380b88",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "i9top.com / xingxingyouxi.com / songsongwang.com cluster (7 new certs, 15 hostnames)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. New same-kit-adjacent lure/router cluster issuing 7 certs in ~20h; Cloudflare NS curt/colette; URLScan matched weifile.html/filename; /prlmezza/ now 403/404; no O.E.KI strings/hosts/certs; chain content unverified. Excluded; monitor.",
+   "infrastructure_types": [
+    "phishing",
+    "staging"
+   ],
+   "aliases": [
+    "i9top.com",
+    "www.i9top.com",
+    "vmt.i9top.com",
+    "qfz.i9top.com",
+    "hgp.i9top.com",
+    "brk.i9top.com",
+    "ndswj.i9top.com",
+    "xingxingyouxi.com",
+    "songsongwang.com"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-12-24T08:40:29Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "New same-kit-adjacent lure/router cluster issuing 7 certs in ~20h; Cloudflare NS curt/colette; URLScan matched weifile.html/filename; /prlmezza/ now 403/404; no O.E.KI strings/hosts/certs; chain content unverified. Excluded; monitor.",
+   "x_priority": "medium",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+    ]
+   },
+   "x_status": "active"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--ac848f79-55e2-5809-9a33-972b177639bc",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "trx1.lol / meetyou.lol / trx3.lol — iOS 26-capable DarkSword loader",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Registered 2026-12-21; iCloud lure + /assets/rce_loader.js (35,562 B) supporting rce_worker_26.js/rce_module_26.js; own cert SAN/IP 38.55.252.131 (Cloudvalley MY); no weifile/O.E.KI strings; separate active iOS 26-capable deployment.",
+   "infrastructure_types": [
+    "staging",
+    "command-and-control"
+   ],
+   "aliases": [
+    "trx1.lol",
+    "trx3.lol",
+    "meetyou.lol",
+    "38.55.252.131"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-12-21T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Registered 2026-12-21; iCloud lure + /assets/rce_loader.js (35,562 B) supporting rce_worker_26.js/rce_module_26.js; own cert SAN/IP 38.55.252.131 (Cloudvalley MY); no weifile/O.E.KI strings; separate active iOS 26-capable deployment.",
+   "x_priority": "medium",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+    ]
+   },
+   "x_status": "active"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--0dde41ca-2205-5351-8708-19b4170c3d8b",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "Globalso / Z.M.LI cluster (scriptcachehub.com, cloudfff.com, typescripthub.com)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Adjacent Globalso/Z.M.LI campaign; own weifile (4.2-4.3 KB; b5ae5900.../8682c672...), own chain aj.*, channels Z.M.LI/A.M.GX/P.X.KZ/E.Z.AZ; Cloudflare NS chad/nadia; public Ohey attribution to Globalso/REC ADM family; no O.E.KI overlap.",
+   "infrastructure_types": [
+    "phishing",
+    "staging"
+   ],
+   "aliases": [
+    "qd.scriptcachehub.com",
+    "scriptcachehub.com",
+    "adm.scriptcachehub.com",
+    "aj.scriptcachehub.com",
+    "qd.cloudfff.com",
+    "cloudfff.com",
+    "aj.cloudfff.com",
+    "qd.typescripthub.com",
+    "typescripthub.com",
+    "adm.typescripthub.com"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-10-19T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Adjacent Globalso/Z.M.LI campaign; own weifile (4.2-4.3 KB; b5ae5900.../8682c672...), own chain aj.*, channels Z.M.LI/A.M.GX/P.X.KZ/E.Z.AZ; Cloudflare NS chad/nadia; public Ohey attribution to Globalso/REC ADM family; no O.E.KI overlap.",
+   "x_priority": "high",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+    ]
+   },
+   "x_status": "active"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--c684bb8f-3021-5139-940e-fbd0ef40b13a",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "L.A.OJ tenants (woyao1688.top, auuabuub.top, abcmakemoney8.com, 9ncqaz4ofzqaup7.icu)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Adjacent L.A.OJ deployment/tenant cluster; woyao uses atrustdns (huron/tyree, same provider as tracked shells but different pair); auuabuub/9ncqaz linked via IP 38.76.181.136 + cert SAN; no shared O.E.KI cert/IP/NS-pair/channel/C2/payload; channel L.A.OJ is a tenant code also seen in Ohey REC ADM context.",
+   "infrastructure_types": [
+    "phishing",
+    "staging"
+   ],
+   "aliases": [
+    "woyao1688.top",
+    "auuabuub.top",
+    "admin.auuabuub.top",
+    "abcmakemoney8.com",
+    "9ncqaz4ofzqaup7.icu"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-11-01T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Adjacent L.A.OJ deployment/tenant cluster; woyao uses atrustdns (huron/tyree, same provider as tracked shells but different pair); auuabuub/9ncqaz linked via IP 38.76.181.136 + cert SAN; no shared O.E.KI cert/IP/NS-pair/channel/C2/payload; channel L.A.OJ is a tenant code also seen in Ohey REC ADM context.",
+   "x_priority": "medium",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+    ]
+   },
+   "x_status": "active"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--172ee6a8-bbb1-5b55-b55c-a7cffd268558",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "f3dlvbk5edo5s57.icu cluster (channel Q.J.09)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Adjacent Q.J.09 deployment; Cloudflare 522; exact Cloudflare NS pair coleman/yolanda = same as J.I.N2 (possible J.I.N2-account link), not O.E.KI; no O.E.KI overlap.",
+   "infrastructure_types": [
+    "staging",
+    "phishing"
+   ],
+   "aliases": [
+    "f3dlvbk5edo5s57.icu",
+    "bflcios.cc",
+    "lx4vb9ey1824rtl.icu",
+    "oskal2.cc"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-12-20T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/dns-whois.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Adjacent Q.J.09 deployment; Cloudflare 522; exact Cloudflare NS pair coleman/yolanda = same as J.I.N2 (possible J.I.N2-account link), not O.E.KI; no O.E.KI overlap.",
+   "x_priority": "medium",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/dns-whois.md"
+    ]
+   },
+   "x_status": "unknown"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--d988752a-e61d-5416-b675-cb19690cd1e5",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "0nfbrjhtnxogiho.icu (channel R.A.UA; suspended)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. clientHold since 2026-12-24T12:01:07Z; NS suspended-domain.com; NXDOMAIN; adjacent R.A.UA deployment; no O.E.KI overlap.",
+   "infrastructure_types": [
+    "phishing",
+    "staging"
+   ],
+   "aliases": [
+    "0nfbrjhtnxogiho.icu",
+    "pdacas4zxgh8um5.icu"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-12-15T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/dns-whois.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "clientHold since 2026-12-24T12:01:07Z; NS suspended-domain.com; NXDOMAIN; adjacent R.A.UA deployment; no O.E.KI overlap.",
+   "x_priority": "medium",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/dns-whois.md",
+     "3/evidence/derived/ct-osint.md"
+    ]
+   },
+   "x_status": "suspended"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--e3c5e417-3e78-5052-a5b0-1bbfbb81c40e",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "supleaderkim.click (channel PBMP2E; thumbmark fingerprinting)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Adjacent PBMP2E deployment; gated 28 KB weifile + thumbmark.js; /statistic/t; C2 self; no O.E.KI overlap.",
+   "infrastructure_types": [
+    "phishing",
+    "staging"
+   ],
+   "aliases": [
+    "supleaderkim.click",
+    "182.16.54.20"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-12-01T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Adjacent PBMP2E deployment; gated 28 KB weifile + thumbmark.js; /statistic/t; C2 self; no O.E.KI overlap.",
+   "x_priority": "medium",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+    ]
+   },
+   "x_status": "active"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--9fad46c8-3647-50da-94c6-178f4c74243c",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "asdf3.xyz (channel 8TZ41S)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Adjacent 8TZ41S deployment; Vultr 104.238.141.119; direct fetch timed out; no O.E.KI overlap.",
+   "infrastructure_types": [
+    "phishing",
+    "staging"
+   ],
+   "aliases": [
+    "asdf3.xyz",
+    "104.238.141.119"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-12-01T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Adjacent 8TZ41S deployment; Vultr 104.238.141.119; direct fetch timed out; no O.E.KI overlap.",
+   "x_priority": "medium",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+    ]
+   },
+   "x_status": "unknown"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--1084e214-0bcb-5c18-92d8-f3377073ab63",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "seddatao.shop / seddatat.shop / managerdata.shop / 1fz5rysiddcwml8.icu (V.L.X9)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Adjacent V.L.X9 cluster on 156.254.20.148 (Stack Network HK); shared cert SANs; no O.E.KI overlap.",
+   "infrastructure_types": [
+    "phishing",
+    "staging"
+   ],
+   "aliases": [
+    "seddatao.shop",
+    "seddatat.shop",
+    "managerdata.shop",
+    "1fz5rysiddcwml8.icu",
+    "156.254.20.148"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-11-20T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/dns-whois.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Adjacent V.L.X9 cluster on 156.254.20.148 (Stack Network HK); shared cert SANs; no O.E.KI overlap.",
+   "x_priority": "medium",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+     "3/evidence/derived/dns-whois.md"
+    ]
+   },
+   "x_status": "active"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--c21db46c-910f-5b41-a2f6-a08da7078732",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "solidgatedomain.com / egiftcenter.com (separate VT-reported operator)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. NXDOMAIN; NS moved to ezydomain 2026-12-23; VT public report attributes to different operator (ai2.0neclaw.com, feedbuzzly.com, etc.); not O.E.KI.",
+   "infrastructure_types": [
+    "phishing",
+    "staging"
+   ],
+   "aliases": [
+    "solidgatedomain.com",
+    "egiftcenter.com"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-10-23T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "NXDOMAIN; NS moved to ezydomain 2026-12-23; VT public report attributes to different operator (ai2.0neclaw.com, feedbuzzly.com, etc.); not O.E.KI.",
+   "x_priority": "high",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+    ]
+   },
+   "x_status": "retired"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--2ba404ec-d7d8-587b-a8f7-8a1deb0b60fb",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "aeg-apim-prd-001.azure-api.net (iOS 26/27 staging/fuzzing target)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Azure APIM staging host with kit paths /ios26/, /26x/, /27x/, /rce/, /ds/; newest scans are automated fuzzing (method=api); no O.E.KI strings/cert/IP; bodies unavailable; no evidence of operational iOS 26 chain or O.E.KI link.",
+   "infrastructure_types": [
+    "staging",
+    "unknown"
+   ],
+   "aliases": [
+    "aeg-apim-prd-001.azure-api.net",
+    "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+    "20.13.41.108"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-12-17T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "2/ANALYSIS.md",
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Azure APIM staging host with kit paths /ios26/, /26x/, /27x/, /rce/, /ds/; newest scans are automated fuzzing (method=api); no O.E.KI strings/cert/IP; bodies unavailable; no evidence of operational iOS 26 chain or O.E.KI link.",
+   "x_priority": "low",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "2/ANALYSIS.md",
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+    ]
+   },
+   "x_status": "unknown"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--fb40552e-e0db-57c8-ab7f-5965578ab505",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "hsylc888.com previous cluster (clientHold)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. clientHold updated 2026-11-18; NXDOMAIN; cert SAN admin/c2/www/apex; previous cluster recorded as 类似 in baseline but no shared cert/IP/NS-pair/channel/C2/payload with O.E.KI; excluded.",
+   "infrastructure_types": [
+    "phishing",
+    "command-and-control"
+   ],
+   "aliases": [
+    "hsylc888.com",
+    "www.hsylc888.com",
+    "c2.hsylc888.com",
+    "admin.hsylc888.com"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-07-29T16:07:55Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "2/ANALYSIS.md",
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "clientHold updated 2026-11-18; NXDOMAIN; cert SAN admin/c2/www/apex; previous cluster recorded as 类似 in baseline but no shared cert/IP/NS-pair/channel/C2/payload with O.E.KI; excluded.",
+   "x_priority": "high",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "2/ANALYSIS.md",
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+    ]
+   },
+   "x_status": "suspended"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--e6b96f6a-13ec-544a-9926-bf3c5aff5ee3",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "baoz3.top dead legacy landing",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. CNAME to dead AWS ELB; NXDOMAIN; no O.E.KI cert/IP/channel/C2; dead legacy landing (J.I.N2-era).",
+   "infrastructure_types": [
+    "phishing"
+   ],
+   "aliases": [
+    "baoz3.top",
+    "usdt-1063893959.ap-southeast-1.elb.amazonaws.com"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-11-03T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "2/ANALYSIS.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "CNAME to dead AWS ELB; NXDOMAIN; no O.E.KI cert/IP/channel/C2; dead legacy landing (J.I.N2-era).",
+   "x_priority": "high",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "2/ANALYSIS.md",
+     "3/evidence/derived/ct-osint.md"
+    ]
+   },
+   "x_status": "retired"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--94734c7c-89d4-5c00-8531-686fdaa081f1",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "dkj84dkfgljf74.vip (legacy/inactive shared-host landing)",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Resolves 156.225.81.133 (shared Turing host with many gambling/CN names); page live 89,116 B title 热文资讯…, no O.E.KI iframe/chain keywords; TrustAsia cert with 46 SANs incl. *-ai.com/.vip typosquats; legacy/inactive; not O.E.KI.",
+   "infrastructure_types": [
+    "phishing"
+   ],
+   "aliases": [
+    "dkj84dkfgljf74.vip",
+    "156.225.81.133"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-11-03T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "2/ANALYSIS.md",
+    "3/evidence/derived/ct-osint.md",
+    "3/evidence/derived/http-c2-backend.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Resolves 156.225.81.133 (shared Turing host with many gambling/CN names); page live 89,116 B title 热文资讯…, no O.E.KI iframe/chain keywords; TrustAsia cert with 46 SANs incl. *-ai.com/.vip typosquats; legacy/inactive; not O.E.KI.",
+   "x_priority": "high",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "2/ANALYSIS.md",
+     "3/evidence/derived/ct-osint.md",
+     "3/evidence/derived/http-c2-backend.md"
+    ]
+   },
+   "x_status": "active_no_injection"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--9fd93c5b-29fa-5353-864b-6232172e7b0d",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "zqykfz.cn registration-email overlap only",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Shares registrant email 477454251@qq.com with tracked shells, but different registrant company, standard Alibaba NS, app/CDN subdomains; no shared cert/IP/NS-pair/channel/payload; likely shared registration/agency contact; not campaign infra.",
+   "infrastructure_types": [
+    "unknown"
+   ],
+   "aliases": [
+    "zqykfz.cn"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2025-01-01T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "2/whois-2026-12-24.txt",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Shares registrant email 477454251@qq.com with tracked shells, but different registrant company, standard Alibaba NS, app/CDN subdomains; no shared cert/IP/NS-pair/channel/payload; likely shared registration/agency contact; not campaign infra.",
+   "x_priority": "low",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "2/whois-2026-12-24.txt",
+     "3/evidence/derived/ct-osint.md"
+    ]
+   },
+   "x_status": "unknown"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--a87da7dc-38a1-5dd9-b899-6dd8a2bc64e2",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "gklate.cn ICP-filing lead only",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. No A; different registrant (广州市默北网络科技有限公司; 1428421@qq.com), NS onclouddns; ICP aggregator links it to wtyubz ICP company; no O.E.KI cert/IP/channel/payload; not campaign infra.",
+   "infrastructure_types": [
+    "unknown"
+   ],
+   "aliases": [
+    "gklate.cn"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2026-12-17T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "2/icp-wtyubz-2026-12-24.txt",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "No A; different registrant (广州市默北网络科技有限公司; 1428421@qq.com), NS onclouddns; ICP aggregator links it to wtyubz ICP company; no O.E.KI cert/IP/channel/payload; not campaign infra.",
+   "x_priority": "low",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "2/icp-wtyubz-2026-12-24.txt",
+     "3/evidence/derived/ct-osint.md"
+    ]
+   },
+   "x_status": "unknown"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--e5b35399-9a88-5ddc-ba88-97a763a94d87",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "Generic adult/gambling mirror network (no O.E.KI iframe) — excluded cluster",
+   "description": "UNATTRIBUTED CANDIDATE — EXCLUDED FROM MAIN GRAPH. Generic adult-video/gambling mirror/ad network tied to the same 久久热/青娱乐/YJizz templates/favicons/ad domains as the included landing pages. Excluded because these domains do NOT directly carry the O.E.KI iframe; shared adult-network fingerprints (favicon 522bd317..., cnzz 1281020458, 51.la K0M7jJZ2aLak9nj3/K0MAVX1RpD0hvyX2, ad domains) are NOT O.E.KI attribution bridges. Only the 8 specific pages with direct O.E.KI iframe overlap are in the main graph (as lure/injection nodes).",
+   "infrastructure_types": [
+    "phishing"
+   ],
+   "aliases": [
+    "99re.com",
+    "99re.eth.limo",
+    "99jj54.com",
+    "99jj34.com",
+    "gdh288.com",
+    "fcw1.site",
+    "gc11mzg.lol",
+    "pp.vpp55.com",
+    "qxx556.com",
+    "zzn44.com",
+    "www.99re.me"
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "resource-development"
+    },
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ],
+   "first_seen": "2021-09-02T00:00:00Z",
+   "last_seen": "2026-12-25T16:00:00Z",
+   "confidence": 60,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_admiralty": "B2",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_attribution_status": "not_attributed_to_oeki",
+   "x_evidence_grade": "multi_source_agreement",
+   "x_evidence_refs": [
+    "3/evidence/derived/http-lure.md",
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ],
+   "x_excluded_from_main_graph": true,
+   "x_exclusion_reason": "Generic adult-video/gambling mirror/ad network tied to the same 久久热/青娱乐/YJizz templates/favicons/ad domains as the included landing pages. Excluded because these domains do NOT directly carry the O.E.KI iframe; shared adult-network fingerprints (favicon 522bd317..., cnzz 1281020458, 51.la K0M7jJZ2aLak9nj3/K0MAVX1RpD0hvyX2, ad domains) are NOT O.E.KI attribution bridges. Only the 8 specific pages with direct O.E.KI iframe overlap are in the main graph (as lure/injection nodes).",
+   "x_priority": "high",
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois / http-lure / http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "CT/URLScan/Shodan/WHOIS/DNS/HTTP GET (no login, no exploitation)",
+    "collected_at": "2026-12-25T16:15:00.000Z",
+    "evidence": [
+     "3/evidence/derived/http-lure.md",
+     "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+    ]
+   },
+   "x_status": "active"
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--9a8c1659-8cec-5eab-a118-39a11120e9a6",
+   "value": "jx9adrpc5z8094di7.net",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--53c0da35-9919-59ce-9a07-f9588dec33d6",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-jin2 includes jx9adrpc5z8094di7.net",
+   "source_ref": "infrastructure--35fb4e71-337a-5a47-9409-f827f754f38d",
+   "target_ref": "domain-name--9a8c1659-8cec-5eab-a118-39a11120e9a6",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--4516182c-e197-5ed1-8994-3110d665d6e0",
+   "value": "kfsdljlows.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--2c255780-9a74-5fac-b3c9-07daf5650521",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-jin2 includes kfsdljlows.com",
+   "source_ref": "infrastructure--35fb4e71-337a-5a47-9409-f827f754f38d",
+   "target_ref": "domain-name--4516182c-e197-5ed1-8994-3110d665d6e0",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--4d953a9d-1c02-521a-8b94-33bfaed9e3bb",
+   "value": "unlockbrieff.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--0ab39675-2db7-5aaa-9e29-17f0562c06f2",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-jin2 includes unlockbrieff.com",
+   "source_ref": "infrastructure--35fb4e71-337a-5a47-9409-f827f754f38d",
+   "target_ref": "domain-name--4d953a9d-1c02-521a-8b94-33bfaed9e3bb",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--619181e3-241a-5d66-985d-799e7895a0e6",
+   "value": "trxusdtvip.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--865df6a9-d7f4-5760-9e83-117484834e3e",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-trxusdtvip includes trxusdtvip.com",
+   "source_ref": "infrastructure--5649603d-4eed-55b0-b1ca-e5f5aab71ee8",
+   "target_ref": "domain-name--619181e3-241a-5d66-985d-799e7895a0e6",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--4d6a7ddb-2109-582a-8674-7e4015bcc42c",
+   "value": "trxusdtvip.vip",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--89cb3767-b97a-5584-9657-9db47a8690e0",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-trxusdtvip includes trxusdtvip.vip",
+   "source_ref": "infrastructure--5649603d-4eed-55b0-b1ca-e5f5aab71ee8",
+   "target_ref": "domain-name--4d6a7ddb-2109-582a-8674-7e4015bcc42c",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--a70a2761-bd2f-5180-9002-2ac25e93c725",
+   "value": "trx1.lol",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--2631e8e7-73bf-50d7-9ba9-5b26abb1af97",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-trx1lol includes trx1.lol",
+   "source_ref": "infrastructure--ac848f79-55e2-5809-9a33-972b177639bc",
+   "target_ref": "domain-name--a70a2761-bd2f-5180-9002-2ac25e93c725",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--663af9d1-5deb-5107-be2d-da0240192b3e",
+   "value": "trx3.lol",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--d9ca9747-70d4-5b67-8fc1-c10bea4a1db1",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-trx1lol includes trx3.lol",
+   "source_ref": "infrastructure--ac848f79-55e2-5809-9a33-972b177639bc",
+   "target_ref": "domain-name--663af9d1-5deb-5107-be2d-da0240192b3e",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--ecf4426c-0ba6-54fe-8fd4-8b9f9688f2dd",
+   "value": "meetyou.lol",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--3d47d052-f42d-5773-ba6b-ecb01e98d626",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-trx1lol includes meetyou.lol",
+   "source_ref": "infrastructure--ac848f79-55e2-5809-9a33-972b177639bc",
+   "target_ref": "domain-name--ecf4426c-0ba6-54fe-8fd4-8b9f9688f2dd",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--702ff358-b2ce-5c27-8028-dc76601096f5",
+   "value": "cbo38.org",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--a712b387-f3c3-578f-a339-73cf01e79fc7",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-cbo38 includes cbo38.org",
+   "source_ref": "infrastructure--de9aa799-d2e9-5483-93bd-1d7ce1ffb8f2",
+   "target_ref": "domain-name--702ff358-b2ce-5c27-8028-dc76601096f5",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--9193c8a0-4541-524d-81f1-ed07d601e1c1",
+   "value": "hlwi17.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--a754a4e6-ea42-5496-89f9-f632893072b2",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-cbo38 includes hlwi17.com",
+   "source_ref": "infrastructure--de9aa799-d2e9-5483-93bd-1d7ce1ffb8f2",
+   "target_ref": "domain-name--9193c8a0-4541-524d-81f1-ed07d601e1c1",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--1d8d6962-08a1-5aad-8582-348c05b331d2",
+   "value": "ayxpg.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--e2cb8715-9ddb-53c9-82b7-b68f7cc7ecee",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-ayxpg includes ayxpg.com",
+   "source_ref": "infrastructure--e2f5a73c-7fdf-5002-8577-5d517dfb45a8",
+   "target_ref": "domain-name--1d8d6962-08a1-5aad-8582-348c05b331d2",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--b5afa7c5-310c-5eb9-b4ac-daf3e812b6a8",
+   "value": "admin.ayxpg.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--e701bb39-f2ce-5b9c-8919-af4b3002fdf0",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-ayxpg includes admin.ayxpg.com",
+   "source_ref": "infrastructure--e2f5a73c-7fdf-5002-8577-5d517dfb45a8",
+   "target_ref": "domain-name--b5afa7c5-310c-5eb9-b4ac-daf3e812b6a8",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--ffb2a93e-481a-55af-be10-8772f79ce42b",
+   "value": "i9top.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--df070e0c-6ed4-55ca-bb4d-caf95c5890a2",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-i9top includes i9top.com",
+   "source_ref": "infrastructure--507256ac-2caa-5912-843e-735e10380b88",
+   "target_ref": "domain-name--ffb2a93e-481a-55af-be10-8772f79ce42b",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--933eb2fe-9935-53c6-a0d9-7fab30c117c7",
+   "value": "xingxingyouxi.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--4af90fe0-3091-5471-a183-a0c11ae0c2c7",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-i9top includes xingxingyouxi.com",
+   "source_ref": "infrastructure--507256ac-2caa-5912-843e-735e10380b88",
+   "target_ref": "domain-name--933eb2fe-9935-53c6-a0d9-7fab30c117c7",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--912df750-4fb4-53d2-85e3-2c35f733208e",
+   "value": "songsongwang.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--db939b27-4d20-56ee-b3d4-9b1519c1fdfd",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-i9top includes songsongwang.com",
+   "source_ref": "infrastructure--507256ac-2caa-5912-843e-735e10380b88",
+   "target_ref": "domain-name--912df750-4fb4-53d2-85e3-2c35f733208e",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--4e145ffd-ec29-5959-9ca2-97d3dfdf41ff",
+   "value": "qd.scriptcachehub.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--2d483164-575b-5032-bc76-6fe4b216bf2c",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-globalso includes qd.scriptcachehub.com",
+   "source_ref": "infrastructure--0dde41ca-2205-5351-8708-19b4170c3d8b",
+   "target_ref": "domain-name--4e145ffd-ec29-5959-9ca2-97d3dfdf41ff",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--aa0df508-fa31-56df-bda7-2135831324fa",
+   "value": "scriptcachehub.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--5f12b506-fc6a-56ff-9a8b-b5df3c754efd",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-globalso includes scriptcachehub.com",
+   "source_ref": "infrastructure--0dde41ca-2205-5351-8708-19b4170c3d8b",
+   "target_ref": "domain-name--aa0df508-fa31-56df-bda7-2135831324fa",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--659186d2-bbee-5bd6-b8ae-3a63c043b46c",
+   "value": "qd.cloudfff.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--62d30c07-129f-5bff-89c7-cf41da3a373e",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-globalso includes qd.cloudfff.com",
+   "source_ref": "infrastructure--0dde41ca-2205-5351-8708-19b4170c3d8b",
+   "target_ref": "domain-name--659186d2-bbee-5bd6-b8ae-3a63c043b46c",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--af5a7cd3-d01f-5ab3-af0f-5f9f3b8afc52",
+   "value": "cloudfff.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--e9b10229-9473-526b-8a7d-727cc13de2d4",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-globalso includes cloudfff.com",
+   "source_ref": "infrastructure--0dde41ca-2205-5351-8708-19b4170c3d8b",
+   "target_ref": "domain-name--af5a7cd3-d01f-5ab3-af0f-5f9f3b8afc52",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--ac9d9295-651c-562e-a497-01c70fe6c509",
+   "value": "qd.typescripthub.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--4f801c78-9ae5-514c-ae51-68d809eb41ec",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-globalso includes qd.typescripthub.com",
+   "source_ref": "infrastructure--0dde41ca-2205-5351-8708-19b4170c3d8b",
+   "target_ref": "domain-name--ac9d9295-651c-562e-a497-01c70fe6c509",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--504019c1-d064-5703-98fd-0073017db0bb",
+   "value": "typescripthub.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--8ed3c042-250c-5ba3-9103-3a0993524ea2",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-globalso includes typescripthub.com",
+   "source_ref": "infrastructure--0dde41ca-2205-5351-8708-19b4170c3d8b",
+   "target_ref": "domain-name--504019c1-d064-5703-98fd-0073017db0bb",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--826bc340-a7cd-55ac-9b45-be3492f2053c",
+   "value": "woyao1688.top",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--95f48e21-2e20-5e80-bb25-4bc0da52d480",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-laoj includes woyao1688.top",
+   "source_ref": "infrastructure--c684bb8f-3021-5139-940e-fbd0ef40b13a",
+   "target_ref": "domain-name--826bc340-a7cd-55ac-9b45-be3492f2053c",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--df5afb30-7061-5cec-9681-23bf61f42ef3",
+   "value": "auuabuub.top",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--cb703578-57fe-54c5-bfeb-de63e0060661",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-laoj includes auuabuub.top",
+   "source_ref": "infrastructure--c684bb8f-3021-5139-940e-fbd0ef40b13a",
+   "target_ref": "domain-name--df5afb30-7061-5cec-9681-23bf61f42ef3",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--8cb1ce49-ad8f-5926-904e-1836c5b57db5",
+   "value": "abcmakemoney8.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--e0b3608a-10d0-5b24-adee-fc35836ef187",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-laoj includes abcmakemoney8.com",
+   "source_ref": "infrastructure--c684bb8f-3021-5139-940e-fbd0ef40b13a",
+   "target_ref": "domain-name--8cb1ce49-ad8f-5926-904e-1836c5b57db5",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--1a55dda4-c703-5557-8f18-47296d63337e",
+   "value": "9ncqaz4ofzqaup7.icu",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--5b5395ba-ed6a-5b7e-87b6-1e9b32625e07",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-laoj includes 9ncqaz4ofzqaup7.icu",
+   "source_ref": "infrastructure--c684bb8f-3021-5139-940e-fbd0ef40b13a",
+   "target_ref": "domain-name--1a55dda4-c703-5557-8f18-47296d63337e",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--3544c6d0-d272-5a00-8111-27922962babc",
+   "value": "f3dlvbk5edo5s57.icu",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--e3c94f99-05a7-5b20-a757-bf3dcfd61d5b",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-f3dlv includes f3dlvbk5edo5s57.icu",
+   "source_ref": "infrastructure--172ee6a8-bbb1-5b55-b55c-a7cffd268558",
+   "target_ref": "domain-name--3544c6d0-d272-5a00-8111-27922962babc",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--7c10edeb-1f7f-5f7c-9be5-5c2433c14760",
+   "value": "0nfbrjhtnxogiho.icu",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--99f5a1fa-8cd2-5668-81e3-55dbaf2cdd8c",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-0nfbr includes 0nfbrjhtnxogiho.icu",
+   "source_ref": "infrastructure--d988752a-e61d-5416-b675-cb19690cd1e5",
+   "target_ref": "domain-name--7c10edeb-1f7f-5f7c-9be5-5c2433c14760",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--e6b6b52e-1529-51e9-b960-ecfc5acca630",
+   "value": "supleaderkim.click",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--82940b2d-d794-56f0-ac94-f791c767c726",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-supleaderkim includes supleaderkim.click",
+   "source_ref": "infrastructure--e3c5e417-3e78-5052-a5b0-1bbfbb81c40e",
+   "target_ref": "domain-name--e6b6b52e-1529-51e9-b960-ecfc5acca630",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--4177bdca-66ca-5c16-8636-e1741ebbfc37",
+   "value": "asdf3.xyz",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--8a3c227c-1d4c-594d-9d42-97bf04fe34e5",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-asdf3 includes asdf3.xyz",
+   "source_ref": "infrastructure--9fad46c8-3647-50da-94c6-178f4c74243c",
+   "target_ref": "domain-name--4177bdca-66ca-5c16-8636-e1741ebbfc37",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--74cdca9e-707d-5806-a359-0415a7195f9b",
+   "value": "seddatao.shop",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--64183672-585b-5ce9-ba70-893f70ae9854",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-seddatao includes seddatao.shop",
+   "source_ref": "infrastructure--1084e214-0bcb-5c18-92d8-f3377073ab63",
+   "target_ref": "domain-name--74cdca9e-707d-5806-a359-0415a7195f9b",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "ipv4-addr",
+   "spec_version": "2.1",
+   "id": "ipv4-addr--883f36b9-cdad-5805-97d9-7bb1e0bfdf45",
+   "value": "156.254.20.148",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--3f34e974-ed99-5188-9205-959fefacb5e4",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-seddatao includes 156.254.20.148",
+   "source_ref": "infrastructure--1084e214-0bcb-5c18-92d8-f3377073ab63",
+   "target_ref": "ipv4-addr--883f36b9-cdad-5805-97d9-7bb1e0bfdf45",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--5660c644-a31d-53df-8e81-0b3cd341a4d6",
+   "value": "solidgatedomain.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--db0bf560-c4c8-5ff0-b5a6-806683903904",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-solidgate includes solidgatedomain.com",
+   "source_ref": "infrastructure--c21db46c-910f-5b41-a2f6-a08da7078732",
+   "target_ref": "domain-name--5660c644-a31d-53df-8e81-0b3cd341a4d6",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--a2a6428e-d586-5c25-b60f-6a2a71830cbe",
+   "value": "aeg-apim-prd-001.azure-api.net",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--b1afb7b3-b6ec-5c03-a593-56e867a3bf81",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-aeg-apim includes aeg-apim-prd-001.azure-api.net",
+   "source_ref": "infrastructure--2ba404ec-d7d8-587b-a8f7-8a1deb0b60fb",
+   "target_ref": "domain-name--a2a6428e-d586-5c25-b60f-6a2a71830cbe",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--e612f4ed-4b84-58d6-b0f1-c982dd4f8c5c",
+   "value": "hsylc888.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--39c38268-8dbc-5a1a-a208-0769a9247b45",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-hsylc888 includes hsylc888.com",
+   "source_ref": "infrastructure--fb40552e-e0db-57c8-ab7f-5965578ab505",
+   "target_ref": "domain-name--e612f4ed-4b84-58d6-b0f1-c982dd4f8c5c",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--46c266d0-330d-503b-9ce2-554ffa2df0bf",
+   "value": "baoz3.top",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--4e86128e-0d74-58e1-98e7-1e1e8b662992",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-baoz3 includes baoz3.top",
+   "source_ref": "infrastructure--e6b96f6a-13ec-544a-9926-bf3c5aff5ee3",
+   "target_ref": "domain-name--46c266d0-330d-503b-9ce2-554ffa2df0bf",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--93e6633f-da42-5223-856d-5b822552ea65",
+   "value": "dkj84dkfgljf74.vip",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--7c964fb0-10f4-55ff-951a-644c1a9bb081",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-dkj84 includes dkj84dkfgljf74.vip",
+   "source_ref": "infrastructure--94734c7c-89d4-5c00-8531-686fdaa081f1",
+   "target_ref": "domain-name--93e6633f-da42-5223-856d-5b822552ea65",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--dd12bfc0-3031-5046-8cb2-0d2fa0951835",
+   "value": "zqykfz.cn",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--9cb81de8-4e81-5920-84c0-e108956808cd",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-zqykfz includes zqykfz.cn",
+   "source_ref": "infrastructure--9fd93c5b-29fa-5353-864b-6232172e7b0d",
+   "target_ref": "domain-name--dd12bfc0-3031-5046-8cb2-0d2fa0951835",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--a98cddc1-cb29-52ab-97bc-438744af5d92",
+   "value": "gklate.cn",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--8674e20c-d006-550e-af77-06c52cd443dd",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-gklate includes gklate.cn",
+   "source_ref": "infrastructure--a87da7dc-38a1-5dd9-b899-6dd8a2bc64e2",
+   "target_ref": "domain-name--a98cddc1-cb29-52ab-97bc-438744af5d92",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--ca27c3a2-53db-5c45-b64c-88ca4ddd70c0",
+   "value": "99re.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--ea2d4dd7-6f2c-5264-8494-acaeb5964d97",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-adult-network includes 99re.com",
+   "source_ref": "infrastructure--e5b35399-9a88-5ddc-ba88-97a763a94d87",
+   "target_ref": "domain-name--ca27c3a2-53db-5c45-b64c-88ca4ddd70c0",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--2f1f518f-c6f3-5fb8-b53d-8e5edadf1bdb",
+   "value": "99re.eth.limo",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--597840c7-fbae-50c1-96aa-759a5a48c030",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-adult-network includes 99re.eth.limo",
+   "source_ref": "infrastructure--e5b35399-9a88-5ddc-ba88-97a763a94d87",
+   "target_ref": "domain-name--2f1f518f-c6f3-5fb8-b53d-8e5edadf1bdb",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--bc1c01e9-cd96-5501-aa3e-40c116305c48",
+   "value": "99jj54.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--9372c978-8bf2-586a-9635-c7df4810d906",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-adult-network includes 99jj54.com",
+   "source_ref": "infrastructure--e5b35399-9a88-5ddc-ba88-97a763a94d87",
+   "target_ref": "domain-name--bc1c01e9-cd96-5501-aa3e-40c116305c48",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--94c5fceb-3b1c-5ae2-a1bd-a92600094358",
+   "value": "99jj34.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--09aea9e9-8c47-5ea6-af87-4773f453d943",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-adult-network includes 99jj34.com",
+   "source_ref": "infrastructure--e5b35399-9a88-5ddc-ba88-97a763a94d87",
+   "target_ref": "domain-name--94c5fceb-3b1c-5ae2-a1bd-a92600094358",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--1bdf514f-5add-52ed-aa01-661385dfa3cf",
+   "value": "gdh288.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--07da7f7a-f38a-5bf8-a4fe-40d4aff388e5",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-adult-network includes gdh288.com",
+   "source_ref": "infrastructure--e5b35399-9a88-5ddc-ba88-97a763a94d87",
+   "target_ref": "domain-name--1bdf514f-5add-52ed-aa01-661385dfa3cf",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--a6952f73-11b3-54d9-878e-63f6a8a273d5",
+   "value": "fcw1.site",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--ac4a2408-ae31-5330-81de-ee116640c041",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-adult-network includes fcw1.site",
+   "source_ref": "infrastructure--e5b35399-9a88-5ddc-ba88-97a763a94d87",
+   "target_ref": "domain-name--a6952f73-11b3-54d9-878e-63f6a8a273d5",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--5ea3c647-245b-517d-90b6-3dcc76ae16ea",
+   "value": "gc11mzg.lol",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--ab21840c-dc8e-5122-b217-c8f9e2c79790",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-adult-network includes gc11mzg.lol",
+   "source_ref": "infrastructure--e5b35399-9a88-5ddc-ba88-97a763a94d87",
+   "target_ref": "domain-name--5ea3c647-245b-517d-90b6-3dcc76ae16ea",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--ebe83793-8da1-5811-a724-d5b20c582c05",
+   "value": "pp.vpp55.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--2a7e4d93-5f81-5cb6-a834-51d1fe8d88f0",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-adult-network includes pp.vpp55.com",
+   "source_ref": "infrastructure--e5b35399-9a88-5ddc-ba88-97a763a94d87",
+   "target_ref": "domain-name--ebe83793-8da1-5811-a724-d5b20c582c05",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--1d80e4c9-0eb3-5eaf-8758-4ae781f51b98",
+   "value": "qxx556.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--b08fe293-8215-5d18-9a61-eebb0a7f1645",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-adult-network includes qxx556.com",
+   "source_ref": "infrastructure--e5b35399-9a88-5ddc-ba88-97a763a94d87",
+   "target_ref": "domain-name--1d80e4c9-0eb3-5eaf-8758-4ae781f51b98",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--f1fb2936-1b1d-5cf0-bec8-7a0a7d40d797",
+   "value": "zzn44.com",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "ct-osint / dns-whois 2026-12-25"
+    ],
+    "collection_method": "DNS + CT/URLScan/WHOIS + HTTP GET (static)",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--8841f45f-f7e2-598c-b69e-4e4c577eeacc",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-adult-network includes zzn44.com",
+   "source_ref": "infrastructure--e5b35399-9a88-5ddc-ba88-97a763a94d87",
+   "target_ref": "domain-name--f1fb2936-1b1d-5cf0-bec8-7a0a7d40d797",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md"
+   ]
+  },
+  {
+   "type": "ipv4-addr",
+   "spec_version": "2.1",
+   "id": "ipv4-addr--812b81e1-e589-5203-83b2-51e88a2201e2",
+   "value": "207.2.122.86",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/dns-whois.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "dns-whois / ct-osint 2026-12-25"
+    ],
+    "collection_method": "DNS/WHOIS/InternetDB",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--1e33505e-1678-5dca-b62f-ba335f82f897",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-ayxpg includes IP 207.2.122.86",
+   "source_ref": "infrastructure--e2f5a73c-7fdf-5002-8577-5d517dfb45a8",
+   "target_ref": "ipv4-addr--812b81e1-e589-5203-83b2-51e88a2201e2",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/dns-whois.md"
+   ]
+  },
+  {
+   "type": "ipv4-addr",
+   "spec_version": "2.1",
+   "id": "ipv4-addr--aa9fbbc0-5c20-5572-9c25-91673713439f",
+   "value": "38.55.252.131",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/dns-whois.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "dns-whois / ct-osint 2026-12-25"
+    ],
+    "collection_method": "DNS/WHOIS/InternetDB",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--67f13844-8aa9-58d7-805f-78a7e92cc31d",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-trx1lol includes IP 38.55.252.131",
+   "source_ref": "infrastructure--ac848f79-55e2-5809-9a33-972b177639bc",
+   "target_ref": "ipv4-addr--aa9fbbc0-5c20-5572-9c25-91673713439f",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/dns-whois.md"
+   ]
+  },
+  {
+   "type": "ipv4-addr",
+   "spec_version": "2.1",
+   "id": "ipv4-addr--3c9b3cf2-a6ca-530b-ad01-901850f71f82",
+   "value": "8.216.40.189",
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "created": "2026-12-25T16:15:00.000Z",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "x_attribution_scope": "unattributed_candidate",
+   "x_evidence_refs": [
+    "3/evidence/derived/dns-whois.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_provenance": {
+    "sources": [
+     "dns-whois / ct-osint 2026-12-25"
+    ],
+    "collection_method": "DNS/WHOIS/InternetDB",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--796809d4-bad6-5ad5-a82f-62090cd79670",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "relationship_type": "consists-of",
+   "description": "Candidate cand-trxusdtvip includes IP 8.216.40.189",
+   "source_ref": "infrastructure--5649603d-4eed-55b0-b1ca-e5f5aab71ee8",
+   "target_ref": "ipv4-addr--3c9b3cf2-a6ca-530b-ad01-901850f71f82",
+   "confidence": 80,
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_evidence_refs": [
+    "3/evidence/derived/dns-whois.md"
+   ]
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--5fa03f45-256d-53b0-ba3d-4211450af1e4",
+   "created_by_ref": "identity--6aa14292-d506-5b57-b3d1-131f538a4cae",
+   "created": "2026-12-25T16:15:00.000Z",
+   "modified": "2026-12-25T16:15:00.000Z",
+   "name": "Unattributed candidates and exclusion reasons — O.E.KI 49646 recon (2026-12-25)",
+   "description": "Separate candidate registry. NO object in this bundle is linked to the O.E.KI campaign via uses/attributed-to/indicates; all are excluded from the main graph for the reasons stated in x_exclusion_reason.",
+   "report_types": [
+    "threat-report"
+   ],
+   "published": "2026-12-25T16:15:00Z",
+   "object_refs": [
+    "infrastructure--35fb4e71-337a-5a47-9409-f827f754f38d",
+    "infrastructure--5649603d-4eed-55b0-b1ca-e5f5aab71ee8",
+    "infrastructure--de9aa799-d2e9-5483-93bd-1d7ce1ffb8f2",
+    "infrastructure--e2f5a73c-7fdf-5002-8577-5d517dfb45a8",
+    "infrastructure--507256ac-2caa-5912-843e-735e10380b88",
+    "infrastructure--ac848f79-55e2-5809-9a33-972b177639bc",
+    "infrastructure--0dde41ca-2205-5351-8708-19b4170c3d8b",
+    "infrastructure--c684bb8f-3021-5139-940e-fbd0ef40b13a",
+    "infrastructure--172ee6a8-bbb1-5b55-b55c-a7cffd268558",
+    "infrastructure--d988752a-e61d-5416-b675-cb19690cd1e5",
+    "infrastructure--e3c5e417-3e78-5052-a5b0-1bbfbb81c40e",
+    "infrastructure--9fad46c8-3647-50da-94c6-178f4c74243c",
+    "infrastructure--1084e214-0bcb-5c18-92d8-f3377073ab63",
+    "infrastructure--c21db46c-910f-5b41-a2f6-a08da7078732",
+    "infrastructure--2ba404ec-d7d8-587b-a8f7-8a1deb0b60fb",
+    "infrastructure--fb40552e-e0db-57c8-ab7f-5965578ab505",
+    "infrastructure--e6b96f6a-13ec-544a-9926-bf3c5aff5ee3",
+    "infrastructure--94734c7c-89d4-5c00-8531-686fdaa081f1",
+    "infrastructure--9fd93c5b-29fa-5353-864b-6232172e7b0d",
+    "infrastructure--a87da7dc-38a1-5dd9-b899-6dd8a2bc64e2",
+    "infrastructure--e5b35399-9a88-5ddc-ba88-97a763a94d87",
+    "domain-name--9a8c1659-8cec-5eab-a118-39a11120e9a6",
+    "relationship--53c0da35-9919-59ce-9a07-f9588dec33d6",
+    "domain-name--4516182c-e197-5ed1-8994-3110d665d6e0",
+    "relationship--2c255780-9a74-5fac-b3c9-07daf5650521",
+    "domain-name--4d953a9d-1c02-521a-8b94-33bfaed9e3bb",
+    "relationship--0ab39675-2db7-5aaa-9e29-17f0562c06f2",
+    "domain-name--619181e3-241a-5d66-985d-799e7895a0e6",
+    "relationship--865df6a9-d7f4-5760-9e83-117484834e3e",
+    "domain-name--4d6a7ddb-2109-582a-8674-7e4015bcc42c",
+    "relationship--89cb3767-b97a-5584-9657-9db47a8690e0",
+    "domain-name--a70a2761-bd2f-5180-9002-2ac25e93c725",
+    "relationship--2631e8e7-73bf-50d7-9ba9-5b26abb1af97",
+    "domain-name--663af9d1-5deb-5107-be2d-da0240192b3e",
+    "relationship--d9ca9747-70d4-5b67-8fc1-c10bea4a1db1",
+    "domain-name--ecf4426c-0ba6-54fe-8fd4-8b9f9688f2dd",
+    "relationship--3d47d052-f42d-5773-ba6b-ecb01e98d626",
+    "domain-name--702ff358-b2ce-5c27-8028-dc76601096f5",
+    "relationship--a712b387-f3c3-578f-a339-73cf01e79fc7",
+    "domain-name--9193c8a0-4541-524d-81f1-ed07d601e1c1",
+    "relationship--a754a4e6-ea42-5496-89f9-f632893072b2",
+    "domain-name--1d8d6962-08a1-5aad-8582-348c05b331d2",
+    "relationship--e2cb8715-9ddb-53c9-82b7-b68f7cc7ecee",
+    "domain-name--b5afa7c5-310c-5eb9-b4ac-daf3e812b6a8",
+    "relationship--e701bb39-f2ce-5b9c-8919-af4b3002fdf0",
+    "domain-name--ffb2a93e-481a-55af-be10-8772f79ce42b",
+    "relationship--df070e0c-6ed4-55ca-bb4d-caf95c5890a2",
+    "domain-name--933eb2fe-9935-53c6-a0d9-7fab30c117c7",
+    "relationship--4af90fe0-3091-5471-a183-a0c11ae0c2c7",
+    "domain-name--912df750-4fb4-53d2-85e3-2c35f733208e",
+    "relationship--db939b27-4d20-56ee-b3d4-9b1519c1fdfd",
+    "domain-name--4e145ffd-ec29-5959-9ca2-97d3dfdf41ff",
+    "relationship--2d483164-575b-5032-bc76-6fe4b216bf2c",
+    "domain-name--aa0df508-fa31-56df-bda7-2135831324fa",
+    "relationship--5f12b506-fc6a-56ff-9a8b-b5df3c754efd",
+    "domain-name--659186d2-bbee-5bd6-b8ae-3a63c043b46c",
+    "relationship--62d30c07-129f-5bff-89c7-cf41da3a373e",
+    "domain-name--af5a7cd3-d01f-5ab3-af0f-5f9f3b8afc52",
+    "relationship--e9b10229-9473-526b-8a7d-727cc13de2d4",
+    "domain-name--ac9d9295-651c-562e-a497-01c70fe6c509",
+    "relationship--4f801c78-9ae5-514c-ae51-68d809eb41ec",
+    "domain-name--504019c1-d064-5703-98fd-0073017db0bb",
+    "relationship--8ed3c042-250c-5ba3-9103-3a0993524ea2",
+    "domain-name--826bc340-a7cd-55ac-9b45-be3492f2053c",
+    "relationship--95f48e21-2e20-5e80-bb25-4bc0da52d480",
+    "domain-name--df5afb30-7061-5cec-9681-23bf61f42ef3",
+    "relationship--cb703578-57fe-54c5-bfeb-de63e0060661",
+    "domain-name--8cb1ce49-ad8f-5926-904e-1836c5b57db5",
+    "relationship--e0b3608a-10d0-5b24-adee-fc35836ef187",
+    "domain-name--1a55dda4-c703-5557-8f18-47296d63337e",
+    "relationship--5b5395ba-ed6a-5b7e-87b6-1e9b32625e07",
+    "domain-name--3544c6d0-d272-5a00-8111-27922962babc",
+    "relationship--e3c94f99-05a7-5b20-a757-bf3dcfd61d5b",
+    "domain-name--7c10edeb-1f7f-5f7c-9be5-5c2433c14760",
+    "relationship--99f5a1fa-8cd2-5668-81e3-55dbaf2cdd8c",
+    "domain-name--e6b6b52e-1529-51e9-b960-ecfc5acca630",
+    "relationship--82940b2d-d794-56f0-ac94-f791c767c726",
+    "domain-name--4177bdca-66ca-5c16-8636-e1741ebbfc37",
+    "relationship--8a3c227c-1d4c-594d-9d42-97bf04fe34e5",
+    "domain-name--74cdca9e-707d-5806-a359-0415a7195f9b",
+    "relationship--64183672-585b-5ce9-ba70-893f70ae9854",
+    "ipv4-addr--883f36b9-cdad-5805-97d9-7bb1e0bfdf45",
+    "relationship--3f34e974-ed99-5188-9205-959fefacb5e4",
+    "domain-name--5660c644-a31d-53df-8e81-0b3cd341a4d6",
+    "relationship--db0bf560-c4c8-5ff0-b5a6-806683903904",
+    "domain-name--a2a6428e-d586-5c25-b60f-6a2a71830cbe",
+    "relationship--b1afb7b3-b6ec-5c03-a593-56e867a3bf81",
+    "domain-name--e612f4ed-4b84-58d6-b0f1-c982dd4f8c5c",
+    "relationship--39c38268-8dbc-5a1a-a208-0769a9247b45",
+    "domain-name--46c266d0-330d-503b-9ce2-554ffa2df0bf",
+    "relationship--4e86128e-0d74-58e1-98e7-1e1e8b662992",
+    "domain-name--93e6633f-da42-5223-856d-5b822552ea65",
+    "relationship--7c964fb0-10f4-55ff-951a-644c1a9bb081",
+    "domain-name--dd12bfc0-3031-5046-8cb2-0d2fa0951835",
+    "relationship--9cb81de8-4e81-5920-84c0-e108956808cd",
+    "domain-name--a98cddc1-cb29-52ab-97bc-438744af5d92",
+    "relationship--8674e20c-d006-550e-af77-06c52cd443dd",
+    "domain-name--ca27c3a2-53db-5c45-b64c-88ca4ddd70c0",
+    "relationship--ea2d4dd7-6f2c-5264-8494-acaeb5964d97",
+    "domain-name--2f1f518f-c6f3-5fb8-b53d-8e5edadf1bdb",
+    "relationship--597840c7-fbae-50c1-96aa-759a5a48c030",
+    "domain-name--bc1c01e9-cd96-5501-aa3e-40c116305c48",
+    "relationship--9372c978-8bf2-586a-9635-c7df4810d906",
+    "domain-name--94c5fceb-3b1c-5ae2-a1bd-a92600094358",
+    "relationship--09aea9e9-8c47-5ea6-af87-4773f453d943",
+    "domain-name--1bdf514f-5add-52ed-aa01-661385dfa3cf",
+    "relationship--07da7f7a-f38a-5bf8-a4fe-40d4aff388e5",
+    "domain-name--a6952f73-11b3-54d9-878e-63f6a8a273d5",
+    "relationship--ac4a2408-ae31-5330-81de-ee116640c041",
+    "domain-name--5ea3c647-245b-517d-90b6-3dcc76ae16ea",
+    "relationship--ab21840c-dc8e-5122-b217-c8f9e2c79790",
+    "domain-name--ebe83793-8da1-5811-a724-d5b20c582c05",
+    "relationship--2a7e4d93-5f81-5cb6-a834-51d1fe8d88f0",
+    "domain-name--1d80e4c9-0eb3-5eaf-8758-4ae781f51b98",
+    "relationship--b08fe293-8215-5d18-9a61-eebb0a7f1645",
+    "domain-name--f1fb2936-1b1d-5cf0-bec8-7a0a7d40d797",
+    "relationship--8841f45f-f7e2-598c-b69e-4e4c577eeacc",
+    "ipv4-addr--812b81e1-e589-5203-83b2-51e88a2201e2",
+    "relationship--1e33505e-1678-5dca-b62f-ba335f82f897",
+    "ipv4-addr--aa9fbbc0-5c20-5572-9c25-91673713439f",
+    "relationship--67f13844-8aa9-58d7-805f-78a7e92cc31d",
+    "ipv4-addr--3c9b3cf2-a6ca-530b-ad01-901850f71f82",
+    "relationship--796809d4-bad6-5ad5-a82f-62090cd79670"
+   ],
+   "object_marking_refs": [
+    "marking-definition--55d920b0-5e8b-4f79-9ee9-91f868d9b421"
+   ],
+   "x_attribution_scope": "unattributed_candidates_only",
+   "x_evidence_refs": [
+    "3/evidence/derived/unattributed-candidates-2026-12-25.md",
+    "3/evidence/derived/ct-osint.md"
+   ],
+   "x_excludes_from_main_graph": true,
+   "x_provenance": {
+    "sources": [
+     "ct-osint",
+     "dns-whois",
+     "http-lure",
+     "http-c2-backend 2026-12-25"
+    ],
+    "collection_method": "static OSINT + DNS/WHOIS/HTTP GET; no exploitation/login",
+    "collected_at": "2026-12-25T16:15:00.000Z"
+   }
+  }
+ ]
+}

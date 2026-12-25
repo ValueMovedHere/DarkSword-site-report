@@ -1,0 +1,4 @@
+# queried_at_utc=2026-12-25T16:04:54Z cmd=dig @1.1.1.1 -x 172.67.68.164
+;; communications error to 1.1.1.1#53: timed out
+;; no servers could be reached
+

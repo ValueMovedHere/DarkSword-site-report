@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T15:47:53Z domain=jx9adrpc5z8094di7.net cmd=whois jx9adrpc5z8094di7.net rc=ERR duration_ms=25023
+ERROR TimeoutExpired: Command '['whois', 'jx9adrpc5z8094di7.net']' timed out after 25 seconds

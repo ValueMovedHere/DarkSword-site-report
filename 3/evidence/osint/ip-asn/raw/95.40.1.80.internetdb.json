@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T16:00:53Z url=https://internetdb.shodan.io/95.40.1.80 http_status=200
+{"cpes":["cpe:/a:f5:nginx"],"hostnames":["ec2-95-40-1-80.ap-east-1.compute.amazonaws.com"],"ip":"95.40.1.80","ports":[80],"tags":["cloud"],"vulns":[]}

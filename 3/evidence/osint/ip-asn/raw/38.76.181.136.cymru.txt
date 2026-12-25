@@ -1,0 +1,4 @@
+# queried_at_utc=2026-12-25T15:48:27Z cmd=whois -h whois.cymru.com " -v 38.76.181.136" rc=0 duration_ms=739
+AS      | IP               | BGP Prefix          | CC | Registry | Allocated  | AS Name
+401701  | 38.76.181.136    | 38.76.180.0/22      | US | arin     | 1991-04-16 | COGNETCLOUD-2 - cognetcloud INC, US
+

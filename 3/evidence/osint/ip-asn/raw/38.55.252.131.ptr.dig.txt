@@ -1,0 +1,11 @@
+# queried_at_utc=2026-12-25T15:54:24Z cmd=dig @1.1.1.1 -x 38.55.252.131
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 47715
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; AUTHORITY SECTION:
+55.38.in-addr.arpa.	43200	IN	SOA	auth1.dns.cogentco.com. dns.cogentco.com. 2026111622 10800 3600 604800 43200
+
+

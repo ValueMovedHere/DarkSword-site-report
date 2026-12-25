@@ -1,0 +1,12 @@
+# queried_at_utc=2026-12-25T15:52:49Z url=https://ipinfo.io/47.91.170.222/json http_status=200
+{
+  "ip": "47.91.170.222",
+  "city": "Hong Kong",
+  "region": "Hong Kong",
+  "country": "HK",
+  "loc": "22.2783,114.1747",
+  "org": "AS45102 Alibaba (US) Technology Co., Ltd.",
+  "postal": "999077",
+  "timezone": "Asia/Hong_Kong",
+  "readme": "https://ipinfo.io/missingauth"
+}

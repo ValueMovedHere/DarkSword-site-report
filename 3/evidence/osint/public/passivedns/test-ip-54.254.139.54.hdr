@@ -1,0 +1,17 @@
+HTTP/1.1 403 Forbidden
+Content-Type: application/json
+Content-Length: 37
+Connection: keep-alive
+Date: Fri, 25 Dec 2026 15:55:14 GMT
+Access-Control-Allow-Origin: *
+Server: gunicorn
+Cache-Control: no-store
+X-Frame-Options: SAMEORIGIN
+X-Remote-User-Name: Anonymous
+X-OTX-ACTIVE: 0
+Vary: Accept-Encoding
+X-Cache: Error from cloudfront
+Via: 1.1 e967e81a9d2eccdf96e93b4a500d15c0.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: HKG61-P1
+X-Amz-Cf-Id: z6HxQpWE6e2lvlgfAX1ywRTlSCOwUInVEtihJYIAigN_09xNga3big==
+

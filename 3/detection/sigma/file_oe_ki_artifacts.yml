@@ -1,0 +1,127 @@
+title: O.E.KI chain payload hashes observed on disk
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000031
+status: experimental
+description: "File-hash detections for current and historical O.E.KI / DarkSword chain payloads."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/payloads/SHA256SUMS-2026-12-25.txt
+logsource:
+  category: file_event
+detection:
+  selection_hashes:
+    Hashes|contains:
+      - 'cbd2c4cd48e0f1ed78b598274ffcf82884886d160a6b1c8d7fecb1861ffd6182'  # O.E.KI weifile HTML 2026-11-05
+      - '62fd9708c4d651de502ac7aa2524d66bfe83ec081e60b6382343b38f6aeeb5d5'  # O.E.KI frame gate 2026-09-25 (shared kit)
+      - 'ef401bdb3c1164e1b30e3e6754a05e7d2f77deee256c209803086a34ac851b49'  # O.E.KI stage-1 loader 2026-10-14
+      - '835b11f9a333d382a17e8006afe9729237f2c65ad25742502e04e2a43d432ad2'  # O.E.KI stage-1 module 2026-10-14
+      - 'c531d1856b9d4ad5f33fdb764e43c73358401bce320eac6be073568e7f30f936'  # O.E.KI worker 18.4 2026-10-10
+      - '8399c833d3c745a1e0d3e67d5078fa6487bf7bf354ecdbca6fe8ff1d5393d5e8'  # O.E.KI worker 18.6 2026-10-10
+      - '72a591326ddc5ed0d7726ad4daadf7a5928818a77287ff32f540fa39d25a884a'  # O.E.KI worker 18.7 2026-10-10
+      - '37efaa4237a28a4be411d40de80b2935be5b8c4e6731ee1f858c609142a87445'  # O.E.KI 18.6 stub
+      - '9e1f17786807560ff467367bd8f9cb0766351c80e2b40af6edfb888132285ef7'  # O.E.KI 18.7 stub
+      - 'ba3ff8722274748ab8bf6fdaa0bcb8efbe75c0b862099bd11f89c0e3b59f746a'  # O.E.KI pe_worker C2 agent 1.0.56 2026-12-23
+      - 'a5ca944459c08038bfabf7ddbfc6ec2505ef0dc22b987569ed295f7378f30d59'  # O.E.KI sbx0 stage 2026-09-25
+      - '1be07adc4aca0741282a7d1cc442f28d6e7a693d09e42f3214bed81eaa1b2767'  # O.E.KI sbx1 PE spawner 2026-10-02
+      - '65f36adef5e3dbbe2dbd81be62085555d8c629dcde581dd809810801db831346'  # O.E.KI iOS<18 index.js loader 2026-09-25
+      - 'c46f10963abb667af65d53e9b1d867ae8f8e0243de5ca45dd5ead3931dd61056'  # O.E.KI iOS<18 binary asset 2026-12-17
+      - '9c9a6f0a32a776c31c81e30fc106fd4a04a49525060a59b3585a52d367e821ed'  # Historical pe_worker 0/ baseline
+      - '438a3ac4a2569c1bbc112a8facc2ae176b5f82899cee637ca39635bd1180c862'  # Historical weifile 0/ baseline
+  condition: selection_hashes
+fields:
+  - Image
+  - TargetFilename
+  - Hashes
+  - User
+falsepositives:
+  - Incident-response or malware-analysis repositories storing known samples (including this report's evidence directory).
+  - Field mapping varies by SIEM: Sysmon uses Hashes; some SIEMs use hash.sha256. Prefer two independent indicators (hash + path/process) when adapting.
+level: critical
+tags:
+  - attack.t1608.001
+  - attack.t1204
+  - attack.t1071.001
+  - attack.t1027
+---
+title: O.E.KI iOS <18 hashed stage module hashes on disk
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000032
+status: experimental
+description: "File-hash detections for the 13 SHA-256-named iOS <18 stage JavaScript modules fetched by /channel/O.E.KI/weifile/index.js."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+logsource:
+  category: file_event
+detection:
+  selection_hashes:
+    Hashes|contains:
+      - '7b8436669563e7d317c219b26432bdaab70e39061ea2c1c70fcc201f2c19c470'  # 17480ecc0120292fb6b8b19f2fa134385dcfd0fd.js
+      - '675a40df5f517f8f0cd99f74c5468f56d1d8f05003e997477a2af3bc7b0105a9'  # 3bc0f6865c0476c0a98a76cb9924d6b3972df591.js
+      - '329ae1401819da4f87e3726b7e2707afcaf62d1219c4256c828df36af0a8784a'  # 3fd66b32c44150acff3dcb80f86c759574148ed5.js
+      - 'b0b29b6148c4b0dbd77d33f821ca01e2d7a711988b854285a2606dcc53894abe'  # 46ecd515ac9e99ef0603063db39303a0fd849632.js
+      - '473f182b8cbbdb5b4b29b7ad875014d66f1691ed2e770c633b559d97243895a7'  # 4a75f0551eba446b4fa35127024a84b71d9688d6.js
+      - '080da430f7e3a38d7cad59887df30d9ac40e70d203c7aa5f5afaf0cafcb73e5f'  # 5ff38f5342bb3c931bc504d6fa3523d0c8865b93.js
+      - 'eaab0874332777ad8a03a292bcd608a3358547f9f16ab551d34eef35d5cd539e'  # 6beef463953ff422511395b79735ec990bed65f4.js
+      - '2cfa14b2cd1f3fd51406cf1ac49c761a5c26ce3994e97de7f1ca469d85248a52'  # 8835419f53fa3b270c8928d53f012d4c28b29ea4.js
+      - '2c4a5a49a84f55db0dd5554f7a9e055dbb0eae3782986726c6dcfab84ecd6dc5'  # 8c4451cf1258f9a8d6a8af27864f111fd69a0e99.js
+      - 'ebcc76dcd5ef596e732321a8d16eb2dee525c5d9a68c700b7885648c13c65a57'  # 9af53c1bb40f0328841df6149f1ef94f5336ae11.js
+      - 'feb9442c39619d7bb3ff29de8e1d4bebceb1b24f8c0a63da2f2b30a1023dc94f'  # bef10a7c014b826e9dd645984e80baf313c1635f.js
+      - 'de1a07d8978725eaa6da5658e373e88264ac90515750201bfbe17947d5a9e788'  # f6377d5d458183d41c5fd99661c5a306b42c6255.js
+      - '593548d714f6d48acb886d42bf576d8fd6b1ddae6f888dda0719671a53463663'  # ff4f3cb4711fb364b52de5ab04a8f83140466f89.js
+  condition: selection_hashes
+fields:
+  - Image
+  - TargetFilename
+  - Hashes
+falsepositives:
+  - Malware-analysis / incident-response sample repositories. Hash field mapping as above; the original filenames are 40-hex SHA-256-derived names.
+level: high
+tags:
+  - attack.t1608.001
+  - attack.t1027
+  - attack.t1189
+---
+title: O.E.KI on-device staging and keychain/kbd artifacts
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000033
+status: experimental
+description: "Detects on-device files created by the O.E.KI pe_worker keychain/wallet/keyboard-capture stages on iOS."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+logsource:
+  category: file_event
+detection:
+  selection_fg_marker:
+    TargetFilename|contains: '/var/tmp/cysb_fg_'
+  selection_temp_files:
+    TargetFilename|endswith:
+      - '/var/tmp/kbd_alive'
+      - '/var/tmp/kbd_q'
+      - '/var/tmp/kbd_q.1'
+      - '/var/tmp/ds_kbd_arm'
+      - '/var/tmp/ds_war_arm'
+      - '/tmp/keychain_c2_dump.json'
+      - '/tmp/keychain_c2_dump.json.tmp'
+      - '/tmp/keychain_c2_dump.done'
+      - '/tmp/war_upload.done'
+      - '/tmp/c2_wallet_debug.log'
+      - '/tmp/p7_debug.log'
+      - '/tmp/_hq_notestore'
+      - '/tmp/imtoken_keychain.json'
+  condition: selection_fg_marker or selection_temp_files
+fields:
+  - TargetFilename
+  - Image
+  - User
+falsepositives:
+  - Only meaningful on iOS/Apple endpoints or iOS forensic images; these paths are not expected on macOS/Linux/Windows.
+  - Malware analysis or jailbroken research devices. Requires file-creation telemetry (MDM/EDR/iOS forensic collection); not all enterprises collect /var/tmp or /tmp.
+level: high
+tags:
+  - attack.t1005
+  - attack.t1056.001
+  - attack.t1119
+  - attack.t1555.001
+  - attack.t1020

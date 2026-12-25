@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T15:48:18Z domain=kfsdljlows.com cmd=whois kfsdljlows.com rc=ERR duration_ms=25021
+ERROR TimeoutExpired: Command '['whois', 'kfsdljlows.com']' timed out after 25 seconds

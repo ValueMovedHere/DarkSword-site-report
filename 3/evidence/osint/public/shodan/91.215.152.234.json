@@ -1,0 +1,1 @@
+{"cpes":["cpe:/a:php:php:8.3.37","cpe:/a:f5:nginx"],"hostnames":["garre227213.vds"],"ip":"91.215.152.234","ports":[80,443],"tags":["self-signed","pqc"],"vulns":[]}

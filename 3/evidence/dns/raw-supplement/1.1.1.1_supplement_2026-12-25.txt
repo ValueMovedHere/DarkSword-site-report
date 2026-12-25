@@ -1,0 +1,2629 @@
+===== 2026-12-25T15:59:57Z | admin.ayxpg.com A | @1.1.1.1 =====
+id 50223
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.ayxpg.com. IN A
+;ANSWER
+admin.ayxpg.com. 300 IN A 207.2.122.86
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T15:59:58Z | admin.ayxpg.com AAAA | @1.1.1.1 =====
+id 45026
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.ayxpg.com. IN AAAA
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:05Z | admin.ayxpg.com CNAME | @1.1.1.1 =====
+id 28814
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.ayxpg.com. IN CNAME
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:11Z | admin.ayxpg.com NS | @1.1.1.1 =====
+id 2688
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.ayxpg.com. IN NS
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:12Z | admin.ayxpg.com MX | @1.1.1.1 =====
+id 54818
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.ayxpg.com. IN MX
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:13Z | admin.ayxpg.com TXT | @1.1.1.1 =====
+id 58789
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.ayxpg.com. IN TXT
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:14Z | admin.ayxpg.com SOA | @1.1.1.1 =====
+id 29295
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.ayxpg.com. IN SOA
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:15Z | admin.ayxpg.com CAA | @1.1.1.1 =====
+id 37653
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.ayxpg.com. IN CAA
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:17Z | www.ayxpg.com A | @1.1.1.1 =====
+id 33882
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.ayxpg.com. IN A
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:18Z | www.ayxpg.com AAAA | @1.1.1.1 =====
+id 18007
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.ayxpg.com. IN AAAA
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:19Z | www.ayxpg.com CNAME | @1.1.1.1 =====
+id 51671
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.ayxpg.com. IN CNAME
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:20Z | www.ayxpg.com NS | @1.1.1.1 =====
+id 45337
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.ayxpg.com. IN NS
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:21Z | www.ayxpg.com MX | @1.1.1.1 =====
+id 41146
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.ayxpg.com. IN MX
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:22Z | www.ayxpg.com TXT | @1.1.1.1 =====
+id 44465
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.ayxpg.com. IN TXT
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:23Z | www.ayxpg.com SOA | @1.1.1.1 =====
+id 41604
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.ayxpg.com. IN SOA
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:24Z | www.ayxpg.com CAA | @1.1.1.1 =====
+id 12774
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.ayxpg.com. IN CAA
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1793 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:25Z | i9top.com A | @1.1.1.1 =====
+id 46173
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+i9top.com. IN A
+;ANSWER
+i9top.com. 300 IN A 172.67.214.16
+i9top.com. 300 IN A 104.21.77.251
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:00:26Z | i9top.com AAAA | @1.1.1.1 =====
+id 12928
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+i9top.com. IN AAAA
+;ANSWER
+i9top.com. 300 IN AAAA 2606:4700:3034::6815:4dfb
+i9top.com. 300 IN AAAA 2606:4700:3031::ac43:d610
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:00:27Z | i9top.com CNAME | @1.1.1.1 =====
+id 11046
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+i9top.com. IN CNAME
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:28Z | i9top.com NS | @1.1.1.1 =====
+id 39418
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+i9top.com. IN NS
+;ANSWER
+i9top.com. 86400 IN NS colette.ns.cloudflare.com.
+i9top.com. 86400 IN NS curt.ns.cloudflare.com.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:00:29Z | i9top.com MX | @1.1.1.1 =====
+id 41344
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+i9top.com. IN MX
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:30Z | i9top.com TXT | @1.1.1.1 =====
+id 9330
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:31Z | i9top.com SOA | @1.1.1.1 =====
+id 56474
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+i9top.com. IN SOA
+;ANSWER
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:00:32Z | i9top.com CAA | @1.1.1.1 =====
+id 45194
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+i9top.com. IN CAA
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:33Z | www.i9top.com A | @1.1.1.1 =====
+id 20922
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.i9top.com. IN A
+;ANSWER
+www.i9top.com. 300 IN A 104.21.77.251
+www.i9top.com. 300 IN A 172.67.214.16
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:00:34Z | www.i9top.com AAAA | @1.1.1.1 =====
+id 353
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.i9top.com. IN AAAA
+;ANSWER
+www.i9top.com. 300 IN AAAA 2606:4700:3034::6815:4dfb
+www.i9top.com. 300 IN AAAA 2606:4700:3031::ac43:d610
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:00:35Z | www.i9top.com CNAME | @1.1.1.1 =====
+id 64659
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.i9top.com. IN CNAME
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:36Z | www.i9top.com NS | @1.1.1.1 =====
+id 12391
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.i9top.com. IN NS
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:37Z | www.i9top.com MX | @1.1.1.1 =====
+id 24550
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.i9top.com. IN MX
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:38Z | www.i9top.com TXT | @1.1.1.1 =====
+id 30049
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:39Z | www.i9top.com SOA | @1.1.1.1 =====
+id 43398
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.i9top.com. IN SOA
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:40Z | www.i9top.com CAA | @1.1.1.1 =====
+id 54392
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.i9top.com. IN CAA
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:42Z | vmt.i9top.com A | @1.1.1.1 =====
+id 6061
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+vmt.i9top.com. IN A
+;ANSWER
+vmt.i9top.com. 300 IN A 104.21.77.251
+vmt.i9top.com. 300 IN A 172.67.214.16
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:00:43Z | vmt.i9top.com AAAA | @1.1.1.1 =====
+id 21223
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+vmt.i9top.com. IN AAAA
+;ANSWER
+vmt.i9top.com. 300 IN AAAA 2606:4700:3034::6815:4dfb
+vmt.i9top.com. 300 IN AAAA 2606:4700:3031::ac43:d610
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:00:44Z | vmt.i9top.com CNAME | @1.1.1.1 =====
+id 1589
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+vmt.i9top.com. IN CNAME
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:45Z | vmt.i9top.com NS | @1.1.1.1 =====
+id 52140
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+vmt.i9top.com. IN NS
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:46Z | vmt.i9top.com MX | @1.1.1.1 =====
+id 21736
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+vmt.i9top.com. IN MX
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:47Z | vmt.i9top.com TXT | @1.1.1.1 =====
+id 13995
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+vmt.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:48Z | vmt.i9top.com SOA | @1.1.1.1 =====
+id 62376
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+vmt.i9top.com. IN SOA
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:49Z | vmt.i9top.com CAA | @1.1.1.1 =====
+id 46313
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+vmt.i9top.com. IN CAA
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:50Z | qfz.i9top.com A | @1.1.1.1 =====
+id 38913
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+qfz.i9top.com. IN A
+;ANSWER
+qfz.i9top.com. 300 IN A 104.21.77.251
+qfz.i9top.com. 300 IN A 172.67.214.16
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:00:51Z | qfz.i9top.com AAAA | @1.1.1.1 =====
+id 63544
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+qfz.i9top.com. IN AAAA
+;ANSWER
+qfz.i9top.com. 300 IN AAAA 2606:4700:3031::ac43:d610
+qfz.i9top.com. 300 IN AAAA 2606:4700:3034::6815:4dfb
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:00:52Z | qfz.i9top.com CNAME | @1.1.1.1 =====
+id 14514
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+qfz.i9top.com. IN CNAME
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:53Z | qfz.i9top.com NS | @1.1.1.1 =====
+id 20725
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+qfz.i9top.com. IN NS
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:54Z | qfz.i9top.com MX | @1.1.1.1 =====
+id 13503
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+qfz.i9top.com. IN MX
+;ANSWER
+;AUTHORITY
+i9top.com. 1795 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:55Z | qfz.i9top.com TXT | @1.1.1.1 =====
+id 28187
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+qfz.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:56Z | qfz.i9top.com SOA | @1.1.1.1 =====
+id 18695
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+qfz.i9top.com. IN SOA
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:57Z | qfz.i9top.com CAA | @1.1.1.1 =====
+id 64353
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+qfz.i9top.com. IN CAA
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:00:59Z | hgp.i9top.com A | @1.1.1.1 =====
+id 12362
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hgp.i9top.com. IN A
+;ANSWER
+hgp.i9top.com. 300 IN A 104.21.77.251
+hgp.i9top.com. 300 IN A 172.67.214.16
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:00Z | hgp.i9top.com AAAA | @1.1.1.1 =====
+id 40505
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hgp.i9top.com. IN AAAA
+;ANSWER
+hgp.i9top.com. 300 IN AAAA 2606:4700:3031::ac43:d610
+hgp.i9top.com. 300 IN AAAA 2606:4700:3034::6815:4dfb
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:01Z | hgp.i9top.com CNAME | @1.1.1.1 =====
+id 45023
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hgp.i9top.com. IN CNAME
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:02Z | hgp.i9top.com NS | @1.1.1.1 =====
+id 26697
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hgp.i9top.com. IN NS
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:03Z | hgp.i9top.com MX | @1.1.1.1 =====
+id 40076
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hgp.i9top.com. IN MX
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:04Z | hgp.i9top.com TXT | @1.1.1.1 =====
+id 56073
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hgp.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:05Z | hgp.i9top.com SOA | @1.1.1.1 =====
+id 35830
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hgp.i9top.com. IN SOA
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:06Z | hgp.i9top.com CAA | @1.1.1.1 =====
+id 8841
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hgp.i9top.com. IN CAA
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:07Z | brk.i9top.com A | @1.1.1.1 =====
+id 42875
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+brk.i9top.com. IN A
+;ANSWER
+brk.i9top.com. 300 IN A 104.21.77.251
+brk.i9top.com. 300 IN A 172.67.214.16
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:08Z | brk.i9top.com AAAA | @1.1.1.1 =====
+id 27149
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+brk.i9top.com. IN AAAA
+;ANSWER
+brk.i9top.com. 300 IN AAAA 2606:4700:3031::ac43:d610
+brk.i9top.com. 300 IN AAAA 2606:4700:3034::6815:4dfb
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:09Z | brk.i9top.com CNAME | @1.1.1.1 =====
+id 49835
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+brk.i9top.com. IN CNAME
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:10Z | brk.i9top.com NS | @1.1.1.1 =====
+id 43356
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+brk.i9top.com. IN NS
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:11Z | brk.i9top.com MX | @1.1.1.1 =====
+id 64831
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+brk.i9top.com. IN MX
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:12Z | brk.i9top.com TXT | @1.1.1.1 =====
+id 51527
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+brk.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:13Z | brk.i9top.com SOA | @1.1.1.1 =====
+id 46065
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+brk.i9top.com. IN SOA
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:14Z | brk.i9top.com CAA | @1.1.1.1 =====
+id 51017
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+brk.i9top.com. IN CAA
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:15Z | ndswj.i9top.com A | @1.1.1.1 =====
+id 49704
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ndswj.i9top.com. IN A
+;ANSWER
+ndswj.i9top.com. 300 IN A 104.21.77.251
+ndswj.i9top.com. 300 IN A 172.67.214.16
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:16Z | ndswj.i9top.com AAAA | @1.1.1.1 =====
+id 21019
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ndswj.i9top.com. IN AAAA
+;ANSWER
+ndswj.i9top.com. 300 IN AAAA 2606:4700:3034::6815:4dfb
+ndswj.i9top.com. 300 IN AAAA 2606:4700:3031::ac43:d610
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:17Z | ndswj.i9top.com CNAME | @1.1.1.1 =====
+id 35665
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ndswj.i9top.com. IN CNAME
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:19Z | ndswj.i9top.com NS | @1.1.1.1 =====
+id 22185
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ndswj.i9top.com. IN NS
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:20Z | ndswj.i9top.com MX | @1.1.1.1 =====
+id 26053
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ndswj.i9top.com. IN MX
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:21Z | ndswj.i9top.com TXT | @1.1.1.1 =====
+id 42449
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ndswj.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:22Z | ndswj.i9top.com SOA | @1.1.1.1 =====
+id 10683
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ndswj.i9top.com. IN SOA
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:23Z | ndswj.i9top.com CAA | @1.1.1.1 =====
+id 22536
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ndswj.i9top.com. IN CAA
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:01:24Z | trx1.lol A | @1.1.1.1 =====
+id 44
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx1.lol. IN A
+;ANSWER
+trx1.lol. 300 IN A 38.55.252.131
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:25Z | trx1.lol AAAA | @1.1.1.1 =====
+id 23443
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx1.lol. IN AAAA
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:01:26Z | trx1.lol CNAME | @1.1.1.1 =====
+id 59614
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx1.lol. IN CNAME
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:01:27Z | trx1.lol NS | @1.1.1.1 =====
+id 12596
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx1.lol. IN NS
+;ANSWER
+trx1.lol. 300 IN NS ns1.dyna-ns.net.
+trx1.lol. 300 IN NS ns2.dyna-ns.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:28Z | trx1.lol MX | @1.1.1.1 =====
+id 39609
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx1.lol. IN MX
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:01:29Z | trx1.lol TXT | @1.1.1.1 =====
+id 48151
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx1.lol. IN TXT
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:01:30Z | trx1.lol SOA | @1.1.1.1 =====
+id 42646
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx1.lol. IN SOA
+;ANSWER
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:31Z | trx1.lol CAA | @1.1.1.1 =====
+id 5365
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx1.lol. IN CAA
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:01:38Z | www.trx1.lol A | @1.1.1.1 =====
+id 30055
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.trx1.lol. IN A
+;ANSWER
+www.trx1.lol. 300 IN A 38.55.252.131
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:39Z | www.trx1.lol AAAA | @1.1.1.1 =====
+id 22389
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.trx1.lol. IN AAAA
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:01:40Z | www.trx1.lol CNAME | @1.1.1.1 =====
+id 63666
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.trx1.lol. IN CNAME
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:01:41Z | www.trx1.lol NS | @1.1.1.1 =====
+id 42561
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.trx1.lol. IN NS
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:01:42Z | www.trx1.lol MX | @1.1.1.1 =====
+id 56863
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.trx1.lol. IN MX
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:01:43Z | www.trx1.lol TXT | @1.1.1.1 =====
+id 38597
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.trx1.lol. IN TXT
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:01:44Z | www.trx1.lol SOA | @1.1.1.1 =====
+id 7200
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.trx1.lol. IN SOA
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:01:45Z | www.trx1.lol CAA | @1.1.1.1 =====
+id 32838
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+www.trx1.lol. IN CAA
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:01:46Z | trxusdtvip.vip A | @1.1.1.1 =====
+id 56951
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trxusdtvip.vip. IN A
+;ANSWER
+trxusdtvip.vip. 600 IN A 8.216.40.189
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:47Z | trxusdtvip.vip AAAA | @1.1.1.1 =====
+id 36789
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trxusdtvip.vip. IN AAAA
+;ANSWER
+;AUTHORITY
+trxusdtvip.vip. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788415729 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:01:48Z | trxusdtvip.vip CNAME | @1.1.1.1 =====
+id 7262
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trxusdtvip.vip. IN CNAME
+;ANSWER
+;AUTHORITY
+trxusdtvip.vip. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788415729 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:01:49Z | trxusdtvip.vip NS | @1.1.1.1 =====
+id 29785
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trxusdtvip.vip. IN NS
+;ANSWER
+trxusdtvip.vip. 86400 IN NS a.share-dns.com.
+trxusdtvip.vip. 86400 IN NS b.share-dns.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:51Z | trxusdtvip.vip MX | @1.1.1.1 =====
+id 25554
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trxusdtvip.vip. IN MX
+;ANSWER
+;AUTHORITY
+trxusdtvip.vip. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788415729 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:01:52Z | trxusdtvip.vip TXT | @1.1.1.1 =====
+id 14307
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trxusdtvip.vip. IN TXT
+;ANSWER
+;AUTHORITY
+trxusdtvip.vip. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788415729 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:01:53Z | trxusdtvip.vip SOA | @1.1.1.1 =====
+id 33039
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trxusdtvip.vip. IN SOA
+;ANSWER
+trxusdtvip.vip. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788415729 3600 1200 86400 600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:54Z | trxusdtvip.vip CAA | @1.1.1.1 =====
+id 40016
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trxusdtvip.vip. IN CAA
+;ANSWER
+;AUTHORITY
+trxusdtvip.vip. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788415729 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:01:55Z | seddatat.shop A | @1.1.1.1 =====
+id 42359
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+seddatat.shop. IN A
+;ANSWER
+seddatat.shop. 60 IN A 156.254.20.148
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:56Z | seddatat.shop AAAA | @1.1.1.1 =====
+id 42724
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+seddatat.shop. IN AAAA
+;ANSWER
+;AUTHORITY
+seddatat.shop. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1795937769 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:01:57Z | seddatat.shop CNAME | @1.1.1.1 =====
+id 40185
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+seddatat.shop. IN CNAME
+;ANSWER
+;AUTHORITY
+seddatat.shop. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1795937769 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:01:58Z | seddatat.shop NS | @1.1.1.1 =====
+id 11876
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+seddatat.shop. IN NS
+;ANSWER
+seddatat.shop. 1800 IN NS launch1.spaceship.net.
+seddatat.shop. 1800 IN NS launch2.spaceship.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:01:59Z | seddatat.shop MX | @1.1.1.1 =====
+id 27490
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+seddatat.shop. IN MX
+;ANSWER
+;AUTHORITY
+seddatat.shop. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1795937769 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:02:00Z | seddatat.shop TXT | @1.1.1.1 =====
+id 64334
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+seddatat.shop. IN TXT
+;ANSWER
+;AUTHORITY
+seddatat.shop. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1795937769 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:02:01Z | seddatat.shop SOA | @1.1.1.1 =====
+id 3866
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+seddatat.shop. IN SOA
+;ANSWER
+seddatat.shop. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1795937769 43200 3600 604800 3600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:02Z | seddatat.shop CAA | @1.1.1.1 =====
+id 45620
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+seddatat.shop. IN CAA
+;ANSWER
+;AUTHORITY
+seddatat.shop. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1795937769 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:02:03Z | managerdata.shop A | @1.1.1.1 =====
+id 60930
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+managerdata.shop. IN A
+;ANSWER
+managerdata.shop. 60 IN A 156.254.20.148
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:05Z | managerdata.shop AAAA | @1.1.1.1 =====
+id 4521
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+managerdata.shop. IN AAAA
+;ANSWER
+;AUTHORITY
+managerdata.shop. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1793200496 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:02:06Z | managerdata.shop CNAME | @1.1.1.1 =====
+id 26877
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+managerdata.shop. IN CNAME
+;ANSWER
+;AUTHORITY
+managerdata.shop. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1793200496 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:02:07Z | managerdata.shop NS | @1.1.1.1 =====
+id 28986
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+managerdata.shop. IN NS
+;ANSWER
+managerdata.shop. 1800 IN NS launch1.spaceship.net.
+managerdata.shop. 1800 IN NS launch2.spaceship.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:08Z | managerdata.shop MX | @1.1.1.1 =====
+id 60892
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+managerdata.shop. IN MX
+;ANSWER
+;AUTHORITY
+managerdata.shop. 1793 IN SOA launch1.spaceship.net. support.spaceship.com. 1793200496 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:02:09Z | managerdata.shop TXT | @1.1.1.1 =====
+id 44535
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+managerdata.shop. IN TXT
+;ANSWER
+;AUTHORITY
+managerdata.shop. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1793200496 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:02:10Z | managerdata.shop SOA | @1.1.1.1 =====
+id 57502
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+managerdata.shop. IN SOA
+;ANSWER
+managerdata.shop. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1793200496 43200 3600 604800 3600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:11Z | managerdata.shop CAA | @1.1.1.1 =====
+id 40599
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+managerdata.shop. IN CAA
+;ANSWER
+;AUTHORITY
+managerdata.shop. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1793200496 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:02:12Z | 1fz5rysiddcwml8.icu A | @1.1.1.1 =====
+id 56122
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+1fz5rysiddcwml8.icu. IN A
+;ANSWER
+1fz5rysiddcwml8.icu. 60 IN A 156.254.20.148
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:13Z | 1fz5rysiddcwml8.icu AAAA | @1.1.1.1 =====
+id 49806
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+1fz5rysiddcwml8.icu. IN AAAA
+;ANSWER
+;AUTHORITY
+1fz5rysiddcwml8.icu. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1795894770 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:02:14Z | 1fz5rysiddcwml8.icu CNAME | @1.1.1.1 =====
+id 9281
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+1fz5rysiddcwml8.icu. IN CNAME
+;ANSWER
+;AUTHORITY
+1fz5rysiddcwml8.icu. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1795894770 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:02:15Z | 1fz5rysiddcwml8.icu NS | @1.1.1.1 =====
+id 8831
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+1fz5rysiddcwml8.icu. IN NS
+;ANSWER
+1fz5rysiddcwml8.icu. 1800 IN NS launch1.spaceship.net.
+1fz5rysiddcwml8.icu. 1800 IN NS launch2.spaceship.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:16Z | 1fz5rysiddcwml8.icu MX | @1.1.1.1 =====
+id 13898
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+1fz5rysiddcwml8.icu. IN MX
+;ANSWER
+;AUTHORITY
+1fz5rysiddcwml8.icu. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1795894770 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:02:17Z | 1fz5rysiddcwml8.icu TXT | @1.1.1.1 =====
+id 3986
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+1fz5rysiddcwml8.icu. IN TXT
+;ANSWER
+;AUTHORITY
+1fz5rysiddcwml8.icu. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1795894770 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:02:18Z | 1fz5rysiddcwml8.icu SOA | @1.1.1.1 =====
+id 40070
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+1fz5rysiddcwml8.icu. IN SOA
+;ANSWER
+1fz5rysiddcwml8.icu. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1795894770 43200 3600 604800 3600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:19Z | 1fz5rysiddcwml8.icu CAA | @1.1.1.1 =====
+id 43367
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+1fz5rysiddcwml8.icu. IN CAA
+;ANSWER
+;AUTHORITY
+1fz5rysiddcwml8.icu. 1800 IN SOA launch1.spaceship.net. support.spaceship.com. 1795894770 43200 3600 604800 3600
+;ADDITIONAL
+===== 2026-12-25T16:02:20Z | fdgdfgdgh.info A | @1.1.1.1 =====
+id 30997
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+fdgdfgdgh.info. IN A
+;ANSWER
+fdgdfgdgh.info. 600 IN A 8.216.40.189
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:21Z | fdgdfgdgh.info AAAA | @1.1.1.1 =====
+id 15508
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+fdgdfgdgh.info. IN AAAA
+;ANSWER
+;AUTHORITY
+fdgdfgdgh.info. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788416678 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:22Z | fdgdfgdgh.info CNAME | @1.1.1.1 =====
+id 7808
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+fdgdfgdgh.info. IN CNAME
+;ANSWER
+;AUTHORITY
+fdgdfgdgh.info. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788416678 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:23Z | fdgdfgdgh.info NS | @1.1.1.1 =====
+id 22721
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+fdgdfgdgh.info. IN NS
+;ANSWER
+fdgdfgdgh.info. 86400 IN NS a.share-dns.com.
+fdgdfgdgh.info. 86400 IN NS b.share-dns.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:24Z | fdgdfgdgh.info MX | @1.1.1.1 =====
+id 12308
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+fdgdfgdgh.info. IN MX
+;ANSWER
+;AUTHORITY
+fdgdfgdgh.info. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788416678 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:25Z | fdgdfgdgh.info TXT | @1.1.1.1 =====
+id 7441
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+fdgdfgdgh.info. IN TXT
+;ANSWER
+;AUTHORITY
+fdgdfgdgh.info. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788416678 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:26Z | fdgdfgdgh.info SOA | @1.1.1.1 =====
+id 41230
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+fdgdfgdgh.info. IN SOA
+;ANSWER
+fdgdfgdgh.info. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788416678 3600 1200 86400 600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:28Z | fdgdfgdgh.info CAA | @1.1.1.1 =====
+id 32416
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+fdgdfgdgh.info. IN CAA
+;ANSWER
+;AUTHORITY
+fdgdfgdgh.info. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788416678 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:28Z | hvnxxldmzj70xcu.icu A | @1.1.1.1 =====
+id 54668
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hvnxxldmzj70xcu.icu. IN A
+;ANSWER
+hvnxxldmzj70xcu.icu. 600 IN A 8.216.40.189
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:30Z | hvnxxldmzj70xcu.icu AAAA | @1.1.1.1 =====
+id 40670
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hvnxxldmzj70xcu.icu. IN AAAA
+;ANSWER
+;AUTHORITY
+hvnxxldmzj70xcu.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788510507 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:31Z | hvnxxldmzj70xcu.icu CNAME | @1.1.1.1 =====
+id 22794
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hvnxxldmzj70xcu.icu. IN CNAME
+;ANSWER
+;AUTHORITY
+hvnxxldmzj70xcu.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788510507 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:32Z | hvnxxldmzj70xcu.icu NS | @1.1.1.1 =====
+id 4632
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hvnxxldmzj70xcu.icu. IN NS
+;ANSWER
+hvnxxldmzj70xcu.icu. 86400 IN NS a.share-dns.com.
+hvnxxldmzj70xcu.icu. 86400 IN NS b.share-dns.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:33Z | hvnxxldmzj70xcu.icu MX | @1.1.1.1 =====
+id 34521
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hvnxxldmzj70xcu.icu. IN MX
+;ANSWER
+;AUTHORITY
+hvnxxldmzj70xcu.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788510507 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:34Z | hvnxxldmzj70xcu.icu TXT | @1.1.1.1 =====
+id 31253
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hvnxxldmzj70xcu.icu. IN TXT
+;ANSWER
+;AUTHORITY
+hvnxxldmzj70xcu.icu. 594 IN SOA a.share-dns.com. master.share-dns.com. 1788510507 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:35Z | hvnxxldmzj70xcu.icu SOA | @1.1.1.1 =====
+id 54478
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hvnxxldmzj70xcu.icu. IN SOA
+;ANSWER
+hvnxxldmzj70xcu.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788510507 3600 1200 86400 600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:36Z | hvnxxldmzj70xcu.icu CAA | @1.1.1.1 =====
+id 10845
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+hvnxxldmzj70xcu.icu. IN CAA
+;ANSWER
+;AUTHORITY
+hvnxxldmzj70xcu.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788510507 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:37Z | yjulcvyk6z60wsh.icu A | @1.1.1.1 =====
+id 27019
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+yjulcvyk6z60wsh.icu. IN A
+;ANSWER
+yjulcvyk6z60wsh.icu. 600 IN A 8.216.40.189
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:38Z | yjulcvyk6z60wsh.icu AAAA | @1.1.1.1 =====
+id 57893
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+yjulcvyk6z60wsh.icu. IN AAAA
+;ANSWER
+;AUTHORITY
+yjulcvyk6z60wsh.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513852 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:39Z | yjulcvyk6z60wsh.icu CNAME | @1.1.1.1 =====
+id 60718
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+yjulcvyk6z60wsh.icu. IN CNAME
+;ANSWER
+;AUTHORITY
+yjulcvyk6z60wsh.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513852 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:40Z | yjulcvyk6z60wsh.icu NS | @1.1.1.1 =====
+id 46046
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+yjulcvyk6z60wsh.icu. IN NS
+;ANSWER
+yjulcvyk6z60wsh.icu. 86400 IN NS a.share-dns.com.
+yjulcvyk6z60wsh.icu. 86400 IN NS b.share-dns.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:41Z | yjulcvyk6z60wsh.icu MX | @1.1.1.1 =====
+id 46683
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+yjulcvyk6z60wsh.icu. IN MX
+;ANSWER
+;AUTHORITY
+yjulcvyk6z60wsh.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513852 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:42Z | yjulcvyk6z60wsh.icu TXT | @1.1.1.1 =====
+id 8013
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+yjulcvyk6z60wsh.icu. IN TXT
+;ANSWER
+;AUTHORITY
+yjulcvyk6z60wsh.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513852 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:43Z | yjulcvyk6z60wsh.icu SOA | @1.1.1.1 =====
+id 30729
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+yjulcvyk6z60wsh.icu. IN SOA
+;ANSWER
+yjulcvyk6z60wsh.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513852 3600 1200 86400 600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:44Z | yjulcvyk6z60wsh.icu CAA | @1.1.1.1 =====
+id 21377
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+yjulcvyk6z60wsh.icu. IN CAA
+;ANSWER
+;AUTHORITY
+yjulcvyk6z60wsh.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513852 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:45Z | jcimdkrj7hp1qv4.icu A | @1.1.1.1 =====
+id 10523
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+jcimdkrj7hp1qv4.icu. IN A
+;ANSWER
+jcimdkrj7hp1qv4.icu. 600 IN A 8.216.40.189
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:46Z | jcimdkrj7hp1qv4.icu AAAA | @1.1.1.1 =====
+id 60816
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+jcimdkrj7hp1qv4.icu. IN AAAA
+;ANSWER
+;AUTHORITY
+jcimdkrj7hp1qv4.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513763 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:48Z | jcimdkrj7hp1qv4.icu CNAME | @1.1.1.1 =====
+id 49221
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+jcimdkrj7hp1qv4.icu. IN CNAME
+;ANSWER
+;AUTHORITY
+jcimdkrj7hp1qv4.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513763 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:49Z | jcimdkrj7hp1qv4.icu NS | @1.1.1.1 =====
+id 6774
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+jcimdkrj7hp1qv4.icu. IN NS
+;ANSWER
+jcimdkrj7hp1qv4.icu. 86400 IN NS a.share-dns.com.
+jcimdkrj7hp1qv4.icu. 86400 IN NS b.share-dns.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:50Z | jcimdkrj7hp1qv4.icu MX | @1.1.1.1 =====
+id 15233
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+jcimdkrj7hp1qv4.icu. IN MX
+;ANSWER
+;AUTHORITY
+jcimdkrj7hp1qv4.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513763 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:51Z | jcimdkrj7hp1qv4.icu TXT | @1.1.1.1 =====
+id 31941
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+jcimdkrj7hp1qv4.icu. IN TXT
+;ANSWER
+;AUTHORITY
+jcimdkrj7hp1qv4.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513763 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:52Z | jcimdkrj7hp1qv4.icu SOA | @1.1.1.1 =====
+id 15795
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+jcimdkrj7hp1qv4.icu. IN SOA
+;ANSWER
+jcimdkrj7hp1qv4.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513763 3600 1200 86400 600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:53Z | jcimdkrj7hp1qv4.icu CAA | @1.1.1.1 =====
+id 4023
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+jcimdkrj7hp1qv4.icu. IN CAA
+;ANSWER
+;AUTHORITY
+jcimdkrj7hp1qv4.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513763 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:54Z | 2zem3e5c3n8gr8h.icu A | @1.1.1.1 =====
+id 13425
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+2zem3e5c3n8gr8h.icu. IN A
+;ANSWER
+2zem3e5c3n8gr8h.icu. 600 IN A 8.216.40.189
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:55Z | 2zem3e5c3n8gr8h.icu AAAA | @1.1.1.1 =====
+id 38980
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+2zem3e5c3n8gr8h.icu. IN AAAA
+;ANSWER
+;AUTHORITY
+2zem3e5c3n8gr8h.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513830 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:56Z | 2zem3e5c3n8gr8h.icu CNAME | @1.1.1.1 =====
+id 12201
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+2zem3e5c3n8gr8h.icu. IN CNAME
+;ANSWER
+;AUTHORITY
+2zem3e5c3n8gr8h.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513830 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:57Z | 2zem3e5c3n8gr8h.icu NS | @1.1.1.1 =====
+id 25758
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+2zem3e5c3n8gr8h.icu. IN NS
+;ANSWER
+2zem3e5c3n8gr8h.icu. 86400 IN NS a.share-dns.com.
+2zem3e5c3n8gr8h.icu. 86400 IN NS b.share-dns.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:02:58Z | 2zem3e5c3n8gr8h.icu MX | @1.1.1.1 =====
+id 665
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+2zem3e5c3n8gr8h.icu. IN MX
+;ANSWER
+;AUTHORITY
+2zem3e5c3n8gr8h.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513830 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:02:59Z | 2zem3e5c3n8gr8h.icu TXT | @1.1.1.1 =====
+id 39052
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+2zem3e5c3n8gr8h.icu. IN TXT
+;ANSWER
+;AUTHORITY
+2zem3e5c3n8gr8h.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513830 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:03:00Z | 2zem3e5c3n8gr8h.icu SOA | @1.1.1.1 =====
+id 63097
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+2zem3e5c3n8gr8h.icu. IN SOA
+;ANSWER
+2zem3e5c3n8gr8h.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513830 3600 1200 86400 600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:03:01Z | 2zem3e5c3n8gr8h.icu CAA | @1.1.1.1 =====
+id 32065
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+2zem3e5c3n8gr8h.icu. IN CAA
+;ANSWER
+;AUTHORITY
+2zem3e5c3n8gr8h.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513830 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:03:02Z | 555590kn90b4f44.icu A | @1.1.1.1 =====
+id 49945
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+555590kn90b4f44.icu. IN A
+;ANSWER
+555590kn90b4f44.icu. 600 IN A 8.216.40.189
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:03:03Z | 555590kn90b4f44.icu AAAA | @1.1.1.1 =====
+id 2214
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+555590kn90b4f44.icu. IN AAAA
+;ANSWER
+;AUTHORITY
+555590kn90b4f44.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513800 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:03:04Z | 555590kn90b4f44.icu CNAME | @1.1.1.1 =====
+id 18874
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+555590kn90b4f44.icu. IN CNAME
+;ANSWER
+;AUTHORITY
+555590kn90b4f44.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513800 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:03:05Z | 555590kn90b4f44.icu NS | @1.1.1.1 =====
+id 18885
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+555590kn90b4f44.icu. IN NS
+;ANSWER
+555590kn90b4f44.icu. 86400 IN NS a.share-dns.com.
+555590kn90b4f44.icu. 86400 IN NS b.share-dns.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:03:06Z | 555590kn90b4f44.icu MX | @1.1.1.1 =====
+id 51791
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+555590kn90b4f44.icu. IN MX
+;ANSWER
+;AUTHORITY
+555590kn90b4f44.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513800 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:03:07Z | 555590kn90b4f44.icu TXT | @1.1.1.1 =====
+id 4242
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+555590kn90b4f44.icu. IN TXT
+;ANSWER
+;AUTHORITY
+555590kn90b4f44.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513800 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:03:09Z | 555590kn90b4f44.icu SOA | @1.1.1.1 =====
+id 54867
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+555590kn90b4f44.icu. IN SOA
+;ANSWER
+555590kn90b4f44.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513800 3600 1200 86400 600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:03:10Z | 555590kn90b4f44.icu CAA | @1.1.1.1 =====
+id 54769
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+555590kn90b4f44.icu. IN CAA
+;ANSWER
+;AUTHORITY
+555590kn90b4f44.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1788513800 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:03:11Z | admin.auuabuub.top A | @1.1.1.1 =====
+id 48617
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.auuabuub.top. IN A
+;ANSWER
+admin.auuabuub.top. 3600 IN A 38.76.181.136
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:03:12Z | admin.auuabuub.top AAAA | @1.1.1.1 =====
+id 6958
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.auuabuub.top. IN AAAA
+;ANSWER
+;AUTHORITY
+auuabuub.top. 172795 IN SOA ns1.dnsowl.com. hostmaster.dnsowl.com. 1796307089 7200 1800 1209600 600
+;ADDITIONAL
+===== 2026-12-25T16:03:13Z | admin.auuabuub.top CNAME | @1.1.1.1 =====
+id 38317
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.auuabuub.top. IN CNAME
+;ANSWER
+;AUTHORITY
+auuabuub.top. 172800 IN SOA ns1.dnsowl.com. hostmaster.dnsowl.com. 1796307089 7200 1800 1209600 600
+;ADDITIONAL
+===== 2026-12-25T16:03:14Z | admin.auuabuub.top NS | @1.1.1.1 =====
+id 62186
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.auuabuub.top. IN NS
+;ANSWER
+;AUTHORITY
+auuabuub.top. 172800 IN SOA ns1.dnsowl.com. hostmaster.dnsowl.com. 1796307089 7200 1800 1209600 600
+;ADDITIONAL
+===== 2026-12-25T16:03:15Z | admin.auuabuub.top MX | @1.1.1.1 =====
+id 38132
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.auuabuub.top. IN MX
+;ANSWER
+;AUTHORITY
+auuabuub.top. 172800 IN SOA ns1.dnsowl.com. hostmaster.dnsowl.com. 1796307089 7200 1800 1209600 600
+;ADDITIONAL
+===== 2026-12-25T16:03:16Z | admin.auuabuub.top TXT | @1.1.1.1 =====
+id 29039
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.auuabuub.top. IN TXT
+;ANSWER
+;AUTHORITY
+auuabuub.top. 172800 IN SOA ns1.dnsowl.com. hostmaster.dnsowl.com. 1796307089 7200 1800 1209600 600
+;ADDITIONAL
+===== 2026-12-25T16:03:17Z | admin.auuabuub.top SOA | @1.1.1.1 =====
+id 30031
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.auuabuub.top. IN SOA
+;ANSWER
+;AUTHORITY
+auuabuub.top. 172800 IN SOA ns1.dnsowl.com. hostmaster.dnsowl.com. 1796307089 7200 1800 1209600 600
+;ADDITIONAL
+===== 2026-12-25T16:03:18Z | admin.auuabuub.top CAA | @1.1.1.1 =====
+id 49590
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+admin.auuabuub.top. IN CAA
+;ANSWER
+;AUTHORITY
+auuabuub.top. 172800 IN SOA ns1.dnsowl.com. hostmaster.dnsowl.com. 1796307089 7200 1800 1209600 600
+;ADDITIONAL
+===== 2026-12-25T16:03:19Z | ymxim-shd.com A | @1.1.1.1 =====
+id 29474
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ymxim-shd.com. IN A
+;ANSWER
+;AUTHORITY
+ymxim-shd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1792916918 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:03:20Z | ymxim-shd.com AAAA | @1.1.1.1 =====
+id 51616
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ymxim-shd.com. IN AAAA
+;ANSWER
+;AUTHORITY
+ymxim-shd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1792916918 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:03:21Z | ymxim-shd.com CNAME | @1.1.1.1 =====
+id 4921
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ymxim-shd.com. IN CNAME
+;ANSWER
+;AUTHORITY
+ymxim-shd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1792916918 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:03:22Z | ymxim-shd.com NS | @1.1.1.1 =====
+id 57880
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ymxim-shd.com. IN NS
+;ANSWER
+ymxim-shd.com. 86400 IN NS a.share-dns.com.
+ymxim-shd.com. 86400 IN NS b.share-dns.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:03:23Z | ymxim-shd.com MX | @1.1.1.1 =====
+id 52225
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ymxim-shd.com. IN MX
+;ANSWER
+;AUTHORITY
+ymxim-shd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1792916918 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:03:25Z | ymxim-shd.com TXT | @1.1.1.1 =====
+id 28285
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ymxim-shd.com. IN TXT
+;ANSWER
+;AUTHORITY
+ymxim-shd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1792916918 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:03:26Z | ymxim-shd.com SOA | @1.1.1.1 =====
+id 1463
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ymxim-shd.com. IN SOA
+;ANSWER
+ymxim-shd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1792916918 3600 1200 86400 600
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:03:27Z | ymxim-shd.com CAA | @1.1.1.1 =====
+id 2150
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+ymxim-shd.com. IN CAA
+;ANSWER
+;AUTHORITY
+ymxim-shd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1792916918 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:03:28Z | trx3.lol A | @1.1.1.1 =====
+id 31274
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx3.lol. IN A
+;ANSWER
+trx3.lol. 300 IN A 38.55.252.131
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:03:29Z | trx3.lol AAAA | @1.1.1.1 =====
+id 22737
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx3.lol. IN AAAA
+;ANSWER
+;AUTHORITY
+trx3.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx3.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:03:30Z | trx3.lol CNAME | @1.1.1.1 =====
+id 55368
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx3.lol. IN CNAME
+;ANSWER
+;AUTHORITY
+trx3.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx3.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:03:31Z | trx3.lol NS | @1.1.1.1 =====
+id 44033
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx3.lol. IN NS
+;ANSWER
+trx3.lol. 300 IN NS ns1.dyna-ns.net.
+trx3.lol. 300 IN NS ns2.dyna-ns.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:03:32Z | trx3.lol MX | @1.1.1.1 =====
+id 43423
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx3.lol. IN MX
+;ANSWER
+;AUTHORITY
+trx3.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx3.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:03:33Z | trx3.lol TXT | @1.1.1.1 =====
+id 46307
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx3.lol. IN TXT
+;ANSWER
+;AUTHORITY
+trx3.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx3.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:03:34Z | trx3.lol SOA | @1.1.1.1 =====
+id 27519
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx3.lol. IN SOA
+;ANSWER
+trx3.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx3.lol. 2026122103 16384 2048 1209600 300
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:03:35Z | trx3.lol CAA | @1.1.1.1 =====
+id 46127
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+trx3.lol. IN CAA
+;ANSWER
+;AUTHORITY
+trx3.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx3.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:03:36Z | meetyou.lol A | @1.1.1.1 =====
+id 11286
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+meetyou.lol. IN A
+;ANSWER
+meetyou.lol. 300 IN A 38.55.252.131
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:03:37Z | meetyou.lol AAAA | @1.1.1.1 =====
+id 19808
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+meetyou.lol. IN AAAA
+;ANSWER
+;AUTHORITY
+meetyou.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.meetyou.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:03:38Z | meetyou.lol CNAME | @1.1.1.1 =====
+id 7
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+meetyou.lol. IN CNAME
+;ANSWER
+;AUTHORITY
+meetyou.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.meetyou.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:03:39Z | meetyou.lol NS | @1.1.1.1 =====
+id 63627
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+meetyou.lol. IN NS
+;ANSWER
+meetyou.lol. 300 IN NS ns1.dyna-ns.net.
+meetyou.lol. 300 IN NS ns2.dyna-ns.net.
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:03:41Z | meetyou.lol MX | @1.1.1.1 =====
+id 1240
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+meetyou.lol. IN MX
+;ANSWER
+;AUTHORITY
+meetyou.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.meetyou.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:03:42Z | meetyou.lol TXT | @1.1.1.1 =====
+id 47704
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+meetyou.lol. IN TXT
+;ANSWER
+;AUTHORITY
+meetyou.lol. 297 IN SOA ns1.dyna-ns.net. hostmaster.meetyou.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:03:43Z | meetyou.lol SOA | @1.1.1.1 =====
+id 38914
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+meetyou.lol. IN SOA
+;ANSWER
+meetyou.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.meetyou.lol. 2026122103 16384 2048 1209600 300
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:03:44Z | meetyou.lol CAA | @1.1.1.1 =====
+id 13000
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+meetyou.lol. IN CAA
+;ANSWER
+;AUTHORITY
+meetyou.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.meetyou.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL

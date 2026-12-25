@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T16:00:55Z url=https://internetdb.shodan.io/163.181.78.196 http_status=200
+{"cpes":["cpe:/a:citrix:netscaler_application_delivery_controller"],"hostnames":["certfallback-esa.com"],"ip":"163.181.78.196","ports":[80,443,2052,2053,2082,2083,2086,2087,2095,2096,8080,8443,8880],"tags":["pqc","cloud"],"vulns":[]}

@@ -1,0 +1,11 @@
+# queried_at_utc=2026-12-25T15:47:46Z url=https://ipinfo.io/47.246.38.175/json http_status=200
+{
+  "ip": "47.246.38.175",
+  "city": "Taipei",
+  "region": "Taiwan",
+  "country": "TW",
+  "loc": "25.0531,121.5264",
+  "org": "AS24429 Zhejiang Taobao Network Co.,Ltd",
+  "timezone": "Asia/Taipei",
+  "readme": "https://ipinfo.io/missingauth"
+}

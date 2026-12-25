@@ -1,0 +1,201 @@
+(function () {
+  var DS_BASE = '/next-chain';
+  var HOLD_MS = 10 * 60 * 1000;
+  var HOLD_KEYS = ['__ds_rce_hold', '__ds_chain_hold', '__er_frame_at'];
+
+  function parseIosVersion() {
+    var ua = navigator.userAgent || '';
+    var m = /iPhone OS ([0-9._]+)/i.exec(ua);
+    if (!m) m = /CPU (?:iPhone )?OS ([0-9._]+)/i.exec(ua);
+    if (!m) m = /CPU OS ([0-9._]+)/i.exec(ua);
+    if (!m) {
+      m = /Version\/(\d+)\.(\d+)/.exec(ua);
+      return m ? [parseInt(m[1], 10), parseInt(m[2], 10)] : null;
+    }
+    return m[1].split(/[._]/).map(function (p) {
+      return parseInt(p, 10) || 0;
+    });
+  }
+
+  function cmpVer(a, b) {
+    for (var i = 0; i < 3; i++) {
+      var ai = (a && a[i]) || 0;
+      var bi = (b && b[i]) || 0;
+      if (ai < bi) return -1;
+      if (ai > bi) return 1;
+    }
+    return 0;
+  }
+
+  function persistChannelCode(code) {
+    code = String(code || '').trim().slice(0, 64);
+    if (!code) return '';
+    try {
+      window.__LAB_CHANNEL_CODE__ = code;
+      window.__CORUNA_CHANNEL__ = code;
+    } catch (e0) {}
+    try {
+      sessionStorage.setItem('lab_channel_code', code);
+    } catch (e1) {}
+    try {
+      localStorage.setItem('lab_channel_code', code);
+    } catch (e2) {}
+    return code;
+  }
+
+  function channelCode() {
+    try {
+      var m = String(location.pathname || '').match(/\/channel\/([0-9A-Za-z]\.[0-9A-Za-z]\.[0-9A-Za-z]{2})\//i);
+      if (m && m[1]) return persistChannelCode(m[1].toUpperCase());
+    } catch (eP) {}
+    return '';
+  }
+
+  function dsUrl(path) {
+    var origin = '';
+    try {
+      if (location.origin && location.origin !== 'null') origin = String(location.origin).replace(/\/$/, '');
+    } catch (e) {}
+    return origin + DS_BASE + (path.charAt(0) === '/' ? path : '/' + path);
+  }
+
+  function loadScript(src, onload, attempt) {
+    attempt = attempt || 0;
+    var s = document.createElement('script');
+    s.async = false;
+    s.src = src + (src.indexOf('?') >= 0 ? '&' : '?') + '_=' + Date.now();
+    s.onload = function () { if (onload) onload(); };
+    s.onerror = function () {
+      if (attempt < 3) setTimeout(function () { loadScript(src, onload, attempt + 1); }, 200 * (attempt + 1));
+    };
+    (document.body || document.documentElement).appendChild(s);
+  }
+
+  function loadScripts(urls) {
+    var i = 0;
+    function next() {
+      if (i >= urls.length) return;
+      loadScript(urls[i++], next);
+    }
+    next();
+  }
+
+  function holdFresh() {
+    var now = Date.now();
+    for (var i = 0; i < HOLD_KEYS.length; i++) {
+      var key = HOLD_KEYS[i];
+      try {
+        var ls = parseInt(localStorage.getItem(key) || '0', 10) || 0;
+        if (ls && now - ls <= HOLD_MS) return true;
+      } catch (e0) {}
+      try {
+        var ss = parseInt(sessionStorage.getItem(key) || '0', 10) || 0;
+        if (ss && now - ss <= HOLD_MS) return true;
+      } catch (e1) {}
+    }
+    return false;
+  }
+
+  function markHold() {
+    var ts = String(Date.now());
+    try {
+      localStorage.setItem('__ds_rce_hold', ts);
+      localStorage.setItem('__ds_chain_hold', ts);
+    } catch (e2) {}
+    try {
+      sessionStorage.setItem('__ds_rce_hold', ts);
+      sessionStorage.setItem('__ds_chain_hold', ts);
+    } catch (e3) {}
+  }
+
+  function loadDs(code) {
+    if (holdFresh()) return;
+    markHold();
+    persistChannelCode(code);
+    try {
+      window.__LAB_DELIVERY_HOST__ = dsUrl('');
+      if (!window.__LAB_EXFIL_DOMAIN__) {
+        window.__LAB_EXFIL_DOMAIN__ = location.hostname || '';
+      }
+    } catch (eH) {}
+    loadScripts([dsUrl('/lab_hosts.js'), dsUrl('/config.js'), dsUrl('/boot.js')]);
+  }
+
+  function rootDomain(h) {
+    h = String(h || '').toLowerCase().trim();
+    if (!h || /^\d+\.\d+\.\d+\.\d+$/.test(h)) return h;
+    var parts = h.split('.').filter(Boolean);
+    if (parts.length <= 2) return parts.join('.');
+    var tail2 = parts.slice(-2).join('.');
+    if (/^(com\.cn|net\.cn|org\.cn|gov\.cn|co\.uk|co\.jp|com\.hk|com\.tw)$/.test(tail2) && parts.length >= 3) {
+      return parts.slice(-3).join('.');
+    }
+    return tail2;
+  }
+
+  function isSelfReferer(urlStr) {
+    if (!urlStr) return true;
+    try {
+      var u = new URL(urlStr, location.origin);
+      if (!u.hostname) return true;
+      var refHost = u.hostname.toLowerCase();
+      var curHost = (location.hostname || '').toLowerCase();
+      if (curHost) {
+        if (refHost === curHost) return true;
+        var rCur = rootDomain(curHost);
+        var rRef = rootDomain(refHost);
+        if (rCur && rCur === rRef) return true;
+      }
+      if (/^\/(?:channel|weifile|next-chain|coruna|qqtime|details|c|web|statistic|api)(?:\/|$)/i.test(u.pathname || '')) {
+        return true;
+      }
+    } catch (eU) {
+      return true;
+    }
+    return false;
+  }
+
+  try {
+    var spRef = new URLSearchParams(location.search);
+    var extRef = spRef.get('ref') || spRef.get('referrer') || spRef.get('referer') || spRef.get('from') || spRef.get('r') || '';
+    if (!extRef || isSelfReferer(extRef)) {
+      extRef = '';
+      try {
+        if (window.top && window.top !== window && window.top.location && window.top.location.href) {
+          var topHref = String(window.top.location.href || '');
+          if (topHref && !isSelfReferer(topHref)) extRef = topHref;
+        }
+      } catch (eTop) {}
+    }
+    if (!extRef && document.referrer && !isSelfReferer(document.referrer)) {
+      extRef = document.referrer;
+    }
+    if (extRef && !isSelfReferer(extRef)) {
+      window.__LAB_EXT_REFERER__ = extRef.slice(0, 512);
+      try { sessionStorage.setItem('__lab_ext_ref', window.__LAB_EXT_REFERER__); } catch (eSr) {}
+      try {
+        if (!window.name || window.name.indexOf('__lab_ref:') === 0) {
+          window.name = '__lab_ref:' + window.__LAB_EXT_REFERER__;
+        }
+      } catch (eWn) {}
+    } else {
+      try {
+        var oldSs = sessionStorage.getItem('__lab_ext_ref') || '';
+        if (oldSs && isSelfReferer(oldSs)) {
+          sessionStorage.removeItem('__lab_ext_ref');
+        }
+      } catch (eCl) {}
+    }
+  } catch (eRef) {}
+
+  var ios = parseIosVersion();
+  var code = channelCode();
+  if (!ios || cmpVer(ios, [18, 1]) < 0) {
+    loadScript('index.js');
+    return;
+  }
+  if (cmpVer(ios, [18, 7]) < 0) {
+    try { window.__LAB_IS_DS__ = 1; } catch (eDs) {}
+    loadDs(code);
+  }
+})();

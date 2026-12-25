@@ -1,0 +1,19 @@
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: image/gif
+Content-Length: 42
+Connection: keep-alive
+Set-Cookie: acw_tc=a3b54e9b17982138720025615dcb916797b8a80a684ee5cf9d44ff1a29;path=/;HttpOnly;Max-Age=3600
+Set-Cookie: cdn_sec_tc=a3b54e9b17982138720025615dcb916797b8a80a684ee5cf9d44ff1a29;path=/;HttpOnly;Max-Age=3600
+Cache-Control: no-cache
+Date: Fri, 25 Dec 2026 15:51:12 GMT
+via: ens-cache10.l2sg8[16,0,DP], ens-cache21.l2hk7[47,0,DP], ens-cache7.hk24[49,0,DP], ens-cache7.hk24[52,0]
+x-site-cache-status: DYNAMIC
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31536000
+Strict-Transport-Security: max-age=31536000
+Access-Control-Allow-Methods: *
+Access-Control-Allow-Headers: *
+Timing-Allow-Origin: *
+EagleId: a3b54e9b17982138720025615d
+

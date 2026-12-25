@@ -1,0 +1,159 @@
+{
+  "parser": "FeatureParser (stdlib html.parser)",
+  "title": "青娱乐主页",
+  "language": "zh",
+  "html_attrs": {
+    "lang": "zh"
+  },
+  "body_attrs": {},
+  "base_href": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "description": "青娱乐专注于在线視頻分享，为您提供精选、优质、超清的視頻播放，满足用户在線觀看的需求。",
+  "generator": "QYuLe",
+  "meta_refresh": null,
+  "og": {},
+  "twitter": {},
+  "other_meta": [
+    {
+      "http-equiv": "Content-Type",
+      "content": "text/html; charset=utf-8"
+    },
+    {
+      "name": "generator",
+      "content": "QYuLe"
+    }
+  ],
+  "iframes": [
+    {
+      "attrs": [
+        [
+          "src",
+          "https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html"
+        ],
+        [
+          "style",
+          "position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;top:-9999px;"
+        ]
+      ],
+      "attr_dict": {
+        "src": "https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html",
+        "style": "position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;top:-9999px;"
+      },
+      "src": "https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html",
+      "hidden_style_matches": [
+        "height:1px",
+        "opacity:0",
+        "pointer-events:none",
+        "position:absolute",
+        "top:-9",
+        "width:1px"
+      ],
+      "looks_hidden": true
+    }
+  ],
+  "frames": [],
+  "hidden_iframe_present": true,
+  "script_srcs": [
+    "https://qyul30.com/js/main.min.js?v=5.3",
+    "//sdk.51.la/js-sdk-pro.min.js?id=K0M7jJZ2aLak9nj3&ck=K0M7jJZ2aLak9nj3",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+  ],
+  "inline_script_count": 3,
+  "inline_scripts": [
+    {
+      "attrs": {},
+      "length": 91,
+      "text": "\n\t\tvar pageContext = {\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tloginUrl: 'https://qyul30.com/login-required/'\n\t\t};\n\t"
+    },
+    {
+      "attrs": {},
+      "length": 40,
+      "text": "\n\t\t$.blockUI.defaults.overlayCSS = {};\n\t"
+    },
+    {
+      "attrs": {},
+      "length": 81,
+      "text": " $.blockUI.defaults.overlayCSS = {}; $(function(){ $(\"#tab_comments\").show(); }) "
+    }
+  ],
+  "analytics_hits": [
+    "51.la",
+    "cloudflare-insights"
+  ],
+  "external_domains": [
+    "1jj8.vip",
+    "99jj34.com",
+    "99re.com",
+    "fcw1.site",
+    "gc11mzg.lol",
+    "gdh288.com",
+    "img-game.com",
+    "img30.360buyimg.com",
+    "pp.vpp55.com",
+    "qxx556.com",
+    "sc01.alicdn.com",
+    "sdk.51.la",
+    "static.cloudflareinsights.com",
+    "ttfs.wtyubz.top"
+  ],
+  "forms": [
+    {
+      "action": "https://qyul30.com/search/",
+      "method": "get",
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "q",
+          "placeholder": "搜你想看的",
+          "id": null
+        }
+      ],
+      "buttons": []
+    }
+  ],
+  "form_count": 1,
+  "password_field_count": 0,
+  "link_count": 99,
+  "image_count": 54,
+  "image_srcs_sample": [
+    "https://img-game.com/i/2026/12/03/6b11425a01878.gif",
+    "https://fcw1.site/i/2026/12/18/3j2ppz.gif",
+    "https://fcw1.site/i/2026/12/24/wd8smn.gif",
+    "https://sc01.alicdn.com/kf/U7ac87a12d97840fc8662d4119d8acb09M.png",
+    "https://sc01.alicdn.com/kf/U7ac87a12d97840fc8662d4119d8acb09M.png",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "https://img30.360buyimg.com/popXue/jfs/t1/187408/1/41478/41822/654505a9F42c0e536/309c219404082532.gif",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+  ],
+  "video_count": 0,
+  "videos": [],
+  "sources": [],
+  "icon_links": [],
+  "text_length": 2295,
+  "text_summary": "青娱乐主页 青娱乐主页 地址发布页 注册 登录 开通VIP会员 搜索 主页 最新上线 近期好评 最多播放 VIP视频 项目合作 视频分类 上传 近期热播 反差婊档案 极品小母狗 口过多少根鸡巴 12:27 100% 5小时前 435 和妈妈愉快的性爱周末 18:37 100% 2月前 1 234 和饥渴女友的性爱缠绵直接抱起来猛干 17:22 100% 1月前 1 042 19岁身材苗条的妹子，妹子口活很棒，淫叫声不断，小穴相当紧致 10:57 0% 1年前 1 608 奶球小骚骚带来两个小骚骚小姐妹！让爆乳的那个留下来，让男猪脚【享受双飞的乐趣】，小骚骚被搞一会儿就很多粘稠的白 32:44 0% 1年前 1 626 孤僻美院女生自愿担任尴尬的裸体模特1 38:53 100% 1年前 2 958 在出租车上身旁一个黑丝大长腿骚货美女肉棒实在挡不住硬邦邦 25:15 0% 1年前 3 800 主动与女友商量让别的男人操她 丰满肉体跪爬承受猛烈自己嗷嗷真刺激 25:33 100% 1年前 4 670 超级骚的骚妇给我口交内射 25:48 100% 1年前 3 664 约两个闺蜜在房间里嬉戏打闹香艳风景看的弟弟受不了闯进去揉捏奶子挑逗啪啪 20:10 100% 1年前 3 509 性感网红豆芽姐剧情演绎放学回来的继子偷看父亲和后妈啪啪后趁他出去到后妈房间又操了她 22:02 87% 8年前 259 825 高颜值妹子被操的嗷嗷叫 46:17 0% 5小时前 208 VIP视频 最新的 热播榜 最好评 长视频区 最多评论 收藏最多 诱人萝莉骚穴侍奉无套深插白虎穴 16:03 0% 18小时前 178 甜美外围小少妇自摸肥穴被猛干内射 19:13 0% 18小时前 170 素人女收银员做爱粉穴多汁反差爆表 21:18 0% 18小时前 183 萝莉群骚货被狂野抽插精液漏一地 22:42 0% 18小时前 172 可爱学生妹因生活所迫下海被中出 19:12 0% 18小时前 147 绝美清纯人妻被内射当成发泄工具 16:32 0% 18小时前 236 高颜值女神深喉露脸粉穴榨干你 21:07 0% 18小时前 145 风骚学妹被大鸡巴猛凿淫水不断 21:29 0% 18小时前 140 顶级御姐为了赚钱被猛猛干 21:15 0% 18小时前 143 顶级模特身材魅魔情趣内衣骚穴榨精 17:40 0% 18小时前 150 顶级反差小网红诱惑激情骚气骚气十足 20:37 0% 18小时前 170 纯天然巨乳尤物被金主爸爸随意玩弄 21:06 0% 18小时前 183 更多 最近更新 最新的 热播榜 最好评 长视频区 最多评论 收藏最多 探花郎 遇极品女神疯狂后入输出 15:02 0% 5小时前 305 偷情泄密成都女校长微信群发不雅视频女校长手机被盗和男老师偷情视频泄露 23:33 0% 5小时前 497 与良家少妇偷情 第一次出轨就玩 39:21 0% 5小时前 411 家里人花钱帮进入了大使馆工作为了遮盖身上的纹身每天穿很严实的衣服 24:24 0% 5小时前 252 反差婊档案 极品小母狗 口过多少根鸡巴 12:27 100% 5小时前 435 S级完美身材被富二代各种抽插 纯纯反差婊听声就能射 18:24 0% 5小时前 530 超极品真实18岁校花大一学妹翘课和学长开房啪啪 上位骑乘操的美乳乱颤叫声酥麻 49:50 0% 5小时前 215 巨乳小嫩妹居家大秀 骑着男友的鸡巴摇的奶子乱颤 35:39 0% 5小时前 115 绝美女神换女友4PPUA大神洗脑女孩换兄弟操 28:41 50% 5小时前 605 全国探花铁牛哥酒店约炮网红脸蛋娃娃音的极品外围女被草到快乐呻吟 53:08 0% 5小时前 214 重磅 网盘泄露 大奶肥臀人妻 极品大奶反差婊贵在",
+  "cjk_char_ratio_sample": 0.662,
+  "keyword_hits": {
+    "weifile": 2,
+    "wtyubz": 1,
+    "iframe": 2
+  },
+  "suspicious_snippets": [
+    "pplication/rss+xml\"/> <link href=\"https://qyul30.com\" rel=\"canonical\"/> </head> <body> <div class=\"content\"> <iframe src=\"https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html\" style=\"position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;top:-9999px;\"></i"
+  ],
+  "parse_errors": [],
+  "decoded_encoding": "UTF-8",
+  "body_file": "3/evidence/http/lure/pages/qyul30_root.html"
+}

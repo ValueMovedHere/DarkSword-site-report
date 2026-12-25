@@ -1,0 +1,22 @@
+[
+	{
+		"id": "18402549686",
+		"tbs_sha256": "6239b28ec3661c97ae80276be7d412770e24c24e7d3205910cd950dabc412173",
+		"cert_sha256": "0071d60a4077192b2c22d250b389ab30fcabe34fec7bbad9bf6e137cb680cf7f",
+		"dns_names": [
+			"*.sddfgth.top",
+			"sddfgth.top"
+		],
+		"pubkey_sha256": "baa008b2809b84785d3d45ed7575c92ffb3671806eda8fcf8d4936cf073d860c",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-11-15T19:25:02Z",
+		"not_after": "2027-02-13T19:25:01Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

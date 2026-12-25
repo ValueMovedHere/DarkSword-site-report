@@ -1,0 +1,24 @@
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Connection: keep-alive
+Set-Cookie: acw_tc=a3b54ee617982145243436048d320ccc94e77898d07fc82e99e741e3a9;path=/;HttpOnly;Max-Age=3600
+Set-Cookie: cdn_sec_tc=a3b54ee617982145243436048d320ccc94e77898d07fc82e99e741e3a9;path=/;HttpOnly;Max-Age=3600
+Content-Encoding: gzip
+Date: Fri, 25 Dec 2026 16:02:04 GMT
+ETag: W/"6b2ba6ab-d68db"
+Last-Modified: Wed, 23 Dec 2026 10:47:07 GMT
+Vary: Accept-Encoding
+via: ens-cache5.l2hk11[79,0,DP], ens-cache5.l2hk11[80,79,200-0,M], ens-cache28.l2hk11[82,0], ens-cache9.hk24[83,0,DP], ens-cache9.hk24[83,83,200-0,M], ens-cache21.hk24[86,0]
+Strict-Transport-Security: max-age=31536000
+Ali-Swift-Global-Savetime: 1798214524
+X-Site-Cache-Status: BYPASS
+X-Swift-SaveTime: Fri, 25 Dec 2026 16:02:04 GMT
+X-Swift-CacheTime: 0
+Cache-Control: no-cache
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: *
+Access-Control-Allow-Headers: *
+Timing-Allow-Origin: *
+EagleId: a3b54ee617982145243436048d
+

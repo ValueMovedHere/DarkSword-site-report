@@ -1,0 +1,11 @@
+# queried_at_utc=2026-12-25T15:48:54Z cmd=dig @1.1.1.1 -x 64.32.9.195
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 56416
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; ANSWER SECTION:
+195.9.32.64.in-addr.arpa. 28800	IN	PTR	customer.sharktech.net.
+
+

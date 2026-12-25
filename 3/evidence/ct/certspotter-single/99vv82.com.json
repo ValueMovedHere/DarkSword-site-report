@@ -1,0 +1,62 @@
+[
+	{
+		"id": "17581170286",
+		"tbs_sha256": "02b5196595d6fd9e10ffdfa2ef06f6190f496f8e03274f35692199f2ef5ace4e",
+		"cert_sha256": "5452231bee40ad075c2a691aea17896efdf120caba428f21d01dfba076b81e15",
+		"dns_names": [
+			"*.99vv82.com",
+			"99vv82.com"
+		],
+		"pubkey_sha256": "61d14382396e3d320ab67561111e2d9c76f719b3513498057ae520bf4330c48b",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-10-04T14:48:09Z",
+		"not_after": "2027-01-02T14:48:08Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17773319262",
+		"tbs_sha256": "d047806cf8c0983e1cc68994ddc2fe5a6398659ee3e2f8b503f18ea4fda7b528",
+		"cert_sha256": "2720e95af21bfbec967d0bbd6bc54c117d59af77726e99590ce83bec05457217",
+		"dns_names": [
+			"*.99vv82.com",
+			"99vv82.com"
+		],
+		"pubkey_sha256": "43a04cd8d245b84ea93c7dc27eb7f5443e10cc0072e5db845f063935742ac378",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-14T02:47:06Z",
+		"not_after": "2027-01-12T03:44:50Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18968587183",
+		"tbs_sha256": "ffd233667f654fd7ea297d45a6077b50f2793bb4445f2bf9fcf3d4de9077affa",
+		"cert_sha256": "15e6b6ad36dff97e92c9e6ef76170eb99ad5bb899e438748070538650c566168",
+		"dns_names": [
+			"*.99vv82.com",
+			"99vv82.com"
+		],
+		"pubkey_sha256": "12e62b3bc979a8ab70989f6c042fe3a0e8bd21c16d17e1342ef86fd9212e74fa",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-12-12T03:22:28Z",
+		"not_after": "2027-02-10T02:21:03Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

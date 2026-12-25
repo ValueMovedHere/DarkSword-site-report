@@ -1,0 +1,48 @@
+=== PHASE cloak start 2026-12-25T15:51:55Z
+ua_gepvh_video_iphone_18_7: 200 size=5451 sha=a57499a32cacd505 ct=text/html ce=br
+ua_gepvh_video_iphone_17_0: 200 size=5451 sha=a57499a32cacd505 ct=text/html ce=br
+ua_gepvh_video_iphone_19_0: 200 size=5451 sha=a57499a32cacd505 ct=text/html ce=br
+ua_gepvh_video_desktop_chrome: 200 size=5451 sha=a57499a32cacd505 ct=text/html ce=br
+ua_gepvh_video_googlebot: 200 size=5451 sha=a57499a32cacd505 ct=text/html ce=br
+ua_gepvh_video_curl_default: 200 size=5084 sha=0c3955de7a7baa28 ct=text/html ce=None
+ua_gepvh_video_empty_ua: 200 size=5451 sha=a57499a32cacd505 ct=text/html ce=br
+ua_tf_weifile_iphone_18_7: 200 size=2619 sha=cbd2c4cd48e0f1ed ct=text/html ce=gzip
+ua_tf_weifile_iphone_17_0: 200 size=2619 sha=cbd2c4cd48e0f1ed ct=text/html ce=gzip
+ua_tf_weifile_iphone_19_0: 200 size=2619 sha=cbd2c4cd48e0f1ed ct=text/html ce=gzip
+ua_tf_weifile_desktop_chrome: 200 size=2619 sha=cbd2c4cd48e0f1ed ct=text/html ce=gzip
+ua_tf_weifile_googlebot: 200 size=2619 sha=cbd2c4cd48e0f1ed ct=text/html ce=gzip
+ua_tf_weifile_curl_default: 200 size=2619 sha=cbd2c4cd48e0f1ed ct=text/html ce=None
+ua_tf_weifile_empty_ua: 200 size=2619 sha=cbd2c4cd48e0f1ed ct=text/html ce=gzip
+ua_tf_frame_c_iphone_18_7: 200 size=3186 sha=62fd9708c4d651de ct=text/html ce=gzip
+ua_tf_frame_c_iphone_17_0: 200 size=3186 sha=62fd9708c4d651de ct=text/html ce=gzip
+ua_tf_frame_c_iphone_19_0: 200 size=3186 sha=62fd9708c4d651de ct=text/html ce=gzip
+ua_tf_frame_c_desktop_chrome: 200 size=3186 sha=62fd9708c4d651de ct=text/html ce=gzip
+ua_tf_frame_c_googlebot: 200 size=3186 sha=62fd9708c4d651de ct=text/html ce=gzip
+ua_tf_frame_c_curl_default: 200 size=3186 sha=62fd9708c4d651de ct=text/html ce=None
+ua_tf_frame_c_empty_ua: 200 size=3186 sha=62fd9708c4d651de ct=text/html ce=gzip
+ua_tf_pe_worker_iphone_18_7: 200 size=878811 sha=ba3ff8722274748a ct=application/javascript ce=gzip
+ua_tf_pe_worker_iphone_17_0: 200 size=878811 sha=ba3ff8722274748a ct=application/javascript ce=gzip
+ua_tf_pe_worker_iphone_19_0: 200 size=878811 sha=ba3ff8722274748a ct=application/javascript ce=gzip
+ua_tf_pe_worker_desktop_chrome: 200 size=878811 sha=ba3ff8722274748a ct=application/javascript ce=gzip
+ua_tf_pe_worker_googlebot: 200 size=878811 sha=ba3ff8722274748a ct=application/javascript ce=gzip
+ua_tf_pe_worker_curl_default: 200 size=878811 sha=ba3ff8722274748a ct=application/javascript ce=None
+ua_tf_pe_worker_empty_ua: 200 size=878811 sha=ba3ff8722274748a ct=application/javascript ce=gzip
+ref_frame_gepvh: 200 size=3186 sha=62fd9708c4d651de
+ref_frame_weifile: 200 size=3186 sha=62fd9708c4d651de
+ref_frame_wrong: 200 size=3186 sha=62fd9708c4d651de
+ref_rce_loader_correct: 200 size=15698 sha=ef401bdb3c1164e1
+ref_rce_loader_wrong: 200 size=15698 sha=ef401bdb3c1164e1
+ref_pe_worker_correct: 200 size=878811 sha=ba3ff8722274748a
+ref_pe_worker_wrong: 200 size=878811 sha=ba3ff8722274748a
+ref_weifile_gepvh: 200 size=2619 sha=cbd2c4cd48e0f1ed
+ref_weifile_wrong: 200 size=2619 sha=cbd2c4cd48e0f1ed
+head_gepvh_49646_video: 200 ct=text/html len=None etag=None lastmod=None
+head_tf_weifile: 200 ct=text/html len=None etag=W/"6aec40b8-a3b" lastmod=Thu, 05 Nov 2026 08:39:20 GMT
+head_tf_frame_c: 200 ct=text/html len=None etag=W/"6ab63509-c72" lastmod=Fri, 25 Sep 2026 08:47:05 GMT
+--- /hit cookie-jar behaviour sequence 2026-12-25T15:52:55Z
+hitsq_1_weifile_before: 200 sha=cbd2c4cd48e0f1ed set-cookie=2
+hitsq_2_hit_bare: 200 sha=ef1955ae757c8b96 set-cookie=0
+hitsq_3_weifile_after: 200 sha=cbd2c4cd48e0f1ed set-cookie=0
+hitsq_4_frame_after: 200 sha=62fd9708c4d651de set-cookie=0
+hitsq_5_pe_worker_head_after: 200 sha=af08c865c2d65364 set-cookie=0
+=== PHASE cloak done 2026-12-25T15:53:01Z

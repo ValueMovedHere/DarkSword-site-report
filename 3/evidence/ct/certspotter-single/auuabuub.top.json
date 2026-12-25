@@ -1,0 +1,42 @@
+[
+	{
+		"id": "18790359836",
+		"tbs_sha256": "d57a5e44902eed323f955be6b9a938ea8e8ff3b571a8c081d904413a2cc9bf6a",
+		"cert_sha256": "1e12a08fd013eb8ef577f919b29aa989e330139bf66451a93ca3987d8779ccd8",
+		"dns_names": [
+			"auuabuub.top",
+			"www.auuabuub.top"
+		],
+		"pubkey_sha256": "51881e896b7cebdbc5d943bfdde0d37b53bfe4ca03e18f59d166c995f5eec311",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-12-03T13:20:10Z",
+		"not_after": "2027-03-03T13:20:09Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18790367107",
+		"tbs_sha256": "b0f4c41cb4692b2b7085680ec18e16387da58a837bc4ba803d77c1cbfcbbe0dd",
+		"cert_sha256": "b3ec48644da462b7814be20785774af7eb3aaae3d1bc50ffb42885005991f1ef",
+		"dns_names": [
+			"auuabuub.top",
+			"www.auuabuub.top"
+		],
+		"pubkey_sha256": "4d27ac7ec981d98802f8b2abea15b65fb22fe217ad80431f6ff284887b3e7ef8",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-03T13:20:55Z",
+		"not_after": "2027-03-03T13:20:54Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

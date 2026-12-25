@@ -1,0 +1,581 @@
+{
+ "collected_utc": "2026-12-25T15:42:28.363631Z",
+ "names": {
+  "37ole7no82xtgse.icu": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "37ole7no82xtgse.icu.",
+       "type": 1,
+       "TTL": 600,
+       "data": "3.0.239.81"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "37ole7no82xtgse.icu",
+       "type": 1,
+       "TTL": 514,
+       "data": "3.0.239.81"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "37ole7no82xtgse.icu.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "37ole7no82xtgse.icu",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "37ole7no82xtgse.icu.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "37ole7no82xtgse.icu",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600"
+      }
+     ]
+    }
+   }
+  },
+  "ryh0o60i5lem3xs.icu": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "ryh0o60i5lem3xs.icu.",
+       "type": 1,
+       "TTL": 600,
+       "data": "3.0.239.81"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "ryh0o60i5lem3xs.icu",
+       "type": 1,
+       "TTL": 600,
+       "data": "3.0.239.81"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "ryh0o60i5lem3xs.icu.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "ryh0o60i5lem3xs.icu",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "ryh0o60i5lem3xs.icu.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "ryh0o60i5lem3xs.icu",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600"
+      }
+     ]
+    }
+   }
+  },
+  "asfdgf.kjd-ptd.com": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "asfdgf.kjd-ptd.com.",
+       "type": 1,
+       "TTL": 600,
+       "data": "3.0.239.81"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "asfdgf.kjd-ptd.com",
+       "type": 1,
+       "TTL": 600,
+       "data": "3.0.239.81"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    }
+   }
+  },
+  "kjd-ptd.com": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-NS": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 2,
+       "TTL": 21600,
+       "data": "b.share-dns.net."
+      },
+      {
+       "name": "kjd-ptd.com.",
+       "type": 2,
+       "TTL": 21600,
+       "data": "a.share-dns.com."
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-NS": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 2,
+       "TTL": 86400,
+       "data": "a.share-dns.com."
+      },
+      {
+       "name": "kjd-ptd.com",
+       "type": 2,
+       "TTL": 86400,
+       "data": "b.share-dns.net."
+      }
+     ],
+     "Authority": []
+    }
+   }
+  },
+  "back-sh-d.kjd-ptd.com": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    }
+   }
+  },
+  "file-sh-d.kjd-ptd.com": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    }
+   }
+  },
+  "merww-sh-d.kjd-ptd.com": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "ips": {}
+}

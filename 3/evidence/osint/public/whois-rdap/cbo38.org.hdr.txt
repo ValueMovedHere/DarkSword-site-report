@@ -1,0 +1,30 @@
+HTTP/2 302 
+date: Fri, 25 Dec 2026 15:58:41 GMT
+content-type: text/html
+location: https://rdap.publicinterestregistry.org/rdap/domain/cbo38.org
+access-control-allow-origin: *
+server: cloudflare
+expires: Sat, 26 Dec 2026 03:58:41 GMT
+cache-control: public, max-age=28800
+referrer-policy: origin
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+via: 1.1 fly.io, 1.1 fly.io
+fly-request-id: 01MAPYT13AHV9J50CD45SRSK6H-nrt
+cf-cache-status: MISS
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=U3sf2qqzw3hks6mVRHqFlhOgXM7SVgxvksE2Ys5gQjMLwEw8JJt3UcwXdXLyc4FrVGyMNMjA%2FevJKHcvHNEsKafHi2nDPkrGhlOs1jGxF2Fsrd068CgNREjnCg%3D%3D"}]}
+cf-ray: a6f90c73ad5fe2ee-HKG
+alt-svc: h3=":443"; ma=86400
+
+HTTP/2 200 
+date: Fri, 25 Dec 2026 15:58:42 GMT
+content-type: application/rdap+json
+content-length: 7236
+server: cloudflare
+access-control-allow-origin: *
+x-envoy-upstream-service-time: 12
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=4ZwTj802SgRfxfp.QVPcGL.JFQvwI4GHXOrin5Nx5co-1798214322.4892447-1.0.1.1-fU61jDAXFAHGT0GQUEqMEUypW.HNMuWwIMHK7N8vwoWn3_UHdtZlVHP8OAt9WSE0.marARD36QK9eg3_Y8ea4RXRbgrGs0TJCtVGkExj4HHo4V9t.NBkzjNgu5ui8qtu; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=publicinterestregistry.org; Expires=Fri, 25 Dec 2026 16:28:42 GMT
+cf-ray: a6f90c7b88bd02b2-HKG
+

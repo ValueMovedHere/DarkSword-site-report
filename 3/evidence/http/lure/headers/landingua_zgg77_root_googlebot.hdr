@@ -1,0 +1,13 @@
+HTTP/2 301 
+date: Fri, 25 Dec 2026 15:53:54 GMT
+content-type: text/html
+location: https://www.zgg77.com/
+server: cloudflare
+cf-cache-status: DYNAMIC
+server-timing: cfCacheStatus;desc="DYNAMIC"
+server-timing: cfEdge;dur=44,cfOrigin;dur=579
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Oy2h7h5nkbJT7oPtk3i92zU2vw4IMKb3WChJsMK0rKuqivl1e4ytFEVyxbuHFXAAYcNGaedZ37BR9O6Y3cFNx5TQhpSrVvp9uR8dNUIUzRNtQ4zys1K8R6y6ODo%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a6f905713a4f8554-HKG
+alt-svc: h3=":443"; ma=86400
+

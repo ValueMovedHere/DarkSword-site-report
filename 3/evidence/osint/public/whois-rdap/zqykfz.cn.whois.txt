@@ -1,0 +1,11 @@
+Domain Name: zqykfz.cn
+ROID: 20250605s10001s66310397-cn
+Domain Status: ok
+Registrant: 湖北省鹿卧屿网络科技有限公司
+Registrant Contact Email: 477454251@qq.com
+Sponsoring Registrar: 阿里云计算有限公司（万网）
+Name Server: dns25.hichina.com
+Name Server: dns26.hichina.com
+Registration Time: 2025-06-05 19:15:57
+Expiration Time: 2028-06-05 19:15:57
+DNSSEC: unsigned

@@ -1,0 +1,45 @@
+REQ admin-main-hsykfz-asset-index-js https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0index.DG2GdEDd.js
+  -> 200 119.13.90.233 1300693 
+REQ admin-main-hsykfz-asset-index-css https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0index.CdXrMnPY.css
+  -> 200 119.13.90.233 395173 
+REQ admin-main-hsykfz-asset-polyfills https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0polyfills-legacy.Cmke2Uj4.js
+  -> 200 119.13.90.233 177836 
+REQ admin-main-hsykfz-asset-index-legacy https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0index-legacy.aQG_MH4j.js
+  -> 200 119.13.90.233 1832129 
+REQ admin-main-shebvb-asset-index-js https://admin-main.shebvb.cn/assets/087AC4D233B64EB0index.Ccgb_cGM.js
+  -> 200 119.13.125.119 1300693 
+REQ admin-main-shebvb-asset-index-css https://admin-main.shebvb.cn/assets/087AC4D233B64EB0index.CdXrMnPY.css
+  -> 200 119.13.125.119 395173 
+REQ admin-main-shebvb-asset-index-legacy https://admin-main.shebvb.cn/assets/087AC4D233B64EB0index-legacy.BsyNvpoI.js
+  -> 200 119.13.125.119 1832129 
+REQ admin-sh-a-hsykfz-config-js https://admin-sh-a.hsykfz.cn/tsdd-config.js
+  -> 200 94.74.105.12 103 
+REQ admin-sh-a-hsykfz-asset-index-js https://admin-sh-a.hsykfz.cn/static/js/index-3fd1219c.js
+  -> 200 94.74.105.12 2890955 
+REQ admin-sh-a-hsykfz-asset-vue-js https://admin-sh-a.hsykfz.cn/static/js/vue-85c3a2bb.js
+  -> 200 94.74.105.12 1139683 
+REQ admin-sh-a-hsykfz-asset-style-css https://admin-sh-a.hsykfz.cn/static/css/style-db754563.css
+  -> 200 94.74.105.12 423885 
+REQ admin-sh-a-hsykfz-asset-logo-png https://admin-sh-a.hsykfz.cn/logo.png
+  -> 200 94.74.105.12 21096 
+REQ admin-sh-a-shebvb-config-js https://admin-sh-a.shebvb.cn/tsdd-config.js
+  -> 200 94.74.125.84 103 
+REQ admin-sh-a-shebvb-asset-index-js https://admin-sh-a.shebvb.cn/static/js/index-3fd1219c.js
+  -> 200 94.74.125.84 2890955 
+REQ admin-sh-a-shebvb-asset-vue-js https://admin-sh-a.shebvb.cn/static/js/vue-85c3a2bb.js
+  -> 200 94.74.125.84 1139683 
+REQ admin-sh-a-shebvb-asset-style-css https://admin-sh-a.shebvb.cn/static/css/style-db754563.css
+  -> 200 94.74.125.84 423885 
+REQ admin-sh-a-shebvb-asset-logo-png https://admin-sh-a.shebvb.cn/logo.png
+  -> 200 94.74.125.84 21096 
+REQ file-sh-a-hsykfz-minio-main-js http://file-sh-a.hsykfz.cn:9001/static/js/main.bb7c7604.js
+  -> 200 94.74.105.12 2419831 
+REQ file-sh-a-hsykfz-minio-main-css http://file-sh-a.hsykfz.cn:9001/static/css/main.e60e4760.css
+  -> 200 94.74.105.12 1427 
+REQ file-sh-a-hsykfz-minio-manifest http://file-sh-a.hsykfz.cn:9001/manifest.json
+  -> 200 94.74.105.12 980 
+REQ file-sh-a-shebvb-minio-main-js http://file-sh-a.shebvb.cn:9001/static/js/main.bb7c7604.js
+  -> 200 94.74.125.84 2419831 
+REQ file-sh-a-shebvb-minio-manifest http://file-sh-a.shebvb.cn:9001/manifest.json
+  -> 200 94.74.125.84 980 
+DONE 2026-12-25T15:58:41.361132Z total_requests= 108

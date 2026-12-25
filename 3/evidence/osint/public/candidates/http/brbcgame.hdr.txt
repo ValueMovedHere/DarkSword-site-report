@@ -1,0 +1,12 @@
+HTTP/2 200 
+date: Fri, 25 Dec 2026 15:56:14 GMT
+content-type: text/html
+server: cloudflare
+last-modified: Sun, 06 Dec 2026 12:46:46 GMT
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+vary: Accept-Encoding
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2FyEIbvf%2FRhZMQZ8dVCeJG%2FG8mP1WpkTjUPSCPuL77sBXe77kKIDWnQiYrWjk0oxhbTKYeGpvLf8trZMFavn6E%2FW8Evdi7FEEt0BRkQSsu9ZfmBzm4ehUtZmUjuvLt8fi5PC%2Fmt3x0fGtvsk%3D"}]}
+cf-cache-status: DYNAMIC
+cf-ray: a6f908dd0ef5106b-HKG
+alt-svc: h3=":443"; ma=86400
+

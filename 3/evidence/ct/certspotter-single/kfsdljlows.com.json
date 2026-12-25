@@ -1,0 +1,167 @@
+[
+	{
+		"id": "17607150821",
+		"tbs_sha256": "28f338277bb501de99c3fef796519011e0b2cb4a3ad97b2cb6e9630b8521e6a1",
+		"cert_sha256": "a7b47359da47f8ace194d44718926e9ec74f1ce9e9d91346a2477e62e2cb379c",
+		"dns_names": [
+			"3llqm27abwpzmfd.icu",
+			"admin.capssk888.com",
+			"jx9adrpc5z8094di7.net",
+			"kfsdljlows.com",
+			"mnskal.cc",
+			"user.capssk888.com",
+			"www.jx9adrpc5z8094di7.net",
+			"zydrlfynoptx9aw.icu"
+		],
+		"pubkey_sha256": "17f49ebba2ca8895029e0f65985c68cfebf1a3f2129450900ad03cea3557518d",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-10-05T20:56:11Z",
+		"not_after": "2027-01-03T20:56:10Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17852929590",
+		"tbs_sha256": "646193603d63c7cfef6509091631057b853611d96d4399a7591c0a18af9a2351",
+		"cert_sha256": "b2a44dd59930d88adcebbc14df7a62eadb88d3fc2b9cccc722539983c5825bcf",
+		"dns_names": [
+			"1whl5ukv-r46tz61y.cc",
+			"3llqm27abwpzmfd.icu",
+			"admin.capssk888.com",
+			"jx9adrpc5z8094di7.net",
+			"kfsdljlows.com",
+			"mnskal.cc",
+			"user.capssk888.com",
+			"www.1whl5ukv-r46tz61y.cc",
+			"www.jx9adrpc5z8094di7.net",
+			"zydrlfynoptx9aw.icu"
+		],
+		"pubkey_sha256": "6a2e0b81d9bbf8519d441bced81dfaea1e511c84470ea74177301e47a352522c",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-10-18T14:17:55Z",
+		"not_after": "2027-01-16T14:17:54Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18134545412",
+		"tbs_sha256": "132a25d2ab49a8f9d24413b93efb7bb24b34ab0a18b806e5cc237c2c938b1f62",
+		"cert_sha256": "85b649595faa0c0c5d84d29cb1e03532ecb3afd0563d779922d6fdf101433606",
+		"dns_names": [
+			"1whl5ukv-r46tz61y.cc",
+			"3llqm27abwpzmfd.icu",
+			"abcpskstatic.com",
+			"admin.capssk888.com",
+			"admin.kusodhqadmin.xyz",
+			"jx9adrpc5z8094di7.net",
+			"kfsdljlows.com",
+			"mnskal.cc",
+			"user.capssk888.com",
+			"user.hjslqeqagent.xyz",
+			"www.1whl5ukv-r46tz61y.cc",
+			"www.jx9adrpc5z8094di7.net",
+			"zydrlfynoptx9aw.icu"
+		],
+		"pubkey_sha256": "ee914ba1221cb721a468ff1be1bc7f885d9494b90f487e8948af6c28c5808e8d",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-11-02T19:38:49Z",
+		"not_after": "2027-01-31T19:38:48Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18276163347",
+		"tbs_sha256": "2413cbdb2cfafde69f5d74712ef59e203ba107494d43a1918f74642706cc946c",
+		"cert_sha256": "cfc8b7c22881de67ad7b049ae663442d736f1d0f9ee84736901c7d528bafe5ea",
+		"dns_names": [
+			"*.kfsdljlows.com",
+			"kfsdljlows.com"
+		],
+		"pubkey_sha256": "080b1daeba3494343889043c06f667cc204b36fd330bd996ed1024f3f0ae3385",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-11-09T19:13:38Z",
+		"not_after": "2027-02-07T19:13:37Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18276255058",
+		"tbs_sha256": "384c05e33601675c375f583649d49767e4810106d0ffa43e20495074e7588d69",
+		"cert_sha256": "f70af450aa18e995964965f97f06c7000ab9b84c8ee50b4b6601c96aa513571a",
+		"dns_names": [
+			"*.kfsdljlows.com",
+			"kfsdljlows.com"
+		],
+		"pubkey_sha256": "650365705c7797e0087608bf99ee7bec948cdcaf289b7ee1915826fd39b56d84",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-11-09T19:19:37Z",
+		"not_after": "2027-02-07T19:19:36Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18471682611",
+		"tbs_sha256": "84c83932ff21e912a2fb128e6ebdec6a1827b81bc2067da48829f33b25ffea62",
+		"cert_sha256": "d2c1f9e021b32fd7cd6904e0cac1743e8d4331399e3a5728509eeddc12242d4d",
+		"dns_names": [
+			"*.kfsdljlows.com",
+			"kfsdljlows.com"
+		],
+		"pubkey_sha256": "64516bf7cf5f5d856a1a13517d6d68e5bf480f8f5041af93968e8fbfc51118d7",
+		"issuer": {
+			"friendly_name": "Sectigo",
+			"pubkey_sha256": "6526a0bc3ce396d2e47b05c406e0f1233a56fdda55c3526ebef99dd21864cdd6",
+			"name": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+		},
+		"not_before": "2026-11-18T00:00:00Z",
+		"not_after": "2027-02-16T19:42:35Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18472134228",
+		"tbs_sha256": "76dfcb31874b59ff51eb43e73cf5c473957c48eff47c6e8dfe6d5bbc54f8f3a7",
+		"cert_sha256": "887ef14223b948cbb9d6860cfe34ea8706d16727aa3daf2625d1db5a4080d14e",
+		"dns_names": [
+			"*.kfsdljlows.com",
+			"kfsdljlows.com"
+		],
+		"pubkey_sha256": "ddaa1ccbbe82d79d8abb83ef0f5340ff400aad1046bbe9dcba55657fd5a79208",
+		"issuer": {
+			"friendly_name": "Sectigo",
+			"pubkey_sha256": "6526a0bc3ce396d2e47b05c406e0f1233a56fdda55c3526ebef99dd21864cdd6",
+			"name": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+		},
+		"not_before": "2026-11-18T00:00:00Z",
+		"not_after": "2027-02-16T19:57:50Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

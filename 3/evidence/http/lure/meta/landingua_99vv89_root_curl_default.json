@@ -1,0 +1,155 @@
+{
+  "obs_id": "landingua_99vv89_root_curl_default",
+  "phase": "lure",
+  "timestamp_utc": "2026-12-25T15:53:47Z",
+  "request": {
+    "method": "GET",
+    "url": "https://99vv89.com/",
+    "follow_redirects": true,
+    "user_agent_profile": "curl_default",
+    "referer": null,
+    "notes": "landing extra UA check 99vv89_root curl_default"
+  },
+  "hops": [
+    {
+      "hop": 0,
+      "timestamp_utc_start": "2026-12-25T15:53:47Z",
+      "timestamp_utc_end": "2026-12-25T15:53:49Z",
+      "request_url": "https://99vv89.com/",
+      "method": "GET",
+      "status": 200,
+      "status_line": "HTTP/2 200",
+      "headers_file": "3/evidence/http/lure/headers/landingua_99vv89_root_curl_default.hdr",
+      "headers": {
+        "server": [
+          "nginx"
+        ],
+        "date": [
+          "Fri, 25 Dec 2026 15:53:48 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "PHP/7.4.33"
+        ],
+        "set-cookie": [
+          "PHPSESSID=p9dio8gbo2g8ikrdeocn4i5na5; path=/; domain=.99vv89.com; SameSite=Lax"
+        ],
+        "expires": [
+          "Thu, 19 Nov 1981 08:52:00 GMT"
+        ],
+        "cache-control": [
+          "no-store, no-cache, must-revalidate"
+        ],
+        "pragma": [
+          "no-cache"
+        ]
+      },
+      "http_version": "2",
+      "remote_ip": "64.32.9.195",
+      "remote_port": "443",
+      "ssl_verify_result": "0",
+      "wire_size_download": "89473",
+      "body_wire_or_tmp_size": 89473,
+      "body_size": 89473,
+      "body_sha256": "5fe6444158f968ad2e0e85d078cc3786a5ae35991f126ba7e1d92c22168d2344",
+      "content_type": "text/html; charset=utf-8",
+      "location": null,
+      "etag": null,
+      "last_modified": null,
+      "server": "nginx",
+      "via": null,
+      "set_cookie": [
+        "PHPSESSID=p9dio8gbo2g8ikrdeocn4i5na5; path=/; domain=.99vv89.com; SameSite=Lax"
+      ],
+      "curl": {
+        "curl_rc": 0,
+        "curl_stderr": "",
+        "elapsed_s": 2.067,
+        "method": "GET",
+        "sent_headers": {
+          "User-Agent": "(curl default)"
+        }
+      },
+      "body_file": "3/evidence/http/lure/ua/landingua_99vv89_root_curl_default.html",
+      "body_saved": true,
+      "body_name": "landingua_99vv89_root_curl_default.html"
+    }
+  ],
+  "final": {
+    "hop": 0,
+    "timestamp_utc_start": "2026-12-25T15:53:47Z",
+    "timestamp_utc_end": "2026-12-25T15:53:49Z",
+    "request_url": "https://99vv89.com/",
+    "method": "GET",
+    "status": 200,
+    "status_line": "HTTP/2 200",
+    "headers_file": "3/evidence/http/lure/headers/landingua_99vv89_root_curl_default.hdr",
+    "headers": {
+      "server": [
+        "nginx"
+      ],
+      "date": [
+        "Fri, 25 Dec 2026 15:53:48 GMT"
+      ],
+      "content-type": [
+        "text/html; charset=utf-8"
+      ],
+      "vary": [
+        "Accept-Encoding"
+      ],
+      "x-powered-by": [
+        "PHP/7.4.33"
+      ],
+      "set-cookie": [
+        "PHPSESSID=p9dio8gbo2g8ikrdeocn4i5na5; path=/; domain=.99vv89.com; SameSite=Lax"
+      ],
+      "expires": [
+        "Thu, 19 Nov 1981 08:52:00 GMT"
+      ],
+      "cache-control": [
+        "no-store, no-cache, must-revalidate"
+      ],
+      "pragma": [
+        "no-cache"
+      ]
+    },
+    "http_version": "2",
+    "remote_ip": "64.32.9.195",
+    "remote_port": "443",
+    "ssl_verify_result": "0",
+    "wire_size_download": "89473",
+    "body_wire_or_tmp_size": 89473,
+    "body_size": 89473,
+    "body_sha256": "5fe6444158f968ad2e0e85d078cc3786a5ae35991f126ba7e1d92c22168d2344",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "etag": null,
+    "last_modified": null,
+    "server": "nginx",
+    "via": null,
+    "set_cookie": [
+      "PHPSESSID=p9dio8gbo2g8ikrdeocn4i5na5; path=/; domain=.99vv89.com; SameSite=Lax"
+    ],
+    "curl": {
+      "curl_rc": 0,
+      "curl_stderr": "",
+      "elapsed_s": 2.067,
+      "method": "GET",
+      "sent_headers": {
+        "User-Agent": "(curl default)"
+      }
+    },
+    "body_file": "3/evidence/http/lure/ua/landingua_99vv89_root_curl_default.html",
+    "body_saved": true,
+    "body_name": "landingua_99vv89_root_curl_default.html"
+  },
+  "redirect_chain": [
+    "https://99vv89.com/"
+  ],
+  "final_url": "https://99vv89.com/"
+}

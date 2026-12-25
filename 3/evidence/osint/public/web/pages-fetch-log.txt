@@ -1,0 +1,7 @@
+2026-12-25T15:53:41Z virustotal-blog http=200 size=139936 url=https://blog.virustotal.com/2026/12/CorunaDarkSwordiOSDec26_0733860851.html
+2026-12-25T15:53:45Z scanmalware-weifile http=200 size=144940 url=https://scanmalware.com/result/4ec4d988-d925-418d-ac60-fa3c9425850e
+2026-12-25T15:53:49Z kaspersky-pr http=200 size=397746 url=https://www.kaspersky.com/about/press-releases/kaspersky-uncovers-iphone-attacks-using-coruna-and-darksword-to-steal-cryptocurrency-and-hijack-instagram-and-telegram-accounts
+2026-12-25T15:53:56Z gtig-darksword http=200 size=416788 url=https://cloud.google.com/blog/topics/threat-intelligence/darksword-ios-exploit-chain
+2026-12-25T15:54:03Z github-valuemovedhere http=200 size=257897 url=https://github.com/ValueMovedHere/DarkSword-site-report
+2026-12-25T15:54:09Z phishdestroy-kii http=200 size=200463 url=https://phishdestroy.io/domain/kii-airdrop.com/
+2026-12-25T15:54:13Z gridinsoft-tf-dzhkfz http=403 size=5277 url=https://fr.gridinsoft.com/online-virus-scanner/url/tf-dzhkfz-cn

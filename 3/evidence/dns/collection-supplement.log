@@ -1,0 +1,14 @@
+=== supplement start 2026-12-25T15:59:57Z tasks_per_source=200 ===
+2026-12-25T16:00:55Z doh_cloudflare: 50/200 last=hgp.i9top.com AAAA rcode=NOERROR
+2026-12-25T16:00:57Z doh_google: 50/200 last=hgp.i9top.com AAAA rcode=NOERROR
+2026-12-25T16:01:00Z dig_1.1.1.1: 50/200 last=hgp.i9top.com AAAA rcode=NOERROR
+2026-12-25T16:01:51Z doh_cloudflare: 100/200 last=seddatat.shop NS rcode=NOERROR
+2026-12-25T16:01:53Z doh_google: 100/200 last=seddatat.shop NS rcode=NOERROR
+2026-12-25T16:01:58Z dig_1.1.1.1: 100/200 last=seddatat.shop NS rcode=NOERROR
+2026-12-25T16:02:45Z doh_cloudflare: 150/200 last=jcimdkrj7hp1qv4.icu TXT rcode=NOERROR
+2026-12-25T16:02:49Z doh_google: 150/200 last=jcimdkrj7hp1qv4.icu TXT rcode=NOERROR
+2026-12-25T16:02:51Z dig_1.1.1.1: 150/200 last=jcimdkrj7hp1qv4.icu TXT rcode=NOERROR
+2026-12-25T16:03:40Z doh_cloudflare: 200/200 last=meetyou.lol CAA rcode=NOERROR
+2026-12-25T16:03:42Z doh_google: 200/200 last=meetyou.lol CAA rcode=NOERROR
+2026-12-25T16:03:44Z dig_1.1.1.1: 200/200 last=meetyou.lol CAA rcode=NOERROR
+=== supplement done 2026-12-25T16:03:45Z ===

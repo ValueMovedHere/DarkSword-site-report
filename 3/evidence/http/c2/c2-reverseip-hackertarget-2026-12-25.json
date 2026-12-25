@@ -1,0 +1,14 @@
+{
+ "collected_utc": "2026-12-25T15:56:13.074842+00:00",
+ "source": "https://api.hackertarget.com/reverseiplookup/?q=<ip>",
+ "results": {
+  "3.0.239.81": {
+   "http_status": 200,
+   "text": "ec2-3-0-239-81.ap-southeast-1.compute.amazonaws.com"
+  },
+  "54.254.139.54": {
+   "http_status": 200,
+   "text": "ec2-54-254-139-54.ap-southeast-1.compute.amazonaws.com"
+  }
+ }
+}

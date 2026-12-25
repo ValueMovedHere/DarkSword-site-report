@@ -1,0 +1,163 @@
+{
+ "collected_start_utc": "2026-12-25T16:02:28.205526Z",
+ "source": "https://dns.google/resolve + https://cloudflare-dns.com/dns-query",
+ "queries": {
+  "google|beian.ajhsftee.top|A": {
+   "Status": 0,
+   "Answer": [
+    {
+     "name": "beian.ajhsftee.top.",
+     "type": 1,
+     "TTL": 60,
+     "data": "95.40.1.80"
+    }
+   ],
+   "Authority": []
+  },
+  "cloudflare|beian.ajhsftee.top|A": {
+   "Status": 0,
+   "Answer": [
+    {
+     "name": "beian.ajhsftee.top",
+     "type": 1,
+     "TTL": 60,
+     "data": "95.40.1.80"
+    }
+   ],
+   "Authority": []
+  },
+  "google|beian.ajhsftee.top|AAAA": {
+   "Status": 0,
+   "Answer": [],
+   "Authority": [
+    {
+     "name": "ajhsftee.top.",
+     "type": 6,
+     "TTL": 1800,
+     "data": "brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+    }
+   ]
+  },
+  "cloudflare|beian.ajhsftee.top|AAAA": {
+   "Status": 0,
+   "Answer": [],
+   "Authority": [
+    {
+     "name": "ajhsftee.top",
+     "type": 6,
+     "TTL": 3600,
+     "data": "brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+    }
+   ]
+  },
+  "google|beian.ajhsftee.top|CNAME": {
+   "Status": 0,
+   "Answer": [],
+   "Authority": [
+    {
+     "name": "ajhsftee.top.",
+     "type": 6,
+     "TTL": 1800,
+     "data": "brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+    }
+   ]
+  },
+  "cloudflare|beian.ajhsftee.top|CNAME": {
+   "Status": 0,
+   "Answer": [],
+   "Authority": [
+    {
+     "name": "ajhsftee.top",
+     "type": 6,
+     "TTL": 3600,
+     "data": "brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+    }
+   ]
+  },
+  "google|ajhsftee.top|A": {
+   "Status": 0,
+   "Answer": [
+    {
+     "name": "ajhsftee.top.",
+     "type": 1,
+     "TTL": 60,
+     "data": "43.109.129.200"
+    }
+   ],
+   "Authority": []
+  },
+  "cloudflare|ajhsftee.top|A": {
+   "Status": 0,
+   "Answer": [
+    {
+     "name": "ajhsftee.top",
+     "type": 1,
+     "TTL": 60,
+     "data": "163.181.78.207"
+    }
+   ],
+   "Authority": []
+  },
+  "google|ajhsftee.top|NS": {
+   "Status": 0,
+   "Answer": [
+    {
+     "name": "ajhsftee.top.",
+     "type": 2,
+     "TTL": 3600,
+     "data": "nasser.ns.atrustdns.com."
+    },
+    {
+     "name": "ajhsftee.top.",
+     "type": 2,
+     "TTL": 3600,
+     "data": "brooks-range.ns.atrustdns.com."
+    }
+   ],
+   "Authority": []
+  },
+  "cloudflare|ajhsftee.top|NS": {
+   "Status": 0,
+   "Answer": [
+    {
+     "name": "ajhsftee.top",
+     "type": 2,
+     "TTL": 3600,
+     "data": "brooks-range.ns.atrustdns.com."
+    },
+    {
+     "name": "ajhsftee.top",
+     "type": 2,
+     "TTL": 3600,
+     "data": "nasser.ns.atrustdns.com."
+    }
+   ],
+   "Authority": []
+  },
+  "google|80.1.40.95.in-addr.arpa|PTR": {
+   "Status": 0,
+   "Answer": [
+    {
+     "name": "80.1.40.95.in-addr.arpa.",
+     "type": 12,
+     "TTL": 300,
+     "data": "ec2-95-40-1-80.ap-east-1.compute.amazonaws.com."
+    }
+   ],
+   "Authority": []
+  },
+  "cloudflare|80.1.40.95.in-addr.arpa|PTR": {
+   "Status": 0,
+   "Answer": [
+    {
+     "name": "80.1.40.95.in-addr.arpa",
+     "type": 12,
+     "TTL": 300,
+     "data": "ec2-95-40-1-80.ap-east-1.compute.amazonaws.com."
+    }
+   ],
+   "Authority": []
+  }
+ },
+ "collected_end_utc": "2026-12-25T16:02:43.999613Z"
+}

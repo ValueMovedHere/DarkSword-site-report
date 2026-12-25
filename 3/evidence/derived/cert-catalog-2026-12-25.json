@@ -1,0 +1,1378 @@
+{
+ "generated_utc": "2026-12-25T16:10:00Z",
+ "count": 92,
+ "certs": [
+  {
+   "sha256": "760f3d2c15f5a9f0dcabe0336fe0a4fb714a63cba0977ba041b9348bd83c1a63",
+   "serial_hex": "69BC4E4FABD584C9692A74FC105FA6CA0344CF1B",
+   "subject": "1.2.840.113549.1.9.1=root@localhost.localdomain,CN=localhost.localdomain,OU=SomeOrganizationalUnit,O=SomeOrganization,L=SomeCity,ST=SomeState,C=--",
+   "issuer": "1.2.840.113549.1.9.1=root@localhost.localdomain,CN=localhost.localdomain,OU=SomeOrganizationalUnit,O=SomeOrganization,L=SomeCity,ST=SomeState,C=--",
+   "not_before": "2024-11-24T08:29:21Z",
+   "not_after": "2025-11-24T08:29:21Z",
+   "sans": [],
+   "common_name": "localhost.localdomain",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/legacy-ip-170.178.180.235-default.pem"
+  },
+  {
+   "sha256": "1940f8a682e07ae8928dfe10a9cb19768a1cfe2b67e05a1ebb987c5507608df1",
+   "serial_hex": "7927F2012859A1DB2D496C9470D58B689BE104D9",
+   "subject": "CN=default",
+   "issuer": "CN=default",
+   "not_before": "2026-09-23T06:19:05Z",
+   "not_after": "2036-09-20T06:19:05Z",
+   "sans": [],
+   "common_name": "default",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/legacy-ip-156.225.81.133-default.pem"
+  },
+  {
+   "sha256": "6da8016df0f53b4a108ae9c99aecc069e13dd10694625e2ea9e4765b074f5183",
+   "serial_hex": "593969BD142DE35B132FC3287A2ACB030E4",
+   "subject": "CN=99vv89.com",
+   "issuer": "CN=YE1,O=Let's Encrypt,C=US",
+   "not_before": "2026-09-26T15:22:55Z",
+   "not_after": "2026-12-25T15:22:54Z",
+   "sans": [
+    "99vv89.com",
+    "www.99vv89.com"
+   ],
+   "common_name": "99vv89.com",
+   "source": "ct:99vv89.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "9e4f3ab1b5f2f3a4bc57f0427e7195deb04c937384a6a3e31966644eb12513b3",
+   "serial_hex": "9BA3ECE529F5DA2852579E5B72B87138",
+   "subject": "CN=gepvh.com",
+   "issuer": "CN=Sectigo Public Server Authentication CA DV E36,O=Sectigo Limited,C=GB",
+   "not_before": "2026-09-30T00:00:00Z",
+   "not_after": "2026-12-26T13:41:49Z",
+   "sans": [
+    "gepvh.com",
+    "*.gepvh.com"
+   ],
+   "common_name": "gepvh.com",
+   "source": "ct:gepvh.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "2ff99ebfc5ec2232d3ee6fc980a2e38b9b01740237e80b868b1b7c4a086d8226",
+   "serial_hex": "625CFA5B2A500514B4AA16A4631704C8F1B",
+   "subject": "CN=beian.ajhsftee.top",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-10-06T11:19:05Z",
+   "not_after": "2027-01-04T11:19:04Z",
+   "sans": [
+    "beian.ajhsftee.top"
+   ],
+   "common_name": "beian.ajhsftee.top",
+   "source": "ct:ajhsftee.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "339426b8a5deb7623471848c854b098bd5b096031064518607c38083d8d50ddc",
+   "serial_hex": "5A091F985DDF19BA8DDF2BDDF7959328F9A",
+   "subject": "CN=beian.hsykfz.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-10-06T11:21:06Z",
+   "not_after": "2027-01-04T11:21:05Z",
+   "sans": [
+    "beian.hsykfz.cn"
+   ],
+   "common_name": "beian.hsykfz.cn",
+   "source": "ct:hsykfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "4f8222717851a6fc6b2268a237027d056d47b9a6aa44a19ae950a856024473df",
+   "serial_hex": "55863F85664CEF81DB1E2C4DF7EC4EA0357",
+   "subject": "CN=beian.shebvb.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-10-06T11:21:56Z",
+   "not_after": "2027-01-04T11:21:55Z",
+   "sans": [
+    "beian.shebvb.cn"
+   ],
+   "common_name": "beian.shebvb.cn",
+   "source": "ct:shebvb.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "e212505b1ce8c6decb74e59c1d5d50bcb001d7fd0dfb7bfdaf2e893eeebac285",
+   "serial_hex": "50F0D00A9F62769F56666E36ADF8BEB3174",
+   "subject": "CN=beian.dzhkfz.cn",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-10-06T11:22:24Z",
+   "not_after": "2027-01-04T11:22:23Z",
+   "sans": [
+    "beian.dzhkfz.cn"
+   ],
+   "common_name": "beian.dzhkfz.cn",
+   "source": "ct:dzhkfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "d5c74746b1ae12b1742cffc9c0f55646591ef782fc38d24fe902d6f761b7e1be",
+   "serial_hex": "68BFFEF4F4E1FC34C1E26EF625C485D14DF",
+   "subject": "CN=beian.zxcmnbd.top",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-10-06T11:23:15Z",
+   "not_after": "2027-01-04T11:23:14Z",
+   "sans": [
+    "beian.zxcmnbd.top"
+   ],
+   "common_name": "beian.zxcmnbd.top",
+   "source": "ct:zxcmnbd.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "77a93cd4251fd225b1b0039d93a70d8b61bb943dc16c7d0c5cf94da7cde7ea93",
+   "serial_hex": "69D5A84239B44F522159FE125715E7D334F",
+   "subject": "CN=beian.wewrt.top",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-10-06T11:23:44Z",
+   "not_after": "2027-01-04T11:23:43Z",
+   "sans": [
+    "beian.wewrt.top"
+   ],
+   "common_name": "beian.wewrt.top",
+   "source": "ct:wewrt.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "e2d93d69e5ef00f14d8251c0a06c61ebbde35c8f90090f402c10e21ac4be890b",
+   "serial_hex": "617AE7FAC43683BB14009F0A98D9C1F3B4E",
+   "subject": "CN=beian.sddfgth.top",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-10-06T11:24:59Z",
+   "not_after": "2027-01-04T11:24:58Z",
+   "sans": [
+    "beian.sddfgth.top"
+   ],
+   "common_name": "beian.sddfgth.top",
+   "source": "ct:sddfgth.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "46742b01e179d12a2117030020eed52cdce895a9f93bbac26fec74278fae5589",
+   "serial_hex": "5E5A8D9F90F322D4C31702C68C7AC36C922",
+   "subject": "CN=ymx-g.dzhkfz.cn",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-10-09T08:31:53Z",
+   "not_after": "2027-01-07T08:31:52Z",
+   "sans": [
+    "ymx-g.dzhkfz.cn"
+   ],
+   "common_name": "ymx-g.dzhkfz.cn",
+   "source": "ct:dzhkfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "b74c0fd99cf1fec77d53ee867e05c90de5aa8b83fcb6413473fd7d9a6b63e625",
+   "serial_hex": "50E971F26DF8D79F3772A75396919F2CBC7",
+   "subject": "CN=ymx-a.dzhkfz.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-10-10T09:03:51Z",
+   "not_after": "2027-01-08T09:03:50Z",
+   "sans": [
+    "ymx-a.dzhkfz.cn"
+   ],
+   "common_name": "ymx-a.dzhkfz.cn",
+   "source": "ct:dzhkfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "b8cf9af2f5197d29bd8c8b65938ff4da246acf0bcb0045d06579e072ade6edda",
+   "serial_hex": "6E43C747F48DD2A66485A6F0BA34663A9E8",
+   "subject": "CN=back-main.dzhkfz.cn",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-10-11T00:03:53Z",
+   "not_after": "2027-01-09T00:03:52Z",
+   "sans": [
+    "back-main.dzhkfz.cn"
+   ],
+   "common_name": "back-main.dzhkfz.cn",
+   "source": "ct:dzhkfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "626c8ae977a5b4c284c4469d62fae70900ad4608533982995f4fd1179d329287",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+   "not_before": "2026-10-19T13:25:41Z",
+   "not_after": "2027-01-17T13:25:40Z",
+   "sans": [
+    "back-sh-d.kjd-ptd.com"
+   ],
+   "common_name": "back-sh-d.kjd-ptd.com",
+   "source": "ct_meta:kjd-ptd.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "f479dfde1ae0dd95d638e78bf7c23bb13f8137ab51c0bcff951e70facc4fe85d",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YR1",
+   "not_before": "2026-10-19T13:25:52Z",
+   "not_after": "2027-01-17T13:25:51Z",
+   "sans": [
+    "merww-sh-d.kjd-ptd.com"
+   ],
+   "common_name": "merww-sh-d.kjd-ptd.com",
+   "source": "ct_meta:kjd-ptd.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "df620d83825afe521306628ba993079df9b8d66b3c9835c560744b1564cb9bb3",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+   "not_before": "2026-10-19T13:26:05Z",
+   "not_after": "2027-01-17T13:26:04Z",
+   "sans": [
+    "file-sh-d.kjd-ptd.com"
+   ],
+   "common_name": "file-sh-d.kjd-ptd.com",
+   "source": "ct_meta:kjd-ptd.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "25bd693555996dce6b714ae0f944681bdc49a89e13fc19dcb357b2e6f3e19e7f",
+   "serial_hex": null,
+   "subject": "CN=37ole7no82xtgse.icu",
+   "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+   "not_before": "2026-10-23T05:21:33Z",
+   "not_after": "2027-01-21T05:21:32Z",
+   "sans": [
+    "37ole7no82xtgse.icu",
+    "ryh0o60i5lem3xs.icu"
+   ],
+   "common_name": "37ole7no82xtgse.icu",
+   "source": "ct_meta:37ole7no82xtgse.icu.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "9879e912b57451310458b584451972d4d2a03a32b409d5d7ebd219ee33708676",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+   "not_before": "2026-10-23T14:04:42Z",
+   "not_after": "2027-01-21T14:04:41Z",
+   "sans": [
+    "*.solidgatedomain.com",
+    "solidgatedomain.com"
+   ],
+   "common_name": "*.solidgatedomain.com",
+   "source": "ct_meta:solidgatedomain.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "fabecbb8beabb1ab5be81be2777e50dcc5922f6d65b13bfca5381dc6630d2c97",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=SSL Corporation, CN=Cloudflare TLS Issuing ECC CA 4",
+   "not_before": "2026-10-23T21:38:56Z",
+   "not_after": "2027-01-21T19:41:18Z",
+   "sans": [
+    "*.solidgatedomain.com",
+    "solidgatedomain.com"
+   ],
+   "common_name": "*.solidgatedomain.com",
+   "source": "ct_meta:solidgatedomain.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "24d0999350f9c549d1933ec5b19ce3f4ffbe9022aba2fc8f861b582ffecea1a4",
+   "serial_hex": "1DA4514AB5B2611130959D93638EE4B",
+   "subject": "CN=zgg77.com",
+   "issuer": "CN=WE1,O=Google Trust Services,C=US",
+   "not_before": "2026-10-28T14:27:44Z",
+   "not_after": "2027-01-26T15:26:24Z",
+   "sans": [
+    "zgg77.com",
+    "*.zgg77.com"
+   ],
+   "common_name": "zgg77.com",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/lure-delivery/certs/www.zgg77.com_leaf.pem"
+  },
+  {
+   "sha256": "cb605b7e64472e6a6bc521d9195a71ea210093315b66119c58ea6800f6786b05",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+   "not_before": "2026-10-30T14:00:40Z",
+   "not_after": "2027-01-28T14:00:39Z",
+   "sans": [
+    "ayxpg.com"
+   ],
+   "common_name": "ayxpg.com",
+   "source": "ct_meta:ayxpg.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "64ec6ad07bd53a171ab7530d9b975bab88fded76f78058bac79940bd88ba0f3c",
+   "serial_hex": "05D0748F2C7E76324DE72B820FDA9C3D83D5",
+   "subject": "CN=asfdgf.kjd-ptd.com",
+   "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+   "not_before": "2026-10-31T10:38:27Z",
+   "not_after": "2027-01-29T10:38:26Z",
+   "sans": [
+    "asfdgf.kjd-ptd.com"
+   ],
+   "common_name": "asfdgf.kjd-ptd.com",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/c2-kjd-back-sh-d-at-c2ip.pem"
+  },
+  {
+   "sha256": "ec7a29e6fdafe944555c84ebc001f4b891d6441c4d33750ec0fcd38347bc5dfb",
+   "serial_hex": "5FCF777315023E85BCD8DB28901A93A9A29",
+   "subject": "CN=www.hsylc888.com",
+   "issuer": "CN=YE1,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-01T13:43:31Z",
+   "not_after": "2027-01-30T13:43:30Z",
+   "sans": [
+    "admin.hsylc888.com",
+    "c2.hsylc888.com",
+    "hsylc888.com",
+    "www.hsylc888.com"
+   ],
+   "common_name": "www.hsylc888.com",
+   "source": "ct:hsylc888.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "72f0006c343e24c5cae6a5fee8a140a75958d6ed8b0afebf029eb1b884a885c0",
+   "serial_hex": "2606F55E933314E40E931EE65A3F2D26",
+   "subject": "CN=gepvh.com",
+   "issuer": "CN=WE1,O=Google Trust Services,C=US",
+   "not_before": "2026-11-05T14:37:20Z",
+   "not_after": "2027-02-03T15:35:55Z",
+   "sans": [
+    "gepvh.com",
+    "*.gepvh.com"
+   ],
+   "common_name": "gepvh.com",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/lure-delivery/certs/gepvh.com_leaf.pem"
+  },
+  {
+   "sha256": "85e8c53a75d3bcad41cf3f3203cfde2efde376001546084c0c119ca2bfba7dfb",
+   "serial_hex": "2606F55E933314E40E931EE65A3F2D26",
+   "subject": "CN=gepvh.com",
+   "issuer": "CN=WE1,O=Google Trust Services,C=US",
+   "not_before": "2026-11-05T14:37:20Z",
+   "not_after": "2027-02-03T15:35:55Z",
+   "sans": [
+    "gepvh.com",
+    "*.gepvh.com"
+   ],
+   "common_name": "gepvh.com",
+   "source": "ct:gepvh.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "54bcd82dd8513ed2de4a10dd3bb352604ae0d7a3cfdbfdf4b1d886634b12497c",
+   "serial_hex": "217ADA72FCE0D921365D5DEE03E52C6",
+   "subject": "CN=99jj16.com",
+   "issuer": "CN=WE1,O=Google Trust Services,C=US",
+   "not_before": "2026-11-05T20:34:58Z",
+   "not_after": "2027-02-03T21:34:55Z",
+   "sans": [
+    "99jj16.com",
+    "*.99jj16.com"
+   ],
+   "common_name": "99jj16.com",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/lure-delivery/certs/99jj16.com_leaf.pem"
+  },
+  {
+   "sha256": "deeefa9fa557751803373355db3375bf6c0dfd5997f916c1e5b9883d4419b6e5",
+   "serial_hex": "652966E68EE8A98DF8BF407BF5D9016FE37",
+   "subject": "CN=99re.me",
+   "issuer": "CN=YE2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-07T15:22:24Z",
+   "not_after": "2027-02-05T15:22:23Z",
+   "sans": [
+    "99re.me",
+    "www.99re.me"
+   ],
+   "common_name": "99re.me",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/legacy-99re.pem"
+  },
+  {
+   "sha256": "82868b09be29f079864e5d11730c44f4b45412e0ac9059bdc5b04baa4e4e23ed",
+   "serial_hex": "619D41C3DDD6926BCDCC0B486C7269D6ABB",
+   "subject": "CN=qyul30.com",
+   "issuer": "CN=YE2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-11T14:21:15Z",
+   "not_after": "2027-02-09T14:21:14Z",
+   "sans": [
+    "*.qyul30.com",
+    "qyul30.com"
+   ],
+   "common_name": "qyul30.com",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/lure-delivery/certs/qyul30.com_leaf.pem"
+  },
+  {
+   "sha256": "b22e8056f293b696df5b6642e6b8b78c1e0d9199909f8303adcf37426254d492",
+   "serial_hex": "52CA0AFF77A21EE06EC3FAC334709D3FD34",
+   "subject": "CN=xzt.sddfgth.top",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-14T17:43:13Z",
+   "not_after": "2027-02-12T17:43:12Z",
+   "sans": [
+    "xzt.sddfgth.top"
+   ],
+   "common_name": "xzt.sddfgth.top",
+   "source": "ct:sddfgth.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "6307d7171e223672a6dd01e019a448ccbcfa3fa35cc7712645c8c744c50b5949",
+   "serial_hex": "6B57C9812138E963C2C21B18CDF4DC6803D",
+   "subject": "CN=*.zxcmnbd.top",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-14T19:48:37Z",
+   "not_after": "2027-02-12T19:48:36Z",
+   "sans": [
+    "*.zxcmnbd.top"
+   ],
+   "common_name": "*.zxcmnbd.top",
+   "source": "ct:zxcmnbd.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "84030209ab0a1650142c6b123544d0dc303317ac66dc4b165f9c7a447ed150c1",
+   "serial_hex": "6B874EEA734CCB8B387438B03484552DAE5",
+   "subject": "CN=*.shebvb.cn",
+   "issuer": "CN=YE2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-14T19:48:40Z",
+   "not_after": "2027-02-12T19:48:39Z",
+   "sans": [
+    "*.shebvb.cn",
+    "shebvb.cn"
+   ],
+   "common_name": "*.shebvb.cn",
+   "source": "ct:shebvb.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "94d578b68144ceefa7e9a915876aadb43cc8604f7db33c0bae2f36b89303ac1f",
+   "serial_hex": "60EF57106070F0BA6E4EF7DD53EA7603BA1",
+   "subject": "CN=*.wewrt.top",
+   "issuer": "CN=YE2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-14T19:48:40Z",
+   "not_after": "2027-02-12T19:48:39Z",
+   "sans": [
+    "*.wewrt.top",
+    "wewrt.top"
+   ],
+   "common_name": "*.wewrt.top",
+   "source": "ct:wewrt.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "fcb85b4422ee1bdf38ae57321e20cdd83714b82c2dd576a1f7b72d1e3220ab67",
+   "serial_hex": "65FF73CD5835140282A6E30599835B9B36B",
+   "subject": "CN=*.hsykfz.cn",
+   "issuer": "CN=YE2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-14T19:48:40Z",
+   "not_after": "2027-02-12T19:48:39Z",
+   "sans": [
+    "*.hsykfz.cn",
+    "hsykfz.cn"
+   ],
+   "common_name": "*.hsykfz.cn",
+   "source": "ct:hsykfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "d084ed73587c6634082d0a5a8217a7af91da939dd4aabfb8ae8693d3cb51b636",
+   "serial_hex": "6974311BCC7DF558495845059AADE437F90",
+   "subject": "CN=*.dzhkfz.cn",
+   "issuer": "CN=YE1,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-14T19:48:42Z",
+   "not_after": "2027-02-12T19:48:41Z",
+   "sans": [
+    "*.dzhkfz.cn",
+    "dzhkfz.cn"
+   ],
+   "common_name": "*.dzhkfz.cn",
+   "source": "ct:dzhkfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "c3241ae33ab9cdf53779ae9578cba4b1513e7e6188df26017f6a985762241f04",
+   "serial_hex": "68DCB524427064099EA744E82F0E5BB6AD8",
+   "subject": "CN=*.ajhsftee.top",
+   "issuer": "CN=YE1,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-15T19:24:36Z",
+   "not_after": "2027-02-13T19:24:35Z",
+   "sans": [
+    "*.ajhsftee.top",
+    "ajhsftee.top"
+   ],
+   "common_name": "*.ajhsftee.top",
+   "source": "ct:ajhsftee.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "0071d60a4077192b2c22d250b389ab30fcabe34fec7bbad9bf6e137cb680cf7f",
+   "serial_hex": "6FB72F36E17BC38866BA62053BBCFCC5EA5",
+   "subject": "CN=*.sddfgth.top",
+   "issuer": "CN=YE1,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-15T19:25:02Z",
+   "not_after": "2027-02-13T19:25:01Z",
+   "sans": [
+    "*.sddfgth.top",
+    "sddfgth.top"
+   ],
+   "common_name": "*.sddfgth.top",
+   "source": "ct:sddfgth.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "beaca0e098f33fd52f43a570b9194613e27def02df67195cf993faed49efa7ca",
+   "serial_hex": "51B420336AF28D0AEE24F8056D7EB484055",
+   "subject": "CN=back-main.hsykfz.cn",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-16T05:18:14Z",
+   "not_after": "2027-02-14T05:18:13Z",
+   "sans": [
+    "back-main.hsykfz.cn"
+   ],
+   "common_name": "back-main.hsykfz.cn",
+   "source": "ct:hsykfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "a0ab29640bbb6306d4a639701cf48db291cd031509de581a7018c3489dc4012d",
+   "serial_hex": "51A5282202535C526D0F0832F7871DC126D",
+   "subject": "CN=admin-main.hsykfz.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-16T05:18:41Z",
+   "not_after": "2027-02-14T05:18:40Z",
+   "sans": [
+    "admin-main.hsykfz.cn"
+   ],
+   "common_name": "admin-main.hsykfz.cn",
+   "source": "ct:hsykfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "b1c5e0ef355c71591c8ef995c0c9711d187db87a9d76bfe6a76351db0cd085e6",
+   "serial_hex": "560BF433631C6DB4BBB0560A068FCF663DA",
+   "subject": "CN=back-main.hsykfz.cn",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-16T06:04:35Z",
+   "not_after": "2027-02-14T06:04:34Z",
+   "sans": [
+    "back-main.hsykfz.cn"
+   ],
+   "common_name": "back-main.hsykfz.cn",
+   "source": "ct:hsykfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "5e945a2240ff8d9c983df96ff6c32aaf834c0b0a59791c5c73cbbbd76f7d79fb",
+   "serial_hex": "5444E4EA91769C583E1CE27728A899A0BF3",
+   "subject": "CN=admin-main.hsykfz.cn",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-16T06:05:35Z",
+   "not_after": "2027-02-14T06:05:34Z",
+   "sans": [
+    "admin-main.hsykfz.cn"
+   ],
+   "common_name": "admin-main.hsykfz.cn",
+   "source": "ct:hsykfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "7e49af98ef03c2efe0942ccd98d5024e6ad3d2d9b26f1c65cdbd7d3103ce1d82",
+   "serial_hex": "5B12189858CE81E6D2ED009B92A15B89D52",
+   "subject": "CN=back-sh-a.hsykfz.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-16T07:09:14Z",
+   "not_after": "2027-02-14T07:09:13Z",
+   "sans": [
+    "back-sh-a.hsykfz.cn"
+   ],
+   "common_name": "back-sh-a.hsykfz.cn",
+   "source": "ct:hsykfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "045ba74dc3fb9b5e7bbdb0c182e1f0c436ac708e645c8aca0515ae6755d73666",
+   "serial_hex": "58BD63A0AC937BAEBC847DACBC4F2D6036B",
+   "subject": "CN=admin-sh-a.hsykfz.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-16T07:09:48Z",
+   "not_after": "2027-02-14T07:09:47Z",
+   "sans": [
+    "admin-sh-a.hsykfz.cn"
+   ],
+   "common_name": "admin-sh-a.hsykfz.cn",
+   "source": "ct:hsykfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "73bb0d62de30189649b38920243b36200089f66ebe14e87bb181325740f506f4",
+   "serial_hex": "657461058E73F1F232CF78FE1447F6F835D",
+   "subject": "CN=file-sh-a.hsykfz.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-16T07:10:14Z",
+   "not_after": "2027-02-14T07:10:13Z",
+   "sans": [
+    "file-sh-a.hsykfz.cn"
+   ],
+   "common_name": "file-sh-a.hsykfz.cn",
+   "source": "ct:hsykfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "444341a2f48f72bc54a798fe9fcb5486737a64b1045866df3c24c68e0d97e134",
+   "serial_hex": "6F20A55F003D6C1C5A7AC83C59F30FA7EB8",
+   "subject": "CN=back-sh-c.wewrt.top",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-16T23:52:55Z",
+   "not_after": "2027-02-14T23:52:54Z",
+   "sans": [
+    "back-sh-c.wewrt.top"
+   ],
+   "common_name": "back-sh-c.wewrt.top",
+   "source": "ct:wewrt.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "bcf9a544476c1978e6a5f34f481a32e1834e370a0a70b61f796433d6ed2a2d94",
+   "serial_hex": "196BEDF0F072A2C913015D928C68DD2E",
+   "subject": "CN=qyl0016.com",
+   "issuer": "CN=WE1,O=Google Trust Services,C=US",
+   "not_before": "2026-11-19T10:06:57Z",
+   "not_after": "2027-02-17T11:06:38Z",
+   "sans": [
+    "qyl0016.com",
+    "*.qyl0016.com"
+   ],
+   "common_name": "qyl0016.com",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/lure-delivery/certs/qyl0016.com_leaf.pem"
+  },
+  {
+   "sha256": "496fc037e52b24f27d1d11737749ca972ac7a3daee183d27881db2098579dbd3",
+   "serial_hex": "662A43AA955C712D611D3D7B414CC6415D9",
+   "subject": "CN=sgx.hsykfz.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-20T05:49:46Z",
+   "not_after": "2027-02-18T05:49:45Z",
+   "sans": [
+    "sgx.hsykfz.cn"
+   ],
+   "common_name": "sgx.hsykfz.cn",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/backend-sgx-hsykfz.pem"
+  },
+  {
+   "sha256": "4bef00b301bb83a2d811c8611580213f330e119347171093cd7cc3fb5bd8a8d3",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+   "not_before": "2026-11-23T16:15:30Z",
+   "not_after": "2027-02-21T16:15:29Z",
+   "sans": [
+    "admin.ayxpg.com"
+   ],
+   "common_name": "admin.ayxpg.com",
+   "source": "ct_meta:ayxpg.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "16cd6cddfb80bfb55a08468780b61746cc3e4664c83c1ceab1c64f7edc04120f",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YE1",
+   "not_before": "2026-11-23T16:16:56Z",
+   "not_after": "2027-02-21T16:16:55Z",
+   "sans": [
+    "admin.ayxpg.com"
+   ],
+   "common_name": "admin.ayxpg.com",
+   "source": "ct_meta:ayxpg.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "e89eee79e0ea84a22e701f055c5a2e3b0fc2ba95f777a08c08d2cba781598731",
+   "serial_hex": "6D65F5F1FCCBE0E04E6C30F6F7D8A3D5299",
+   "subject": "CN=back-main.hsykfz.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-27T14:20:21Z",
+   "not_after": "2027-02-25T14:20:20Z",
+   "sans": [
+    "back-main.hsykfz.cn"
+   ],
+   "common_name": "back-main.hsykfz.cn",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/backend-back-main-hsykfz.pem"
+  },
+  {
+   "sha256": "a0726bfb4ea7aad745946a0da12b3ad8341cef42d12196d8933bbd2effd6a703",
+   "serial_hex": "58AA423868F78BF02401DF58A5DD305EFFE",
+   "subject": "CN=admin-main.hsykfz.cn",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-27T14:20:43Z",
+   "not_after": "2027-02-25T14:20:42Z",
+   "sans": [
+    "admin-main.hsykfz.cn"
+   ],
+   "common_name": "admin-main.hsykfz.cn",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/backend-admin-main-hsykfz.pem"
+  },
+  {
+   "sha256": "56e9695da9b3b9071c99094f79dc97892759743d85e0ec0e53b08447e364e3bb",
+   "serial_hex": "6940EEFD58778019A16E62B4D5FB2D290F9",
+   "subject": "CN=back-sh-a.hsykfz.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-27T14:35:32Z",
+   "not_after": "2027-02-25T14:35:31Z",
+   "sans": [
+    "back-sh-a.hsykfz.cn"
+   ],
+   "common_name": "back-sh-a.hsykfz.cn",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/backend-back-sh-a-hsykfz.pem"
+  },
+  {
+   "sha256": "0855bd97c16272d49cd8f3790dd8c8ff8a7849ed5d012599c34524720189c081",
+   "serial_hex": "58A0B5CD838D97E2147BA7FF830A088EC36",
+   "subject": "CN=admin-sh-a.hsykfz.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-27T14:35:53Z",
+   "not_after": "2027-02-25T14:35:52Z",
+   "sans": [
+    "admin-sh-a.hsykfz.cn"
+   ],
+   "common_name": "admin-sh-a.hsykfz.cn",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/backend-admin-sh-a-hsykfz.pem"
+  },
+  {
+   "sha256": "62d62d502d8588f1316a9334845c68fa4acace4706fe6b975634eb6f550c8cfb",
+   "serial_hex": "608E2D2D095CFBD1FBEC193BD86926EBFA1",
+   "subject": "CN=file-sh-a.hsykfz.cn",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-27T14:36:14Z",
+   "not_after": "2027-02-25T14:36:13Z",
+   "sans": [
+    "file-sh-a.hsykfz.cn"
+   ],
+   "common_name": "file-sh-a.hsykfz.cn",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/backend-file-sh-a-hsykfz.pem"
+  },
+  {
+   "sha256": "313ffa2eb5400b161ba1375317b249df35b04964a4af11d4828a476da92bc3ac",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Google Trust Services, CN=WE1",
+   "not_before": "2026-11-27T14:54:13Z",
+   "not_after": "2027-02-25T15:52:03Z",
+   "sans": [
+    "*.scriptcachehub.com",
+    "scriptcachehub.com"
+   ],
+   "common_name": "*.scriptcachehub.com",
+   "source": "ct_meta:scriptcachehub.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "1d822af8aa968b6451a793c21ce93710207b6a0cfab87db166eddc5a0097402a",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+   "not_before": "2026-11-27T14:55:37Z",
+   "not_after": "2027-02-25T14:55:36Z",
+   "sans": [
+    "*.scriptcachehub.com",
+    "scriptcachehub.com"
+   ],
+   "common_name": "*.scriptcachehub.com",
+   "source": "ct_meta:scriptcachehub.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "39c2e0cabf45d9dffb1dec766ec5edb9542e1d9bfe9769741174da6b6f5ec4a8",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+   "not_before": "2026-11-27T17:59:32Z",
+   "not_after": "2027-02-25T17:59:31Z",
+   "sans": [
+    "adm.scriptcachehub.com"
+   ],
+   "common_name": "adm.scriptcachehub.com",
+   "source": "ct_meta:scriptcachehub.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "d0f784b02a8debd3d1cddef0fa9f495a1f371262d5a73207045bb3b438523e73",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+   "not_before": "2026-11-27T18:00:11Z",
+   "not_after": "2027-02-25T18:00:10Z",
+   "sans": [
+    "qd.scriptcachehub.com"
+   ],
+   "common_name": "qd.scriptcachehub.com",
+   "source": "ct_meta:scriptcachehub.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "4c8a1aa2ff8aca2ab88b2636ba12b48e30550caf140308b920ff93bf03b9eec5",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YR1",
+   "not_before": "2026-11-27T18:00:35Z",
+   "not_after": "2027-02-25T18:00:34Z",
+   "sans": [
+    "aj.scriptcachehub.com"
+   ],
+   "common_name": "aj.scriptcachehub.com",
+   "source": "ct_meta:scriptcachehub.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "f300399e3c7bb3bb80f2961fc95a0427eba436b0d8a2191b41a9facc8804fd85",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YR1",
+   "not_before": "2026-11-27T18:00:57Z",
+   "not_after": "2027-02-25T18:00:56Z",
+   "sans": [
+    "nav.scriptcachehub.com"
+   ],
+   "common_name": "nav.scriptcachehub.com",
+   "source": "ct_meta:scriptcachehub.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "45be33595f8cdf01af43947d96874beaa1fb2e24420d08c39e4bf6d946493f83",
+   "serial_hex": "55A20E597E033E84C8A38105253BD9CC5CC",
+   "subject": "CN=99vv89.com",
+   "issuer": "CN=YE1,O=Let's Encrypt,C=US",
+   "not_before": "2026-11-28T15:23:39Z",
+   "not_after": "2027-02-26T15:23:38Z",
+   "sans": [
+    "99vv89.com",
+    "www.99vv89.com"
+   ],
+   "common_name": "99vv89.com",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/legacy-99vv89.pem"
+  },
+  {
+   "sha256": "4885cac86260ad43dac34d197730b12935d645842b00316e78048ee264657d6b",
+   "serial_hex": "6CE13CC5560D4DB3718AA851F7578CC3C65",
+   "subject": "CN=beian.hsykfz.cn",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-05T23:31:20Z",
+   "not_after": "2027-03-05T23:31:19Z",
+   "sans": [
+    "beian.hsykfz.cn"
+   ],
+   "common_name": "beian.hsykfz.cn",
+   "source": "ct:hsykfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "e5d304e1655de90ab0284a7218ec8969edfd0ab3e870bdd89156ea788b575434",
+   "serial_hex": "505E4C086DE857944BEF9D97F190F3EB4FE",
+   "subject": "CN=beian.dzhkfz.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-05T23:31:33Z",
+   "not_after": "2027-03-05T23:31:32Z",
+   "sans": [
+    "beian.dzhkfz.cn"
+   ],
+   "common_name": "beian.dzhkfz.cn",
+   "source": "ct:dzhkfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "e73529c81cea687bf1a0ccc1e1517cd4bd479fe2565e5645881372a7a99dc390",
+   "serial_hex": "58D266BD68EF7F53F2A531FD59384A1E6B6",
+   "subject": "CN=beian.wewrt.top",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-05T23:31:48Z",
+   "not_after": "2027-03-05T23:31:47Z",
+   "sans": [
+    "beian.wewrt.top"
+   ],
+   "common_name": "beian.wewrt.top",
+   "source": "ct:wewrt.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "456f120fbe550e913ec030201f068f2c8a1855d0bd9dc9ed8a65dff7f93aaa9c",
+   "serial_hex": "52F27089C8CACB558FD083F865585D6F771",
+   "subject": "CN=beian.sddfgth.top",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-05T23:32:15Z",
+   "not_after": "2027-03-05T23:32:14Z",
+   "sans": [
+    "beian.sddfgth.top"
+   ],
+   "common_name": "beian.sddfgth.top",
+   "source": "ct:sddfgth.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "9055ee76873e68c01fd7fb9e1164107afeadf3da79b5ab798bd5e4a7c7868619",
+   "serial_hex": "524136AEE19CA24A4094CFA6A7C94C35A4E",
+   "subject": "CN=beian.ajhsftee.top",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-06T23:29:48Z",
+   "not_after": "2027-03-06T23:29:47Z",
+   "sans": [
+    "beian.ajhsftee.top"
+   ],
+   "common_name": "beian.ajhsftee.top",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/legacy-beian-ajhsftee.pem"
+  },
+  {
+   "sha256": "11e41dd4cdf53a2429c24d1eec36ba318d87150252a08ebfd7eeb62d705fecb3",
+   "serial_hex": "62A2A79D5BFF8996727167EE650BD94AFAA",
+   "subject": "CN=beian.shebvb.cn",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-06T23:30:15Z",
+   "not_after": "2027-03-06T23:30:14Z",
+   "sans": [
+    "beian.shebvb.cn"
+   ],
+   "common_name": "beian.shebvb.cn",
+   "source": "ct:shebvb.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "92c56f846ae7363dca77fc3d75ed435633c1007a6dd9b556789d0cbe8edf1269",
+   "serial_hex": "6435F5B2C906F58407889355B7D5A289E61",
+   "subject": "CN=beian.zxcmnbd.top",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-06T23:30:30Z",
+   "not_after": "2027-03-06T23:30:29Z",
+   "sans": [
+    "beian.zxcmnbd.top"
+   ],
+   "common_name": "beian.zxcmnbd.top",
+   "source": "ct:zxcmnbd.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "cfd2e017fd4038b87127ff9fae9d8f27bfb548a5038214353e4b3aff765f505f",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+   "not_before": "2026-12-10T10:06:36Z",
+   "not_after": "2027-03-10T10:06:35Z",
+   "sans": [
+    "im.ayxpg.com",
+    "meeting.ayxpg.com"
+   ],
+   "common_name": "im.ayxpg.com",
+   "source": "ct_meta:ayxpg.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "1f645cdb34b0f3916a5b5953bacc4f5ade47479b15495a021bee0d6dd499da78",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+   "not_before": "2026-12-10T17:15:59Z",
+   "not_after": "2027-03-10T17:15:58Z",
+   "sans": [
+    "im.ayxpg.com"
+   ],
+   "common_name": "im.ayxpg.com",
+   "source": "ct_meta:ayxpg.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "36bc09295d78d0d76139bee3b178f6158cfc8bbd5c690009561700b061ee5d63",
+   "serial_hex": "34BED047AFD0C4FCBB74526DF7ADFD5CDD5E7276",
+   "subject": "CN=dkj84dkfgljf74.vip",
+   "issuer": "CN=LiteSSL RSA CA 2025,O=TrustAsia Technologies\\, Inc.,C=CN",
+   "not_before": "2026-12-11T08:00:00Z",
+   "not_after": "2027-03-10T10:59:59Z",
+   "sans": [
+    "dkj84dkfgljf74.vip",
+    "baidydk95599.dkj84dkfgljf74.vip",
+    "jbysopy4tvikh.vip",
+    "ikfndbhtudhrh.vip",
+    "fjdorb477k4vsn.vip",
+    "dfjunf4y6.jbysopy4tvikh.vip",
+    "fdudkr4j.ikfndbhtudhrh.vip",
+    "bdsur75.dkj84dkfgljf74.vip",
+    "dkjhf9i4.itys50ldh68e5795gjk8465d.web.id",
+    "dfkhg877.priuvm84hdhbg30hdfg.vip",
+    "baidu.itys50ldh68e5795gjk8465d.eu.cc",
+    "847fjhkd.fguir749fvjh355cljcgj.shop",
+    "jfhfnvmd.xdkf74ry9757dfgjl085.xyz",
+    "www.xdkf74ry9757dfgjl085.xyz",
+    "www.fguir749fvjh355cljcgj.shop",
+    "fguir749fvjh355cljcgj.shop",
+    "www.priuvm84hdhbg30hdfg.vip",
+    "priuvm84hdhbg30hdfg.vip",
+    "www.itys50ldh68e5795gjk8465d.web.id",
+    "itys50ldh68e5795gjk8465d.web.id",
+    "www.itys50ldh68e5795gjk8465d.eu.cc",
+    "itys50ldh68e5795gjk8465d.eu.cc",
+    "xdkf74ry9757dfgjl085.xyz",
+    "djvkdfmnf.fjdorb477k4vsn.vip",
+    "dagguawifi.fguir749fvjh355cljcgj.shop",
+    "nongye-ai.com",
+    "gongshang-ai.com",
+    "jianshe-ai.com",
+    "zhongguo-ai.com",
+    "nongchun-ai.com",
+    "fvskhfb37nd.nongye-ai.com",
+    "longyongfy.gongshang-ai.com",
+    "7fjdvs.jianshe-ai.com",
+    "hfu4hcv.zhongguo-ai.com",
+    "84hflds.nongchun-ai.com",
+    "www.nongye-ai.com",
+    "www.gongshang-ai.com",
+    "www.jianshe-ai.com",
+    "www.zhongguo-ai.com",
+    "www.nongchun-ai.com",
+    "dafa-ai.com",
+    "yinqian-ai.com",
+    "libai-ai.com",
+    "guangdong-ai.com",
+    "dasu-ai.com",
+    "www.dafa-ai.com",
+    "www.yinqian-ai.com",
+    "www.libai-ai.com",
+    "www.guangdong-ai.com",
+    "www.dasu-ai.com"
+   ],
+   "common_name": "dkj84dkfgljf74.vip",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/legacy-dkj84.pem"
+  },
+  {
+   "sha256": "b51dd8885873fb493f7f33c773b6f7dee323e33d98b6cce04f6b51e310a7c87c",
+   "serial_hex": "474535FE09ED67FD131A4F1303D2AAFC",
+   "subject": "CN=99vv82.com",
+   "issuer": "CN=WE1,O=Google Trust Services,C=US",
+   "not_before": "2026-12-12T03:22:28Z",
+   "not_after": "2027-02-10T02:21:03Z",
+   "sans": [
+    "99vv82.com",
+    "*.99vv82.com"
+   ],
+   "common_name": "99vv82.com",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/lure-delivery/certs/www.99vv82.com_leaf.pem"
+  },
+  {
+   "sha256": "2b7f01bc75ab9dfcf22c05972154e34fd17abff385a5383bc90d42d6cdab5bee",
+   "serial_hex": "5C6E34FCE170AA159B433E57B11476EDC15",
+   "subject": "CN=*.wewrt.top",
+   "issuer": "CN=YE2,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-13T09:22:50Z",
+   "not_after": "2027-03-13T09:22:49Z",
+   "sans": [
+    "*.wewrt.top",
+    "wewrt.top"
+   ],
+   "common_name": "*.wewrt.top",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/backend-sqcdn-wewrt.pem"
+  },
+  {
+   "sha256": "3000b1522215ea0e4ef53cecf5b2a682d39b55877ce5b2522946a13d6159c737",
+   "serial_hex": "6991BD21FD219A9EF55B0A0C286B5F71988",
+   "subject": "CN=*.zxcmnbd.top",
+   "issuer": "CN=YE2,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-13T09:28:52Z",
+   "not_after": "2027-03-13T09:28:51Z",
+   "sans": [
+    "*.zxcmnbd.top",
+    "zxcmnbd.top"
+   ],
+   "common_name": "*.zxcmnbd.top",
+   "source": "ct:zxcmnbd.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "1bf1650e5e286980b7bf92a275cd020d1794f1d4040c80534cb377e5b74002c3",
+   "serial_hex": "056D9983FA987DA153F7505D01B8033F1728",
+   "subject": "CN=*.dzhkfz.cn",
+   "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+   "not_before": "2026-12-13T09:34:40Z",
+   "not_after": "2027-03-13T09:34:39Z",
+   "sans": [
+    "*.dzhkfz.cn",
+    "dzhkfz.cn"
+   ],
+   "common_name": "*.dzhkfz.cn",
+   "source": "active_tls",
+   "pem_path": "3/evidence/payloads/_analysis/tls/tf.dzhkfz.cn.pem"
+  },
+  {
+   "sha256": "dd88d50d633807ce10400135c08d59a9938eedca2bd9e83a7ba6019189dc8f8f",
+   "serial_hex": "6339BC17F4991F388BD891E02AEDC991A44",
+   "subject": "CN=*.shebvb.cn",
+   "issuer": "CN=YE2,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-13T09:38:32Z",
+   "not_after": "2027-03-13T09:38:31Z",
+   "sans": [
+    "*.shebvb.cn",
+    "shebvb.cn"
+   ],
+   "common_name": "*.shebvb.cn",
+   "source": "ct:shebvb.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "caafca424f3c540a1f143a265f47e2306311816e5203d7867c1671c5113dd899",
+   "serial_hex": "5C711458A4D8A4850E3C138107C08C355C0",
+   "subject": "CN=*.hsykfz.cn",
+   "issuer": "CN=YE1,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-13T09:46:28Z",
+   "not_after": "2027-03-13T09:46:27Z",
+   "sans": [
+    "*.hsykfz.cn",
+    "hsykfz.cn"
+   ],
+   "common_name": "*.hsykfz.cn",
+   "source": "ct:hsykfz.cn.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "6ff4af467320e8d2cff3a30fdbdbe1788a41ef0340ccb8cef8ebc191fe1dcbaa",
+   "serial_hex": "055D4DFEE7A905E74F3A4A74A6C6F654867B",
+   "subject": "CN=*.wtyubz.top",
+   "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+   "not_before": "2026-12-17T06:55:10Z",
+   "not_after": "2027-03-17T06:55:09Z",
+   "sans": [
+    "*.wtyubz.top",
+    "wtyubz.top"
+   ],
+   "common_name": "*.wtyubz.top",
+   "source": "active_tls",
+   "pem_path": "3/evidence/payloads/_analysis/tls/ttfs.wtyubz.top.pem"
+  },
+  {
+   "sha256": "5e8b8eeb577d337217a07247c30f3c666e7f06b8242a745d1d2ac0813f1b8886",
+   "serial_hex": "61FFC89B679965D9F8282F5041D3579C8BE",
+   "subject": "CN=beian.wtyubz.top",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-17T06:57:32Z",
+   "not_after": "2027-03-17T06:57:31Z",
+   "sans": [
+    "beian.wtyubz.top"
+   ],
+   "common_name": "beian.wtyubz.top",
+   "source": "ct:wtyubz.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "08ce10a1a2595eddfe72623d7c02277ded41981ec7407b7c9d78f1f91322617e",
+   "serial_hex": "5E8C8D3780114DFCCADAF5BED5E88E68C3C",
+   "subject": "CN=sqcdn.wewrt.top",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-17T08:11:36Z",
+   "not_after": "2027-03-17T08:11:35Z",
+   "sans": [
+    "sqcdn.wewrt.top"
+   ],
+   "common_name": "sqcdn.wewrt.top",
+   "source": "ct:wewrt.top.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "594ec070973d801c542881bc9ff41374711c935b53fe1ba2055f8bf6fbc2774a",
+   "serial_hex": "6EC5B9E6165252B834C7998189F98734B25",
+   "subject": "CN=back-main.shebvb.cn",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-17T20:56:23Z",
+   "not_after": "2027-03-17T20:56:22Z",
+   "sans": [
+    "back-main.shebvb.cn"
+   ],
+   "common_name": "back-main.shebvb.cn",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/backend-back-main-shebvb.pem"
+  },
+  {
+   "sha256": "4c65e35396db7f1bbbced8e42a841fc14af2e24c2e9acc05ddea08de9ae6b44e",
+   "serial_hex": "573839556C11920EFA8E67608C5348C3C96",
+   "subject": "CN=admin-main.shebvb.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-17T20:57:17Z",
+   "not_after": "2027-03-17T20:57:16Z",
+   "sans": [
+    "admin-main.shebvb.cn"
+   ],
+   "common_name": "admin-main.shebvb.cn",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/backend-ip-119.13.125.119-default.pem"
+  },
+  {
+   "sha256": "3cbe5c1be4b0c6af4595e9f85724f4e8ce5fed5c42fa878111101e31e1e89454",
+   "serial_hex": "69BCB5E031EA377608D0C73897442D38C22",
+   "subject": "CN=back-sh-a.shebvb.cn",
+   "issuer": "CN=YR1,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-17T21:21:51Z",
+   "not_after": "2027-03-17T21:21:50Z",
+   "sans": [
+    "back-sh-a.shebvb.cn"
+   ],
+   "common_name": "back-sh-a.shebvb.cn",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/backend-back-sh-a-shebvb.pem"
+  },
+  {
+   "sha256": "12ac834d6abc317408bf7ea7c868cf93f2b5846b7b1bbf83262a2cba0667aa67",
+   "serial_hex": "5AA84D68886E463F752DD3B5BE62AD1D595",
+   "subject": "CN=admin-sh-a.shebvb.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-17T21:22:44Z",
+   "not_after": "2027-03-17T21:22:43Z",
+   "sans": [
+    "admin-sh-a.shebvb.cn"
+   ],
+   "common_name": "admin-sh-a.shebvb.cn",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/backend-ip-94.74.125.84-default.pem"
+  },
+  {
+   "sha256": "0f23f0f835281a6bf748f6c9228e016e380d38c79f7d1af7ef3341e941037e24",
+   "serial_hex": "54342D3BAC7CDBF6C67524DD8B324EF8604",
+   "subject": "CN=file-sh-a.shebvb.cn",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-17T21:23:34Z",
+   "not_after": "2027-03-17T21:23:33Z",
+   "sans": [
+    "file-sh-a.shebvb.cn"
+   ],
+   "common_name": "file-sh-a.shebvb.cn",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/backend-file-sh-a-shebvb.pem"
+  },
+  {
+   "sha256": "2287a89e7ab1e3f4920f4d118d704060f83a1c19b238e60cb017f95ec2444177",
+   "serial_hex": "6D7788A04B741765F3F63B3F2C00B6979D1",
+   "subject": "CN=jianxiangxianmanage.com",
+   "issuer": "CN=YR2,O=Let's Encrypt,C=US",
+   "not_before": "2026-12-18T17:44:03Z",
+   "not_after": "2027-03-18T17:44:02Z",
+   "sans": [
+    "jianxiangxianmanage.com",
+    "www.jianxiangxianmanage.com"
+   ],
+   "common_name": "jianxiangxianmanage.com",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/backend-ip-18.162.152.59-default.pem"
+  },
+  {
+   "sha256": "adf49b505fb04fb7bd986c9668b31a985aa37ad908e1b6dff73b78e2fcc975a9",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+   "not_before": "2026-12-21T14:57:45Z",
+   "not_after": "2027-03-21T14:57:44Z",
+   "sans": [
+    "*.solidgatedomain.com",
+    "solidgatedomain.com"
+   ],
+   "common_name": "*.solidgatedomain.com",
+   "source": "ct_meta:solidgatedomain.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "6e95537947936e4b1ba768e1241717e78c96a5c0e8b19964c97ba1d630882787",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+   "not_before": "2026-12-21T15:00:07Z",
+   "not_after": "2027-03-21T15:00:06Z",
+   "sans": [
+    "*.solidgatedomain.com",
+    "solidgatedomain.com"
+   ],
+   "common_name": "*.solidgatedomain.com",
+   "source": "ct_meta:solidgatedomain.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "9966dfb81bbaee1b4086623ab983d9c369229f6125cbce5d6db46ad12d2ec5aa",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+   "not_before": "2026-12-21T16:37:21Z",
+   "not_after": "2027-03-21T16:37:20Z",
+   "sans": [
+    "*.solidgatedomain.com",
+    "solidgatedomain.com"
+   ],
+   "common_name": "*.solidgatedomain.com",
+   "source": "ct_meta:solidgatedomain.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "49b6e878a5629ace10e5ba1f49ed35d80c2c5c924b207d6828e88d4d9f1360cf",
+   "serial_hex": "055BE2BCCAAFF56ED6DF82AC08FE4B570856",
+   "subject": "CN=37ole7no82xtgse.icu",
+   "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+   "not_before": "2026-12-22T16:05:50Z",
+   "not_after": "2027-03-22T16:05:49Z",
+   "sans": [
+    "37ole7no82xtgse.icu",
+    "ryh0o60i5lem3xs.icu"
+   ],
+   "common_name": "37ole7no82xtgse.icu",
+   "source": "active_tls",
+   "pem_path": "3/evidence/tls/c2-37ole.pem"
+  },
+  {
+   "sha256": "a138bc896a94b75b7f297ac4db9c14ad6d4938867c7ef876a02d7c921f12da83",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E30",
+   "not_before": "2026-12-25T00:00:00Z",
+   "not_after": "2027-03-25T08:43:00Z",
+   "sans": [
+    "*.ayxpg.com",
+    "ayxpg.com"
+   ],
+   "common_name": "*.ayxpg.com",
+   "source": "ct_meta:ayxpg.com.json",
+   "pem_path": ""
+  },
+  {
+   "sha256": "1f47425d8aace0496a12d30352d36b731448ce3d38a62c9895db4a02a8a3b133",
+   "serial_hex": null,
+   "subject": null,
+   "issuer": "C=US, O=Let's Encrypt, CN=YE1",
+   "not_before": "2026-12-25T07:46:35Z",
+   "not_after": "2027-03-25T07:46:34Z",
+   "sans": [
+    "*.ayxpg.com",
+    "ayxpg.com"
+   ],
+   "common_name": "*.ayxpg.com",
+   "source": "ct_meta:ayxpg.com.json",
+   "pem_path": ""
+  }
+ ]
+}

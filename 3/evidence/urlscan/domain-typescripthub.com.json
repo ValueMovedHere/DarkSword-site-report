@@ -1,0 +1,2238 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeromall.icu"
+        },
+        "page": {
+          "url": "aeromall.icu"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeromall.icu",
+        "apexDomain": "aeromall.icu",
+        "time": "2026-12-24T10:45:44.219Z",
+        "uuid": "01a2a7a8-0018-75b5-a8f8-bbab59dd5ed9",
+        "url": "http://aeromall.icu/"
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 2,
+        "dataLength": 5689356,
+        "encodedDataLength": 4580364,
+        "requests": 116
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "38.14.248.181",
+        "apexDomainAgeDays": 30,
+        "language": "es",
+        "mimeType": "text/html",
+        "title": "AeroMall - Tu centro comercial virtual – AeroMall - Centro comercial virtual",
+        "url": "https://aeromall.icu/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 31,
+        "domainAgeDays": 30,
+        "tlsValidFrom": "2026-11-22T12:27:17.000Z",
+        "domain": "aeromall.icu",
+        "apexDomain": "aeromall.icu",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a7a8-0018-75b5-a8f8-bbab59dd5ed9",
+      "_score": null,
+      "sort": [
+        1798109144219,
+        "01a2a7a8-0018-75b5-a8f8-bbab59dd5ed9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a7a8-0018-75b5-a8f8-bbab59dd5ed9/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a7a8-0018-75b5-a8f8-bbab59dd5ed9.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "elclasificado.icu"
+        },
+        "page": {
+          "url": "elclasificado.icu"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "elclasificado.icu",
+        "apexDomain": "elclasificado.icu",
+        "time": "2026-12-24T10:41:41.076Z",
+        "uuid": "01a2a7a4-4680-7419-bdaf-b2963f8c741d",
+        "url": "http://elclasificado.icu/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 805272,
+        "encodedDataLength": 480839,
+        "requests": 26
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "38.14.248.181",
+        "apexDomainAgeDays": 31,
+        "mimeType": "text/html",
+        "title": "Compra y Venta de Segunda Mano en San Salvador, SS | El Clasificado",
+        "url": "https://elclasificado.icu/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 31,
+        "domainAgeDays": 31,
+        "tlsValidFrom": "2026-11-22T12:26:37.000Z",
+        "domain": "elclasificado.icu",
+        "apexDomain": "elclasificado.icu",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a7a4-4680-7419-bdaf-b2963f8c741d",
+      "_score": null,
+      "sort": [
+        1798108901076,
+        "01a2a7a4-4680-7419-bdaf-b2963f8c741d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a7a4-4680-7419-bdaf-b2963f8c741d/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a7a4-4680-7419-bdaf-b2963f8c741d.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "hive-hash.cc"
+        },
+        "page": {
+          "url": "hive-hash.cc"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "hive-hash.cc",
+        "apexDomain": "hive-hash.cc",
+        "time": "2026-12-24T10:38:51.893Z",
+        "uuid": "01a2a7a1-be45-7027-a7a9-7bce6260b48e",
+        "url": "http://hive-hash.cc/"
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 2,
+        "dataLength": 700913,
+        "encodedDataLength": 617939,
+        "requests": 14
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "38.14.248.181",
+        "apexDomainAgeDays": 28,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Bulk GPU Sales — H100, H200, A100, RTX 5090 & B300 | HiveHash",
+        "url": "https://hive-hash.cc/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 28,
+        "tlsValidFrom": "2026-11-26T02:37:16.000Z",
+        "domain": "hive-hash.cc",
+        "apexDomain": "hive-hash.cc",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a7a1-be45-7027-a7a9-7bce6260b48e",
+      "_score": null,
+      "sort": [
+        1798108731893,
+        "01a2a7a1-be45-7027-a7a9-7bce6260b48e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a7a1-be45-7027-a7a9-7bce6260b48e/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a7a1-be45-7027-a7a9-7bce6260b48e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "indiaa.top"
+        },
+        "page": {
+          "url": "indiaa.top"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "indiaa.top",
+        "apexDomain": "indiaa.top",
+        "time": "2026-12-24T10:38:29.823Z",
+        "uuid": "01a2a7a1-6053-7150-a2d6-1269398d0f54",
+        "url": "http://indiaa.top/"
+      },
+      "stats": {
+        "uniqIPs": 8,
+        "uniqCountries": 3,
+        "dataLength": 3921538,
+        "encodedDataLength": 1747276,
+        "requests": 83
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "38.14.248.181",
+        "apexDomainAgeDays": 30,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Viral News: Latest Viral Videos, Viral News, Google Top Trending Viral, Top Social Media Viral, Instagram, Twitter, Facebook Viral Videos | India.com",
+        "url": "https://indiaa.top/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 31,
+        "domainAgeDays": 30,
+        "tlsValidFrom": "2026-11-22T13:12:35.000Z",
+        "domain": "indiaa.top",
+        "apexDomain": "indiaa.top",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a7a1-6053-7150-a2d6-1269398d0f54",
+      "_score": null,
+      "sort": [
+        1798108709823,
+        "01a2a7a1-6053-7150-a2d6-1269398d0f54"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a7a1-6053-7150-a2d6-1269398d0f54/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a7a1-6053-7150-a2d6-1269398d0f54.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "lianliwork.top"
+        },
+        "page": {
+          "url": "lianliwork.top"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "lianliwork.top",
+        "apexDomain": "lianliwork.top",
+        "time": "2026-12-24T10:35:51.904Z",
+        "uuid": "01a2a79e-f991-72bc-b993-3bea715f48ce",
+        "url": "http://lianliwork.top/"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 2,
+        "dataLength": 5661174,
+        "encodedDataLength": 2095154,
+        "requests": 61
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "38.14.248.181",
+        "apexDomainAgeDays": 34,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "The world's leading liquid cooling equipment manufacturer",
+        "url": "https://lianliwork.top/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 35,
+        "domainAgeDays": 34,
+        "tlsValidFrom": "2026-11-19T00:57:34.000Z",
+        "domain": "lianliwork.top",
+        "apexDomain": "lianliwork.top",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a79e-f991-72bc-b993-3bea715f48ce",
+      "_score": null,
+      "sort": [
+        1798108551904,
+        "01a2a79e-f991-72bc-b993-3bea715f48ce"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a79e-f991-72bc-b993-3bea715f48ce/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a79e-f991-72bc-b993-3bea715f48ce.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mineshop.top"
+        },
+        "page": {
+          "url": "mineshop.top"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mineshop.top",
+        "apexDomain": "mineshop.top",
+        "time": "2026-12-24T10:34:01.982Z",
+        "uuid": "01a2a79d-511a-715f-bb56-2521189a7b18",
+        "url": "http://mineshop.top/"
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 1,
+        "dataLength": 3729155,
+        "encodedDataLength": 1592704,
+        "requests": 54
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "38.14.248.181",
+        "apexDomainAgeDays": 34,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Buy ASIC Miners | Bitcoin Mining Hardware | EU Stock | Mineshop.eu",
+        "url": "https://mineshop.top/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 35,
+        "domainAgeDays": 34,
+        "tlsValidFrom": "2026-11-19T00:58:12.000Z",
+        "domain": "mineshop.top",
+        "apexDomain": "mineshop.top",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a79d-511a-715f-bb56-2521189a7b18",
+      "_score": null,
+      "sort": [
+        1798108441982,
+        "01a2a79d-511a-715f-bb56-2521189a7b18"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a79d-511a-715f-bb56-2521189a7b18/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a79d-511a-715f-bb56-2521189a7b18.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mintybrook.icu"
+        },
+        "page": {
+          "url": "mintybrook.icu"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mintybrook.icu",
+        "apexDomain": "mintybrook.icu",
+        "time": "2026-12-24T10:33:42.948Z",
+        "uuid": "01a2a79c-f777-754f-ad1e-a9bc806e316f",
+        "url": "http://mintybrook.icu/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 959282,
+        "encodedDataLength": 790630,
+        "requests": 19
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "38.14.248.181",
+        "apexDomainAgeDays": 29,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "AI Character Generator: Create Your AI Character [No Filter] | JOI AI",
+        "url": "https://mintybrook.icu/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 31,
+        "domainAgeDays": 29,
+        "tlsValidFrom": "2026-11-23T06:27:54.000Z",
+        "domain": "mintybrook.icu",
+        "apexDomain": "mintybrook.icu",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a79c-f777-754f-ad1e-a9bc806e316f",
+      "_score": null,
+      "sort": [
+        1798108422948,
+        "01a2a79c-f777-754f-ad1e-a9bc806e316f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a79c-f777-754f-ad1e-a9bc806e316f/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a79c-f777-754f-ad1e-a9bc806e316f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "nairobichamber.co.ke"
+        },
+        "page": {
+          "url": "nairobichamber.co.ke"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "nairobichamber.co.ke",
+        "apexDomain": "nairobichamber.co.ke",
+        "time": "2026-12-24T10:33:19.198Z",
+        "uuid": "01a2a79c-9927-70bd-96a9-c4b7c786ed31",
+        "url": "http://nairobichamber.co.ke/"
+      },
+      "stats": {
+        "uniqIPs": 15,
+        "uniqCountries": 5,
+        "dataLength": 16724979,
+        "encodedDataLength": 8665695,
+        "requests": 245
+      },
+      "page": {
+        "country": "ZA",
+        "server": "LiteSpeed",
+        "redirected": "https-only",
+        "ip": "169.255.59.76",
+        "apexDomainAgeDays": 3327,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Home - Kenya National Chamber of Commerce and Industry (KNCCI) - Nairobi",
+        "url": "https://nairobichamber.co.ke/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 53,
+        "ptr": "wp66.host-ww.net",
+        "domainAgeDays": 3327,
+        "tlsValidFrom": "2026-11-01T08:58:42.000Z",
+        "domain": "nairobichamber.co.ke",
+        "apexDomain": "nairobichamber.co.ke",
+        "asnname": "Host Africa (Pty) Ltd - Host Africa (Pty) Ltd, ZA",
+        "asn": "AS329184",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a79c-9927-70bd-96a9-c4b7c786ed31",
+      "_score": null,
+      "sort": [
+        1798108399198,
+        "01a2a79c-9927-70bd-96a9-c4b7c786ed31"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a79c-9927-70bd-96a9-c4b7c786ed31/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a79c-9927-70bd-96a9-c4b7c786ed31.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "rabbitio.top"
+        },
+        "page": {
+          "url": "rabbitio.top"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "rabbitio.top",
+        "apexDomain": "rabbitio.top",
+        "time": "2026-12-24T10:31:16.214Z",
+        "uuid": "01a2a79a-cc64-73f9-91f3-9883645e5386",
+        "url": "http://rabbitio.top/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 3,
+        "dataLength": 5517378,
+        "encodedDataLength": 1367831,
+        "requests": 64
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "38.14.248.181",
+        "apexDomainAgeDays": 36,
+        "mimeType": "text/html",
+        "title": "Rabbit 上可供兑换的资产完整列表",
+        "url": "https://rabbitio.top/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 36,
+        "domainAgeDays": 36,
+        "tlsValidFrom": "2026-11-18T01:21:49.000Z",
+        "domain": "rabbitio.top",
+        "apexDomain": "rabbitio.top",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a79a-cc64-73f9-91f3-9883645e5386",
+      "_score": null,
+      "sort": [
+        1798108276214,
+        "01a2a79a-cc64-73f9-91f3-9883645e5386"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a79a-cc64-73f9-91f3-9883645e5386/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a79a-cc64-73f9-91f3-9883645e5386.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "replicawrist.top"
+        },
+        "page": {
+          "url": "replicawrist.top"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "replicawrist.top",
+        "apexDomain": "replicawrist.top",
+        "time": "2026-12-24T10:29:55.237Z",
+        "uuid": "01a2a799-8542-7446-abe1-9214d3baa669",
+        "url": "http://replicawrist.top/"
+      },
+      "stats": {
+        "uniqIPs": 11,
+        "uniqCountries": 3,
+        "dataLength": 5932457,
+        "encodedDataLength": 3406703,
+        "requests": 99
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "38.14.248.181",
+        "apexDomainAgeDays": 35,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Premium 1:1 Super Clone Watches | ReplicaWrist",
+        "url": "https://replicawrist.top/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 35,
+        "domainAgeDays": 35,
+        "tlsValidFrom": "2026-11-18T14:33:47.000Z",
+        "domain": "replicawrist.top",
+        "apexDomain": "replicawrist.top",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a799-8542-7446-abe1-9214d3baa669",
+      "_score": null,
+      "sort": [
+        1798108195237,
+        "01a2a799-8542-7446-abe1-9214d3baa669"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a799-8542-7446-abe1-9214d3baa669/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a799-8542-7446-abe1-9214d3baa669.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "tempb.work"
+        },
+        "page": {
+          "url": "tempb.work"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "tempb.work",
+        "apexDomain": "tempb.work",
+        "time": "2026-12-24T10:28:09.814Z",
+        "uuid": "01a2a797-f11c-7737-be0f-6c0245eaaf26",
+        "url": "http://tempb.work/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 799234,
+        "encodedDataLength": 563278,
+        "requests": 14
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "38.14.248.181",
+        "apexDomainAgeDays": 33,
+        "language": "zh-Hant",
+        "mimeType": "text/html",
+        "title": "香港公司查詢、成立統計與公司報告｜香港公司名錄",
+        "url": "https://tempb.work/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 35,
+        "domainAgeDays": 33,
+        "tlsValidFrom": "2026-11-19T06:18:49.000Z",
+        "domain": "tempb.work",
+        "apexDomain": "tempb.work",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a797-f11c-7737-be0f-6c0245eaaf26",
+      "_score": null,
+      "sort": [
+        1798108089814,
+        "01a2a797-f11c-7737-be0f-6c0245eaaf26"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a797-f11c-7737-be0f-6c0245eaaf26/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a797-f11c-7737-be0f-6c0245eaaf26.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "2026334.495w.com"
+        },
+        "page": {
+          "url": "2026334.495w.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "2026334.495w.com",
+        "apexDomain": "495w.com",
+        "time": "2026-12-21T07:08:09.874Z",
+        "uuid": "01a2976d-b9f6-70c9-93dd-06906eb3d43b",
+        "url": "https://2026334.495w.com/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 3,
+        "dataLength": 5090692,
+        "encodedDataLength": 4013995,
+        "requests": 181
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "217.18.56.132",
+        "apexDomainAgeDays": 1405,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "495网_495w.com|凤凰天机| 手动打开 vns88.com | vinisi.com",
+        "url": "https://2026334.495w.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 33,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-17T17:41:43.000Z",
+        "domain": "2026334.495w.com",
+        "apexDomain": "495w.com",
+        "asnname": "QUICKPACKET - QuickPacket, LLC, US",
+        "asn": "AS46261",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2976d-b9f6-70c9-93dd-06906eb3d43b",
+      "_score": null,
+      "sort": [
+        1797836889874,
+        "01a2976d-b9f6-70c9-93dd-06906eb3d43b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2976d-b9f6-70c9-93dd-06906eb3d43b/",
+      "screenshot": "https://urlscan.io/screenshots/01a2976d-b9f6-70c9-93dd-06906eb3d43b.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "2026333.2345777.com"
+        },
+        "page": {
+          "url": "2026333.2345777.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "2026333.2345777.com",
+        "apexDomain": "2345777.com",
+        "time": "2026-12-21T07:06:09.562Z",
+        "uuid": "01a2976b-e8f5-72f3-b82d-23b37861d45e",
+        "url": "https://2026333.2345777.com/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 3,
+        "dataLength": 2878617,
+        "encodedDataLength": 2462949,
+        "requests": 68
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "217.18.56.132",
+        "apexDomainAgeDays": 1405,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "2345777网址导航-全讯网355",
+        "url": "https://2026333.2345777.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 33,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-17T17:41:43.000Z",
+        "domain": "2026333.2345777.com",
+        "apexDomain": "2345777.com",
+        "asnname": "QUICKPACKET - QuickPacket, LLC, US",
+        "asn": "AS46261",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2976b-e8f5-72f3-b82d-23b37861d45e",
+      "_score": null,
+      "sort": [
+        1797836769562,
+        "01a2976b-e8f5-72f3-b82d-23b37861d45e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2976b-e8f5-72f3-b82d-23b37861d45e/",
+      "screenshot": "https://urlscan.io/screenshots/01a2976b-e8f5-72f3-b82d-23b37861d45e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "2026282.4561234.com"
+        },
+        "page": {
+          "url": "2026282.4561234.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "2026282.4561234.com",
+        "apexDomain": "4561234.com",
+        "time": "2026-12-21T07:05:24.988Z",
+        "uuid": "01a2976a-fb08-73d9-bcc9-d08d485b90f1",
+        "url": "https://2026282.4561234.com/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 2,
+        "dataLength": 3470658,
+        "encodedDataLength": 1612403,
+        "requests": 439
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "185.219.22.141",
+        "apexDomainAgeDays": 2039,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "【聚.彩.堂】致力打造，火热全网！",
+        "url": "https://2026282.4561234.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 32,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-18T17:50:04.000Z",
+        "domain": "2026282.4561234.com",
+        "apexDomain": "4561234.com",
+        "asnname": "QUICKPACKET - QuickPacket, LLC, US",
+        "asn": "AS46261",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2976a-fb08-73d9-bcc9-d08d485b90f1",
+      "_score": null,
+      "sort": [
+        1797836724988,
+        "01a2976a-fb08-73d9-bcc9-d08d485b90f1"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2976a-fb08-73d9-bcc9-d08d485b90f1/",
+      "screenshot": "https://urlscan.io/screenshots/01a2976a-fb08-73d9-bcc9-d08d485b90f1.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "2026334.7659999.com"
+        },
+        "page": {
+          "url": "2026334.7659999.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "2026334.7659999.com",
+        "apexDomain": "7659999.com",
+        "time": "2026-12-20T09:28:18.111Z",
+        "uuid": "01a292c7-9e5b-7545-9295-bdb937419085",
+        "url": "https://2026334.7659999.com/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 2,
+        "dataLength": 3542692,
+        "encodedDataLength": 1767197,
+        "requests": 428
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "185.219.22.144",
+        "apexDomainAgeDays": 1404,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "7659999.COM大赢家_澳门",
+        "url": "https://2026334.7659999.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 31,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-18T17:50:04.000Z",
+        "domain": "2026334.7659999.com",
+        "apexDomain": "7659999.com",
+        "asnname": "QUICKPACKET - QuickPacket, LLC, US",
+        "asn": "AS46261",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a292c7-9e5b-7545-9295-bdb937419085",
+      "_score": null,
+      "sort": [
+        1797758898111,
+        "01a292c7-9e5b-7545-9295-bdb937419085"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a292c7-9e5b-7545-9295-bdb937419085/",
+      "screenshot": "https://urlscan.io/screenshots/01a292c7-9e5b-7545-9295-bdb937419085.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "2026311.7659999.com"
+        },
+        "page": {
+          "url": "2026311.7659999.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "2026311.7659999.com",
+        "apexDomain": "7659999.com",
+        "time": "2026-12-20T09:28:17.540Z",
+        "uuid": "01a292c7-9fcd-73f1-ad66-f1d2d8582cdb",
+        "url": "https://2026311.7659999.com/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 2,
+        "dataLength": 2925761,
+        "encodedDataLength": 1767234,
+        "requests": 423
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "185.219.22.144",
+        "apexDomainAgeDays": 1404,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "7659999.COM大赢家_澳门",
+        "url": "https://2026311.7659999.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 31,
+        "domainAgeDays": 42,
+        "tlsValidFrom": "2026-11-18T17:50:04.000Z",
+        "domain": "2026311.7659999.com",
+        "apexDomain": "7659999.com",
+        "asnname": "QUICKPACKET - QuickPacket, LLC, US",
+        "asn": "AS46261",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a292c7-9fcd-73f1-ad66-f1d2d8582cdb",
+      "_score": null,
+      "sort": [
+        1797758897540,
+        "01a292c7-9fcd-73f1-ad66-f1d2d8582cdb"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a292c7-9fcd-73f1-ad66-f1d2d8582cdb/",
+      "screenshot": "https://urlscan.io/screenshots/01a292c7-9fcd-73f1-ad66-f1d2d8582cdb.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "2026314.777888999.com"
+        },
+        "page": {
+          "url": "umjcxoxrwwsbfbcz88mhpixbsl9z.789www.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "2026314.777888999.com",
+        "apexDomain": "777888999.com",
+        "time": "2026-12-20T09:28:12.460Z",
+        "uuid": "01a292c7-9d1e-7206-9c67-7b3b66e620ab",
+        "url": "https://2026314.777888999.com/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 5,
+        "dataLength": 6883925,
+        "encodedDataLength": 6261957,
+        "requests": 86
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "off-domain",
+        "ip": "195.245.74.133",
+        "apexDomainAgeDays": 1811,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "11117777.com导航-致力打造，火热全网！",
+        "url": "https://umjcxoxrwwsbfbcz88mhpixbsl9z.789www.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 31,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-18T18:08:12.000Z",
+        "domain": "umjcxoxrwwsbfbcz88mhpixbsl9z.789www.com",
+        "apexDomain": "789www.com",
+        "asnname": "QUICKPACKET - QuickPacket, LLC, US",
+        "asn": "AS46261",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a292c7-9d1e-7206-9c67-7b3b66e620ab",
+      "_score": null,
+      "sort": [
+        1797758892460,
+        "01a292c7-9d1e-7206-9c67-7b3b66e620ab"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a292c7-9d1e-7206-9c67-7b3b66e620ab/",
+      "screenshot": "https://urlscan.io/screenshots/01a292c7-9d1e-7206-9c67-7b3b66e620ab.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "2026312.777888999.com"
+        },
+        "page": {
+          "url": "4nnwom0z29okgwr3ivi65fel.789www.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "2026312.777888999.com",
+        "apexDomain": "777888999.com",
+        "time": "2026-12-20T09:27:08.030Z",
+        "uuid": "01a292c6-9ffa-73b8-b409-31dcb652bbd3",
+        "url": "https://2026312.777888999.com/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 5,
+        "dataLength": 6883653,
+        "encodedDataLength": 6261682,
+        "requests": 86
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "off-domain",
+        "ip": "195.245.74.133",
+        "apexDomainAgeDays": 1811,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "11117777.com导航-致力打造，火热全网！",
+        "url": "https://4nnwom0z29okgwr3ivi65fel.789www.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 31,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-18T18:08:12.000Z",
+        "domain": "4nnwom0z29okgwr3ivi65fel.789www.com",
+        "apexDomain": "789www.com",
+        "asnname": "QUICKPACKET - QuickPacket, LLC, US",
+        "asn": "AS46261",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a292c6-9ffa-73b8-b409-31dcb652bbd3",
+      "_score": null,
+      "sort": [
+        1797758828030,
+        "01a292c6-9ffa-73b8-b409-31dcb652bbd3"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a292c6-9ffa-73b8-b409-31dcb652bbd3/",
+      "screenshot": "https://urlscan.io/screenshots/01a292c6-9ffa-73b8-b409-31dcb652bbd3.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "m.zhangyutiyzbo.com.cn"
+        },
+        "page": {
+          "url": "sm.yqytzh.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "m.zhangyutiyzbo.com.cn",
+        "apexDomain": "zhangyutiyzbo.com.cn",
+        "time": "2026-12-16T08:04:22.570Z",
+        "uuid": "01a27de1-3299-73df-9511-bb3bfee368ac",
+        "url": "https://m.zhangyutiyzbo.com.cn/"
+      },
+      "stats": {
+        "uniqIPs": 7,
+        "uniqCountries": 4,
+        "dataLength": 242540,
+        "encodedDataLength": 214454,
+        "requests": 11
+      },
+      "page": {
+        "country": "US",
+        "server": "ESA",
+        "redirected": "off-domain",
+        "ip": "155.102.130.201",
+        "apexDomainAgeDays": 97,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "403 - Access Restricted",
+        "url": "https://sm.yqytzh.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 19,
+        "domainAgeDays": 11,
+        "tlsValidFrom": "2026-11-26T09:09:37.000Z",
+        "domain": "sm.yqytzh.com",
+        "apexDomain": "yqytzh.com",
+        "asnname": "Taobao - Zhejiang Taobao Network Co.,Ltd, CN",
+        "asn": "AS24429",
+        "tlsIssuer": "YE1",
+        "status": "403"
+      },
+      "labels": [],
+      "_id": "01a27de1-3299-73df-9511-bb3bfee368ac",
+      "_score": null,
+      "sort": [
+        1797408262570,
+        "01a27de1-3299-73df-9511-bb3bfee368ac"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27de1-3299-73df-9511-bb3bfee368ac/",
+      "screenshot": "https://urlscan.io/screenshots/01a27de1-3299-73df-9511-bb3bfee368ac.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "clinicservicecenter.com"
+        },
+        "page": {
+          "url": "clinicservicecenter.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "clinicservicecenter.com",
+        "apexDomain": "clinicservicecenter.com",
+        "time": "2026-12-15T05:07:22.337Z",
+        "uuid": "01a27818-eb33-756b-a7f3-4366b9f6ec8e",
+        "url": "http://clinicservicecenter.com/"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 4,
+        "dataLength": 4226634,
+        "encodedDataLength": 2405256,
+        "requests": 51
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "parent-domain",
+        "ip": "45.136.119.208",
+        "apexDomainAgeDays": 1051,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Clinical Operations, Regulatory Affairs, Medical Affairs - CLINICAL",
+        "url": "https://www.clinicservicecenter.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 35,
+        "ptr": "208.119-136-45.rdns.scalabledns.com",
+        "domainAgeDays": 1048,
+        "tlsValidFrom": "2026-11-10T04:27:57.000Z",
+        "domain": "www.clinicservicecenter.com",
+        "apexDomain": "clinicservicecenter.com",
+        "asnname": "ENZUINC-US - Enzu Inc, US",
+        "asn": "AS18978",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27818-eb33-756b-a7f3-4366b9f6ec8e",
+      "_score": null,
+      "sort": [
+        1797311242337,
+        "01a27818-eb33-756b-a7f3-4366b9f6ec8e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27818-eb33-756b-a7f3-4366b9f6ec8e/",
+      "screenshot": "https://urlscan.io/screenshots/01a27818-eb33-756b-a7f3-4366b9f6ec8e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "nairobichamber.co.ke"
+        },
+        "page": {
+          "url": "nairobichamber.co.ke"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "nairobichamber.co.ke",
+        "apexDomain": "nairobichamber.co.ke",
+        "time": "2026-12-06T09:19:28.753Z",
+        "uuid": "01a24aa6-4182-74ae-a07d-5e9bd7a47db3",
+        "url": "http://nairobichamber.co.ke/"
+      },
+      "stats": {
+        "uniqIPs": 16,
+        "uniqCountries": 4,
+        "dataLength": 18267293,
+        "encodedDataLength": 10605246,
+        "requests": 241
+      },
+      "page": {
+        "country": "ZA",
+        "server": "LiteSpeed",
+        "redirected": "https-only",
+        "ip": "169.255.59.76",
+        "apexDomainAgeDays": 3309,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Home - Kenya National Chamber of Commerce and Industry (KNCCI) - Nairobi",
+        "url": "https://nairobichamber.co.ke/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 35,
+        "ptr": "wp66.host-ww.net",
+        "domainAgeDays": 3309,
+        "tlsValidFrom": "2026-11-01T08:58:42.000Z",
+        "domain": "nairobichamber.co.ke",
+        "apexDomain": "nairobichamber.co.ke",
+        "asnname": "Host Africa (Pty) Ltd - Host Africa (Pty) Ltd, ZA",
+        "asn": "AS329184",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24aa6-4182-74ae-a07d-5e9bd7a47db3",
+      "_score": null,
+      "sort": [
+        1796548768753,
+        "01a24aa6-4182-74ae-a07d-5e9bd7a47db3"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24aa6-4182-74ae-a07d-5e9bd7a47db3/",
+      "screenshot": "https://urlscan.io/screenshots/01a24aa6-4182-74ae-a07d-5e9bd7a47db3.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mf.49884988.com"
+        },
+        "page": {
+          "url": "mf.49884988.com/111777.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mf.49884988.com",
+        "apexDomain": "49884988.com",
+        "time": "2026-12-04T08:50:30.136Z",
+        "uuid": "01a2403f-481c-70db-9143-115ab23d9dae",
+        "url": "https://mf.49884988.com/"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 3,
+        "dataLength": 4040382,
+        "encodedDataLength": 3501173,
+        "requests": 79
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "same-domain",
+        "ip": "160.202.75.90",
+        "apexDomainAgeDays": 1388,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "111777.vip启用新域名请牢记",
+        "url": "https://mf.49884988.com/111777.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 15,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-18T18:12:37.000Z",
+        "domain": "mf.49884988.com",
+        "apexDomain": "49884988.com",
+        "asnname": "QUICKPACKET - QuickPacket, LLC, US",
+        "asn": "AS46261",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2403f-481c-70db-9143-115ab23d9dae",
+      "_score": null,
+      "sort": [
+        1796374230136,
+        "01a2403f-481c-70db-9143-115ab23d9dae"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2403f-481c-70db-9143-115ab23d9dae/",
+      "screenshot": "https://urlscan.io/screenshots/01a2403f-481c-70db-9143-115ab23d9dae.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.typescripthub.com"
+        },
+        "page": {
+          "url": "qd.typescripthub.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "qd.typescripthub.com",
+        "apexDomain": "typescripthub.com",
+        "time": "2026-12-03T15:02:42.671Z",
+        "uuid": "01a23c6d-c607-71eb-beb8-7fa2493bbb23",
+        "url": "https://qd.typescripthub.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50779,
+        "encodedDataLength": 22951,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1566,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.typescripthub.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 17,
+        "domainAgeDays": 21,
+        "tlsValidFrom": "2026-11-16T04:37:50.000Z",
+        "domain": "qd.typescripthub.com",
+        "apexDomain": "typescripthub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23c6d-c607-71eb-beb8-7fa2493bbb23",
+      "_score": null,
+      "sort": [
+        1796310162671,
+        "01a23c6d-c607-71eb-beb8-7fa2493bbb23"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23c6d-c607-71eb-beb8-7fa2493bbb23/",
+      "screenshot": "https://urlscan.io/screenshots/01a23c6d-c607-71eb-beb8-7fa2493bbb23.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.typescripthub.com"
+        },
+        "page": {
+          "url": "qd.typescripthub.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "qd.typescripthub.com",
+        "apexDomain": "typescripthub.com",
+        "time": "2026-12-02T20:44:27.188Z",
+        "uuid": "01a23880-4923-76ae-a5c0-614de785ca03",
+        "url": "http://qd.typescripthub.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50779,
+        "encodedDataLength": 22951,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1565,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.typescripthub.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 16,
+        "domainAgeDays": 20,
+        "tlsValidFrom": "2026-11-16T04:37:50.000Z",
+        "domain": "qd.typescripthub.com",
+        "umbrellaRank": 869802,
+        "apexDomain": "typescripthub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23880-4923-76ae-a5c0-614de785ca03",
+      "_score": null,
+      "sort": [
+        1796244267188,
+        "01a23880-4923-76ae-a5c0-614de785ca03"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23880-4923-76ae-a5c0-614de785ca03/",
+      "screenshot": "https://urlscan.io/screenshots/01a23880-4923-76ae-a5c0-614de785ca03.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.typescripthub.com"
+        },
+        "page": {
+          "url": "qd.typescripthub.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "qd.typescripthub.com",
+        "apexDomain": "typescripthub.com",
+        "time": "2026-12-02T09:46:39.727Z",
+        "uuid": "01a23625-ddde-75ed-9a88-a362decce410",
+        "url": "http://qd.typescripthub.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50779,
+        "encodedDataLength": 22951,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1565,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.typescripthub.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 16,
+        "domainAgeDays": 19,
+        "tlsValidFrom": "2026-11-16T04:37:50.000Z",
+        "domain": "qd.typescripthub.com",
+        "umbrellaRank": 869802,
+        "apexDomain": "typescripthub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23625-ddde-75ed-9a88-a362decce410",
+      "_score": null,
+      "sort": [
+        1796204799727,
+        "01a23625-ddde-75ed-9a88-a362decce410"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23625-ddde-75ed-9a88-a362decce410/",
+      "screenshot": "https://urlscan.io/screenshots/01a23625-ddde-75ed-9a88-a362decce410.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "credithub.autochek.africa"
+        },
+        "page": {
+          "url": "credithub.autochek.africa"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "credithub.autochek.africa",
+        "apexDomain": "autochek.africa",
+        "time": "2026-12-01T18:50:34.866Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a232f1-a9d7-7716-b892-b4fc5eca34d0",
+        "url": "https://credithub.autochek.africa/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 2,
+        "dataLength": 1190047,
+        "encodedDataLength": 1172251,
+        "requests": 22
+      },
+      "page": {
+        "country": "GB",
+        "ip": "34.142.1.201",
+        "apexDomainAgeDays": 2275,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Autochek | Credit Hub | Login",
+        "url": "https://credithub.autochek.africa/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "ptr": "201.1.142.34.bc.googleusercontent.com",
+        "domainAgeDays": 120,
+        "tlsValidFrom": "2026-12-01T13:09:37.000Z",
+        "domain": "credithub.autochek.africa",
+        "apexDomain": "autochek.africa",
+        "asnname": "GOOGLE-CLOUD-PLATFORM - Google LLC, US",
+        "asn": "AS396982",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a232f1-a9d7-7716-b892-b4fc5eca34d0",
+      "_score": null,
+      "sort": [
+        1796151034866,
+        "01a232f1-a9d7-7716-b892-b4fc5eca34d0"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a232f1-a9d7-7716-b892-b4fc5eca34d0/",
+      "screenshot": "https://urlscan.io/screenshots/01a232f1-a9d7-7716-b892-b4fc5eca34d0.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "qd.typescripthub.com/channel/G.W.IR/weifile/weifile.html"
+        },
+        "page": {
+          "url": "qd.typescripthub.com/channel/G.W.IR/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.typescripthub.com",
+        "apexDomain": "typescripthub.com",
+        "time": "2026-12-01T14:59:43.959Z",
+        "uuid": "01a2321e-53ae-7099-b886-d9a69888a2d9",
+        "url": "http://qd.typescripthub.com/channel/G.W.IR/weifile/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 52135,
+        "encodedDataLength": 23782,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1564,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.typescripthub.com/channel/G.W.IR/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 15,
+        "domainAgeDays": 19,
+        "tlsValidFrom": "2026-11-16T04:37:50.000Z",
+        "domain": "qd.typescripthub.com",
+        "umbrellaRank": 798934,
+        "apexDomain": "typescripthub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2321e-53ae-7099-b886-d9a69888a2d9",
+      "_score": null,
+      "sort": [
+        1796137183959,
+        "01a2321e-53ae-7099-b886-d9a69888a2d9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2321e-53ae-7099-b886-d9a69888a2d9/",
+      "screenshot": "https://urlscan.io/screenshots/01a2321e-53ae-7099-b886-d9a69888a2d9.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mobile.4000080000.com"
+        },
+        "page": {
+          "url": "mobile.4000080000.com/111777.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mobile.4000080000.com",
+        "apexDomain": "4000080000.com",
+        "time": "2026-12-01T11:19:29.349Z",
+        "uuid": "01a23154-a331-72fe-b112-5ca7e37dd962",
+        "url": "https://mobile.4000080000.com/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 3,
+        "dataLength": 3990351,
+        "encodedDataLength": 3451298,
+        "requests": 84
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "same-domain",
+        "ip": "217.18.56.140",
+        "apexDomainAgeDays": 3010,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "111777.vip启用新域名请牢记",
+        "url": "https://mobile.4000080000.com/111777.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 12,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-18T18:12:37.000Z",
+        "domain": "mobile.4000080000.com",
+        "apexDomain": "4000080000.com",
+        "asnname": "QUICKPACKET - QuickPacket, LLC, US",
+        "asn": "AS46261",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a23154-a331-72fe-b112-5ca7e37dd962",
+      "_score": null,
+      "sort": [
+        1796123969349,
+        "01a23154-a331-72fe-b112-5ca7e37dd962"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a23154-a331-72fe-b112-5ca7e37dd962/",
+      "screenshot": "https://urlscan.io/screenshots/01a23154-a331-72fe-b112-5ca7e37dd962.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "test.erotikon.com.ua"
+        },
+        "page": {
+          "url": "test.erotikon.com.ua"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "test.erotikon.com.ua",
+        "apexDomain": "erotikon.com.ua",
+        "time": "2026-11-30T20:57:32.570Z",
+        "uuid": "01a22e3f-71f7-723a-8d3f-c7b8242c105f",
+        "url": "https://test.erotikon.com.ua/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 2,
+        "dataLength": 53539,
+        "encodedDataLength": 24683,
+        "requests": 4
+      },
+      "page": {
+        "country": "UA",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "ip": "185.166.216.132",
+        "apexDomainAgeDays": 3561,
+        "mimeType": "text/html",
+        "title": "Test",
+        "url": "https://test.erotikon.com.ua/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 213,
+        "ptr": "erotikonshop.theweb.place",
+        "domainAgeDays": 1601,
+        "tlsValidFrom": "2026-05-01T11:21:49.000Z",
+        "domain": "test.erotikon.com.ua",
+        "apexDomain": "erotikon.com.ua",
+        "asnname": "THEHOST-AS TheHost LLC, UA",
+        "asn": "AS56485",
+        "tlsIssuer": "R12",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a22e3f-71f7-723a-8d3f-c7b8242c105f",
+      "_score": null,
+      "sort": [
+        1796072252570,
+        "01a22e3f-71f7-723a-8d3f-c7b8242c105f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a22e3f-71f7-723a-8d3f-c7b8242c105f/",
+      "screenshot": "https://urlscan.io/screenshots/01a22e3f-71f7-723a-8d3f-c7b8242c105f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "2026309.tk.hk.cn"
+        },
+        "page": {
+          "url": "2026309.tk.hk.cn"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "2026309.tk.hk.cn",
+        "apexDomain": "tk.hk.cn",
+        "time": "2026-11-29T09:55:12.147Z",
+        "uuid": "01a226ba-ca03-74f9-ba6d-ef4f8999886e",
+        "url": "https://2026309.tk.hk.cn/"
+      },
+      "stats": {
+        "uniqIPs": 6,
+        "uniqCountries": 3,
+        "dataLength": 1330221,
+        "encodedDataLength": 841519,
+        "requests": 70
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "217.18.56.136",
+        "apexDomainAgeDays": 324,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "图库-香港-中国_TK.hk.cn",
+        "url": "https://2026309.tk.hk.cn/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 11,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-17T17:41:43.000Z",
+        "domain": "2026309.tk.hk.cn",
+        "apexDomain": "tk.hk.cn",
+        "asnname": "QUICKPACKET - QuickPacket, LLC, US",
+        "asn": "AS46261",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a226ba-ca03-74f9-ba6d-ef4f8999886e",
+      "_score": null,
+      "sort": [
+        1795946112147,
+        "01a226ba-ca03-74f9-ba6d-ef4f8999886e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a226ba-ca03-74f9-ba6d-ef4f8999886e/",
+      "screenshot": "https://urlscan.io/screenshots/01a226ba-ca03-74f9-ba6d-ef4f8999886e.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "webmotors.cc"
+        },
+        "page": {
+          "url": "webmotors.cc"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.webmotors.cc",
+        "apexDomain": "webmotors.cc",
+        "time": "2026-11-27T18:16:14.163Z",
+        "uuid": "01a21e38-9c97-770b-95c5-6565f2cadc36",
+        "url": "http://www.webmotors.cc/"
+      },
+      "stats": {
+        "uniqIPs": 7,
+        "uniqCountries": 2,
+        "dataLength": 2420223,
+        "encodedDataLength": 544722,
+        "requests": 49
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "38.14.248.181",
+        "apexDomainAgeDays": 2,
+        "language": "pt",
+        "mimeType": "text/html",
+        "title": "Comprar Carro 2025 Usado, Seminovo ou Novo 0km | Ofertas em todo o Brasil",
+        "url": "https://www.webmotors.cc/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 2,
+        "domainAgeDays": 2,
+        "tlsValidFrom": "2026-11-25T12:52:18.000Z",
+        "domain": "www.webmotors.cc",
+        "apexDomain": "webmotors.cc",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21e38-9c97-770b-95c5-6565f2cadc36",
+      "_score": null,
+      "sort": [
+        1795803374163,
+        "01a21e38-9c97-770b-95c5-6565f2cadc36"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21e38-9c97-770b-95c5-6565f2cadc36/",
+      "screenshot": "https://urlscan.io/screenshots/01a21e38-9c97-770b-95c5-6565f2cadc36.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.typescripthub.com"
+        },
+        "page": {
+          "url": "qd.typescripthub.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "qd.typescripthub.com",
+        "apexDomain": "typescripthub.com",
+        "time": "2026-11-27T15:05:08.892Z",
+        "uuid": "01a21d89-d69d-702f-adc2-11796804d5b6",
+        "url": "http://qd.typescripthub.com/",
+        "tags": [
+          "phishdestroy"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50779,
+        "encodedDataLength": 22951,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1560,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.typescripthub.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 11,
+        "domainAgeDays": 15,
+        "tlsValidFrom": "2026-11-16T04:37:50.000Z",
+        "domain": "qd.typescripthub.com",
+        "umbrellaRank": 931213,
+        "apexDomain": "typescripthub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21d89-d69d-702f-adc2-11796804d5b6",
+      "_score": null,
+      "sort": [
+        1795791908892,
+        "01a21d89-d69d-702f-adc2-11796804d5b6"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21d89-d69d-702f-adc2-11796804d5b6/",
+      "screenshot": "https://urlscan.io/screenshots/01a21d89-d69d-702f-adc2-11796804d5b6.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "hive-hash.cc/ar/contact"
+        },
+        "page": {
+          "url": "hive-hash.cc/ar/contact"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "hive-hash.cc",
+        "apexDomain": "hive-hash.cc",
+        "time": "2026-11-26T23:54:59.964Z",
+        "uuid": "01a21a48-90d5-707e-a2c1-b19a7bfa001c",
+        "url": "https://hive-hash.cc/ar/contact/",
+        "tags": [
+          "@ecarlesi",
+          "possiblethreat",
+          "phishing"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 3,
+        "dataLength": 458924,
+        "encodedDataLength": 387995,
+        "requests": 14
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "38.14.248.181",
+        "apexDomainAgeDays": 0,
+        "language": "ar",
+        "mimeType": "text/html",
+        "title": "تواصل مع هايف هاش — واتساب، تيليجرام، بريد إلكتروني",
+        "url": "https://hive-hash.cc/ar/contact/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-26T02:37:16.000Z",
+        "domain": "hive-hash.cc",
+        "apexDomain": "hive-hash.cc",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21a48-90d5-707e-a2c1-b19a7bfa001c",
+      "_score": null,
+      "sort": [
+        1795737299964,
+        "01a21a48-90d5-707e-a2c1-b19a7bfa001c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21a48-90d5-707e-a2c1-b19a7bfa001c/",
+      "screenshot": "https://urlscan.io/screenshots/01a21a48-90d5-707e-a2c1-b19a7bfa001c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "hive-hash.cc/contact/index.html"
+        },
+        "page": {
+          "url": "hive-hash.cc/contact/index.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "hive-hash.cc",
+        "apexDomain": "hive-hash.cc",
+        "time": "2026-11-26T23:44:26.219Z",
+        "uuid": "01a21a3e-e554-75c8-9463-ab92c49107f7",
+        "url": "https://hive-hash.cc/contact/index.html",
+        "tags": [
+          "@ecarlesi",
+          "possiblethreat",
+          "phishing"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 3,
+        "dataLength": 291121,
+        "encodedDataLength": 230721,
+        "requests": 11
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "38.14.248.181",
+        "apexDomainAgeDays": 0,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Contact HiveHash — Mining Shares, Hosting Quotes & Hardware",
+        "url": "https://hive-hash.cc/contact/index.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-26T02:37:16.000Z",
+        "domain": "hive-hash.cc",
+        "apexDomain": "hive-hash.cc",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21a3e-e554-75c8-9463-ab92c49107f7",
+      "_score": null,
+      "sort": [
+        1795736666219,
+        "01a21a3e-e554-75c8-9463-ab92c49107f7"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21a3e-e554-75c8-9463-ab92c49107f7/",
+      "screenshot": "https://urlscan.io/screenshots/01a21a3e-e554-75c8-9463-ab92c49107f7.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.typescripthub.com"
+        },
+        "page": {
+          "url": "qd.typescripthub.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "qd.typescripthub.com",
+        "apexDomain": "typescripthub.com",
+        "time": "2026-11-26T15:03:25.170Z",
+        "uuid": "01a21861-be3b-718d-bd26-408be972366d",
+        "url": "http://qd.typescripthub.com/",
+        "tags": [
+          "phishdestroy"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50779,
+        "encodedDataLength": 23318,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1559,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "http://qd.typescripthub.com/",
+        "domainAgeDays": 14,
+        "domain": "qd.typescripthub.com",
+        "umbrellaRank": 911119,
+        "apexDomain": "typescripthub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21861-be3b-718d-bd26-408be972366d",
+      "_score": null,
+      "sort": [
+        1795705405170,
+        "01a21861-be3b-718d-bd26-408be972366d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21861-be3b-718d-bd26-408be972366d/",
+      "screenshot": "https://urlscan.io/screenshots/01a21861-be3b-718d-bd26-408be972366d.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.typescripthub.com"
+        },
+        "page": {
+          "url": "qd.typescripthub.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "qd.typescripthub.com",
+        "apexDomain": "typescripthub.com",
+        "time": "2026-11-26T09:01:50.082Z",
+        "uuid": "01a21716-df4a-7758-af87-4fc52c90203a",
+        "url": "http://qd.typescripthub.com/",
+        "tags": [
+          "phishdestroy"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50779,
+        "encodedDataLength": 22951,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1559,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.typescripthub.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 10,
+        "domainAgeDays": 13,
+        "tlsValidFrom": "2026-11-16T04:37:50.000Z",
+        "domain": "qd.typescripthub.com",
+        "umbrellaRank": 911119,
+        "apexDomain": "typescripthub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21716-df4a-7758-af87-4fc52c90203a",
+      "_score": null,
+      "sort": [
+        1795683710082,
+        "01a21716-df4a-7758-af87-4fc52c90203a"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21716-df4a-7758-af87-4fc52c90203a/",
+      "screenshot": "https://urlscan.io/screenshots/01a21716-df4a-7758-af87-4fc52c90203a.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.typescripthub.com"
+        },
+        "page": {
+          "url": "qd.typescripthub.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "qd.typescripthub.com",
+        "apexDomain": "typescripthub.com",
+        "time": "2026-11-26T08:00:46.791Z",
+        "uuid": "01a216de-f288-7473-b2ce-0cbaaf91a1b6",
+        "url": "http://qd.typescripthub.com/",
+        "tags": [
+          "phishdestroy"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50779,
+        "encodedDataLength": 22951,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1559,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.typescripthub.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 10,
+        "domainAgeDays": 13,
+        "tlsValidFrom": "2026-11-16T04:37:50.000Z",
+        "domain": "qd.typescripthub.com",
+        "umbrellaRank": 911119,
+        "apexDomain": "typescripthub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a216de-f288-7473-b2ce-0cbaaf91a1b6",
+      "_score": null,
+      "sort": [
+        1795680046791,
+        "01a216de-f288-7473-b2ce-0cbaaf91a1b6"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a216de-f288-7473-b2ce-0cbaaf91a1b6/",
+      "screenshot": "https://urlscan.io/screenshots/01a216de-f288-7473-b2ce-0cbaaf91a1b6.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.typescripthub.com"
+        },
+        "page": {
+          "url": "qd.typescripthub.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "qd.typescripthub.com",
+        "apexDomain": "typescripthub.com",
+        "time": "2026-11-26T07:44:47.859Z",
+        "uuid": "01a216d0-53fc-7599-a4eb-cb4c9cfb3e99",
+        "url": "http://qd.typescripthub.com/",
+        "tags": [
+          "phishdestroy"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50779,
+        "encodedDataLength": 22954,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1559,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.typescripthub.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 10,
+        "domainAgeDays": 13,
+        "tlsValidFrom": "2026-11-16T04:37:50.000Z",
+        "domain": "qd.typescripthub.com",
+        "umbrellaRank": 911119,
+        "apexDomain": "typescripthub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a216d0-53fc-7599-a4eb-cb4c9cfb3e99",
+      "_score": null,
+      "sort": [
+        1795679087859,
+        "01a216d0-53fc-7599-a4eb-cb4c9cfb3e99"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a216d0-53fc-7599-a4eb-cb4c9cfb3e99/",
+      "screenshot": "https://urlscan.io/screenshots/01a216d0-53fc-7599-a4eb-cb4c9cfb3e99.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "thevintagebar-com.translate.goog"
+        },
+        "page": {
+          "url": "thevintagebar-com.translate.goog"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "thevintagebar-com.translate.goog",
+        "apexDomain": "thevintagebar-com.translate.goog",
+        "time": "2026-11-25T20:28:33.137Z",
+        "uuid": "01a21465-2eef-7587-9928-356cd53b39b0",
+        "url": "http://thevintagebar-com.translate.goog/?_x_tr_hl=auto&_x_tr_sl=auto&_x_tr_tl=en"
+      },
+      "stats": {
+        "uniqIPs": 18,
+        "uniqCountries": 4,
+        "dataLength": 13362864,
+        "encodedDataLength": 7481079,
+        "requests": 97
+      },
+      "page": {
+        "country": "DE",
+        "server": "ESF",
+        "redirected": "https-only",
+        "ip": "2a00:1450:4001:c13::84",
+        "apexDomainAgeDays": 0,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "The Vintage Bar",
+        "url": "https://thevintagebar-com.translate.goog/?_x_tr_hl=auto&_x_tr_sl=auto&_x_tr_tl=en",
+        "tlsValidDays": 83,
+        "tlsAgeDays": 22,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-03T08:28:37.000Z",
+        "domain": "thevintagebar-com.translate.goog",
+        "apexDomain": "thevintagebar-com.translate.goog",
+        "asnname": "GOOGLE - Google LLC, US",
+        "asn": "AS15169",
+        "tlsIssuer": "WE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a21465-2eef-7587-9928-356cd53b39b0",
+      "_score": null,
+      "sort": [
+        1795638513137,
+        "01a21465-2eef-7587-9928-356cd53b39b0"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a21465-2eef-7587-9928-356cd53b39b0/",
+      "screenshot": "https://urlscan.io/screenshots/01a21465-2eef-7587-9928-356cd53b39b0.png"
+    }
+  ],
+  "total": 39,
+  "took": 33,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

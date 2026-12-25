@@ -1,0 +1,4198 @@
+{
+ "collected_start_utc": "2026-12-25T15:53:06.808472Z",
+ "ua_chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+ "ua_iphone": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1",
+ "rate_limit": "1.15-1.65s between requests",
+ "requests": [
+  {
+   "name": "admin-main-hsykfz-root",
+   "requested_url": "https://admin-main.hsykfz.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.hsykfz.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 9808,
+     "body_sha256": "20121fac82b9c77eca0a758896fdc9e1582bfaaf43297275002751853792e16a",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:06.808555Z",
+     "ended_utc": "2026-12-25T15:53:07.718442Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "3994",
+      "time_total": "0.901956",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.hsykfz.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:07.718955Z"
+  },
+  {
+   "name": "admin-main-hsykfz-login",
+   "requested_url": "https://admin-main.hsykfz.cn/login",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.hsykfz.cn/login",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 9808,
+     "body_sha256": "20121fac82b9c77eca0a758896fdc9e1582bfaaf43297275002751853792e16a",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-login-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-login-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:07.984921Z",
+     "ended_utc": "2026-12-25T15:53:08.625154Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "3994",
+      "time_total": "0.633178",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.hsykfz.cn/login"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:08.625573Z"
+  },
+  {
+   "name": "admin-main-hsykfz-robots",
+   "requested_url": "https://admin-main.hsykfz.cn/robots.txt",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.hsykfz.cn/robots.txt",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 9808,
+     "body_sha256": "20121fac82b9c77eca0a758896fdc9e1582bfaaf43297275002751853792e16a",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-robots-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-robots-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:09.559710Z",
+     "ended_utc": "2026-12-25T15:53:11.616210Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "3994",
+      "time_total": "2.046992",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.hsykfz.cn/robots.txt"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:11.616601Z"
+  },
+  {
+   "name": "admin-main-hsykfz-favicon",
+   "requested_url": "https://admin-main.hsykfz.cn/favicon.ico",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.hsykfz.cn/favicon.ico",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 4286,
+     "body_sha256": "f9f159316adf153cf6724960b8f830edb8226d840c3bd6f12b20cd4b9b9be677",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-favicon-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-favicon-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:11.617102Z",
+     "ended_utc": "2026-12-25T15:53:12.270696Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "4286",
+      "time_total": "0.646352",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.hsykfz.cn/favicon.ico"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:12.271022Z"
+  },
+  {
+   "name": "admin-main-hsykfz-notfound",
+   "requested_url": "https://admin-main.hsykfz.cn/nonexistent-wkj2at3g.html",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.hsykfz.cn/nonexistent-wkj2at3g.html",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 9808,
+     "body_sha256": "20121fac82b9c77eca0a758896fdc9e1582bfaaf43297275002751853792e16a",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-notfound-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-notfound-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:13.014235Z",
+     "ended_utc": "2026-12-25T15:53:13.601359Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "3994",
+      "time_total": "0.581029",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.hsykfz.cn/nonexistent-wkj2at3g.html"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:13.601692Z"
+  },
+  {
+   "name": "admin-main-hsykfz-ipresolve-root",
+   "requested_url": "https://admin-main.hsykfz.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": [
+    "admin-main.hsykfz.cn:443:119.13.90.233"
+   ],
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.hsykfz.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 9808,
+     "body_sha256": "20121fac82b9c77eca0a758896fdc9e1582bfaaf43297275002751853792e16a",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-ipresolve-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-ipresolve-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:14.408222Z",
+     "ended_utc": "2026-12-25T15:53:15.046383Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "3994",
+      "time_total": "0.631460",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.hsykfz.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:15.046659Z"
+  },
+  {
+   "name": "back-main-hsykfz-root",
+   "requested_url": "https://back-main.hsykfz.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-main.hsykfz.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 917,
+     "body_sha256": "3b319a1e7740a5e3a99f2b9dd8fcf137f0f32773eb44100b012db3196cc6ae5c",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-hsykfz-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-hsykfz-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:16.025699Z",
+     "ended_utc": "2026-12-25T15:53:16.849788Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "917",
+      "time_total": "0.816735",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-main.hsykfz.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:16.850157Z"
+  },
+  {
+   "name": "back-main-hsykfz-login",
+   "requested_url": "https://back-main.hsykfz.cn/login",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-main.hsykfz.cn/login",
+     "status": 404,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-hsykfz-login-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-hsykfz-login-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:17.422305Z",
+     "ended_utc": "2026-12-25T15:53:17.969227Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "0.541783",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-main.hsykfz.cn/login"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:17.969558Z"
+  },
+  {
+   "name": "back-main-hsykfz-robots",
+   "requested_url": "https://back-main.hsykfz.cn/robots.txt",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-main.hsykfz.cn/robots.txt",
+     "status": 404,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-hsykfz-robots-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-hsykfz-robots-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:18.958967Z",
+     "ended_utc": "2026-12-25T15:53:19.565984Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "0.601023",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-main.hsykfz.cn/robots.txt"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:19.566505Z"
+  },
+  {
+   "name": "back-main-hsykfz-favicon",
+   "requested_url": "https://back-main.hsykfz.cn/favicon.ico",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-main.hsykfz.cn/favicon.ico",
+     "status": 404,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-hsykfz-favicon-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-hsykfz-favicon-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:20.149867Z",
+     "ended_utc": "2026-12-25T15:53:20.796530Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "0.641116",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-main.hsykfz.cn/favicon.ico"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:20.797101Z"
+  },
+  {
+   "name": "back-main-hsykfz-notfound",
+   "requested_url": "https://back-main.hsykfz.cn/nonexistent-1q1knsh0.html",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-main.hsykfz.cn/nonexistent-1q1knsh0.html",
+     "status": 404,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-hsykfz-notfound-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-hsykfz-notfound-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:21.486106Z",
+     "ended_utc": "2026-12-25T15:53:28.498393Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "7.003189",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-main.hsykfz.cn/nonexistent-1q1knsh0.html"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:28.498765Z"
+  },
+  {
+   "name": "back-main-hsykfz-ipresolve-root",
+   "requested_url": "https://back-main.hsykfz.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": [
+    "back-main.hsykfz.cn:443:119.13.90.233"
+   ],
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-main.hsykfz.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 917,
+     "body_sha256": "3b319a1e7740a5e3a99f2b9dd8fcf137f0f32773eb44100b012db3196cc6ae5c",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-hsykfz-ipresolve-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-hsykfz-ipresolve-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:28.499475Z",
+     "ended_utc": "2026-12-25T15:53:29.056122Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "917",
+      "time_total": "0.549608",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-main.hsykfz.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:29.056372Z"
+  },
+  {
+   "name": "admin-sh-a-hsykfz-root",
+   "requested_url": "https://admin-sh-a.hsykfz.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.hsykfz.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:30.131393Z",
+     "ended_utc": "2026-12-25T15:53:31.495775Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "1.357609",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.hsykfz.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:31.496103Z"
+  },
+  {
+   "name": "admin-sh-a-hsykfz-login",
+   "requested_url": "https://admin-sh-a.hsykfz.cn/login",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.hsykfz.cn/login",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-login-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-login-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:31.496881Z",
+     "ended_utc": "2026-12-25T15:53:32.094029Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "0.591534",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.hsykfz.cn/login"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:32.094303Z"
+  },
+  {
+   "name": "admin-sh-a-hsykfz-robots",
+   "requested_url": "https://admin-sh-a.hsykfz.cn/robots.txt",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.hsykfz.cn/robots.txt",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-robots-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-robots-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:32.876828Z",
+     "ended_utc": "2026-12-25T15:53:33.464504Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "0.579668",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.hsykfz.cn/robots.txt"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:33.464838Z"
+  },
+  {
+   "name": "admin-sh-a-hsykfz-favicon",
+   "requested_url": "https://admin-sh-a.hsykfz.cn/favicon.ico",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.hsykfz.cn/favicon.ico",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-favicon-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-favicon-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:34.338966Z",
+     "ended_utc": "2026-12-25T15:53:34.956627Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "0.610325",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.hsykfz.cn/favicon.ico"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:34.957111Z"
+  },
+  {
+   "name": "admin-sh-a-hsykfz-notfound",
+   "requested_url": "https://admin-sh-a.hsykfz.cn/nonexistent-x8f6ny0n.html",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.hsykfz.cn/nonexistent-x8f6ny0n.html",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-notfound-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-notfound-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:35.785379Z",
+     "ended_utc": "2026-12-25T15:53:36.432740Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "0.640798",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.hsykfz.cn/nonexistent-x8f6ny0n.html"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:36.433078Z"
+  },
+  {
+   "name": "admin-sh-a-hsykfz-ipresolve-root",
+   "requested_url": "https://admin-sh-a.hsykfz.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": [
+    "admin-sh-a.hsykfz.cn:443:94.74.105.12"
+   ],
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.hsykfz.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-ipresolve-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-ipresolve-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:37.407498Z",
+     "ended_utc": "2026-12-25T15:53:39.316822Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "1.899649",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.hsykfz.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:39.317139Z"
+  },
+  {
+   "name": "back-sh-a-hsykfz-root",
+   "requested_url": "https://back-sh-a.hsykfz.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-sh-a.hsykfz.cn/",
+     "status": 404,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 18,
+     "body_sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-hsykfz-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-hsykfz-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:39.317851Z",
+     "ended_utc": "2026-12-25T15:53:40.186975Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "18",
+      "time_total": "0.860142",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-sh-a.hsykfz.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:40.187391Z"
+  },
+  {
+   "name": "back-sh-a-hsykfz-login",
+   "requested_url": "https://back-sh-a.hsykfz.cn/login",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-sh-a.hsykfz.cn/login",
+     "status": 404,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 18,
+     "body_sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-hsykfz-login-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-hsykfz-login-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:40.483086Z",
+     "ended_utc": "2026-12-25T15:53:41.108898Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "18",
+      "time_total": "0.619996",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-sh-a.hsykfz.cn/login"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:41.109281Z"
+  },
+  {
+   "name": "back-sh-a-hsykfz-robots",
+   "requested_url": "https://back-sh-a.hsykfz.cn/robots.txt",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-sh-a.hsykfz.cn/robots.txt",
+     "status": 404,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 18,
+     "body_sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-hsykfz-robots-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-hsykfz-robots-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:41.742742Z",
+     "ended_utc": "2026-12-25T15:53:42.357376Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "18",
+      "time_total": "0.608548",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-sh-a.hsykfz.cn/robots.txt"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:42.357619Z"
+  },
+  {
+   "name": "back-sh-a-hsykfz-favicon",
+   "requested_url": "https://back-sh-a.hsykfz.cn/favicon.ico",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-sh-a.hsykfz.cn/favicon.ico",
+     "status": 404,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 18,
+     "body_sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-hsykfz-favicon-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-hsykfz-favicon-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:43.277762Z",
+     "ended_utc": "2026-12-25T15:53:43.895059Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "18",
+      "time_total": "0.607974",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-sh-a.hsykfz.cn/favicon.ico"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:43.895457Z"
+  },
+  {
+   "name": "back-sh-a-hsykfz-notfound",
+   "requested_url": "https://back-sh-a.hsykfz.cn/nonexistent-n8u9cth9.html",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-sh-a.hsykfz.cn/nonexistent-n8u9cth9.html",
+     "status": 404,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 18,
+     "body_sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-hsykfz-notfound-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-hsykfz-notfound-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:44.870910Z",
+     "ended_utc": "2026-12-25T15:53:45.440586Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "18",
+      "time_total": "0.561199",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-sh-a.hsykfz.cn/nonexistent-n8u9cth9.html"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:45.440983Z"
+  },
+  {
+   "name": "back-sh-a-hsykfz-ipresolve-root",
+   "requested_url": "https://back-sh-a.hsykfz.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": [
+    "back-sh-a.hsykfz.cn:443:94.74.105.12"
+   ],
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-sh-a.hsykfz.cn/",
+     "status": 404,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 18,
+     "body_sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-hsykfz-ipresolve-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-hsykfz-ipresolve-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:46.087297Z",
+     "ended_utc": "2026-12-25T15:53:46.680550Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "18",
+      "time_total": "0.586395",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-sh-a.hsykfz.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:46.680854Z"
+  },
+  {
+   "name": "file-sh-a-hsykfz-root",
+   "requested_url": "https://file-sh-a.hsykfz.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://file-sh-a.hsykfz.cn/",
+     "status": 307,
+     "location": "http://file-sh-a.hsykfz.cn:9001",
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 67,
+     "body_sha256": "5e251cc850c20d4bd489f26465cfb5635952270568b2fa97b47dd444b6c845eb",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:47.363926Z",
+     "ended_utc": "2026-12-25T15:53:48.208839Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "307",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "67",
+      "time_total": "0.836915",
+      "ssl_verify_result": "20",
+      "url_effective": "https://file-sh-a.hsykfz.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    },
+    {
+     "hop": 1,
+     "url": "http://file-sh-a.hsykfz.cn:9001",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "9001",
+     "size": 1309,
+     "body_sha256": "66f640f4f9afba52d8489ea218c01ee3c510af14d69c48b2db47d13fe8d3fb58",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-root-hop1.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-root-hop1.hdr.txt",
+     "started_utc": "2026-12-25T15:53:48.602278Z",
+     "ended_utc": "2026-12-25T15:53:49.028909Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "9001",
+      "size_download": "1309",
+      "time_total": "0.418477",
+      "ssl_verify_result": "0",
+      "url_effective": "http://file-sh-a.hsykfz.cn:9001/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:49.029321Z"
+  },
+  {
+   "name": "file-sh-a-hsykfz-login",
+   "requested_url": "https://file-sh-a.hsykfz.cn/login",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://file-sh-a.hsykfz.cn/login",
+     "status": 403,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 289,
+     "body_sha256": "75cd147fcb8f9a1d57bcde29c6690e1a8487a21249a60e7c99192632ed5c9062",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-login-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-login-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:50.196216Z",
+     "ended_utc": "2026-12-25T15:53:50.834846Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "403",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "289",
+      "time_total": "0.632154",
+      "ssl_verify_result": "20",
+      "url_effective": "https://file-sh-a.hsykfz.cn/login"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:50.835120Z"
+  },
+  {
+   "name": "file-sh-a-hsykfz-robots",
+   "requested_url": "https://file-sh-a.hsykfz.cn/robots.txt",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://file-sh-a.hsykfz.cn/robots.txt",
+     "status": 403,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 299,
+     "body_sha256": "d916a802fe6fc12a095150bd5a1dba44345054c4648fee743be780f1d5963f54",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-robots-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-robots-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:51.600022Z",
+     "ended_utc": "2026-12-25T15:53:52.184938Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "403",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "299",
+      "time_total": "0.579054",
+      "ssl_verify_result": "20",
+      "url_effective": "https://file-sh-a.hsykfz.cn/robots.txt"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:52.185256Z"
+  },
+  {
+   "name": "file-sh-a-hsykfz-favicon",
+   "requested_url": "https://file-sh-a.hsykfz.cn/favicon.ico",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://file-sh-a.hsykfz.cn/favicon.ico",
+     "status": 403,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 301,
+     "body_sha256": "12201a0dc4f587d1800381755c3a065410569c1813024191463886b679f25dbc",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-favicon-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-favicon-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:52.843966Z",
+     "ended_utc": "2026-12-25T15:53:53.455645Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "403",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "301",
+      "time_total": "0.602537",
+      "ssl_verify_result": "20",
+      "url_effective": "https://file-sh-a.hsykfz.cn/favicon.ico"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:53.456066Z"
+  },
+  {
+   "name": "file-sh-a-hsykfz-notfound",
+   "requested_url": "https://file-sh-a.hsykfz.cn/nonexistent-8zpxgdxd.html",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://file-sh-a.hsykfz.cn/nonexistent-8zpxgdxd.html",
+     "status": 403,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 329,
+     "body_sha256": "55cde3e10cb99a8bc368a406d6e9623c3ced37016104ccffb1a505578a64a16c",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-notfound-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-notfound-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:53.997295Z",
+     "ended_utc": "2026-12-25T15:53:54.607021Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "403",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "329",
+      "time_total": "0.602910",
+      "ssl_verify_result": "20",
+      "url_effective": "https://file-sh-a.hsykfz.cn/nonexistent-8zpxgdxd.html"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:54.607338Z"
+  },
+  {
+   "name": "file-sh-a-hsykfz-ipresolve-root",
+   "requested_url": "https://file-sh-a.hsykfz.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": [
+    "file-sh-a.hsykfz.cn:443:94.74.105.12"
+   ],
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://file-sh-a.hsykfz.cn/",
+     "status": 307,
+     "location": "http://file-sh-a.hsykfz.cn:9001",
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 67,
+     "body_sha256": "5e251cc850c20d4bd489f26465cfb5635952270568b2fa97b47dd444b6c845eb",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-ipresolve-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-ipresolve-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:55.476909Z",
+     "ended_utc": "2026-12-25T15:53:56.014916Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "307",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "67",
+      "time_total": "0.532101",
+      "ssl_verify_result": "20",
+      "url_effective": "https://file-sh-a.hsykfz.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    },
+    {
+     "hop": 1,
+     "url": "http://file-sh-a.hsykfz.cn:9001",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "9001",
+     "size": 1309,
+     "body_sha256": "66f640f4f9afba52d8489ea218c01ee3c510af14d69c48b2db47d13fe8d3fb58",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-ipresolve-root-hop1.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-ipresolve-root-hop1.hdr.txt",
+     "started_utc": "2026-12-25T15:53:56.807958Z",
+     "ended_utc": "2026-12-25T15:53:57.207837Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "9001",
+      "size_download": "1309",
+      "time_total": "0.391400",
+      "ssl_verify_result": "0",
+      "url_effective": "http://file-sh-a.hsykfz.cn:9001/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:53:57.208134Z"
+  },
+  {
+   "name": "sgx-hsykfz-root",
+   "requested_url": "https://sgx.hsykfz.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://sgx.hsykfz.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "18.162.152.59",
+     "remote_port": "443",
+     "size": 917,
+     "body_sha256": "3b319a1e7740a5e3a99f2b9dd8fcf137f0f32773eb44100b012db3196cc6ae5c",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sgx-hsykfz-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sgx-hsykfz-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:53:58.213769Z",
+     "ended_utc": "2026-12-25T15:54:00.633077Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "18.162.152.59",
+      "remote_port": "443",
+      "size_download": "917",
+      "time_total": "2.411740",
+      "ssl_verify_result": "20",
+      "url_effective": "https://sgx.hsykfz.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:00.633443Z"
+  },
+  {
+   "name": "sgx-hsykfz-login",
+   "requested_url": "https://sgx.hsykfz.cn/login",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://sgx.hsykfz.cn/login",
+     "status": 404,
+     "location": null,
+     "remote_ip": "18.162.152.59",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sgx-hsykfz-login-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sgx-hsykfz-login-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:00.634666Z",
+     "ended_utc": "2026-12-25T15:54:01.891210Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "18.162.152.59",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "1.250246",
+      "ssl_verify_result": "20",
+      "url_effective": "https://sgx.hsykfz.cn/login"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:01.891472Z"
+  },
+  {
+   "name": "sgx-hsykfz-robots",
+   "requested_url": "https://sgx.hsykfz.cn/robots.txt",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://sgx.hsykfz.cn/robots.txt",
+     "status": 404,
+     "location": null,
+     "remote_ip": "18.162.152.59",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sgx-hsykfz-robots-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sgx-hsykfz-robots-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:02.141410Z",
+     "ended_utc": "2026-12-25T15:54:02.764342Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "18.162.152.59",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "0.616751",
+      "ssl_verify_result": "20",
+      "url_effective": "https://sgx.hsykfz.cn/robots.txt"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:02.764727Z"
+  },
+  {
+   "name": "sgx-hsykfz-favicon",
+   "requested_url": "https://sgx.hsykfz.cn/favicon.ico",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://sgx.hsykfz.cn/favicon.ico",
+     "status": 404,
+     "location": null,
+     "remote_ip": "18.162.152.59",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sgx-hsykfz-favicon-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sgx-hsykfz-favicon-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:03.433741Z",
+     "ended_utc": "2026-12-25T15:54:04.011300Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "18.162.152.59",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "0.570152",
+      "ssl_verify_result": "20",
+      "url_effective": "https://sgx.hsykfz.cn/favicon.ico"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:04.011720Z"
+  },
+  {
+   "name": "sgx-hsykfz-notfound",
+   "requested_url": "https://sgx.hsykfz.cn/nonexistent-apu8lqwk.html",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://sgx.hsykfz.cn/nonexistent-apu8lqwk.html",
+     "status": 404,
+     "location": null,
+     "remote_ip": "18.162.152.59",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sgx-hsykfz-notfound-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sgx-hsykfz-notfound-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:04.812017Z",
+     "ended_utc": "2026-12-25T15:54:05.395233Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "18.162.152.59",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "0.576352",
+      "ssl_verify_result": "20",
+      "url_effective": "https://sgx.hsykfz.cn/nonexistent-apu8lqwk.html"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:05.395773Z"
+  },
+  {
+   "name": "sgx-hsykfz-ipresolve-root",
+   "requested_url": "https://sgx.hsykfz.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": [
+    "sgx.hsykfz.cn:443:18.162.152.59"
+   ],
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://sgx.hsykfz.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "18.162.152.59",
+     "remote_port": "443",
+     "size": 917,
+     "body_sha256": "3b319a1e7740a5e3a99f2b9dd8fcf137f0f32773eb44100b012db3196cc6ae5c",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sgx-hsykfz-ipresolve-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sgx-hsykfz-ipresolve-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:06.315729Z",
+     "ended_utc": "2026-12-25T15:54:06.947820Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "18.162.152.59",
+      "remote_port": "443",
+      "size_download": "917",
+      "time_total": "0.622983",
+      "ssl_verify_result": "20",
+      "url_effective": "https://sgx.hsykfz.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:06.948076Z"
+  },
+  {
+   "name": "admin-main-shebvb-root",
+   "requested_url": "https://admin-main.shebvb.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.shebvb.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 9808,
+     "body_sha256": "0a86cab24b8ec953dee65205a0f6c9d7a502c79c233f5b36dd8ee8692b053b7d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:07.962759Z",
+     "ended_utc": "2026-12-25T15:54:08.866234Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "3992",
+      "time_total": "0.896098",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.shebvb.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:08.866534Z"
+  },
+  {
+   "name": "admin-main-shebvb-login",
+   "requested_url": "https://admin-main.shebvb.cn/login",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.shebvb.cn/login",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 9808,
+     "body_sha256": "0a86cab24b8ec953dee65205a0f6c9d7a502c79c233f5b36dd8ee8692b053b7d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-login-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-login-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:09.166718Z",
+     "ended_utc": "2026-12-25T15:54:09.855471Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "3992",
+      "time_total": "0.679708",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.shebvb.cn/login"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:09.855807Z"
+  },
+  {
+   "name": "admin-main-shebvb-robots",
+   "requested_url": "https://admin-main.shebvb.cn/robots.txt",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.shebvb.cn/robots.txt",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 9808,
+     "body_sha256": "0a86cab24b8ec953dee65205a0f6c9d7a502c79c233f5b36dd8ee8692b053b7d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-robots-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-robots-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:10.589561Z",
+     "ended_utc": "2026-12-25T15:54:11.178845Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "3992",
+      "time_total": "0.578605",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.shebvb.cn/robots.txt"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:11.179300Z"
+  },
+  {
+   "name": "admin-main-shebvb-favicon",
+   "requested_url": "https://admin-main.shebvb.cn/favicon.ico",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.shebvb.cn/favicon.ico",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 4286,
+     "body_sha256": "f9f159316adf153cf6724960b8f830edb8226d840c3bd6f12b20cd4b9b9be677",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-favicon-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-favicon-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:11.855648Z",
+     "ended_utc": "2026-12-25T15:54:12.436677Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "4286",
+      "time_total": "0.572326",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.shebvb.cn/favicon.ico"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:12.436989Z"
+  },
+  {
+   "name": "admin-main-shebvb-notfound",
+   "requested_url": "https://admin-main.shebvb.cn/nonexistent-34ppk2mb.html",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.shebvb.cn/nonexistent-34ppk2mb.html",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 9808,
+     "body_sha256": "0a86cab24b8ec953dee65205a0f6c9d7a502c79c233f5b36dd8ee8692b053b7d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-notfound-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-notfound-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:13.260376Z",
+     "ended_utc": "2026-12-25T15:54:13.912154Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "3992",
+      "time_total": "0.644695",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.shebvb.cn/nonexistent-34ppk2mb.html"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:13.912606Z"
+  },
+  {
+   "name": "admin-main-shebvb-ipresolve-root",
+   "requested_url": "https://admin-main.shebvb.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": [
+    "admin-main.shebvb.cn:443:119.13.125.119"
+   ],
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.shebvb.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 9808,
+     "body_sha256": "0a86cab24b8ec953dee65205a0f6c9d7a502c79c233f5b36dd8ee8692b053b7d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-ipresolve-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-ipresolve-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:14.790697Z",
+     "ended_utc": "2026-12-25T15:54:15.358489Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "3992",
+      "time_total": "0.562394",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.shebvb.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:15.358884Z"
+  },
+  {
+   "name": "back-main-shebvb-root",
+   "requested_url": "https://back-main.shebvb.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-main.shebvb.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 917,
+     "body_sha256": "3b319a1e7740a5e3a99f2b9dd8fcf137f0f32773eb44100b012db3196cc6ae5c",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-shebvb-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-shebvb-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:16.084412Z",
+     "ended_utc": "2026-12-25T15:54:16.991368Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "917",
+      "time_total": "0.898756",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-main.shebvb.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:16.991672Z"
+  },
+  {
+   "name": "back-main-shebvb-login",
+   "requested_url": "https://back-main.shebvb.cn/login",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-main.shebvb.cn/login",
+     "status": 404,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-shebvb-login-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-shebvb-login-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:17.431652Z",
+     "ended_utc": "2026-12-25T15:54:18.033221Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "0.592070",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-main.shebvb.cn/login"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:18.033640Z"
+  },
+  {
+   "name": "back-main-shebvb-robots",
+   "requested_url": "https://back-main.shebvb.cn/robots.txt",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-main.shebvb.cn/robots.txt",
+     "status": 404,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-shebvb-robots-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-shebvb-robots-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:18.889744Z",
+     "ended_utc": "2026-12-25T15:54:20.768062Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "1.871847",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-main.shebvb.cn/robots.txt"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:20.768377Z"
+  },
+  {
+   "name": "back-main-shebvb-favicon",
+   "requested_url": "https://back-main.shebvb.cn/favicon.ico",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-main.shebvb.cn/favicon.ico",
+     "status": 404,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-shebvb-favicon-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-shebvb-favicon-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:20.769604Z",
+     "ended_utc": "2026-12-25T15:54:21.358428Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "0.581851",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-main.shebvb.cn/favicon.ico"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:21.358700Z"
+  },
+  {
+   "name": "back-main-shebvb-notfound",
+   "requested_url": "https://back-main.shebvb.cn/nonexistent-62azuzk3.html",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-main.shebvb.cn/nonexistent-62azuzk3.html",
+     "status": 404,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-shebvb-notfound-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-shebvb-notfound-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:22.134195Z",
+     "ended_utc": "2026-12-25T15:54:22.754069Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "0.611456",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-main.shebvb.cn/nonexistent-62azuzk3.html"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:22.754518Z"
+  },
+  {
+   "name": "back-main-shebvb-ipresolve-root",
+   "requested_url": "https://back-main.shebvb.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": [
+    "back-main.shebvb.cn:443:119.13.125.119"
+   ],
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-main.shebvb.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 917,
+     "body_sha256": "3b319a1e7740a5e3a99f2b9dd8fcf137f0f32773eb44100b012db3196cc6ae5c",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-shebvb-ipresolve-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-main-shebvb-ipresolve-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:23.487700Z",
+     "ended_utc": "2026-12-25T15:54:24.073229Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "917",
+      "time_total": "0.579959",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-main.shebvb.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:24.073668Z"
+  },
+  {
+   "name": "admin-sh-a-shebvb-root",
+   "requested_url": "https://admin-sh-a.shebvb.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.shebvb.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:24.798256Z",
+     "ended_utc": "2026-12-25T15:54:25.606948Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "0.800989",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.shebvb.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:25.607361Z"
+  },
+  {
+   "name": "admin-sh-a-shebvb-login",
+   "requested_url": "https://admin-sh-a.shebvb.cn/login",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.shebvb.cn/login",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-login-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-login-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:26.300383Z",
+     "ended_utc": "2026-12-25T15:54:26.915347Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "0.608112",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.shebvb.cn/login"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:26.915721Z"
+  },
+  {
+   "name": "admin-sh-a-shebvb-robots",
+   "requested_url": "https://admin-sh-a.shebvb.cn/robots.txt",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.shebvb.cn/robots.txt",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-robots-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-robots-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:27.880195Z",
+     "ended_utc": "2026-12-25T15:54:28.491237Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "0.605316",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.shebvb.cn/robots.txt"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:28.491549Z"
+  },
+  {
+   "name": "admin-sh-a-shebvb-favicon",
+   "requested_url": "https://admin-sh-a.shebvb.cn/favicon.ico",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.shebvb.cn/favicon.ico",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-favicon-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-favicon-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:29.529347Z",
+     "ended_utc": "2026-12-25T15:54:30.147012Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "0.608195",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.shebvb.cn/favicon.ico"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:30.147320Z"
+  },
+  {
+   "name": "admin-sh-a-shebvb-notfound",
+   "requested_url": "https://admin-sh-a.shebvb.cn/nonexistent-mfhymsr5.html",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.shebvb.cn/nonexistent-mfhymsr5.html",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-notfound-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-notfound-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:30.833199Z",
+     "ended_utc": "2026-12-25T15:54:31.694704Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "0.854279",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.shebvb.cn/nonexistent-mfhymsr5.html"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:31.695007Z"
+  },
+  {
+   "name": "admin-sh-a-shebvb-ipresolve-root",
+   "requested_url": "https://admin-sh-a.shebvb.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": [
+    "admin-sh-a.shebvb.cn:443:94.74.125.84"
+   ],
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.shebvb.cn/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-ipresolve-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-ipresolve-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:32.470324Z",
+     "ended_utc": "2026-12-25T15:54:33.063103Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "0.582691",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.shebvb.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:33.063508Z"
+  },
+  {
+   "name": "back-sh-a-shebvb-root",
+   "requested_url": "https://back-sh-a.shebvb.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-sh-a.shebvb.cn/",
+     "status": 404,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 18,
+     "body_sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-shebvb-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-shebvb-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:33.783575Z",
+     "ended_utc": "2026-12-25T15:54:34.601839Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "18",
+      "time_total": "0.810897",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-sh-a.shebvb.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:34.602254Z"
+  },
+  {
+   "name": "back-sh-a-shebvb-login",
+   "requested_url": "https://back-sh-a.shebvb.cn/login",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-sh-a.shebvb.cn/login",
+     "status": 404,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 18,
+     "body_sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-shebvb-login-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-shebvb-login-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:35.049124Z",
+     "ended_utc": "2026-12-25T15:54:35.715971Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "18",
+      "time_total": "0.657453",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-sh-a.shebvb.cn/login"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:35.716319Z"
+  },
+  {
+   "name": "back-sh-a-shebvb-robots",
+   "requested_url": "https://back-sh-a.shebvb.cn/robots.txt",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-sh-a.shebvb.cn/robots.txt",
+     "status": 404,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 18,
+     "body_sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-shebvb-robots-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-shebvb-robots-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:36.420098Z",
+     "ended_utc": "2026-12-25T15:54:36.976285Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "18",
+      "time_total": "0.548951",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-sh-a.shebvb.cn/robots.txt"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:36.976596Z"
+  },
+  {
+   "name": "back-sh-a-shebvb-favicon",
+   "requested_url": "https://back-sh-a.shebvb.cn/favicon.ico",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-sh-a.shebvb.cn/favicon.ico",
+     "status": 404,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 18,
+     "body_sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-shebvb-favicon-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-shebvb-favicon-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:37.792108Z",
+     "ended_utc": "2026-12-25T15:54:38.468085Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "18",
+      "time_total": "0.668424",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-sh-a.shebvb.cn/favicon.ico"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:38.468418Z"
+  },
+  {
+   "name": "back-sh-a-shebvb-notfound",
+   "requested_url": "https://back-sh-a.shebvb.cn/nonexistent-gru7ho8l.html",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-sh-a.shebvb.cn/nonexistent-gru7ho8l.html",
+     "status": 404,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 18,
+     "body_sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-shebvb-notfound-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-shebvb-notfound-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:39.404066Z",
+     "ended_utc": "2026-12-25T15:54:40.018169Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "18",
+      "time_total": "0.607355",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-sh-a.shebvb.cn/nonexistent-gru7ho8l.html"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:40.018583Z"
+  },
+  {
+   "name": "back-sh-a-shebvb-ipresolve-root",
+   "requested_url": "https://back-sh-a.shebvb.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": [
+    "back-sh-a.shebvb.cn:443:94.74.125.84"
+   ],
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://back-sh-a.shebvb.cn/",
+     "status": 404,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 18,
+     "body_sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-shebvb-ipresolve-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-back-sh-a-shebvb-ipresolve-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:40.951867Z",
+     "ended_utc": "2026-12-25T15:54:41.533294Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "18",
+      "time_total": "0.571895",
+      "ssl_verify_result": "20",
+      "url_effective": "https://back-sh-a.shebvb.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:41.533573Z"
+  },
+  {
+   "name": "file-sh-a-shebvb-root",
+   "requested_url": "https://file-sh-a.shebvb.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://file-sh-a.shebvb.cn/",
+     "status": 307,
+     "location": "http://file-sh-a.shebvb.cn:9001",
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 67,
+     "body_sha256": "a55e4912b98611ef9e83118d3da7f2002b93938f9ae3922bdd7c83900f621177",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:42.446824Z",
+     "ended_utc": "2026-12-25T15:54:43.306750Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "307",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "67",
+      "time_total": "0.852130",
+      "ssl_verify_result": "20",
+      "url_effective": "https://file-sh-a.shebvb.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    },
+    {
+     "hop": 1,
+     "url": "http://file-sh-a.shebvb.cn:9001",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "9001",
+     "size": 1309,
+     "body_sha256": "66f640f4f9afba52d8489ea218c01ee3c510af14d69c48b2db47d13fe8d3fb58",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-root-hop1.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-root-hop1.hdr.txt",
+     "started_utc": "2026-12-25T15:54:43.787466Z",
+     "ended_utc": "2026-12-25T15:54:44.187568Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "9001",
+      "size_download": "1309",
+      "time_total": "0.393641",
+      "ssl_verify_result": "0",
+      "url_effective": "http://file-sh-a.shebvb.cn:9001/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:44.188045Z"
+  },
+  {
+   "name": "file-sh-a-shebvb-login",
+   "requested_url": "https://file-sh-a.shebvb.cn/login",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://file-sh-a.shebvb.cn/login",
+     "status": 403,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 289,
+     "body_sha256": "c41572c094cab6d0b8dd11a691105f8bfa108cf34d16852b148d54f8f2bfd653",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-login-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-login-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:44.948038Z",
+     "ended_utc": "2026-12-25T15:54:45.550833Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "403",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "289",
+      "time_total": "0.593191",
+      "ssl_verify_result": "20",
+      "url_effective": "https://file-sh-a.shebvb.cn/login"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:45.551176Z"
+  },
+  {
+   "name": "file-sh-a-shebvb-robots",
+   "requested_url": "https://file-sh-a.shebvb.cn/robots.txt",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://file-sh-a.shebvb.cn/robots.txt",
+     "status": 403,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 299,
+     "body_sha256": "70573b80135aacfb994b45adc76713294c2b8b481a302b266129fafc1b9220a0",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-robots-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-robots-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:46.133555Z",
+     "ended_utc": "2026-12-25T15:54:46.802922Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "403",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "299",
+      "time_total": "0.663182",
+      "ssl_verify_result": "20",
+      "url_effective": "https://file-sh-a.shebvb.cn/robots.txt"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:46.803239Z"
+  },
+  {
+   "name": "file-sh-a-shebvb-favicon",
+   "requested_url": "https://file-sh-a.shebvb.cn/favicon.ico",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://file-sh-a.shebvb.cn/favicon.ico",
+     "status": 403,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 301,
+     "body_sha256": "16b8b7683f0f1116c050fe4c52f1f33da6e941884e2b045c225d1197308d6ec2",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-favicon-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-favicon-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:47.286060Z",
+     "ended_utc": "2026-12-25T15:54:47.894399Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "403",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "301",
+      "time_total": "0.601329",
+      "ssl_verify_result": "20",
+      "url_effective": "https://file-sh-a.shebvb.cn/favicon.ico"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:47.894701Z"
+  },
+  {
+   "name": "file-sh-a-shebvb-notfound",
+   "requested_url": "https://file-sh-a.shebvb.cn/nonexistent-22d0p3qq.html",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://file-sh-a.shebvb.cn/nonexistent-22d0p3qq.html",
+     "status": 403,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 329,
+     "body_sha256": "a4c66bbd79eb93a77eeb78aec9ca7682dbda376048eec037a2c713c5de37d70a",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-notfound-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-notfound-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:48.837560Z",
+     "ended_utc": "2026-12-25T15:54:49.409291Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "403",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "329",
+      "time_total": "0.564328",
+      "ssl_verify_result": "20",
+      "url_effective": "https://file-sh-a.shebvb.cn/nonexistent-22d0p3qq.html"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:49.409607Z"
+  },
+  {
+   "name": "file-sh-a-shebvb-ipresolve-root",
+   "requested_url": "https://file-sh-a.shebvb.cn/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": [
+    "file-sh-a.shebvb.cn:443:94.74.125.84"
+   ],
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://file-sh-a.shebvb.cn/",
+     "status": 307,
+     "location": "http://file-sh-a.shebvb.cn:9001",
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 67,
+     "body_sha256": "a55e4912b98611ef9e83118d3da7f2002b93938f9ae3922bdd7c83900f621177",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-ipresolve-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-ipresolve-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:50.007098Z",
+     "ended_utc": "2026-12-25T15:54:50.636392Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "307",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "67",
+      "time_total": "0.621565",
+      "ssl_verify_result": "20",
+      "url_effective": "https://file-sh-a.shebvb.cn/"
+     },
+     "method": "GET",
+     "ua_name": null
+    },
+    {
+     "hop": 1,
+     "url": "http://file-sh-a.shebvb.cn:9001",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "9001",
+     "size": 1309,
+     "body_sha256": "66f640f4f9afba52d8489ea218c01ee3c510af14d69c48b2db47d13fe8d3fb58",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-ipresolve-root-hop1.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-ipresolve-root-hop1.hdr.txt",
+     "started_utc": "2026-12-25T15:54:51.573598Z",
+     "ended_utc": "2026-12-25T15:54:51.954962Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "9001",
+      "size_download": "1309",
+      "time_total": "0.374604",
+      "ssl_verify_result": "0",
+      "url_effective": "http://file-sh-a.shebvb.cn:9001/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:51.955272Z"
+  },
+  {
+   "name": "sqcdn-wewrt-root",
+   "requested_url": "https://sqcdn.wewrt.top/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://sqcdn.wewrt.top/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "163.181.78.164",
+     "remote_port": "443",
+     "size": 917,
+     "body_sha256": "3b319a1e7740a5e3a99f2b9dd8fcf137f0f32773eb44100b012db3196cc6ae5c",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sqcdn-wewrt-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sqcdn-wewrt-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:52.773254Z",
+     "ended_utc": "2026-12-25T15:54:53.633418Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "163.181.78.164",
+      "remote_port": "443",
+      "size_download": "917",
+      "time_total": "0.851118",
+      "ssl_verify_result": "20",
+      "url_effective": "https://sqcdn.wewrt.top/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:53.633689Z"
+  },
+  {
+   "name": "sqcdn-wewrt-login",
+   "requested_url": "https://sqcdn.wewrt.top/login",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://sqcdn.wewrt.top/login",
+     "status": 404,
+     "location": null,
+     "remote_ip": "163.181.78.164",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sqcdn-wewrt-login-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sqcdn-wewrt-login-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:54.327886Z",
+     "ended_utc": "2026-12-25T15:54:55.085439Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "163.181.78.164",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "0.748337",
+      "ssl_verify_result": "20",
+      "url_effective": "https://sqcdn.wewrt.top/login"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:55.085776Z"
+  },
+  {
+   "name": "sqcdn-wewrt-robots",
+   "requested_url": "https://sqcdn.wewrt.top/robots.txt",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://sqcdn.wewrt.top/robots.txt",
+     "status": 404,
+     "location": null,
+     "remote_ip": "163.181.78.164",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sqcdn-wewrt-robots-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sqcdn-wewrt-robots-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:55.879458Z",
+     "ended_utc": "2026-12-25T15:54:56.513313Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "163.181.78.164",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "0.628383",
+      "ssl_verify_result": "20",
+      "url_effective": "https://sqcdn.wewrt.top/robots.txt"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:56.513632Z"
+  },
+  {
+   "name": "sqcdn-wewrt-favicon",
+   "requested_url": "https://sqcdn.wewrt.top/favicon.ico",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://sqcdn.wewrt.top/favicon.ico",
+     "status": 404,
+     "location": null,
+     "remote_ip": "163.181.78.164",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sqcdn-wewrt-favicon-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sqcdn-wewrt-favicon-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:57.259170Z",
+     "ended_utc": "2026-12-25T15:54:57.927970Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "163.181.78.164",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "0.659685",
+      "ssl_verify_result": "20",
+      "url_effective": "https://sqcdn.wewrt.top/favicon.ico"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:57.928286Z"
+  },
+  {
+   "name": "sqcdn-wewrt-notfound",
+   "requested_url": "https://sqcdn.wewrt.top/nonexistent-nm50u3kc.html",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://sqcdn.wewrt.top/nonexistent-nm50u3kc.html",
+     "status": 404,
+     "location": null,
+     "remote_ip": "163.181.78.164",
+     "remote_port": "443",
+     "size": 548,
+     "body_sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sqcdn-wewrt-notfound-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sqcdn-wewrt-notfound-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:54:58.653116Z",
+     "ended_utc": "2026-12-25T15:54:59.236785Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "404",
+      "remote_ip": "163.181.78.164",
+      "remote_port": "443",
+      "size_download": "548",
+      "time_total": "0.576389",
+      "ssl_verify_result": "20",
+      "url_effective": "https://sqcdn.wewrt.top/nonexistent-nm50u3kc.html"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:54:59.237175Z"
+  },
+  {
+   "name": "sqcdn-wewrt-ipresolve-root",
+   "requested_url": "https://sqcdn.wewrt.top/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": [
+    "sqcdn.wewrt.top:443:163.181.78.164"
+   ],
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://sqcdn.wewrt.top/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "163.181.78.164",
+     "remote_port": "443",
+     "size": 917,
+     "body_sha256": "3b319a1e7740a5e3a99f2b9dd8fcf137f0f32773eb44100b012db3196cc6ae5c",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sqcdn-wewrt-ipresolve-root-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-sqcdn-wewrt-ipresolve-root-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:55:00.055014Z",
+     "ended_utc": "2026-12-25T15:55:00.679028Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "163.181.78.164",
+      "remote_port": "443",
+      "size_download": "917",
+      "time_total": "0.616039",
+      "ssl_verify_result": "20",
+      "url_effective": "https://sqcdn.wewrt.top/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:55:00.679477Z"
+  },
+  {
+   "name": "ip-119-13-90-233-default-https",
+   "requested_url": "https://119.13.90.233/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://119.13.90.233/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 9808,
+     "body_sha256": "20121fac82b9c77eca0a758896fdc9e1582bfaaf43297275002751853792e16a",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-119-13-90-233-default-https-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-119-13-90-233-default-https-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:55:01.320530Z",
+     "ended_utc": "2026-12-25T15:55:01.917640Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "3994",
+      "time_total": "0.591742",
+      "ssl_verify_result": "20",
+      "url_effective": "https://119.13.90.233/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:55:01.917994Z"
+  },
+  {
+   "name": "ip-119-13-90-233-default-http",
+   "requested_url": "http://119.13.90.233/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "http://119.13.90.233/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "80",
+     "size": 9808,
+     "body_sha256": "20121fac82b9c77eca0a758896fdc9e1582bfaaf43297275002751853792e16a",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-119-13-90-233-default-http-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-119-13-90-233-default-http-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:55:02.954735Z",
+     "ended_utc": "2026-12-25T15:55:03.353082Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "80",
+      "size_download": "3994",
+      "time_total": "0.391477",
+      "ssl_verify_result": "0",
+      "url_effective": "http://119.13.90.233/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:55:03.353430Z"
+  },
+  {
+   "name": "ip-94-74-105-12-default-https",
+   "requested_url": "https://94.74.105.12/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://94.74.105.12/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-94-74-105-12-default-https-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-94-74-105-12-default-https-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:55:04.287982Z",
+     "ended_utc": "2026-12-25T15:55:04.892499Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "0.598135",
+      "ssl_verify_result": "20",
+      "url_effective": "https://94.74.105.12/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:55:04.892799Z"
+  },
+  {
+   "name": "ip-94-74-105-12-default-http",
+   "requested_url": "http://94.74.105.12/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "http://94.74.105.12/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "80",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-94-74-105-12-default-http-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-94-74-105-12-default-http-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:55:05.456739Z",
+     "ended_utc": "2026-12-25T15:55:05.842813Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "80",
+      "size_download": "504",
+      "time_total": "0.380112",
+      "ssl_verify_result": "0",
+      "url_effective": "http://94.74.105.12/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:55:05.843102Z"
+  },
+  {
+   "name": "ip-119-13-125-119-default-https",
+   "requested_url": "https://119.13.125.119/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://119.13.125.119/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 9808,
+     "body_sha256": "0a86cab24b8ec953dee65205a0f6c9d7a502c79c233f5b36dd8ee8692b053b7d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-119-13-125-119-default-https-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-119-13-125-119-default-https-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:55:06.967625Z",
+     "ended_utc": "2026-12-25T15:55:07.599451Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "3992",
+      "time_total": "0.622140",
+      "ssl_verify_result": "20",
+      "url_effective": "https://119.13.125.119/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:55:07.599804Z"
+  },
+  {
+   "name": "ip-119-13-125-119-default-http",
+   "requested_url": "http://119.13.125.119/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "http://119.13.125.119/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "80",
+     "size": 9808,
+     "body_sha256": "0a86cab24b8ec953dee65205a0f6c9d7a502c79c233f5b36dd8ee8692b053b7d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-119-13-125-119-default-http-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-119-13-125-119-default-http-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:55:08.288003Z",
+     "ended_utc": "2026-12-25T15:55:08.704822Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "80",
+      "size_download": "3992",
+      "time_total": "0.410497",
+      "ssl_verify_result": "0",
+      "url_effective": "http://119.13.125.119/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:55:08.705106Z"
+  },
+  {
+   "name": "ip-94-74-125-84-default-https",
+   "requested_url": "https://94.74.125.84/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://94.74.125.84/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-94-74-125-84-default-https-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-94-74-125-84-default-https-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:55:09.844982Z",
+     "ended_utc": "2026-12-25T15:55:10.427790Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "504",
+      "time_total": "0.575771",
+      "ssl_verify_result": "20",
+      "url_effective": "https://94.74.125.84/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:55:10.428134Z"
+  },
+  {
+   "name": "ip-94-74-125-84-default-http",
+   "requested_url": "http://94.74.125.84/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "http://94.74.125.84/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "80",
+     "size": 504,
+     "body_sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-94-74-125-84-default-http-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-94-74-125-84-default-http-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:55:11.333505Z",
+     "ended_utc": "2026-12-25T15:55:11.747597Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "80",
+      "size_download": "504",
+      "time_total": "0.406458",
+      "ssl_verify_result": "0",
+      "url_effective": "http://94.74.125.84/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:55:11.747868Z"
+  },
+  {
+   "name": "ip-18-162-152-59-default-https",
+   "requested_url": "https://18.162.152.59/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://18.162.152.59/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "18.162.152.59",
+     "remote_port": "443",
+     "size": 30006,
+     "body_sha256": "726ac604c7e32037b44c5fee4ed2542a438928ac7ae730d62f11bbd36713abcb",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-18-162-152-59-default-https-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-18-162-152-59-default-https-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:55:12.879552Z",
+     "ended_utc": "2026-12-25T15:55:13.508799Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "18.162.152.59",
+      "remote_port": "443",
+      "size_download": "7840",
+      "time_total": "0.620592",
+      "ssl_verify_result": "20",
+      "url_effective": "https://18.162.152.59/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:55:13.509109Z"
+  },
+  {
+   "name": "ip-18-162-152-59-default-http",
+   "requested_url": "http://18.162.152.59/",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "http://18.162.152.59/",
+     "status": 200,
+     "location": null,
+     "remote_ip": "18.162.152.59",
+     "remote_port": "80",
+     "size": 30006,
+     "body_sha256": "726ac604c7e32037b44c5fee4ed2542a438928ac7ae730d62f11bbd36713abcb",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-18-162-152-59-default-http-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-ip-18-162-152-59-default-http-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:55:14.359404Z",
+     "ended_utc": "2026-12-25T15:55:14.804684Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "18.162.152.59",
+      "remote_port": "80",
+      "size_download": "7840",
+      "time_total": "0.438842",
+      "ssl_verify_result": "0",
+      "url_effective": "http://18.162.152.59/"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:55:14.805056Z"
+  },
+  {
+   "name": "admin-main-hsykfz-asset-index-js",
+   "requested_url": "https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0index.DG2GdEDd.js",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0index.DG2GdEDd.js",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 1300693,
+     "body_sha256": "881d9192f2a69ada6757906abedc4553f07235cdace145fd07e552bfb09bf14a",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-asset-index-js-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-asset-index-js-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:25.248443Z",
+     "ended_utc": "2026-12-25T15:57:27.575630Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "409095",
+      "time_total": "2.319435",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0index.DG2GdEDd.js"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:57:27.578634Z"
+  },
+  {
+   "name": "admin-main-hsykfz-asset-index-css",
+   "requested_url": "https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0index.CdXrMnPY.css",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0index.CdXrMnPY.css",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 395173,
+     "body_sha256": "f89e0785e7f24f896e4f0dc23b681904d5e1574a6604166913c10a6b99b17ef5",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-asset-index-css-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-asset-index-css-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:27.582692Z",
+     "ended_utc": "2026-12-25T15:57:28.595654Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "60279",
+      "time_total": "1.004277",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0index.CdXrMnPY.css"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:57:28.596474Z"
+  },
+  {
+   "name": "admin-main-hsykfz-asset-polyfills",
+   "requested_url": "https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0polyfills-legacy.Cmke2Uj4.js",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0polyfills-legacy.Cmke2Uj4.js",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 177836,
+     "body_sha256": "3c702be45f9a962190ccc46ab5cfa312ea60a91e70e18254fe84cdef594aaed3",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-asset-polyfills-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-asset-polyfills-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:28.772062Z",
+     "ended_utc": "2026-12-25T15:57:29.757778Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "65911",
+      "time_total": "0.976765",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0polyfills-legacy.Cmke2Uj4.js"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:57:29.758248Z"
+  },
+  {
+   "name": "admin-main-hsykfz-asset-index-legacy",
+   "requested_url": "https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0index-legacy.aQG_MH4j.js",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0index-legacy.aQG_MH4j.js",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.90.233",
+     "remote_port": "443",
+     "size": 1832129,
+     "body_sha256": "9c8fde0c5041762223c6dfdb01d72e60444af32f587c05ce54883b41e6df85ec",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-asset-index-legacy-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-hsykfz-asset-index-legacy-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:30.197747Z",
+     "ended_utc": "2026-12-25T15:57:34.607253Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.90.233",
+      "remote_port": "443",
+      "size_download": "492065",
+      "time_total": "4.398496",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.hsykfz.cn/assets/087AC4D233B64EB0index-legacy.aQG_MH4j.js"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:57:34.613272Z"
+  },
+  {
+   "name": "admin-main-shebvb-asset-index-js",
+   "requested_url": "https://admin-main.shebvb.cn/assets/087AC4D233B64EB0index.Ccgb_cGM.js",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.shebvb.cn/assets/087AC4D233B64EB0index.Ccgb_cGM.js",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 1300693,
+     "body_sha256": "ca52c5cc5b66830697c2951dec3af0dfbf0017235b06ec878d44690fbdfce532",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-asset-index-js-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-asset-index-js-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:34.616002Z",
+     "ended_utc": "2026-12-25T15:57:37.067624Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "409089",
+      "time_total": "2.441186",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.shebvb.cn/assets/087AC4D233B64EB0index.Ccgb_cGM.js"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:57:37.070095Z"
+  },
+  {
+   "name": "admin-main-shebvb-asset-index-css",
+   "requested_url": "https://admin-main.shebvb.cn/assets/087AC4D233B64EB0index.CdXrMnPY.css",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.shebvb.cn/assets/087AC4D233B64EB0index.CdXrMnPY.css",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 395173,
+     "body_sha256": "159814b6877bb9ac0e186943b225c59a7419aa87c30cc784695bf3c3e8ce44a5",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-asset-index-css-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-asset-index-css-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:37.072155Z",
+     "ended_utc": "2026-12-25T15:57:38.192680Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "60279",
+      "time_total": "1.114823",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.shebvb.cn/assets/087AC4D233B64EB0index.CdXrMnPY.css"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:57:38.193602Z"
+  },
+  {
+   "name": "admin-main-shebvb-asset-index-legacy",
+   "requested_url": "https://admin-main.shebvb.cn/assets/087AC4D233B64EB0index-legacy.BsyNvpoI.js",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-main.shebvb.cn/assets/087AC4D233B64EB0index-legacy.BsyNvpoI.js",
+     "status": 200,
+     "location": null,
+     "remote_ip": "119.13.125.119",
+     "remote_port": "443",
+     "size": 1832129,
+     "body_sha256": "d873762b61d4279abe54dc5ee37dca3290e01cb502dfca94de864099e804396f",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-asset-index-legacy-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-main-shebvb-asset-index-legacy-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:38.364692Z",
+     "ended_utc": "2026-12-25T15:57:46.260227Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "119.13.125.119",
+      "remote_port": "443",
+      "size_download": "492067",
+      "time_total": "7.887487",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-main.shebvb.cn/assets/087AC4D233B64EB0index-legacy.BsyNvpoI.js"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:57:46.263936Z"
+  },
+  {
+   "name": "admin-sh-a-hsykfz-config-js",
+   "requested_url": "https://admin-sh-a.hsykfz.cn/tsdd-config.js",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.hsykfz.cn/tsdd-config.js",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 103,
+     "body_sha256": "005c9e24127f5ffdebd244e574f922468990bec2807b63d603bfb5f584c7b4a4",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-config-js-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-config-js-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:46.266183Z",
+     "ended_utc": "2026-12-25T15:57:48.221845Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "103",
+      "time_total": "1.946158",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.hsykfz.cn/tsdd-config.js"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:57:48.222260Z"
+  },
+  {
+   "name": "admin-sh-a-hsykfz-asset-index-js",
+   "requested_url": "https://admin-sh-a.hsykfz.cn/static/js/index-3fd1219c.js",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.hsykfz.cn/static/js/index-3fd1219c.js",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 2890955,
+     "body_sha256": "d80dccaa0cb420d73dbe7ebf71081a1c9e67263c92de57ae00810dde39801d18",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-asset-index-js-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-asset-index-js-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:48.226113Z",
+     "ended_utc": "2026-12-25T15:57:51.675089Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "474574",
+      "time_total": "3.437714",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.hsykfz.cn/static/js/index-3fd1219c.js"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:57:51.681064Z"
+  },
+  {
+   "name": "admin-sh-a-hsykfz-asset-vue-js",
+   "requested_url": "https://admin-sh-a.hsykfz.cn/static/js/vue-85c3a2bb.js",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.hsykfz.cn/static/js/vue-85c3a2bb.js",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 1139683,
+     "body_sha256": "e802fbd97e382679bb3e59322f4e3cdb434b81b72be2a7e62fce20c31b84979d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-asset-vue-js-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-asset-vue-js-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:51.684928Z",
+     "ended_utc": "2026-12-25T15:57:54.572151Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "367381",
+      "time_total": "2.879668",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.hsykfz.cn/static/js/vue-85c3a2bb.js"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:57:54.574446Z"
+  },
+  {
+   "name": "admin-sh-a-hsykfz-asset-style-css",
+   "requested_url": "https://admin-sh-a.hsykfz.cn/static/css/style-db754563.css",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.hsykfz.cn/static/css/style-db754563.css",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 423885,
+     "body_sha256": "7dff6d54bbed9afba2eb836075e7387236d5b0b8274e187349a64a438826a94c",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-asset-style-css-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-asset-style-css-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:54.576463Z",
+     "ended_utc": "2026-12-25T15:57:55.558229Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "64423",
+      "time_total": "0.976113",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.hsykfz.cn/static/css/style-db754563.css"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:57:55.559213Z"
+  },
+  {
+   "name": "admin-sh-a-hsykfz-asset-logo-png",
+   "requested_url": "https://admin-sh-a.hsykfz.cn/logo.png",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.hsykfz.cn/logo.png",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "443",
+     "size": 21096,
+     "body_sha256": "2764363d6344ffdc0766a4d8394fbf603e5b809acf255929954cbab178e420f8",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-asset-logo-png-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-hsykfz-asset-logo-png-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:55.970534Z",
+     "ended_utc": "2026-12-25T15:57:57.251807Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "443",
+      "size_download": "21124",
+      "time_total": "1.272014",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.hsykfz.cn/logo.png"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:57:57.252114Z"
+  },
+  {
+   "name": "admin-sh-a-shebvb-config-js",
+   "requested_url": "https://admin-sh-a.shebvb.cn/tsdd-config.js",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.shebvb.cn/tsdd-config.js",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 103,
+     "body_sha256": "3350c671e1b31fe49e016a8752e6ad0457e8adefa04d0be04e86f2621904b94a",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-config-js-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-config-js-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:57.280639Z",
+     "ended_utc": "2026-12-25T15:57:58.164189Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "103",
+      "time_total": "0.877529",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.shebvb.cn/tsdd-config.js"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:57:58.164519Z"
+  },
+  {
+   "name": "admin-sh-a-shebvb-asset-index-js",
+   "requested_url": "https://admin-sh-a.shebvb.cn/static/js/index-3fd1219c.js",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.shebvb.cn/static/js/index-3fd1219c.js",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 2890955,
+     "body_sha256": "d80dccaa0cb420d73dbe7ebf71081a1c9e67263c92de57ae00810dde39801d18",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-asset-index-js-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-asset-index-js-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:57:58.763623Z",
+     "ended_utc": "2026-12-25T15:58:01.191965Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "474574",
+      "time_total": "2.418872",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.shebvb.cn/static/js/index-3fd1219c.js"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:58:01.196315Z"
+  },
+  {
+   "name": "admin-sh-a-shebvb-asset-vue-js",
+   "requested_url": "https://admin-sh-a.shebvb.cn/static/js/vue-85c3a2bb.js",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.shebvb.cn/static/js/vue-85c3a2bb.js",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 1139683,
+     "body_sha256": "e802fbd97e382679bb3e59322f4e3cdb434b81b72be2a7e62fce20c31b84979d",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-asset-vue-js-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-asset-vue-js-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:58:01.199555Z",
+     "ended_utc": "2026-12-25T15:58:02.788447Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "367381",
+      "time_total": "1.581180",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.shebvb.cn/static/js/vue-85c3a2bb.js"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:58:02.790719Z"
+  },
+  {
+   "name": "admin-sh-a-shebvb-asset-style-css",
+   "requested_url": "https://admin-sh-a.shebvb.cn/static/css/style-db754563.css",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.shebvb.cn/static/css/style-db754563.css",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 423885,
+     "body_sha256": "7dff6d54bbed9afba2eb836075e7387236d5b0b8274e187349a64a438826a94c",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-asset-style-css-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-asset-style-css-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:58:02.793526Z",
+     "ended_utc": "2026-12-25T15:58:04.048173Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "64423",
+      "time_total": "1.247500",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.shebvb.cn/static/css/style-db754563.css"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:58:04.049112Z"
+  },
+  {
+   "name": "admin-sh-a-shebvb-asset-logo-png",
+   "requested_url": "https://admin-sh-a.shebvb.cn/logo.png",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "https://admin-sh-a.shebvb.cn/logo.png",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "443",
+     "size": 21096,
+     "body_sha256": "2764363d6344ffdc0766a4d8394fbf603e5b809acf255929954cbab178e420f8",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-asset-logo-png-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-admin-sh-a-shebvb-asset-logo-png-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:58:04.074201Z",
+     "ended_utc": "2026-12-25T15:58:04.906367Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "443",
+      "size_download": "21124",
+      "time_total": "0.825251",
+      "ssl_verify_result": "20",
+      "url_effective": "https://admin-sh-a.shebvb.cn/logo.png"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:58:04.906662Z"
+  },
+  {
+   "name": "file-sh-a-hsykfz-minio-main-js",
+   "requested_url": "http://file-sh-a.hsykfz.cn:9001/static/js/main.bb7c7604.js",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "http://file-sh-a.hsykfz.cn:9001/static/js/main.bb7c7604.js",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "9001",
+     "size": 2419831,
+     "body_sha256": "23d0c0cd931740b7ff5df6b4a82dd1c4f6cd141c85d6e1d472a2e6f29769e3f6",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-minio-main-js-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-minio-main-js-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:58:05.230331Z",
+     "ended_utc": "2026-12-25T15:58:35.021421Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "9001",
+      "size_download": "2419831",
+      "time_total": "29.783967",
+      "ssl_verify_result": "0",
+      "url_effective": "http://file-sh-a.hsykfz.cn:9001/static/js/main.bb7c7604.js"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:58:35.025161Z"
+  },
+  {
+   "name": "file-sh-a-hsykfz-minio-main-css",
+   "requested_url": "http://file-sh-a.hsykfz.cn:9001/static/css/main.e60e4760.css",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "http://file-sh-a.hsykfz.cn:9001/static/css/main.e60e4760.css",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "9001",
+     "size": 1427,
+     "body_sha256": "ffedeab83ec357eef030a0c5cadd1504c1edd30a9a350ea995c511b0c012fcb5",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-minio-main-css-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-minio-main-css-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:58:35.027509Z",
+     "ended_utc": "2026-12-25T15:58:36.761643Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "9001",
+      "size_download": "1427",
+      "time_total": "1.726807",
+      "ssl_verify_result": "0",
+      "url_effective": "http://file-sh-a.hsykfz.cn:9001/static/css/main.e60e4760.css"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:58:36.762036Z"
+  },
+  {
+   "name": "file-sh-a-hsykfz-minio-manifest",
+   "requested_url": "http://file-sh-a.hsykfz.cn:9001/manifest.json",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "http://file-sh-a.hsykfz.cn:9001/manifest.json",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.105.12",
+     "remote_port": "9001",
+     "size": 980,
+     "body_sha256": "f7e3ba1c7f69c6a02a081fd834cdff34728364d595258ec748a8ba3cab9a79a1",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-minio-manifest-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-hsykfz-minio-manifest-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:58:36.765233Z",
+     "ended_utc": "2026-12-25T15:58:37.182881Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.105.12",
+      "remote_port": "9001",
+      "size_download": "980",
+      "time_total": "0.410658",
+      "ssl_verify_result": "0",
+      "url_effective": "http://file-sh-a.hsykfz.cn:9001/manifest.json"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:58:37.183307Z"
+  },
+  {
+   "name": "file-sh-a-shebvb-minio-main-js",
+   "requested_url": "http://file-sh-a.shebvb.cn:9001/static/js/main.bb7c7604.js",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "http://file-sh-a.shebvb.cn:9001/static/js/main.bb7c7604.js",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "9001",
+     "size": 2419831,
+     "body_sha256": "23d0c0cd931740b7ff5df6b4a82dd1c4f6cd141c85d6e1d472a2e6f29769e3f6",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-minio-main-js-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-minio-main-js-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:58:37.937077Z",
+     "ended_utc": "2026-12-25T15:58:40.909670Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "9001",
+      "size_download": "2419831",
+      "time_total": "2.960300",
+      "ssl_verify_result": "0",
+      "url_effective": "http://file-sh-a.shebvb.cn:9001/static/js/main.bb7c7604.js"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:58:40.919608Z"
+  },
+  {
+   "name": "file-sh-a-shebvb-minio-manifest",
+   "requested_url": "http://file-sh-a.shebvb.cn:9001/manifest.json",
+   "method": "GET",
+   "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+   "referer": null,
+   "resolve": null,
+   "host_header": null,
+   "hops": [
+    {
+     "hop": 0,
+     "url": "http://file-sh-a.shebvb.cn:9001/manifest.json",
+     "status": 200,
+     "location": null,
+     "remote_ip": "94.74.125.84",
+     "remote_port": "9001",
+     "size": 980,
+     "body_sha256": "f7e3ba1c7f69c6a02a081fd834cdff34728364d595258ec748a8ba3cab9a79a1",
+     "bbody_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-minio-manifest-hop0.body",
+     "hdr_path": "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/backend/backend-file-sh-a-shebvb-minio-manifest-hop0.hdr.txt",
+     "started_utc": "2026-12-25T15:58:40.926130Z",
+     "ended_utc": "2026-12-25T15:58:41.353752Z",
+     "curl_exit": 0,
+     "stderr": "",
+     "meta": {
+      "http_code": "200",
+      "remote_ip": "94.74.125.84",
+      "remote_port": "9001",
+      "size_download": "980",
+      "time_total": "0.419359",
+      "ssl_verify_result": "0",
+      "url_effective": "http://file-sh-a.shebvb.cn:9001/manifest.json"
+     },
+     "method": "GET",
+     "ua_name": null
+    }
+   ],
+   "collected_utc": "2026-12-25T15:58:41.354092Z"
+  }
+ ],
+ "collected_end_last_utc": "2026-12-25T15:58:41.357562Z",
+ "collected_end_utc": "2026-12-25T15:58:41.357514Z"
+}

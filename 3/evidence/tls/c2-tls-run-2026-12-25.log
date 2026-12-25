@@ -1,0 +1,42 @@
+c2-37ole OK CN=37ole7no82xtgse.icu | Dec 22 16:05:50 2026 GMT -> Mar 22 16:05:49 2027 GMT | fp 49:B6:E8:78:A5:62:9A:CE:10:E5: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+c2-ryh0 OK CN=37ole7no82xtgse.icu | Dec 22 16:05:50 2026 GMT -> Mar 22 16:05:49 2027 GMT | fp 49:B6:E8:78:A5:62:9A:CE:10:E5: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+c2-asfdgf OK CN=asfdgf.kjd-ptd.com | Oct 31 10:38:27 2026 GMT -> Jan 29 10:38:26 2027 GMT | fp 64:EC:6A:D0:7B:D5:3A:17:1A:B7: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+c2-kjd-back-sh-d-at-c2ip OK CN=asfdgf.kjd-ptd.com | Oct 31 10:38:27 2026 GMT -> Jan 29 10:38:26 2027 GMT | fp 64:EC:6A:D0:7B:D5:3A:17:1A:B7: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+c2-kjd-file-sh-d-at-c2ip OK CN=asfdgf.kjd-ptd.com | Oct 31 10:38:27 2026 GMT -> Jan 29 10:38:26 2027 GMT | fp 64:EC:6A:D0:7B:D5:3A:17:1A:B7: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+c2-kjd-merww-sh-d-at-c2ip OK CN=asfdgf.kjd-ptd.com | Oct 31 10:38:27 2026 GMT -> Jan 29 10:38:26 2027 GMT | fp 64:EC:6A:D0:7B:D5:3A:17:1A:B7: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+c2-ip-3.0.239.81-default OK CN=asfdgf.kjd-ptd.com | Oct 31 10:38:27 2026 GMT -> Jan 29 10:38:26 2027 GMT | fp 64:EC:6A:D0:7B:D5:3A:17:1A:B7: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+c2-kjd-apex NO_CERT 40874EAB8B7F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:No address associated
+c2-ip54-default NO_CERT 
+c2-ip54-37ole-sni NO_CERT 
+c2-ip54-asfdgf-sni NO_CERT 
+backend-admin-main-hsykfz OK CN=admin-main.hsykfz.cn | Nov 27 14:20:43 2026 GMT -> Feb 25 14:20:42 2027 GMT | fp A0:72:6B:FB:4E:A7:AA:D7:45:94: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-back-main-hsykfz OK CN=back-main.hsykfz.cn | Nov 27 14:20:21 2026 GMT -> Feb 25 14:20:20 2027 GMT | fp E8:9E:EE:79:E0:EA:84:A2:2E:70: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-admin-sh-a-hsykfz OK CN=admin-sh-a.hsykfz.cn | Nov 27 14:35:53 2026 GMT -> Feb 25 14:35:52 2027 GMT | fp 08:55:BD:97:C1:62:72:D4:9C:D8: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-back-sh-a-hsykfz OK CN=back-sh-a.hsykfz.cn | Nov 27 14:35:32 2026 GMT -> Feb 25 14:35:31 2027 GMT | fp 56:E9:69:5D:A9:B3:B9:07:1C:99: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-file-sh-a-hsykfz OK CN=file-sh-a.hsykfz.cn | Nov 27 14:36:14 2026 GMT -> Feb 25 14:36:13 2027 GMT | fp 62:D6:2D:50:2D:85:88:F1:31:6A: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-sgx-hsykfz OK CN=sgx.hsykfz.cn | Nov 20 05:49:46 2026 GMT -> Feb 18 05:49:45 2027 GMT | fp 49:6F:C0:37:E5:2B:24:F2:7D:1D: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-admin-main-shebvb OK CN=admin-main.shebvb.cn | Dec 17 20:57:17 2026 GMT -> Mar 17 20:57:16 2027 GMT | fp 4C:65:E3:53:96:DB:7F:1B:BB:CE: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-back-main-shebvb OK CN=back-main.shebvb.cn | Dec 17 20:56:23 2026 GMT -> Mar 17 20:56:22 2027 GMT | fp 59:4E:C0:70:97:3D:80:1C:54:28: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-admin-sh-a-shebvb OK CN=admin-sh-a.shebvb.cn | Dec 17 21:22:44 2026 GMT -> Mar 17 21:22:43 2027 GMT | fp 12:AC:83:4D:6A:BC:31:74:08:BF: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-back-sh-a-shebvb OK CN=back-sh-a.shebvb.cn | Dec 17 21:21:51 2026 GMT -> Mar 17 21:21:50 2027 GMT | fp 3C:BE:5C:1B:E4:B0:C6:AF:45:95: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-file-sh-a-shebvb OK CN=file-sh-a.shebvb.cn | Dec 17 21:23:34 2026 GMT -> Mar 17 21:23:33 2027 GMT | fp 0F:23:F0:F8:35:28:1A:6B:F7:48: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-sqcdn-wewrt OK CN=*.wewrt.top | Dec 13 09:22:50 2026 GMT -> Mar 13 09:22:49 2027 GMT | fp 2B:7F:01:BC:75:AB:9D:FC:F2:2C: | chain 4 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-ip-119.13.90.233-default OK CN=admin-main.hsykfz.cn | Nov 27 14:20:43 2026 GMT -> Feb 25 14:20:42 2027 GMT | fp A0:72:6B:FB:4E:A7:AA:D7:45:94: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-ip-94.74.105.12-default OK CN=admin-sh-a.hsykfz.cn | Nov 27 14:35:53 2026 GMT -> Feb 25 14:35:52 2027 GMT | fp 08:55:BD:97:C1:62:72:D4:9C:D8: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-ip-119.13.125.119-default OK CN=admin-main.shebvb.cn | Dec 17 20:57:17 2026 GMT -> Mar 17 20:57:16 2027 GMT | fp 4C:65:E3:53:96:DB:7F:1B:BB:CE: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-ip-94.74.125.84-default OK CN=admin-sh-a.shebvb.cn | Dec 17 21:22:44 2026 GMT -> Mar 17 21:22:43 2027 GMT | fp 12:AC:83:4D:6A:BC:31:74:08:BF: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+backend-ip-18.162.152.59-default OK CN=jianxiangxianmanage.com | Dec 18 17:44:03 2026 GMT -> Mar 18 17:44:02 2027 GMT | fp 22:87:A8:9E:7A:B1:E3:F4:92:0F: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+legacy-hsylc888 NO_CERT 4007079B687F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:Name or service not k
+legacy-c2-hsylc888 NO_CERT 403747878E7F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:Name or service not k
+legacy-admin-hsylc888 NO_CERT 40E78939CA7F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:Name or service not k
+legacy-www-hsylc888 NO_CERT 40778E4F0F7F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:Name or service not k
+legacy-sddfgth NO_CERT 
+legacy-xzt-sddfgth NO_CERT 
+legacy-baoz3 NO_CERT 4007907AB27F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:Name or service not k
+legacy-dkj84 OK CN=dkj84dkfgljf74.vip | Dec 11 08:00:00 2026 GMT -> Mar 10 10:59:59 2027 GMT | fp 36:BC:09:29:5D:78:D0:D7:61:39: | chain 3 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+legacy-99vv89 OK CN=99vv89.com | Nov 28 15:23:39 2026 GMT -> Feb 26 15:23:38 2027 GMT | fp 45:BE:33:59:5F:8C:DF:01:AF:43: | chain 4 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+legacy-99re OK CN=99re.me | Nov  7 15:22:24 2026 GMT -> Feb  5 15:22:23 2027 GMT | fp DE:EE:FA:9F:A5:57:75:18:03:37: | chain 4 | verify /home/kali/cybersec-test/darksword-site-report/3/evidence/tl
+legacy-ip-156.225.81.133-default OK CN=default | Sep 23 06:19:05 2026 GMT -> Sep 20 06:19:05 2036 GMT | fp 19:40:F8:A6:82:E0:7A:E8:92:8D: | chain 1 | verify error /home/kali/cybersec-test/darksword-site-report/3/evide
+legacy-ip-64.32.9.195-default OK C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain | Nov 24 08:29:21 2024 GMT -> Nov 24 08:29:21 2025 GMT | fp 76:0F:3D:2C:15:F5:A9:F0:DC:AB: | chain 1 | verify error /home/kali/cybersec-test/darksword-site-report/3/evide
+legacy-ip-170.178.180.235-default OK C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain | Nov 24 08:29:21 2024 GMT -> Nov 24 08:29:21 2025 GMT | fp 76:0F:3D:2C:15:F5:A9:F0:DC:AB: | chain 1 | verify error /home/kali/cybersec-test/darksword-site-report/3/evide
+DONE 2026-12-25T16:02:16.217173Z

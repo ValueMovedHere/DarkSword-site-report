@@ -1,0 +1,71 @@
+REQ hsylc-https GET https://hsylc888.com/ 
+  hop 0 None  0 None curl: (6) Could not resolve host: hsylc888.com
+REQ hsylc-http GET http://hsylc888.com/ 
+  hop 0 None  0 None curl: (6) Could not resolve host: hsylc888.com
+REQ hsylc-c2-https GET https://c2.hsylc888.com/ 
+  hop 0 None  0 None curl: (6) Could not resolve host: c2.hsylc888.com
+REQ hsylc-c2-http GET http://c2.hsylc888.com/ 
+  hop 0 None  0 None curl: (6) Could not resolve host: c2.hsylc888.com
+REQ hsylc-admin-https GET https://admin.hsylc888.com/ 
+  hop 0 None  0 None curl: (6) Could not resolve host: admin.hsylc888.com
+REQ hsylc-admin-http GET http://admin.hsylc888.com/ 
+  hop 0 None  0 None curl: (6) Could not resolve host: admin.hsylc888.com
+REQ hsylc-www-https GET https://www.hsylc888.com/ 
+  hop 0 None  0 None curl: (6) Could not resolve host: www.hsylc888.com
+REQ hsylc-www-http GET http://www.hsylc888.com/ 
+  hop 0 None  0 None curl: (6) Could not resolve host: www.hsylc888.com
+REQ sddfgth-apex-https GET https://sddfgth.top/ 
+  hop 0 None  0 None curl: (28) Connection timed out after 8001 milliseconds
+REQ sddfgth-apex-http GET http://sddfgth.top/ 
+  hop 0 None  0 None curl: (28) Connection timed out after 8001 milliseconds
+REQ sddfgth-xzt-https GET https://xzt.sddfgth.top/ 
+  hop 0 None  0 None curl: (28) Connection timed out after 8000 milliseconds
+REQ sddfgth-xzt-http GET http://xzt.sddfgth.top/ 
+  hop 0 None  0 None curl: (28) Connection timed out after 8001 milliseconds
+REQ baoz3-https GET https://baoz3.top/ 
+  hop 0 None  0 None curl: (6) Could not resolve host: baoz3.top
+REQ baoz3-http GET http://baoz3.top/ 
+  hop 0 None  0 None curl: (6) Could not resolve host: baoz3.top
+REQ dkj84-root GET https://dkj84dkfgljf74.vip/ 
+  hop 0 200 156.225.81.133 89116 None 
+REQ dkj84-http GET http://dkj84dkfgljf74.vip/ 
+  hop 0 200 156.225.81.133 89116 None 
+REQ dkj84-robots GET https://dkj84dkfgljf74.vip/robots.txt 
+  hop 0 404 156.225.81.133 552 None 
+REQ dkj84-favicon GET https://dkj84dkfgljf74.vip/favicon.ico 
+  hop 0 404 156.225.81.133 552 None 
+REQ ip-156-225-81-133-default-https GET https://156.225.81.133/ 
+  hop 0 400 156.225.81.133 506 None 
+REQ ip-156-225-81-133-default-http GET http://156.225.81.133/ 
+  hop 0 400 156.225.81.133 506 None 
+REQ ip-156-225-81-133-dkj84-resolve-https GET https://dkj84dkfgljf74.vip/ ['dkj84dkfgljf74.vip:443:156.225.81.133']
+  hop 0 200 156.225.81.133 89116 None 
+REQ ip-156-225-81-133-dkj84-resolve-http GET http://dkj84dkfgljf74.vip/ ['dkj84dkfgljf74.vip:80:156.225.81.133']
+  hop 0 200 156.225.81.133 89116 None 
+REQ ip-64-32-9-195-default-https GET https://64.32.9.195/ 
+  hop 0 301 64.32.9.195 162 https://99re.eth.limo 
+  hop 1 200 2600:1f16:502:7c01:26e1:a90b:4b3a:9fc7 39426 None 
+REQ ip-64-32-9-195-default-http GET http://64.32.9.195/ 
+  hop 0 301 64.32.9.195 162 http://99re.eth.limo 
+  hop 1 301 2600:1f16:502:7c01:26e1:a90b:4b3a:9fc7 0 https://99re.eth.limo/ 
+  hop 2 200 2600:1f16:502:7c01:26e1:a90b:4b3a:9fc7 39426 None 
+REQ ip-64-32-9-195-99vv89-resolve-https GET https://99vv89.com/ ['99vv89.com:443:64.32.9.195']
+  hop 0 200 64.32.9.195 89473 None 
+REQ ip-64-32-9-195-99vv89-resolve-http GET http://99vv89.com/ ['99vv89.com:80:64.32.9.195']
+  hop 0 200 64.32.9.195 88588 None 
+REQ ip-64-32-9-195-99vv89-favicon GET https://99vv89.com/favicon.ico ['99vv89.com:443:64.32.9.195']
+  hop 0 200 64.32.9.195 9662 None 
+REQ ip-170-178-180-235-default-https GET https://170.178.180.235/ 
+  hop 0 301 170.178.180.235 162 https://99re.eth.limo 
+  hop 1 200 2600:1f16:502:7c01:26e1:a90b:4b3a:9fc7 39426 None 
+REQ ip-170-178-180-235-default-http GET http://170.178.180.235/ 
+  hop 0 301 170.178.180.235 162 http://99re.eth.limo 
+  hop 1 301 2600:1f16:502:7c01:26e1:a90b:4b3a:9fc7 0 https://99re.eth.limo/ 
+  hop 2 200 2600:1f16:502:7c01:26e1:a90b:4b3a:9fc7 39426 None 
+REQ ip-170-178-180-235-99re-resolve-https GET https://99re.me/ ['99re.me:443:170.178.180.235']
+  hop 0 200 170.178.180.235 89130 None 
+REQ ip-170-178-180-235-99re-resolve-http GET http://99re.me/ ['99re.me:80:170.178.180.235']
+  hop 0 200 170.178.180.235 88507 None 
+REQ ip-170-178-180-235-99re-favicon GET https://99re.me/favicon.ico ['99re.me:443:170.178.180.235']
+  hop 0 200 170.178.180.235 9662 None 
+DONE 2026-12-25T15:57:16.211775Z requests= 38

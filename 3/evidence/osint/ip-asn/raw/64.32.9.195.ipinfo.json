@@ -1,0 +1,13 @@
+# queried_at_utc=2026-12-25T15:47:57Z url=https://ipinfo.io/64.32.9.195/json http_status=200
+{
+  "ip": "64.32.9.195",
+  "hostname": "customer.sharktech.net",
+  "city": "Los Angeles",
+  "region": "California",
+  "country": "US",
+  "loc": "34.0522,-118.2437",
+  "org": "AS46844 Sharktech",
+  "postal": "90013",
+  "timezone": "America/Los_Angeles",
+  "readme": "https://ipinfo.io/missingauth"
+}

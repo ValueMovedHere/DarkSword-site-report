@@ -1,0 +1,85 @@
+subject=CN=99re.me
+issuer=C=US, O=Let's Encrypt, CN=YE2
+serial=0652966E68EE8A98DF8BF407BF5D9016FE37
+notBefore=Nov  7 15:22:24 2026 GMT
+notAfter=Feb  5 15:22:23 2027 GMT
+sha256 Fingerprint=DE:EE:FA:9F:A5:57:75:18:03:37:33:55:DB:33:75:BF:6C:0D:FD:59:97:F9:16:C1:E5:B9:88:3D:44:19:B6:E5
+X509v3 Subject Alternative Name: 
+    DNS:99re.me, DNS:www.99re.me
+
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            06:52:96:6e:68:ee:8a:98:df:8b:f4:07:bf:5d:90:16:fe:37
+        Signature Algorithm: ecdsa-with-SHA384
+        Issuer: C=US, O=Let's Encrypt, CN=YE2
+        Validity
+            Not Before: Nov  7 15:22:24 2026 GMT
+            Not After : Feb  5 15:22:23 2027 GMT
+        Subject: CN=99re.me
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:e9:1c:e1:00:b4:3c:91:92:33:07:64:1a:d5:b3:
+                    28:34:c3:d7:73:f0:41:ba:33:73:f3:5d:1c:11:d4:
+                    23:c8:f5:f2:ef:a3:5a:1d:a6:7e:23:7a:7f:2c:23:
+                    94:78:fa:1e:7a:aa:6f:08:cb:72:0e:1f:d7:3d:ca:
+                    60:83:d5:d5:fd
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                2F:7C:D0:EF:4C:F1:4B:34:20:D6:8A:AE:0C:1C:8D:29:3C:00:72:33
+            X509v3 Authority Key Identifier: 
+                B9:59:F2:8E:CF:22:F0:86:D3:37:48:FF:76:14:18:BA:82:D8:55:87
+            Authority Information Access: 
+                CA Issuers - URI:http://ye2.i.lencr.org/
+            X509v3 Subject Alternative Name: 
+                DNS:99re.me, DNS:www.99re.me
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://ye2.c.lencr.org/56.crl
+
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 44:C2:BD:0C:E9:14:0E:64:A5:C9:4A:01:93:0A:5A:A1:
+                                BB:35:97:0E:00:EE:11:16:89:68:2A:1C:44:D7:B5:66
+                    Timestamp : Nov  7 16:20:54.466 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:6E:A4:2E:C4:98:72:87:F5:8F:7C:92:D4:
+                                42:CD:21:06:EF:19:CD:2D:35:16:C7:87:79:F2:20:38:
+                                49:DB:13:25:02:21:00:A6:E9:DD:B0:26:69:5F:71:F0:
+                                51:AE:33:B5:25:57:7D:F8:BB:FD:4F:3C:50:B1:CF:B9:
+                                73:10:5B:A3:B7:E1:4C
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 8E:CA:47:0B:AC:DE:6A:F3:A2:06:B0:A4:7A:84:B7:46:
+                                FE:1F:C6:BF:95:3E:25:E6:9B:4E:E4:02:48:F3:C6:E8
+                    Timestamp : Nov  7 16:20:55.149 2026 GMT
+                    Extensions: 00:00:05:00:3C:C8:0E:6F
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:6A:FA:7D:DF:16:78:EA:FC:72:FA:69:FF:
+                                F6:A5:63:77:31:95:68:41:E4:18:79:42:EC:7A:95:81:
+                                23:5F:E9:CE:02:21:00:88:52:68:38:2B:31:F2:A2:73:
+                                E7:64:61:EA:4E:0E:39:21:41:D2:25:1D:3D:60:D7:20:
+                                C9:AC:AF:B8:CC:99:21
+    Signature Algorithm: ecdsa-with-SHA384
+    Signature Value:
+        30:66:02:31:00:d1:58:88:86:0e:bd:f4:f7:49:e0:e1:6e:94:
+        d1:01:09:e0:02:9e:8f:46:a4:f4:a1:e9:c5:7e:12:6b:5b:4a:
+        d7:8d:f8:69:ea:93:8f:3c:77:d0:d3:80:b1:84:08:2f:32:02:
+        31:00:c8:00:73:f7:30:8a:38:1d:ac:74:a1:a1:c6:04:ba:bf:
+        a1:7e:63:2b:e0:2c:b6:14:83:e8:f4:a2:16:6c:03:ce:98:9d:
+        cc:3a:ac:32:d6:13:f6:fa:60:c3:bb:0f:f8:64

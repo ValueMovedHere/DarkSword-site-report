@@ -1,0 +1,4 @@
+# queried_at_utc=2026-12-25T16:07:03Z cmd=whois -h whois.cymru.com " -v 172.67.212.243" rc=0 duration_ms=845
+AS      | IP               | BGP Prefix          | CC | Registry | Allocated  | AS Name
+13335   | 172.67.212.243   | 172.67.208.0/20     | US | arin     | 2015-02-25 | CLOUDFLARENET - Cloudflare, Inc., US
+

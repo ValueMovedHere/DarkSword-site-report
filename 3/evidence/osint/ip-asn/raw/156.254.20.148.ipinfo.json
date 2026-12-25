@@ -1,0 +1,12 @@
+# queried_at_utc=2026-12-25T15:47:15Z url=https://ipinfo.io/156.254.20.148/json http_status=200
+{
+  "ip": "156.254.20.148",
+  "city": "Hong Kong",
+  "region": "Hong Kong",
+  "country": "HK",
+  "loc": "22.2783,114.1747",
+  "org": "AS153706 Stack Network Sdn. Bhd.",
+  "postal": "999077",
+  "timezone": "Asia/Hong_Kong",
+  "readme": "https://ipinfo.io/missingauth"
+}

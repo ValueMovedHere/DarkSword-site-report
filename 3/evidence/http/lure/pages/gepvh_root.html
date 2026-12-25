@@ -1,0 +1,44 @@
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?335d2e54c2fbe9b26c1879b61153d5b3";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+
+
+</head>
+    <body style="background:#000; color:#fff; display:flex; align-items:center; justify-content:center; height:100vh; font-family:sans-serif;">
+        <div id="loading">正在加载视频...</div>
+        <script>
+            if (window.Telegram && window.Telegram.WebApp) {
+                window.Telegram.WebApp.ready();
+                window.Telegram.WebApp.expand();
+                
+                // 获取群内点击 Direct Link 传来的 startapp 参数
+                const startParam = window.Telegram.WebApp.initDataUnsafe?.start_param;
+                
+                if (startParam) {
+                    // 有参数，直接刷新并带上 ?id=
+                    window.location.replace('?id=' + encodeURIComponent(startParam));
+                } else {
+                    document.getElementById('loading').innerText = '缺少视频 ID，请从群内链接点击进入。';
+                }
+            } else {
+                document.getElementById('loading').innerText = '请在 Telegram 内打开此页面。';
+            }
+        </script>
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"96f15eb0aaa6484986ae29163b617d02","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+    </html>
+    

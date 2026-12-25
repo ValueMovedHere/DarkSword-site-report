@@ -1,0 +1,185 @@
+title: O.E.KI / DarkSword - C2 beacon and result POST
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000011
+status: experimental
+description: "Detects O.E.KI C2 agent POSTs to /beacon or /result on the known C2 domains and C2-IP hostname."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+  - https://attack.mitre.org/techniques/T1071/001/
+logsource:
+  category: proxy
+detection:
+  selection_host:
+    cs-host|contains:
+      - '37ole7no82xtgse.icu'
+      - 'ryh0o60i5lem3xs.icu'
+      - 'asfdgf.kjd-ptd.com'
+  selection_method:
+    cs-method: 'POST'
+  selection_uri:
+    cs-uri-stem|endswith:
+      - '/beacon'
+      - '/result'
+  condition: selection_host and selection_method and selection_uri
+fields:
+  - c-ip
+  - cs-host
+  - cs-method
+  - cs-uri-stem
+  - cs-user-agent
+  - sc-status
+falsepositives:
+  - Only incident-response, threat-intel, or sandbox replay of the C2 domains should generate this; benign traffic to these dedicated C2 domains is not expected.
+  - Requires TLS inspection/proxy logs to see URI. For encrypted traffic without interception, use the TLS SNI and DNS rules.
+level: critical
+tags:
+  - attack.t1071.001
+  - attack.t1573.002
+  - attack.t1041
+  - attack.t1583.001
+---
+title: O.E.KI / DarkSword - C2 secondary exfil endpoints
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000012
+status: experimental
+description: "Detects O.E.KI C2 agent uploads/telemetry to /war, /p, /kbd, /u, /a, /event, /nb, /api/tg/t and /api/wp/t."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+  - https://attack.mitre.org/techniques/T1041/
+logsource:
+  category: proxy
+detection:
+  selection_host:
+    cs-host|contains:
+      - '37ole7no82xtgse.icu'
+      - 'ryh0o60i5lem3xs.icu'
+      - 'asfdgf.kjd-ptd.com'
+  selection_method:
+    cs-method: 'POST'
+  selection_uri:
+    cs-uri-stem|endswith:
+      - '/war'
+      - '/p'
+      - '/kbd'
+      - '/u'
+      - '/a'
+      - '/event'
+      - '/nb'
+      - '/api/tg/t'
+      - '/api/wp/t'
+  condition: selection_host and selection_method and selection_uri
+fields:
+  - c-ip
+  - cs-host
+  - cs-method
+  - cs-uri-stem
+  - cs-user-agent
+  - sc-status
+falsepositives:
+  - Incident-response or sandbox replay; requires proxy/TLS inspection for URI.
+level: high
+tags:
+  - attack.t1041
+  - attack.t1005
+  - attack.t1555
+  - attack.t1056.001
+  - attack.t1119
+---
+title: O.E.KI / DarkSword - C2 host HTTP or CONNECT
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000013
+status: experimental
+description: "Detects any proxied HTTP request or CONNECT tunnel to the O.E.KI C2 domains or C2-IP hostname."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+logsource:
+  category: proxy
+detection:
+  selection_host:
+    cs-host|contains:
+      - '37ole7no82xtgse.icu'
+      - 'ryh0o60i5lem3xs.icu'
+      - 'asfdgf.kjd-ptd.com'
+  condition: selection_host
+fields:
+  - c-ip
+  - cs-host
+  - cs-method
+  - cs-uri-stem
+  - cs-user-agent
+falsepositives:
+  - Threat-intel or incident-response lookups. Prefer domain-based blocking/alerting; C2 IP may be shared with unrelated AWS tenants, so avoid IP-only blocking.
+level: high
+tags:
+  - attack.t1071.001
+  - attack.t1573.002
+  - attack.t1583.001
+---
+title: O.E.KI / DarkSword - C2 agent iPhone 18_5 user-agent
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000014
+status: experimental
+description: "Detects the pe_worker HTTP client signature: POST to C2 with hard-coded iPhone iOS 18_5 Safari UA and JSON/multipart content."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+logsource:
+  category: proxy
+detection:
+  selection_host:
+    cs-host|contains:
+      - '37ole7no82xtgse.icu'
+      - 'ryh0o60i5lem3xs.icu'
+      - 'asfdgf.kjd-ptd.com'
+  selection_method:
+    cs-method: 'POST'
+  selection_ua:
+    cs-user-agent|contains: 'iPhone OS 18_5'
+  condition: selection_host and selection_method and selection_ua
+fields:
+  - c-ip
+  - cs-host
+  - cs-method
+  - cs-uri-stem
+  - cs-user-agent
+  - cs-content-type
+falsepositives:
+  - None expected on dedicated C2 hosts; legitimate Safari users on iOS 18.5 do not POST to these domains. UA alone is common and must not be used without the host condition.
+level: high
+tags:
+  - attack.t1071.001
+  - attack.t1573.002
+---
+title: O.E.KI / DarkSword - delivery host CONNECT or request
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000015
+status: experimental
+description: "Detects proxy CONNECT/HTTP requests to the two current O.E.KI delivery hosts."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+logsource:
+  category: proxy
+detection:
+  selection_host:
+    cs-host|contains:
+      - 'tf.dzhkfz.cn'
+      - 'ttfs.wtyubz.top'
+  condition: selection_host
+fields:
+  - c-ip
+  - cs-host
+  - cs-method
+  - cs-uri-stem
+  - cs-referer
+  - cs-user-agent
+falsepositives:
+  - Security research or sandbox replay. The delivery hosts are fronted by Alibaba Cloud ESA and are dedicated to this campaign at collection time; review before blocking, and prefer the path-based web rules where decryption is available.
+level: high
+tags:
+  - attack.t1583.001
+  - attack.t1608.001
+  - attack.t1608.004

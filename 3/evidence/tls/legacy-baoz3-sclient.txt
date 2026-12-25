@@ -1,0 +1,5 @@
+# started_utc=2026-12-25T16:02:02.884217Z alias=legacy-baoz3 sni=baoz3.top connect=baoz3.top rc=1
+
+--- STDERR ---
+4007907AB27F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:Name or service not known
+connect:errno=22

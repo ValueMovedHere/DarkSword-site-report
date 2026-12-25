@@ -1,0 +1,99 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "$id": "https://example.org/oeki/stix/infrastructure-evolution-1.0.schema.json",
+ "title": "O.E.KI Infrastructure Evolution Extension (property-extension)",
+ "description": "Extension properties attached to STIX 2.1 infrastructure objects to carry churn/migration semantics.",
+ "type": "object",
+ "properties": {
+  "extension_type": {
+   "const": "property-extension"
+  },
+  "churn_role": {
+   "type": "string",
+   "enum": [
+    "added",
+    "replaced",
+    "reused",
+    "retired"
+   ]
+  },
+  "predecessor_ref": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^infrastructure--"
+  },
+  "successor_ref": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^infrastructure--"
+  },
+  "retired_reason": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "enum": [
+    "exposed",
+    "proactive_rotation",
+    "cost",
+    "law_enforcement_takedown",
+    "unknown",
+    null
+   ]
+  },
+  "active_window": {
+   "type": "object",
+   "properties": {
+    "first_seen": {
+     "type": "string"
+    },
+    "last_seen": {
+     "type": "string"
+    },
+    "observation_window": {
+     "type": "object"
+    },
+    "status": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "first_seen",
+    "last_seen",
+    "status"
+   ]
+  },
+  "reuse_of_fingerprint": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "type": {
+      "type": "string"
+     },
+     "value": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "type",
+     "value"
+    ]
+   }
+  }
+ },
+ "required": [
+  "extension_type",
+  "churn_role",
+  "predecessor_ref",
+  "successor_ref",
+  "retired_reason",
+  "active_window",
+  "reuse_of_fingerprint"
+ ],
+ "additionalProperties": false
+}

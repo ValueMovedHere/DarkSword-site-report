@@ -1,0 +1,17 @@
+HTTP/2 200 
+date: Fri, 25 Dec 2026 15:54:12 GMT
+content-type: image/x-icon
+server: cloudflare
+last-modified: Thu, 19 Jul 2018 14:48:00 GMT
+expires: Fri, 27 Nov 2026 00:29:27 GMT
+cache-control: public, max-age=31536000
+pragma: public
+vary: Accept-Encoding
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+age: 5066682
+cf-cache-status: HIT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3AS8hGJ%2BxTMFEUDCmHfpCOjpz3nlwNpHdFK8hhVehVQ8QKVlKwhpSj%2FLkN6nqS2kVqLpSiuaz2TrW4ke54aTYcndkNPn1VU21u1VoggjEpC3t3EtR%2FLbjKnmKUrUSX"}]}
+content-encoding: zstd
+cf-ray: a6f905e28f2c714d-HKG
+alt-svc: h3=":443"; ma=86400
+

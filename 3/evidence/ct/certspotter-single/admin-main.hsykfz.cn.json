@@ -1,0 +1,59 @@
+[
+	{
+		"id": "18411939318",
+		"tbs_sha256": "87464c135821cbafde1a54a60ecb96bc379a66093d57dcb00832248d5b79e890",
+		"cert_sha256": "a0ab29640bbb6306d4a639701cf48db291cd031509de581a7018c3489dc4012d",
+		"dns_names": [
+			"admin-main.hsykfz.cn"
+		],
+		"pubkey_sha256": "61adacb5fd4b10685c4d78e1fac9de640e1a2796e48fd6e362e00edad3d2adcf",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-11-16T05:18:41Z",
+		"not_after": "2027-02-14T05:18:40Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18412712027",
+		"tbs_sha256": "a0cc91cf04506566a0a67eabf4f475cb718719c379572a78bb371531383d0146",
+		"cert_sha256": "5e945a2240ff8d9c983df96ff6c32aaf834c0b0a59791c5c73cbbbd76f7d79fb",
+		"dns_names": [
+			"admin-main.hsykfz.cn"
+		],
+		"pubkey_sha256": "8a99102f4742d2d8a279bac874a5f8a43397bb32209f6a516aa00b5d180aab03",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-11-16T06:05:35Z",
+		"not_after": "2027-02-14T06:05:34Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18662391873",
+		"tbs_sha256": "689002f9f6ebb9d29ca9be25c11b77ae642056e8daf0a96488b8a641f4fd54af",
+		"cert_sha256": "a0726bfb4ea7aad745946a0da12b3ad8341cef42d12196d8933bbd2effd6a703",
+		"dns_names": [
+			"admin-main.hsykfz.cn"
+		],
+		"pubkey_sha256": "72b1d59f737171d3f3b93afa5911625c220e0319365249bffe42bdc126e563ca",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-11-27T14:20:43Z",
+		"not_after": "2027-02-25T14:20:42Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

@@ -1,0 +1,72 @@
+[
+	{
+		"id": "18037136858",
+		"tbs_sha256": "4e0eaaf0efac7e82f7fb99ccbd369ecdb54af53e6b50b698784a0852794ef41b",
+		"cert_sha256": "3717f99a94ac82d5a6d10fdf7be7a1bb279ce2d07d595b0f3a332ec4e31f4432",
+		"dns_names": [
+			"1fz5rysiddcwml8.icu",
+			"managerdata.shop",
+			"seddatao.shop",
+			"seddatat.shop",
+			"www.managerdata.shop",
+			"www.seddatao.shop",
+			"www.seddatat.shop"
+		],
+		"pubkey_sha256": "3251b8168d3c05dce6011d0726900c5596d65acfd89b2777a125bd858bf9ed9e",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-10-28T16:27:29Z",
+		"not_after": "2027-01-26T16:27:28Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18313496958",
+		"tbs_sha256": "c8bc7bc16cdd1222b093361cd008d3d0e7738fdc9e6f2244721091150d39ee6d",
+		"cert_sha256": "bb58b5cbcb1bd26aadbbe5ddf806353575edab6422aed64abb3566ba3a0831ff",
+		"dns_names": [
+			"1fz5rysiddcwml8.icu",
+			"8i8iyrache4t162.icu",
+			"9enlfcgn0cn90fa.icu",
+			"psg7t6yrc5lv9cv.icu"
+		],
+		"pubkey_sha256": "c209ee42c5380688a56a052d53a4f1bd861819d6ada3991b81422924b9643faf",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-11-11T14:35:47Z",
+		"not_after": "2027-02-09T14:35:46Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18313558285",
+		"tbs_sha256": "c1eb6dbd01ad75857cedf26f05f6a68c4bf87a9d46a239662fbe92837f50225a",
+		"cert_sha256": "8aa562f3d23177592d44c4920657be4bf99799d66c9f2e0a05a3e98ae9a45152",
+		"dns_names": [
+			"1fz5rysiddcwml8.icu",
+			"8i8iyrache4t162.icu",
+			"9enlfcgn0cn90fa.icu",
+			"iea1sb88suiitmw.icu",
+			"psg7t6yrc5lv9cv.icu"
+		],
+		"pubkey_sha256": "eb3f589e295505e33435b2ca67f598a1e7fcb0b279a2123b58fc453b092a5227",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-11-11T14:41:17Z",
+		"not_after": "2027-02-09T14:41:16Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

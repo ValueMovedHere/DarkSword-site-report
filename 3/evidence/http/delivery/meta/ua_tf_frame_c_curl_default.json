@@ -1,0 +1,219 @@
+{
+  "obs_id": "ua_tf_frame_c_curl_default",
+  "phase": "delivery",
+  "timestamp_utc": "2026-12-25T15:52:24Z",
+  "request": {
+    "method": "GET",
+    "url": "https://tf.dzhkfz.cn/next-chain/frame.html?c=O.E.KI",
+    "follow_redirects": false,
+    "user_agent_profile": "curl_default",
+    "referer": null,
+    "notes": "UA cloaking matrix: tf_frame_c / curl_default"
+  },
+  "hops": [
+    {
+      "hop": 0,
+      "timestamp_utc_start": "2026-12-25T15:52:24Z",
+      "timestamp_utc_end": "2026-12-25T15:52:25Z",
+      "request_url": "https://tf.dzhkfz.cn/next-chain/frame.html?c=O.E.KI",
+      "method": "GET",
+      "status": 200,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers_file": "3/evidence/http/delivery/headers/ua_tf_frame_c_curl_default.hdr",
+      "headers": {
+        "server": [
+          "ESA"
+        ],
+        "content-type": [
+          "text/html"
+        ],
+        "content-length": [
+          "3186"
+        ],
+        "connection": [
+          "keep-alive"
+        ],
+        "set-cookie": [
+          "acw_tc=a3b54ee917982139449124698def6d747d9e6f3a06baa974d5177b91d0;path=/;HttpOnly;Max-Age=3600",
+          "cdn_sec_tc=a3b54ee917982139449124698def6d747d9e6f3a06baa974d5177b91d0;path=/;HttpOnly;Max-Age=3600"
+        ],
+        "date": [
+          "Fri, 25 Dec 2026 15:52:24 GMT"
+        ],
+        "etag": [
+          "\"6ab63509-c72\""
+        ],
+        "last-modified": [
+          "Fri, 25 Sep 2026 08:47:05 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "via": [
+          "ens-cache28.l2sg8[1,0,DP], ens-cache22.l2hk7[32,0,DP], ens-cache24.hk24[35,0,DP], ens-cache24.hk24[38,0]"
+        ],
+        "x-site-cache-status": [
+          "DYNAMIC"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "access-control-allow-methods": [
+          "*"
+        ],
+        "access-control-allow-headers": [
+          "*"
+        ],
+        "timing-allow-origin": [
+          "*"
+        ],
+        "eagleid": [
+          "a3b54ee917982139449124698d"
+        ]
+      },
+      "http_version": "1.1",
+      "remote_ip": "163.181.78.223",
+      "remote_port": "443",
+      "ssl_verify_result": "0",
+      "wire_size_download": "3186",
+      "body_wire_or_tmp_size": 3186,
+      "body_size": 3186,
+      "body_sha256": "62fd9708c4d651de502ac7aa2524d66bfe83ec081e60b6382343b38f6aeeb5d5",
+      "content_type": "text/html",
+      "location": null,
+      "etag": "\"6ab63509-c72\"",
+      "last_modified": "Fri, 25 Sep 2026 08:47:05 GMT",
+      "server": "ESA",
+      "via": "ens-cache28.l2sg8[1,0,DP], ens-cache22.l2hk7[32,0,DP], ens-cache24.hk24[35,0,DP], ens-cache24.hk24[38,0]",
+      "set_cookie": [
+        "acw_tc=a3b54ee917982139449124698def6d747d9e6f3a06baa974d5177b91d0;path=/;HttpOnly;Max-Age=3600",
+        "cdn_sec_tc=a3b54ee917982139449124698def6d747d9e6f3a06baa974d5177b91d0;path=/;HttpOnly;Max-Age=3600"
+      ],
+      "curl": {
+        "curl_rc": 0,
+        "curl_stderr": "",
+        "elapsed_s": 0.632,
+        "method": "GET",
+        "sent_headers": {
+          "User-Agent": "(curl default)"
+        }
+      },
+      "body_file": "3/evidence/http/delivery/ua/ua_tf_frame_c_curl_default.html",
+      "body_saved": true,
+      "body_name": "ua_tf_frame_c_curl_default.html"
+    }
+  ],
+  "final": {
+    "hop": 0,
+    "timestamp_utc_start": "2026-12-25T15:52:24Z",
+    "timestamp_utc_end": "2026-12-25T15:52:25Z",
+    "request_url": "https://tf.dzhkfz.cn/next-chain/frame.html?c=O.E.KI",
+    "method": "GET",
+    "status": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "headers_file": "3/evidence/http/delivery/headers/ua_tf_frame_c_curl_default.hdr",
+    "headers": {
+      "server": [
+        "ESA"
+      ],
+      "content-type": [
+        "text/html"
+      ],
+      "content-length": [
+        "3186"
+      ],
+      "connection": [
+        "keep-alive"
+      ],
+      "set-cookie": [
+        "acw_tc=a3b54ee917982139449124698def6d747d9e6f3a06baa974d5177b91d0;path=/;HttpOnly;Max-Age=3600",
+        "cdn_sec_tc=a3b54ee917982139449124698def6d747d9e6f3a06baa974d5177b91d0;path=/;HttpOnly;Max-Age=3600"
+      ],
+      "date": [
+        "Fri, 25 Dec 2026 15:52:24 GMT"
+      ],
+      "etag": [
+        "\"6ab63509-c72\""
+      ],
+      "last-modified": [
+        "Fri, 25 Sep 2026 08:47:05 GMT"
+      ],
+      "vary": [
+        "Accept-Encoding"
+      ],
+      "via": [
+        "ens-cache28.l2sg8[1,0,DP], ens-cache22.l2hk7[32,0,DP], ens-cache24.hk24[35,0,DP], ens-cache24.hk24[38,0]"
+      ],
+      "x-site-cache-status": [
+        "DYNAMIC"
+      ],
+      "strict-transport-security": [
+        "max-age=31536000"
+      ],
+      "accept-ranges": [
+        "bytes"
+      ],
+      "cache-control": [
+        "no-cache"
+      ],
+      "access-control-allow-origin": [
+        "*"
+      ],
+      "access-control-allow-methods": [
+        "*"
+      ],
+      "access-control-allow-headers": [
+        "*"
+      ],
+      "timing-allow-origin": [
+        "*"
+      ],
+      "eagleid": [
+        "a3b54ee917982139449124698d"
+      ]
+    },
+    "http_version": "1.1",
+    "remote_ip": "163.181.78.223",
+    "remote_port": "443",
+    "ssl_verify_result": "0",
+    "wire_size_download": "3186",
+    "body_wire_or_tmp_size": 3186,
+    "body_size": 3186,
+    "body_sha256": "62fd9708c4d651de502ac7aa2524d66bfe83ec081e60b6382343b38f6aeeb5d5",
+    "content_type": "text/html",
+    "location": null,
+    "etag": "\"6ab63509-c72\"",
+    "last_modified": "Fri, 25 Sep 2026 08:47:05 GMT",
+    "server": "ESA",
+    "via": "ens-cache28.l2sg8[1,0,DP], ens-cache22.l2hk7[32,0,DP], ens-cache24.hk24[35,0,DP], ens-cache24.hk24[38,0]",
+    "set_cookie": [
+      "acw_tc=a3b54ee917982139449124698def6d747d9e6f3a06baa974d5177b91d0;path=/;HttpOnly;Max-Age=3600",
+      "cdn_sec_tc=a3b54ee917982139449124698def6d747d9e6f3a06baa974d5177b91d0;path=/;HttpOnly;Max-Age=3600"
+    ],
+    "curl": {
+      "curl_rc": 0,
+      "curl_stderr": "",
+      "elapsed_s": 0.632,
+      "method": "GET",
+      "sent_headers": {
+        "User-Agent": "(curl default)"
+      }
+    },
+    "body_file": "3/evidence/http/delivery/ua/ua_tf_frame_c_curl_default.html",
+    "body_saved": true,
+    "body_name": "ua_tf_frame_c_curl_default.html"
+  },
+  "redirect_chain": [
+    "https://tf.dzhkfz.cn/next-chain/frame.html?c=O.E.KI"
+  ],
+  "final_url": "https://tf.dzhkfz.cn/next-chain/frame.html?c=O.E.KI"
+}

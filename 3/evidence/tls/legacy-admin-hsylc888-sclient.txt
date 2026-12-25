@@ -1,0 +1,5 @@
+# started_utc=2026-12-25T16:01:31.013377Z alias=legacy-admin-hsylc888 sni=admin.hsylc888.com connect=admin.hsylc888.com rc=1
+
+--- STDERR ---
+40E78939CA7F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:Name or service not known
+connect:errno=22

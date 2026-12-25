@@ -1,0 +1,235 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "trx1.lol/assets/rce_worker_18.6.js"
+        },
+        "page": {
+          "url": "trx1.lol/assets/rce_worker_18.6.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "trx1.lol",
+        "apexDomain": "trx1.lol",
+        "time": "2026-12-25T11:50:41.713Z",
+        "uuid": "01a2ad09-c9b1-7143-a66e-d7d1ee96dcac",
+        "url": "https://trx1.lol/assets/rce_worker_18.6.js?1798107760258",
+        "tags": [
+          "malware"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 529706,
+        "encodedDataLength": 530586,
+        "requests": 2
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx/1.24.0 (Ubuntu)",
+        "ip": "38.55.252.131",
+        "apexDomainAgeDays": 1516,
+        "mimeType": "application/javascript",
+        "url": "https://trx1.lol/assets/rce_worker_18.6.js?1798107760258",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 3,
+        "domainAgeDays": 1516,
+        "tlsValidFrom": "2026-12-21T14:24:04.000Z",
+        "domain": "trx1.lol",
+        "apexDomain": "trx1.lol",
+        "asnname": "CLOUDVALLEY-AS-AP - Cloudvalley Sdn. Bhd., MY",
+        "asn": "AS154376",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2ad09-c9b1-7143-a66e-d7d1ee96dcac",
+      "_score": null,
+      "sort": [
+        1798199441713,
+        "01a2ad09-c9b1-7143-a66e-d7d1ee96dcac"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2ad09-c9b1-7143-a66e-d7d1ee96dcac/",
+      "screenshot": "https://urlscan.io/screenshots/01a2ad09-c9b1-7143-a66e-d7d1ee96dcac.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "trx1.lol/assets/rce_worker_18.6.js"
+        },
+        "page": {
+          "url": "trx1.lol/assets/rce_worker_18.6.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "trx1.lol",
+        "apexDomain": "trx1.lol",
+        "time": "2026-12-25T10:11:56.806Z",
+        "uuid": "01a2acaf-42d0-7751-b758-5ad2d88b8c15",
+        "url": "https://trx1.lol/assets/rce_worker_18.6.js?1798107760258"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 529706,
+        "encodedDataLength": 530586,
+        "requests": 2
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx/1.24.0 (Ubuntu)",
+        "ip": "38.55.252.131",
+        "apexDomainAgeDays": 1516,
+        "mimeType": "application/javascript",
+        "url": "https://trx1.lol/assets/rce_worker_18.6.js?1798107760258",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 3,
+        "domainAgeDays": 1516,
+        "tlsValidFrom": "2026-12-21T14:24:04.000Z",
+        "domain": "trx1.lol",
+        "apexDomain": "trx1.lol",
+        "asnname": "CLOUDVALLEY-AS-AP - Cloudvalley Sdn. Bhd., MY",
+        "asn": "AS154376",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2acaf-42d0-7751-b758-5ad2d88b8c15",
+      "_score": null,
+      "sort": [
+        1798193516806,
+        "01a2acaf-42d0-7751-b758-5ad2d88b8c15"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2acaf-42d0-7751-b758-5ad2d88b8c15/",
+      "screenshot": "https://urlscan.io/screenshots/01a2acaf-42d0-7751-b758-5ad2d88b8c15.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "trx1.lol/assets/rce_loader.js"
+        },
+        "page": {
+          "url": "trx1.lol/assets/rce_loader.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "trx1.lol",
+        "apexDomain": "trx1.lol",
+        "time": "2026-12-25T10:11:43.740Z",
+        "uuid": "01a2acaf-4037-76bf-a95a-97b9e527fd2d",
+        "url": "https://trx1.lol/assets/rce_loader.js?1798107759816"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 35578,
+        "encodedDataLength": 35916,
+        "requests": 2
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx/1.24.0 (Ubuntu)",
+        "ip": "38.55.252.131",
+        "apexDomainAgeDays": 1516,
+        "language": "en",
+        "mimeType": "application/javascript",
+        "url": "https://trx1.lol/assets/rce_loader.js?1798107759816",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 3,
+        "domainAgeDays": 1516,
+        "tlsValidFrom": "2026-12-21T14:24:04.000Z",
+        "domain": "trx1.lol",
+        "apexDomain": "trx1.lol",
+        "asnname": "CLOUDVALLEY-AS-AP - Cloudvalley Sdn. Bhd., MY",
+        "asn": "AS154376",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2acaf-4037-76bf-a95a-97b9e527fd2d",
+      "_score": null,
+      "sort": [
+        1798193503740,
+        "01a2acaf-4037-76bf-a95a-97b9e527fd2d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2acaf-4037-76bf-a95a-97b9e527fd2d/",
+      "screenshot": "https://urlscan.io/screenshots/01a2acaf-4037-76bf-a95a-97b9e527fd2d.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "trx1.lol"
+        },
+        "page": {
+          "url": "trx1.lol"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "trx1.lol",
+        "apexDomain": "trx1.lol",
+        "time": "2026-12-22T16:43:34.483Z",
+        "uuid": "01a29ea2-5abd-74b8-9212-f9e99adb5e3f",
+        "url": "https://trx1.lol/",
+        "tags": [
+          "@ecarlesi",
+          "threat",
+          "phishing"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 425917,
+        "encodedDataLength": 443545,
+        "requests": 119
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx/1.24.0 (Ubuntu)",
+        "ip": "38.55.252.131",
+        "apexDomainAgeDays": 1513,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "iCloud - Apple",
+        "url": "https://trx1.lol/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 1513,
+        "tlsValidFrom": "2026-12-21T14:24:04.000Z",
+        "domain": "trx1.lol",
+        "apexDomain": "trx1.lol",
+        "asnname": "CLOUDVALLEY-AS-AP - Cloudvalley Sdn. Bhd., MY",
+        "asn": "AS154376",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a29ea2-5abd-74b8-9212-f9e99adb5e3f",
+      "_score": null,
+      "sort": [
+        1797957814483,
+        "01a29ea2-5abd-74b8-9212-f9e99adb5e3f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29ea2-5abd-74b8-9212-f9e99adb5e3f/",
+      "screenshot": "https://urlscan.io/screenshots/01a29ea2-5abd-74b8-9212-f9e99adb5e3f.png"
+    }
+  ],
+  "total": 4,
+  "took": 20,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

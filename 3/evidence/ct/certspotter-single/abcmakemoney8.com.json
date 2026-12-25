@@ -1,0 +1,83 @@
+[
+	{
+		"id": "18350504119",
+		"tbs_sha256": "38d4a827422f4f58a618f95ce451f94f0f31cee1acec3df405bc1fd4021877cd",
+		"cert_sha256": "93fc0b2b481e3a5e19e148a12ca70927b585782c188473ac0b097437057c03eb",
+		"dns_names": [
+			"*.abcmakemoney8.com",
+			"abcmakemoney8.com"
+		],
+		"pubkey_sha256": "9c896f55fdbc0ca1e357d4f7b8e74f44554621e6a5d4899969678cae60ba0e23",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-11-13T08:26:15Z",
+		"not_after": "2027-02-11T08:26:14Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18350560830",
+		"tbs_sha256": "49a1ec291c3d2d9578b367743352693da95a27dc2e44633838af3144c16f0561",
+		"cert_sha256": "36a270ad7d3096b4ee4a05968fb975a02bd62d8d21892da60cd7138862a24583",
+		"dns_names": [
+			"*.abcmakemoney8.com",
+			"abcmakemoney8.com"
+		],
+		"pubkey_sha256": "abe102fbf2f6c398137481b210ae7a5cbefb0206606bc5311e1b67d5b871f21a",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-11-13T08:27:03Z",
+		"not_after": "2027-02-11T09:23:43Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18510758186",
+		"tbs_sha256": "9740f9deb2082a6f949fc0f5c81025d204901cbb696ccf13803e1634b8219ec1",
+		"cert_sha256": "3cf297d653fbcc491ae72b604087ae0c361d95ebd6d43c8bf65befdf7f854e2e",
+		"dns_names": [
+			"a70oodftq5qxoet.icu",
+			"abcmakemoney8.com",
+			"pnhbw68qmt5616w.icu",
+			"www.abcmakemoney8.com"
+		],
+		"pubkey_sha256": "6fe514a0d22e18e34c8496021b03752aae7f80470e8f9c077a132977fe7ec514",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-11-20T11:59:30Z",
+		"not_after": "2027-02-18T11:59:29Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18956408150",
+		"tbs_sha256": "66829946d6551b75bd3457f3c743473017c25188750f89f6d333bdd8ee3f1b89",
+		"cert_sha256": "afb0fbd9ff567247c4660e4286c03471b5e3737cacf32a67e3ad8bd7dd254530",
+		"dns_names": [
+			"abcmakemoney8.com"
+		],
+		"pubkey_sha256": "ba1a06aacc6f19fdf9ca7179cdbf419d63213c1af706fdb0305a5813831824e9",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-12-11T13:17:02Z",
+		"not_after": "2027-03-11T13:17:01Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

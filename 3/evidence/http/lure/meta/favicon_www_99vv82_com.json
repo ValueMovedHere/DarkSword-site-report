@@ -1,0 +1,70 @@
+{
+  "obs_id": "favicon_www_99vv82_com",
+  "timestamp_utc": "2026-12-25T15:54:10Z",
+  "timestamp_utc_end": "2026-12-25T15:54:10Z",
+  "url": "https://www.99vv82.com/favicon.ico",
+  "status": 200,
+  "headers": {
+    "date": [
+      "Fri, 25 Dec 2026 15:54:10 GMT"
+    ],
+    "content-type": [
+      "image/x-icon"
+    ],
+    "server": [
+      "cloudflare"
+    ],
+    "last-modified": [
+      "Fri, 21 Aug 2015 23:05:19 GMT"
+    ],
+    "nel": [
+      "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+    ],
+    "vary": [
+      "Accept-Encoding",
+      "Accept-Encoding"
+    ],
+    "expires": [
+      "Wed, 02 Dec 2026 17:22:47 GMT"
+    ],
+    "cache-control": [
+      "public, max-age=31536000"
+    ],
+    "pragma": [
+      "public"
+    ],
+    "content-encoding": [
+      "gzip"
+    ],
+    "age": [
+      "4573883"
+    ],
+    "cf-cache-status": [
+      "HIT"
+    ],
+    "report-to": [
+      "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=7naww6RXFbzGqPfgsNfAUHfuyollfirmf8M6UpzXemx5cJJf%2BRtz86ZTFtNtRsmlaS2iaRIRbgaCQqdo0AgxwAS1K0oFZSdyLIdIRHENG33%2F7TSC4iTKts3IVkiNYEqG2A%3D%3D\"}]}"
+    ],
+    "cf-ray": [
+      "a6f905d9b99c28ee-HKG"
+    ],
+    "alt-svc": [
+      "h3=\":443\"; ma=86400"
+    ]
+  },
+  "headers_file": "3/evidence/http/lure/headers/favicon_www_99vv82_com.hdr",
+  "body_file": "3/evidence/http/lure/favicon/favicon_www_99vv82_com.ico",
+  "content_type": "image/x-icon",
+  "size": 9662,
+  "hashes": {
+    "sha256": "522bd3175fabb537a622733ddc5ced3e251ad3e9ab92902314c642c9fc26623a",
+    "md5": "173fcdc5e0cd6b2ec713c61229829df1",
+    "size": 9662,
+    "mmh3_shodan": -739665937,
+    "mmh3_shodan_unsigned": 3555301359,
+    "b64_len": 13054
+  },
+  "curl_rc": 0,
+  "curl_stderr": "",
+  "notes": "default /favicon.ico"
+}

@@ -1,0 +1,20 @@
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: keep-alive
+Content-Encoding: gzip
+Date: Fri, 25 Dec 2026 15:52:59 GMT
+ETag: W/"6aec40b8-a3b"
+Last-Modified: Thu, 05 Nov 2026 08:39:20 GMT
+Vary: Accept-Encoding
+via: ens-cache8.l2sg8[2,0,DP], ens-cache30.l2hk7[37,0,DP], ens-cache15.hk24[38,0,DP], ens-cache15.hk24[43,0]
+x-site-cache-status: DYNAMIC
+Strict-Transport-Security: max-age=31536000
+Cache-Control: no-cache
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: *
+Access-Control-Allow-Headers: *
+Timing-Allow-Origin: *
+EagleId: a3b54ee017982139791437547d
+

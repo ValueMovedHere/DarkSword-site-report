@@ -1,0 +1,1 @@
+{"cpes":["cpe:/a:pureftpd:pure-ftpd","cpe:/a:f5:nginx"],"hostnames":["customer.sharktech.net"],"ip":"64.32.9.195","ports":[21,80,161,443],"tags":["self-signed"],"vulns":[]}

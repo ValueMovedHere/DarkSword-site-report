@@ -1,0 +1,12 @@
+# queried_at_utc=2026-12-25T15:46:55Z domain=dzhkfz.cn cmd=whois dzhkfz.cn rc=0 duration_ms=792
+Domain Name: dzhkfz.cn
+ROID: 20250708s10001s67420369-cn
+Domain Status: ok
+Registrant: 随州市东健电子商务有限公司
+Registrant Contact Email: 477454251@qq.com
+Sponsoring Registrar: 阿里云计算有限公司（万网）
+Name Server: aoraki.ns.atrustdns.com
+Name Server: caribbean.ns.atrustdns.com
+Registration Time: 2025-07-08 05:50:07
+Expiration Time: 2027-07-08 05:50:07
+DNSSEC: unsigned

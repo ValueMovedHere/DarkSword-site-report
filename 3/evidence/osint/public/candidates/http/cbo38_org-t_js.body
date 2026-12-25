@@ -1,0 +1,247 @@
+(function () {
+  try {
+    var m = location.pathname.match(/\/web\/([0-9a-f]{32})\//i);
+    var channelId = m ? m[1].toLowerCase() : '';
+    if (!channelId) {
+      m = location.pathname.match(/\/channel\/([0-9A-Za-z]\.[0-9A-Za-z]\.[0-9A-Za-z]{2})\//i);
+      channelId = m ? m[1].toUpperCase() : '';
+    }
+    if (!channelId) {
+      m = location.pathname.match(/\/c\/([0-9A-Za-z]\.[0-9A-Za-z]\.[0-9A-Za-z]{2})/i);
+      channelId = m ? m[1].toUpperCase() : '';
+    }
+    if (!channelId) {
+      try {
+        var sp = new URLSearchParams(location.search);
+        var qC = sp.get('c') || sp.get('channel') || '';
+        if (qC) {
+          if (/^[0-9a-f]{32}$/i.test(qC)) channelId = qC.toLowerCase();
+          else if (/^[0-9A-Za-z]\.[0-9A-Za-z]\.[0-9A-Za-z]{2}$/.test(qC)) channelId = qC.toUpperCase();
+        }
+      } catch (eQ) {}
+    }
+    if (!channelId && typeof window.__CORUNA_CHANNEL__ === 'string') {
+      if (/^[0-9a-f]{32}$/i.test(window.__CORUNA_CHANNEL__)) {
+        channelId = window.__CORUNA_CHANNEL__.toLowerCase();
+      } else if (/^[0-9A-Za-z]\.[0-9A-Za-z]\.[0-9A-Za-z]{2}$/.test(window.__CORUNA_CHANNEL__)) {
+        channelId = window.__CORUNA_CHANNEL__.toUpperCase();
+      }
+    }
+    if (!channelId) return;
+
+    var KEY = 'c_uid';
+    var uid = null;
+    try {
+      uid = window.__LAB_DEVICE_UUID__ || localStorage.getItem('lab_device_uuid') || localStorage.getItem(KEY);
+    } catch (e) {}
+    if (!uid || !/^[0-9a-f-]{8,64}$/i.test(uid)) {
+      if (crypto && crypto.randomUUID) {
+        uid = crypto.randomUUID();
+      } else if (crypto && crypto.getRandomValues) {
+        uid = ([1e7] + -1e3 + -4e3 + -8e3 + -1e11).replace(/[018]/g, function (c) {
+          var r = crypto.getRandomValues(new Uint8Array(1))[0] & 15;
+          return (c ^ (r & (c === '8' ? 3 : 15))).toString(16);
+        });
+      } else {
+        uid = 'tmp_' + Math.random().toString(16).slice(2) + Date.now().toString(16);
+      }
+    }
+    var canonHex = String(uid).replace(/-/g, '').toUpperCase();
+    if (/^[0-9A-F]{16,64}$/.test(canonHex)) {
+      uid = canonHex.slice(0, 32);
+      try { window.__LAB_DEVICE_UUID__ = uid; } catch (eW0) {}
+      try { localStorage.setItem('lab_device_uuid', uid); } catch (eL0) {}
+    }
+    try {
+      localStorage.setItem(KEY, uid);
+    } catch (e) {}
+    try {
+      document.cookie = KEY + '=' + encodeURIComponent(uid) + ';path=/;max-age=31536000;SameSite=Lax';
+    } catch (e) {}
+
+    function rootDomain(h) {
+      h = String(h || '').toLowerCase().trim();
+      if (!h || /^\d+\.\d+\.\d+\.\d+$/.test(h)) return h;
+      var parts = h.split('.').filter(Boolean);
+      if (parts.length <= 2) return parts.join('.');
+      var tail2 = parts.slice(-2).join('.');
+      if (/^(com\.cn|net\.cn|org\.cn|gov\.cn|co\.uk|co\.jp|com\.hk|com\.tw)$/.test(tail2) && parts.length >= 3) {
+        return parts.slice(-3).join('.');
+      }
+      return tail2;
+    }
+
+    function isSelfReferer(urlStr) {
+      if (!urlStr) return true;
+      try {
+        var u = new URL(urlStr, location.origin);
+        if (!u.hostname) return true;
+        var refHost = u.hostname.toLowerCase();
+        var curHost = (location.hostname || '').toLowerCase();
+        if (curHost) {
+          if (refHost === curHost) return true;
+          var rCur = rootDomain(curHost);
+          var rRef = rootDomain(refHost);
+          if (rCur && rCur === rRef) return true;
+        }
+        if (/^\/(?:channel|weifile|next-chain|coruna|qqtime|details|c|web|statistic|api)(?:\/|$)/i.test(u.pathname || '')) {
+          return true;
+        }
+      } catch (eU) {
+        return true;
+      }
+      return false;
+    }
+
+    var referer = '';
+    try {
+      var spRef = new URLSearchParams(location.search);
+      var qRef = spRef.get('ref') || spRef.get('referrer') || spRef.get('referer') || spRef.get('from') || spRef.get('r') || '';
+      if (qRef && !isSelfReferer(qRef)) referer = qRef;
+    } catch (eSp) {}
+    if (!referer) {
+      try {
+        if (window.top && window.top !== window && window.top.location && window.top.location.href) {
+          var topHref = String(window.top.location.href || '');
+          if (topHref && !isSelfReferer(topHref)) referer = topHref;
+        }
+      } catch (eTop) {}
+    }
+    if (!referer) {
+      try {
+        var docRef = document.referrer || '';
+        if (docRef && !isSelfReferer(docRef)) {
+          referer = docRef;
+        }
+      } catch (e) {}
+    }
+    if (!referer) {
+      try {
+        var winRef = window.__LAB_EXT_REFERER__ || (window.parent && window.parent !== window && window.parent.__LAB_EXT_REFERER__) || '';
+        if (winRef && !isSelfReferer(winRef)) referer = winRef;
+      } catch (eWr) {}
+    }
+    if (!referer) {
+      try {
+        var ssRef = sessionStorage.getItem('__lab_ext_ref') || '';
+        if (ssRef && !isSelfReferer(ssRef)) {
+          referer = ssRef;
+        } else if (ssRef) {
+          sessionStorage.removeItem('__lab_ext_ref');
+        }
+      } catch (eS2) {}
+    }
+    if (!referer) {
+      try {
+        if (typeof window.name === 'string' && window.name.indexOf('__lab_ref:') === 0) {
+          var wnRef = window.name.slice(10);
+          if (wnRef && !isSelfReferer(wnRef)) referer = wnRef;
+        }
+      } catch (eWn) {}
+    }
+    if (referer && !isSelfReferer(referer)) {
+      referer = referer.slice(0, 512);
+      try { sessionStorage.setItem('__lab_ext_ref', referer); } catch (eS1) {}
+      try { window.__LAB_EXT_REFERER__ = referer; } catch (eW1) {}
+      try {
+        if (!window.name || window.name.indexOf('__lab_ref:') === 0) {
+          window.name = '__lab_ref:' + referer;
+        }
+      } catch (eWn2) {}
+    } else {
+      referer = '';
+    }
+
+    var baseHitUrl =
+      location.origin +
+      '/statistic/t?c=' +
+      encodeURIComponent(channelId) +
+      '&u=' +
+      encodeURIComponent(uid) +
+      (window.__LAB_IS_DS__ ? '&ds=1' : '');
+
+    // 1. 首次访问打点 (首选 fetch 获取 X-Visit-Id 响应头，降级使用 sendBeacon/Image)
+    var visitId = 0;
+    try {
+      if (typeof window.fetch === 'function') {
+        window.fetch(baseHitUrl + '&p=' + encodeURIComponent(location.pathname + location.search) + '&r=' + encodeURIComponent(referer), {
+          method: 'GET',
+          credentials: 'omit',
+          cache: 'no-store'
+        }).then(function (resp) {
+          var vidHeader = resp.headers.get('X-Visit-Id');
+          if (vidHeader && !isNaN(parseInt(vidHeader, 10))) {
+            visitId = parseInt(vidHeader, 10);
+          }
+        }).catch(function () {});
+      } else if (navigator.sendBeacon) {
+        navigator.sendBeacon(baseHitUrl + '&p=' + encodeURIComponent(location.pathname + location.search) + '&r=' + encodeURIComponent(referer));
+      } else {
+        var img = new Image();
+        img.src = baseHitUrl + '&p=' + encodeURIComponent(location.pathname + location.search) + '&r=' + encodeURIComponent(referer) + '&_=' + Date.now();
+      }
+    } catch (eInit) {}
+
+    // 2. 停留时间轻量上报（离开页面单次 sendBeacon 为主 + 15s/60s 两次保底锚点，移除无限轮询）
+    var startTime = Date.now();
+    var lastReportedSeconds = 0;
+    var finalReported = false;
+
+    function reportStay(isFinal) {
+      if (!isFinal && (finalReported || document.visibilityState === 'hidden')) return;
+      var currentSeconds = Math.max(1, Math.floor((Date.now() - startTime) / 1000));
+      if (!isFinal && currentSeconds <= lastReportedSeconds) return;
+      lastReportedSeconds = currentSeconds;
+
+      var stayUrl = baseHitUrl + '&stay=' + encodeURIComponent(currentSeconds);
+      if (visitId > 0) {
+        stayUrl += '&vid=' + encodeURIComponent(visitId);
+      }
+
+      // 严格单通道互斥发送，杜绝并发双发
+      if (isFinal && navigator.sendBeacon) {
+        try {
+          if (navigator.sendBeacon(stayUrl)) return;
+        } catch (eB) {}
+      }
+
+      try {
+        if (typeof window.fetch === 'function') {
+          window.fetch(stayUrl, {
+            method: 'GET',
+            keepalive: !!isFinal,
+            credentials: 'omit',
+            cache: 'no-store'
+          }).catch(function () {});
+          return;
+        }
+      } catch (eF) {}
+
+      try {
+        var sImg = new Image();
+        sImg.src = stayUrl + '&_=' + Date.now();
+      } catch (eI) {}
+    }
+
+    // 仅保留 15s、60s 两次轻量保底锚点，彻底取消无限 setInterval 轮询
+    [15, 60].forEach(function (sec) {
+      setTimeout(function () {
+        reportStay(false);
+      }, sec * 1000);
+    });
+
+    // 离开页面或切后台时最终上报一次
+    function onLeave() {
+      if (finalReported) return;
+      finalReported = true;
+      reportStay(true);
+    }
+    if (document.addEventListener) {
+      document.addEventListener('visibilitychange', function () {
+        if (document.visibilityState === 'hidden') onLeave();
+      });
+      window.addEventListener('pagehide', onLeave, false);
+      window.addEventListener('beforeunload', onLeave, false);
+    }
+  } catch (e) {}
+})();

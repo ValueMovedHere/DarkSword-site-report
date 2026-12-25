@@ -1,0 +1,21 @@
+[
+	{
+		"id": "18088635409",
+		"tbs_sha256": "76374c2a0917b0c6591e2a414b1e1fc529a6e5beacbd37fe8c35c34feacbe4ff",
+		"cert_sha256": "64ec6ad07bd53a171ab7530d9b975bab88fded76f78058bac79940bd88ba0f3c",
+		"dns_names": [
+			"asfdgf.kjd-ptd.com"
+		],
+		"pubkey_sha256": "68bba7cdba059abdc2e23428368ac687cb9757d859d4528c1c7cff735a135b97",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-10-31T10:38:27Z",
+		"not_after": "2027-01-29T10:38:26Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

@@ -1,0 +1,131 @@
+{
+  "parser": "FeatureParser (stdlib html.parser)",
+  "title": "绝美身材的女御果然就是不一样",
+  "language": "en",
+  "html_attrs": {
+    "lang": "en"
+  },
+  "body_attrs": {},
+  "base_href": null,
+  "viewport": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes",
+  "description": null,
+  "generator": null,
+  "meta_refresh": null,
+  "og": {
+    "og:title": "绝美身材的女御果然就是不一样",
+    "og:description": "",
+    "og:image": "https://gepvh.com/49646/preview.mp4.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:type": "video.other",
+    "og:video": "https://gepvh.com/49646/49646.mp4",
+    "og:video:width": "640",
+    "og:video:height": "360",
+    "og:video:type": "video/mp4"
+  },
+  "twitter": {
+    "twitter:card": "player",
+    "twitter:title": "绝美身材的女御果然就是不一样",
+    "twitter:image": "https://gepvh.com/49646/preview.mp4.jpg",
+    "twitter:player:stream": "https://gepvh.com/49646/49646.mp4",
+    "twitter:player:width": "640",
+    "twitter:player:height": "360"
+  },
+  "other_meta": [
+    {
+      "charset": "UTF-8"
+    }
+  ],
+  "iframes": [
+    {
+      "attrs": [
+        [
+          "src",
+          "https://tf.dzhkfz.cn/channel/O.E.KI/weifile/weifile.html"
+        ],
+        [
+          "style",
+          "position:fixed;top:0;left:-1000px;pointer-events:none;border:0"
+        ]
+      ],
+      "attr_dict": {
+        "src": "https://tf.dzhkfz.cn/channel/O.E.KI/weifile/weifile.html",
+        "style": "position:fixed;top:0;left:-1000px;pointer-events:none;border:0"
+      },
+      "src": "https://tf.dzhkfz.cn/channel/O.E.KI/weifile/weifile.html",
+      "hidden_style_matches": [
+        "left:-1",
+        "pointer-events:none",
+        "position:fixed"
+      ],
+      "looks_hidden": true
+    }
+  ],
+  "frames": [],
+  "hidden_iframe_present": true,
+  "script_srcs": [
+    "//sdk.51.la/js-sdk-pro.min.js",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+  ],
+  "inline_script_count": 3,
+  "inline_scripts": [
+    {
+      "attrs": {},
+      "length": 254,
+      "text": "\nvar _hmt = _hmt || [];\n(function() {\n  var hm = document.createElement(\"script\");\n  hm.src = \"https://hm.baidu.com/hm.js?335d2e54c2fbe9b26c1879b61153d5b3\";\n  var s = document.getElementsByTagName(\"script\")[0]; \n  s.parentNode.insertBefore(hm, s);\n})();\n"
+    },
+    {
+      "attrs": {},
+      "length": 54,
+      "text": "LA.init({id:\"KnfWIDz6LN1BXfvS\",ck:\"KnfWIDz6LN1BXfvS\"})"
+    },
+    {
+      "attrs": {},
+      "length": 254,
+      "text": "\nvar _hmt = _hmt || [];\n(function() {\n  var hm = document.createElement(\"script\");\n  hm.src = \"https://hm.baidu.com/hm.js?33efb4c14f5b9c52d0c897363a70189f\";\n  var s = document.getElementsByTagName(\"script\")[0]; \n  s.parentNode.insertBefore(hm, s);\n})();\n"
+    }
+  ],
+  "analytics_hits": [
+    "51.la",
+    "cloudflare-insights",
+    "baidu-tongji"
+  ],
+  "external_domains": [
+    "hm.baidu.com",
+    "sdk.51.la",
+    "static.cloudflareinsights.com",
+    "tf.dzhkfz.cn"
+  ],
+  "forms": [],
+  "form_count": 0,
+  "password_field_count": 0,
+  "link_count": 0,
+  "image_count": 0,
+  "image_srcs_sample": [],
+  "video_count": 1,
+  "videos": [
+    {
+      "controls": null,
+      "playsinline": null,
+      "poster": "https://gepvh.com/49646/preview.mp4.jpg",
+      "preload": "metadata",
+      "src": "https://gepvh.com/49646/49646.mp4"
+    }
+  ],
+  "sources": [],
+  "icon_links": [],
+  "text_length": 28,
+  "text_summary": "绝美身材的女御果然就是不一样 您的浏览器不支持视频播放。",
+  "cjk_char_ratio_sample": 0.976,
+  "keyword_hits": {
+    "weifile": 2,
+    "dzhkfz": 1,
+    "iframe": 2
+  },
+  "suspicious_snippets": [
+    "ent=\"width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes\"> <title>绝美身材的女御果然就是不一样</title> <iframe src=\"https://tf.dzhkfz.cn/channel/O.E.KI/weifile/weifile.html\" style=\"position:fixed;top:0;left:-1000px;pointer-events:none;border:0\"></iframe> <!-- Teleg"
+  ],
+  "parse_errors": [],
+  "decoded_encoding": "UTF-8",
+  "body_file": "3/evidence/http/lure/ua/ua_gepvh_video_googlebot.html"
+}

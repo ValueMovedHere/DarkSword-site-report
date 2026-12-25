@@ -1,0 +1,9 @@
+=== PHASE verify start 2026-12-25T16:01:55Z
+verify_gepvh_video: 200 size=5451 sha=a57499a32cacd505 etag=None lastmod=None
+verify_tf_weifile: 200 size=2619 sha=cbd2c4cd48e0f1ed etag=W/"6aec40b8-a3b" lastmod=Thu, 05 Nov 2026 08:39:20 GMT
+verify_tf_frame_c: 200 size=3186 sha=62fd9708c4d651de etag=W/"6ab63509-c72" lastmod=Fri, 25 Sep 2026 08:47:05 GMT
+verify_ttfs_weifile: 200 size=2619 sha=cbd2c4cd48e0f1ed etag=W/"6aec40b8-a3b" lastmod=Thu, 05 Nov 2026 08:39:20 GMT
+verify_tf_pe_worker_head: 200 size=0 sha= etag=W/"6b2ba6ab-d68db" lastmod=Wed, 23 Dec 2026 10:47:07 GMT
+verify_tf_rce_loader_head: 200 size=5169 sha= etag=W/"6acfb5b7-3d52" lastmod=Wed, 14 Oct 2026 17:02:47 GMT
+verify_ttfs_pe_worker_head: 200 size=0 sha= etag=W/"6b2ba6ab-d68db" lastmod=Wed, 23 Dec 2026 10:47:07 GMT
+=== PHASE verify done 2026-12-25T16:02:04Z

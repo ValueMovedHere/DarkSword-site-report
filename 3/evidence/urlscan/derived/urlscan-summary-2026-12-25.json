@@ -1,0 +1,189 @@
+{
+  "queries_run": 109,
+  "unique_rows": 924,
+  "rows_since_2026-12-24T0545Z": 238,
+  "prlmezza": {
+    "scans": 75,
+    "unique_task_hosts": 25,
+    "unique_page_hosts": 15,
+    "time_range": [
+      "2026-12-21T00:32:10.118Z",
+      "2026-12-25T02:30:23.643Z"
+    ],
+    "task_hosts": [
+      [
+        "prime.xingxingyouxi.com",
+        6
+      ],
+      [
+        "prime.shounaokeji.com",
+        5
+      ],
+      [
+        "prime.dingpinplay.com",
+        4
+      ],
+      [
+        "prime.xibukouqiang.com",
+        4
+      ],
+      [
+        "prime.banhf.com",
+        4
+      ],
+      [
+        "prime.shtpkintelligence.com",
+        4
+      ],
+      [
+        "prime.xingbangpai.com",
+        4
+      ],
+      [
+        "prime.guangyuntianxia.com",
+        4
+      ],
+      [
+        "prime.wuyigu.com",
+        4
+      ],
+      [
+        "prime.xmjialing.com",
+        4
+      ],
+      [
+        "prime.runyuyigou.com",
+        4
+      ],
+      [
+        "prime.ozcxche.com",
+        3
+      ],
+      [
+        "prime.fsmto.com",
+        2
+      ],
+      [
+        "prime.saya-ko.com",
+        2
+      ],
+      [
+        "prime.longkingroup.com",
+        2
+      ],
+      [
+        "prime.xiuchem.com",
+        2
+      ],
+      [
+        "prime.cantusloft.com",
+        2
+      ],
+      [
+        "prime.baoqingtv.com",
+        2
+      ],
+      [
+        "prime.wehandbook.com",
+        2
+      ],
+      [
+        "prime.xiguandaka.com",
+        2
+      ],
+      [
+        "prime.fangcloudera.com",
+        2
+      ],
+      [
+        "prime.shenghengyeya.com",
+        2
+      ],
+      [
+        "prime.yyymai.com",
+        2
+      ],
+      [
+        "prime.esaabeycha.com",
+        2
+      ],
+      [
+        "prime.dianjinart.com",
+        1
+      ]
+    ],
+    "page_hosts": [
+      [
+        "khm.kwsmyxgs1.com",
+        15
+      ],
+      [
+        "dwyjz.kwsmyxgs1.com",
+        9
+      ],
+      [
+        "rfg.kwsmyxgs1.com",
+        8
+      ],
+      [
+        "npt.kwsmyxgs1.com",
+        8
+      ],
+      [
+        "vmt.9shuigou.com",
+        7
+      ],
+      [
+        "vmt.i9top.com",
+        4
+      ],
+      [
+        "qfz.i9top.com",
+        4
+      ],
+      [
+        "hgp.i9top.com",
+        4
+      ],
+      [
+        "bvr.daliche.com",
+        3
+      ],
+      [
+        "brk.9shuigou.com",
+        3
+      ],
+      [
+        "brk.i9top.com",
+        2
+      ],
+      [
+        "ndswj.i9top.com",
+        2
+      ],
+      [
+        "hgf.daliche.com",
+        2
+      ],
+      [
+        "ndswj.9shuigou.com",
+        2
+      ],
+      [
+        "qbs.kwsmyxgs1.com",
+        2
+      ]
+    ]
+  },
+  "aeg_apim_newest100": {
+    "returned": 100,
+    "unique_urls": 94,
+    "time_range": [
+      "2026-12-21T23:18:39.814Z",
+      "2026-12-22T09:27:18.994Z"
+    ],
+    "methods": {
+      "api": 100
+    }
+  }
+}

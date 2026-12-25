@@ -1,0 +1,21 @@
+[
+	{
+		"id": "19081579340",
+		"tbs_sha256": "6ce9a5518d66777b9fea459a913d5b359a42e996be5c4e5f3806263b99a7b9ff",
+		"cert_sha256": "4c65e35396db7f1bbbced8e42a841fc14af2e24c2e9acc05ddea08de9ae6b44e",
+		"dns_names": [
+			"admin-main.shebvb.cn"
+		],
+		"pubkey_sha256": "40272717c8c6ca56a6c69afd06664a451fe439895a6124b8785318d5a789fbfa",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-17T20:57:17Z",
+		"not_after": "2027-03-17T20:57:16Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

@@ -1,0 +1,42 @@
+[
+	{
+		"id": "19045867618",
+		"tbs_sha256": "56a62730c50789bd228f51fc7955e0b377e610eb2c2acee4d2e6b70a8880e5d6",
+		"cert_sha256": "87897be6a93e55767cd78896516112f065c6ee9201c92bbaf297019456bde2b3",
+		"dns_names": [
+			"*.cloudfff.com",
+			"cloudfff.com"
+		],
+		"pubkey_sha256": "8d07072ec9b3075d5c01a303c11fa33ef9cf7b501af869dc1b8001cf6a6e3a36",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-12-16T02:52:48Z",
+		"not_after": "2027-03-16T02:52:47Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19045867980",
+		"tbs_sha256": "1ec9506d87630162f4c734c7717f0672b38429419c0e24abe672cf5d7f4dffb5",
+		"cert_sha256": "d0b0cc5b3ea14d833e8c8f63a93b4b9bb6b0764166a8137f7629b5a320dbd4b1",
+		"dns_names": [
+			"*.cloudfff.com",
+			"cloudfff.com"
+		],
+		"pubkey_sha256": "bc25de1763c85104040de08b91442ecff0f5304cf40f907ff1d3e6d85288fbe9",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-12-16T02:50:21Z",
+		"not_after": "2027-02-14T01:49:14Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

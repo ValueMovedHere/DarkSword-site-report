@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T15:47:12Z url=https://internetdb.shodan.io/104.238.141.119 http_status=200
+{"cpes":["cpe:/o:canonical:ubuntu_linux","cpe:/o:linux:linux_kernel","cpe:/a:openbsd:openssh:9.6p1","cpe:/a:f5:nginx:1.24.0"],"hostnames":["www.asdf3.xyz","104.238.141.119.vultrusercontent.com","asdf3.xyz"],"ip":"104.238.141.119","ports":[22,80,443],"tags":["eol-product","pqc","cloud"],"vulns":["CVE-2023-44487","CVE-2025-23419"]}

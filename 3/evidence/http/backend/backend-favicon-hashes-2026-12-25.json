@@ -1,0 +1,113 @@
+{
+ "method": "SHA-256/MD5 of raw bytes; shodan_mmh3 = mmh3.hash(base64.encodebytes(data)); raw_mmh3 = mmh3.hash(data)",
+ "favicons": [
+  {
+   "file": "3/evidence/http/backend/backend-admin-main-hsykfz-favicon-hop0.body",
+   "bytes": 4286,
+   "type_magic": "image/x-icon",
+   "sha256": "f9f159316adf153cf6724960b8f830edb8226d840c3bd6f12b20cd4b9b9be677",
+   "md5": "ea633fcc4c4d2cfa5dc329b58c51cd77",
+   "shodan_mmh3": -935532578,
+   "raw_mmh3": 289167462
+  },
+  {
+   "file": "3/evidence/http/backend/backend-admin-main-shebvb-favicon-hop0.body",
+   "bytes": 4286,
+   "type_magic": "image/x-icon",
+   "sha256": "f9f159316adf153cf6724960b8f830edb8226d840c3bd6f12b20cd4b9b9be677",
+   "md5": "ea633fcc4c4d2cfa5dc329b58c51cd77",
+   "shodan_mmh3": -935532578,
+   "raw_mmh3": 289167462
+  },
+  {
+   "file": "3/evidence/http/backend/backend-admin-sh-a-hsykfz-favicon-hop0.body",
+   "bytes": 504,
+   "type_magic": "text/html",
+   "sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+   "md5": "e17034aaed767ef55b93fc2d44f9c749",
+   "shodan_mmh3": -1349788528,
+   "raw_mmh3": 1142032778
+  },
+  {
+   "file": "3/evidence/http/backend/backend-admin-sh-a-shebvb-favicon-hop0.body",
+   "bytes": 504,
+   "type_magic": "text/html",
+   "sha256": "5100b1bf13d0beeba74303a4cbca9a27e4a8b901a5bc3f84771235c57393e95d",
+   "md5": "e17034aaed767ef55b93fc2d44f9c749",
+   "shodan_mmh3": -1349788528,
+   "raw_mmh3": 1142032778
+  },
+  {
+   "file": "3/evidence/http/backend/backend-back-main-hsykfz-favicon-hop0.body",
+   "bytes": 548,
+   "type_magic": "text/html",
+   "sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+   "md5": "370e16c3b7dba286cff055f93b9a94d8",
+   "shodan_mmh3": 566218143,
+   "raw_mmh3": -2090962452
+  },
+  {
+   "file": "3/evidence/http/backend/backend-back-main-shebvb-favicon-hop0.body",
+   "bytes": 548,
+   "type_magic": "text/html",
+   "sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+   "md5": "370e16c3b7dba286cff055f93b9a94d8",
+   "shodan_mmh3": 566218143,
+   "raw_mmh3": -2090962452
+  },
+  {
+   "file": "3/evidence/http/backend/backend-back-sh-a-hsykfz-favicon-hop0.body",
+   "bytes": 18,
+   "type_magic": "application/octet-stream",
+   "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+   "md5": "53af239ee5d3e261545dededcb6ffd57",
+   "shodan_mmh3": -429073533,
+   "raw_mmh3": -1255326477
+  },
+  {
+   "file": "3/evidence/http/backend/backend-back-sh-a-shebvb-favicon-hop0.body",
+   "bytes": 18,
+   "type_magic": "application/octet-stream",
+   "sha256": "99eb12f2ab3c4866a353e098ffa3cb7a967e617c49b98480394ec5d8ea92b094",
+   "md5": "53af239ee5d3e261545dededcb6ffd57",
+   "shodan_mmh3": -429073533,
+   "raw_mmh3": -1255326477
+  },
+  {
+   "file": "3/evidence/http/backend/backend-file-sh-a-hsykfz-favicon-hop0.body",
+   "bytes": 301,
+   "type_magic": "application/octet-stream",
+   "sha256": "12201a0dc4f587d1800381755c3a065410569c1813024191463886b679f25dbc",
+   "md5": "8777d7fb3b07c83b66feb431fc6f143e",
+   "shodan_mmh3": 1815670075,
+   "raw_mmh3": 1530463387
+  },
+  {
+   "file": "3/evidence/http/backend/backend-file-sh-a-shebvb-favicon-hop0.body",
+   "bytes": 301,
+   "type_magic": "application/octet-stream",
+   "sha256": "16b8b7683f0f1116c050fe4c52f1f33da6e941884e2b045c225d1197308d6ec2",
+   "md5": "aeadf8c6abbf86f9bd159c4ee779c1fe",
+   "shodan_mmh3": -1155977038,
+   "raw_mmh3": -823129752
+  },
+  {
+   "file": "3/evidence/http/backend/backend-sgx-hsykfz-favicon-hop0.body",
+   "bytes": 548,
+   "type_magic": "text/html",
+   "sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+   "md5": "370e16c3b7dba286cff055f93b9a94d8",
+   "shodan_mmh3": 566218143,
+   "raw_mmh3": -2090962452
+  },
+  {
+   "file": "3/evidence/http/backend/backend-sqcdn-wewrt-favicon-hop0.body",
+   "bytes": 548,
+   "type_magic": "text/html",
+   "sha256": "d465172175d35d493fb1633e237700022bd849fa123164790b168b8318acb090",
+   "md5": "370e16c3b7dba286cff055f93b9a94d8",
+   "shodan_mmh3": 566218143,
+   "raw_mmh3": -2090962452
+  }
+ ]
+}

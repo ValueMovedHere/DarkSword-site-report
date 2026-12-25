@@ -1,0 +1,154 @@
+{
+  "host": "qyul30.com",
+  "timestamp_utc": "2026-12-25T15:55:04Z",
+  "timestamp_utc_end": "2026-12-25T15:55:04Z",
+  "peer_ipv4_resolved": [
+    "104.21.63.138",
+    "172.67.146.16"
+  ],
+  "resolve_error": null,
+  "openssl_rc": 0,
+  "openssl_stderr": "Connecting to 104.21.63.138\ndepth=3 C=US, O=Internet Security Research Group, CN=ISRG Root X2\nverify return:1\ndepth=2 C=US, O=ISRG, CN=Root YE\nverify return:1\ndepth=1 C=US, O=Let's Encrypt, CN=YE2\nverify return:1\ndepth=0 CN=qyul30.com\nverify return:1\nDONE",
+  "openssl_cmd": "echo | timeout 25 openssl s_client -4 -connect qyul30.com:443 -servername qyul30.com -showcerts -trace",
+  "handshake_trace_file": "3/evidence/tls/lure-delivery/handshakes/qyul30.com_showcerts_trace.txt",
+  "pem_blocks_in_sclient_output": 4,
+  "handshake_summary": {
+    "protocol": "TLSv1.3",
+    "cipher_is": "TLS_AES_256_GCM_SHA384",
+    "cipher_line": null,
+    "verify_return_code": "0 (ok)",
+    "server_temp_key": null
+  },
+  "server_hello": {
+    "trace_lines": [
+      "    ServerHello, Length=1206",
+      "      server_version=0x303 (TLS 1.2)",
+      "      Random:",
+      "        gmt_unix_time=0x993D7E4A",
+      "        random_bytes (len=28): 902F34C4A3CF431ADAA055BF4484C22F42479175795D2567A4E09247",
+      "      session_id (len=32): 723298858A9C01A57777A25AC8590DDC1C4AA238129BFB31C6B3D333CD807C10",
+      "      cipher_suite {0x13, 0x02} TLS_AES_256_GCM_SHA384",
+      "      compression_method: No Compression (0x00)",
+      "      extensions, length = 1134",
+      "        extension_type=key_share(51), length=1124",
+      "            NamedGroup: X25519MLKEM768 (4588)",
+      "            key_exchange:  (len=1120): 39AD1340CDBA15A41AD2C3E424114028FA9C5737C080F61622165E70F7258ED7034011E585838494CAABBA7D83045CD70F8F2D30A8A4B48DF139BA055C847BC654D0B7E7E8247DA45C7CC41C488744FE0F87A63772BC21780B62826FFDB9B5C962D2081C0ECB62EBC70E681BD608FF67D72085E1EC51ED0FBF54CFA8762F37DAD7E70F0A51CCF72964B5F266753BFCF1C7C9B5C9EBFDFB2D13A8B1099F0423190648E774AC220727778255BAE92176FC293088BE3F35819C5265709958268E1BCE8008A267A567D86343B3AB8054C7749269B2CBF8196E98492D17E3E3C8F5359FC7C3EFB9914B6513F8DE5F4F34A53563C8735EA7978B754F2F17F8DD3068EF64E22061B1287AE23CE39FAD36B754D5030E2090951CF2AEB73392F2A7BD738DE56CFA4A5FA09AE988B6B851AB9BA2CBF4E4F4F50321D4E1F854127D5AB0569B08F9CB48F13CB01825A0C7F9B70A87F6134CC15A8E2B480EAC1A248CE1D30E6019967AB42013C835F192B99562E0EECC93D19B6E9DB1F68D775E52794CF6617D7AEB2DFDEDBE3BD2930073B1459D6EF0CB46E5EBF45FBB4181C7D373BAA4AC7CD46448AF949C4BA4E9CF462FF9F7DCF028168E56E4FC5FFAB5103A6F0F536F4C20FC6E847FDC4D5C22242BEA0B1ADA62627383E27931EDA7204510F19BCF4A8964A12BA4C0588C7C31B320CC6CC7CFE7D44FEE826A462AA674475B5CA5F8A519924C3A24B946EC382D8E667BECFB19212AFC63E051D51B960C381F6CCD9DB5EF25F1F389FA0761DBCCF9AD0493645F5DDE91B4AB19A23179B281B6A70B07C37B4B6A4CDF712592AC3B139B8834199632638DEE3818A558991B6B2EB768574BBF09DCB6DCFA2E47D04B96ECAF75E08C8B9BEE31F3D3C81A4D0ABEC2D32695946C4D23EAE61D4BEE1FF22921EFC7E501D2BFFD0197C7466516CC8DBBF17F9185F337C7743E2BD1519984281F02DA8F9DF5BD1321CFD7338CFCB57ED372066545585FBBFE1D1D39BC63A40D69742B39450329095DD2B90D92BE73D52212490CFE5A7B17F0830B37B02163D500E49A563734C7F93B4EE9EFEB084DDB4A1D296E93D0841874F0E79D77419BF25B9B4076B823116B289806C8DD0908F57383DA99FAA59D6BC0E84CF714A236216F02F86BDE75FCB13925182AAFA40B626BDE7BDC1377F430C4ED6B0F473D458F7BC5008C9F2EC0274F391AE8C62F66A76347665CC3D2DCEE09EA033DB9C635A4E19ED2D9CDCFBD94850CC2B377C855457A88108FDD3B21FBB1E5B0C3752FCA6BDFB93CDAF0559931BE65A5ABEE0C1016E6BA0CBFF569BE34C417D6A28D05EF0F3C47BCEE8AD370FFEA37712050A562CAF11C3D14F3AA568B16C6FEAEB003BBD8D545039F2A7AB40AC35CEA0B7E38ED4F5B0BA485D18F115413DAB5220A00DEA321A180EF9EDFABFAA52407B1E3E840BEF67A03FBB6D500BA7F4C6F92EC5F2AE0BEF732BFF02C27B19B4726B413CB53E1C1DFA9A9B8C4D719BE4CC35CAB14E22D06A9D56E7824AB11BAE2C6CD1AC00D4B068D87526E966B982CBC32827C5A4F867E2A8AE9A7C305EED65B04F1BA9628993FE17EF53D4E",
+      "        extension_type=supported_versions(43), length=2",
+      "            TLS 1.3 (772)",
+      "",
+      "Received TLS Record"
+    ],
+    "server_version_hex": "0x303",
+    "server_version_dec": 771,
+    "cipher_hex": "1302",
+    "cipher_dec": 4866,
+    "extension_ids": [
+      51,
+      43
+    ],
+    "extension_names": [
+      "key_share",
+      "supported_versions"
+    ],
+    "grease_excluded": true,
+    "ja3s_full": "771,4866,51-43",
+    "ja3s": "907bf3ecef1c987c889946b737b43de8"
+  },
+  "certificates": [
+    {
+      "subject": "CN=qyul30.com",
+      "issuer": "CN=YE2,O=Let's Encrypt,C=US",
+      "serial_hex": "619D41C3DDD6926BCDCC0B486C7269D6ABB",
+      "not_before_utc": "2026-11-11T14:21:15Z",
+      "not_after_utc": "2027-02-09T14:21:14Z",
+      "sans": [
+        "*.qyul30.com",
+        "qyul30.com"
+      ],
+      "sha256_fingerprint": "82:86:8B:09:BE:29:F0:79:86:4E:5D:11:73:0C:44:F4:B4:54:12:E0:AC:90:59:BD:C5:B0:4B:AA:4E:4E:23:ED",
+      "sha256_fingerprint_compact": "82868B09BE29F079864E5D11730C44F4B45412E0AC9059BDC5B04BAA4E4E23ED",
+      "sha1_fingerprint": "A4:DC:07:34:1B:61:E1:83:26:22:EB:61:59:A2:19:80:5F:91:28:B5",
+      "signature_algorithm": "ecdsa-with-SHA384",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": true,
+      "public_key_bits": 256,
+      "basic_constraints_ca": false,
+      "basic_constraints_path_length": null,
+      "extended_key_usage": [
+        "serverAuth"
+      ],
+      "chain_index": 0
+    },
+    {
+      "subject": "CN=YE2,O=Let's Encrypt,C=US",
+      "issuer": "CN=Root YE,O=ISRG,C=US",
+      "serial_hex": "4DF3B15DD6C0784C507CD37B58E6F115",
+      "not_before_utc": "2025-09-03T00:00:00Z",
+      "not_after_utc": "2028-09-02T23:59:59Z",
+      "sans": [],
+      "sha256_fingerprint": "97:65:8D:E8:C6:8D:FA:98:AC:E1:E5:02:8A:63:D5:4A:1A:AE:91:1B:3E:21:47:10:76:C6:85:0C:D0:8C:BA:B4",
+      "sha256_fingerprint_compact": "97658DE8C68DFA98ACE1E5028A63D54A1AAE911B3E21471076C6850CD08CBAB4",
+      "sha1_fingerprint": "F8:15:8C:A8:A3:A7:C5:DB:D7:84:22:18:F5:D9:49:CE:C8:3A:CD:BA",
+      "signature_algorithm": "ecdsa-with-SHA384",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": false,
+      "public_key_bits": 384,
+      "basic_constraints_ca": true,
+      "basic_constraints_path_length": 0,
+      "extended_key_usage": [
+        "serverAuth"
+      ],
+      "chain_index": 1
+    },
+    {
+      "subject": "CN=Root YE,O=ISRG,C=US",
+      "issuer": "CN=ISRG Root X2,O=Internet Security Research Group,C=US",
+      "serial_hex": "872165FC34B6E5FBA8ADD5B3705FB53A",
+      "not_before_utc": "2026-05-13T00:00:00Z",
+      "not_after_utc": "2032-09-02T23:59:59Z",
+      "sans": [],
+      "sha256_fingerprint": "0F:C0:90:1C:CA:2B:AE:9E:9F:DB:B0:2D:50:D0:2F:10:94:F7:B3:66:72:08:69:91:B9:E8:97:62:6D:C4:85:F0",
+      "sha256_fingerprint_compact": "0FC0901CCA2BAE9E9FDBB02D50D02F1094F7B36672086991B9E897626DC485F0",
+      "sha1_fingerprint": "F3:76:20:FC:4B:1C:DD:D2:A3:D7:4B:1D:5E:8D:B4:2E:24:4C:A0:06",
+      "signature_algorithm": "ecdsa-with-SHA384",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": false,
+      "public_key_bits": 384,
+      "basic_constraints_ca": true,
+      "basic_constraints_path_length": null,
+      "extended_key_usage": [
+        "serverAuth"
+      ],
+      "chain_index": 2
+    },
+    {
+      "subject": "CN=ISRG Root X2,O=Internet Security Research Group,C=US",
+      "issuer": "CN=ISRG Root X1,O=Internet Security Research Group,C=US",
+      "serial_hex": "6C8F1DC727C7117F7BAF853AC980F9CD",
+      "not_before_utc": "2026-05-13T00:00:00Z",
+      "not_after_utc": "2032-09-02T23:59:59Z",
+      "sans": [],
+      "sha256_fingerprint": "EE:5F:7A:BD:69:81:BB:02:55:63:2C:D8:F4:92:83:45:1B:4B:18:84:4D:12:04:0B:44:EE:00:F0:7B:8F:E2:C6",
+      "sha256_fingerprint_compact": "EE5F7ABD6981BB0255632CD8F49283451B4B18844D12040B44EE00F07B8FE2C6",
+      "sha1_fingerprint": "3C:34:E3:56:C7:FC:17:F5:AC:F0:48:24:BC:58:7C:6C:62:39:51:A2",
+      "signature_algorithm": "sha256WithRSAEncryption",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": false,
+      "public_key_bits": 384,
+      "basic_constraints_ca": true,
+      "basic_constraints_path_length": null,
+      "extended_key_usage": [
+        "serverAuth",
+        "clientAuth"
+      ],
+      "chain_index": 3
+    }
+  ],
+  "leaf_pem_file": "3/evidence/tls/lure-delivery/certs/qyul30.com_leaf.pem",
+  "chain_pem_file": "3/evidence/tls/lure-delivery/certs/qyul30.com_chain.pem",
+  "cert_json_file": "3/evidence/tls/lure-delivery/certs/qyul30.com.json"
+}

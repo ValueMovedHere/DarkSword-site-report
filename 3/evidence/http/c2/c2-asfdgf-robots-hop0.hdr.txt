@@ -1,0 +1,11 @@
+HTTP/2 200 
+server: nginx
+date: Fri, 25 Dec 2026 15:50:04 GMT
+content-type: text/plain
+content-length: 24
+last-modified: Sun, 13 Sep 2026 13:29:43 GMT
+etag: "6aa6a547-18"
+strict-transport-security: max-age=31536000
+alt-svc: quic=":443"; h3=":443"; h3-29=":443"; h3-27=":443";h3-25=":443"; h3-T050=":443"; h3-Q050=":443";h3-Q049=":443";h3-Q048=":443"; h3-Q046=":443"; h3-Q043=":443"
+accept-ranges: bytes
+

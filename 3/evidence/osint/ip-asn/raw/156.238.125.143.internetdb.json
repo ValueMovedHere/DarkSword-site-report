@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T16:04:37Z url=https://internetdb.shodan.io/156.238.125.143 http_status=200
+{"cpes":["cpe:/a:pureftpd:pure-ftpd","cpe:/a:f5:nginx"],"hostnames":["www.00149989.com","00149989.com"],"ip":"156.238.125.143","ports":[21,80,443],"tags":["self-signed","starttls"],"vulns":[]}

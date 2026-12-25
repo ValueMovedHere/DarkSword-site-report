@@ -1,0 +1,2 @@
+[206:206:1225/105954.869928:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+124787 bytes written to file /home/kali/cybersec-test/darksword-site-report/3/evidence/screenshots/lure/99re_me.png

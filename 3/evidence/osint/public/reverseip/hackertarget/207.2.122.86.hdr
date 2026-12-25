@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Server: nginx
+Date: Fri, 25 Dec 2026 15:58:03 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Length: 51
+Connection: keep-alive
+X-API-Quota: 21
+X-API-Count: 21
+X-API-Boost: 0
+Access-Control-Allow-Origin: *
+

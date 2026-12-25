@@ -1,0 +1,32 @@
+{
+ "method": "SHA-256/MD5 of raw bytes; shodan_mmh3 = mmh3.hash(base64.encodebytes(data)); raw_mmh3 = mmh3.hash(data)",
+ "favicons": [
+  {
+   "file": "3/evidence/http/legacy/legacy-dkj84-favicon-hop0.body",
+   "bytes": 552,
+   "type_magic": "text/html",
+   "sha256": "a980b60a8922f510d2da527e74ec9443a57dcc65444dbd6a3ae87dceb28090eb",
+   "md5": "ad76203cbb9feb6a77342842816f7b51",
+   "shodan_mmh3": 1114301902,
+   "raw_mmh3": 359696613
+  },
+  {
+   "file": "3/evidence/http/legacy/legacy-ip-170-178-180-235-99re-favicon-hop0.body",
+   "bytes": 9662,
+   "type_magic": "image/x-icon",
+   "sha256": "522bd3175fabb537a622733ddc5ced3e251ad3e9ab92902314c642c9fc26623a",
+   "md5": "173fcdc5e0cd6b2ec713c61229829df1",
+   "shodan_mmh3": -739665937,
+   "raw_mmh3": 785771724
+  },
+  {
+   "file": "3/evidence/http/legacy/legacy-ip-64-32-9-195-99vv89-favicon-hop0.body",
+   "bytes": 9662,
+   "type_magic": "image/x-icon",
+   "sha256": "522bd3175fabb537a622733ddc5ced3e251ad3e9ab92902314c642c9fc26623a",
+   "md5": "173fcdc5e0cd6b2ec713c61229829df1",
+   "shodan_mmh3": -739665937,
+   "raw_mmh3": 785771724
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# queried_at_utc=2026-12-25T15:48:49Z cmd=whois -h whois.cymru.com " -v 47.246.38.241" rc=0 duration_ms=766
+AS      | IP               | BGP Prefix          | CC | Registry | Allocated  | AS Name
+24429   | 47.246.38.241    | 47.246.38.0/24      | US | arin     | 2016-04-15 | Taobao - Zhejiang Taobao Network Co.,Ltd, CN
+

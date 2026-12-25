@@ -1,0 +1,18 @@
+HTTP/2 200 
+date: Fri, 25 Dec 2026 15:58:50 GMT
+content-type: application/json
+content-length: 242
+server: cloudflare
+cache-control: public, max-age=432000
+accept-ranges: bytes
+last-modified: Fri, 25 Dec 2026 15:58:50 GMT
+expires: Wed, 30 Dec 2026 15:58:50 GMT
+cf-cache-status: EXPIRED
+vary: accept-encoding
+permissions-policy: interest-cohort=()
+access-control-allow-methods: GET, HEAD
+access-control-allow-origin: *
+access-control-max-age: 3000
+cf-ray: a6f90cad8cbdd62b-HKG
+alt-svc: h3=":443"; ma=86400
+

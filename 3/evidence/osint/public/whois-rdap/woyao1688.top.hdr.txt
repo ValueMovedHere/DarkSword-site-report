@@ -1,0 +1,31 @@
+HTTP/2 302 
+date: Fri, 25 Dec 2026 15:59:05 GMT
+content-type: text/html
+location: https://rdap.zdnsgtld.com/top/domain/woyao1688.top
+access-control-allow-origin: *
+server: cloudflare
+expires: Sat, 26 Dec 2026 02:29:54 GMT
+cache-control: public, max-age=28800
+referrer-policy: origin
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+via: 1.1 fly.io, 1.1 fly.io
+fly-request-id: 01MAPSQF6SCX5QCQ0Q1X7DP6AP-nrt
+age: 5350
+cf-cache-status: HIT
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=uhFn0llhDBjnsY8uVjm9Ra3xnCiu2PJa30hU3%2Bek7GqDflHb%2BXwsh2ffWOHWpQiS06prT%2FoQH4Qa4ggHa2lnKAJoCpVdzrqrMpW0wKvVHZAeha42zJeD0vK8LulfnlADYrE08LXX9g%3D%3D"}]}
+cf-ray: a6f90d0affc508e9-HKG
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 200 
+Server: nginx/1.20.1
+Date: Fri, 25 Dec 2026 15:59:06 GMT
+Content-Type: application/rdap+json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Request-ID: b58ad1111a3945fcafa7258f12195e7f
+X-Protected-By: OpenRASP
+P3P: CP="CAO PSA OUR"
+Access-Control-Allow-Origin: *
+

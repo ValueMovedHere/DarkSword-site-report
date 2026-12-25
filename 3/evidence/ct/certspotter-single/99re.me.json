@@ -1,0 +1,22 @@
+[
+	{
+		"id": "18230288175",
+		"tbs_sha256": "eea8a5fc0fc6c240370a8d780fe169210da1133af83277a343a7adfa8effaac0",
+		"cert_sha256": "deeefa9fa557751803373355db3375bf6c0dfd5997f916c1e5b9883d4419b6e5",
+		"dns_names": [
+			"99re.me",
+			"www.99re.me"
+		],
+		"pubkey_sha256": "06bd36545413dba9c1468a25ddaf4caa174a27ebd2a1e2a39aa12960192ceb37",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-11-07T15:22:24Z",
+		"not_after": "2027-02-05T15:22:23Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

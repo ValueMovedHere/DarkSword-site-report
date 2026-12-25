@@ -1,0 +1,42 @@
+[
+	{
+		"id": "18662930338",
+		"tbs_sha256": "6b0f5a2f137bd70d0169af79e77316feb0b24352e75874cceae4b1732788841d",
+		"cert_sha256": "1d822af8aa968b6451a793c21ce93710207b6a0cfab87db166eddc5a0097402a",
+		"dns_names": [
+			"*.scriptcachehub.com",
+			"scriptcachehub.com"
+		],
+		"pubkey_sha256": "1ef8f15c17655c077ecc4e02df64cf860ccec493d9e0d152b254428ad058f6bc",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-11-27T14:55:37Z",
+		"not_after": "2027-02-25T14:55:36Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18662957648",
+		"tbs_sha256": "696f631ebfba731c5ffe1e82cf4eecac49508ab220dde79850ef6d7492d3e3a1",
+		"cert_sha256": "313ffa2eb5400b161ba1375317b249df35b04964a4af11d4828a476da92bc3ac",
+		"dns_names": [
+			"*.scriptcachehub.com",
+			"scriptcachehub.com"
+		],
+		"pubkey_sha256": "6d0ed8fe4264e874131dd39b1ec3fc8dcb7dc0f5706a14d0d8ca04d2fe15efaf",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-11-27T14:54:13Z",
+		"not_after": "2027-02-25T15:52:03Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

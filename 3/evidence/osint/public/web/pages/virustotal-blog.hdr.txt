@@ -1,0 +1,12 @@
+HTTP/2 200 
+content-type: text/html; charset=UTF-8
+expires: Fri, 25 Dec 2026 15:53:42 GMT
+date: Fri, 25 Dec 2026 15:53:42 GMT
+cache-control: private, max-age=0
+last-modified: Thu, 24 Dec 2026 16:48:43 GMT
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+server: GSE
+accept-ranges: none
+vary: Accept-Encoding
+

@@ -1,0 +1,65 @@
+subject=C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain
+issuer=C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain
+serial=69BC4E4FABD584C9692A74FC105FA6CA0344CF1B
+notBefore=Nov 24 08:29:21 2024 GMT
+notAfter=Nov 24 08:29:21 2025 GMT
+sha256 Fingerprint=76:0F:3D:2C:15:F5:A9:F0:DC:AB:E0:33:6F:E0:A4:FB:71:4A:63:CB:A0:97:7B:A0:41:B9:34:8B:D8:3C:1A:63
+
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            69:bc:4e:4f:ab:d5:84:c9:69:2a:74:fc:10:5f:a6:ca:03:44:cf:1b
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain
+        Validity
+            Not Before: Nov 24 08:29:21 2024 GMT
+            Not After : Nov 24 08:29:21 2025 GMT
+        Subject: C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:97:0d:7e:07:b6:ed:45:e7:6b:58:25:90:19:2f:
+                    ff:a8:17:46:a6:fe:1d:30:b9:1e:00:d2:aa:b4:4c:
+                    d0:05:76:7b:ba:29:f1:0b:11:77:c6:83:67:4e:80:
+                    2e:22:e8:97:03:32:5d:87:22:92:16:ba:37:bc:e3:
+                    e3:9a:14:2d:54:dd:3c:3b:01:dc:84:11:97:51:ef:
+                    f2:1a:d9:35:63:c7:1d:b4:64:33:c4:b2:01:35:f8:
+                    31:e0:a6:a8:5b:1e:b4:15:03:d2:ee:4e:c0:44:fc:
+                    b4:e5:ab:f0:77:01:ac:45:53:1b:ff:8d:de:e0:83:
+                    17:7f:b3:99:15:40:aa:49:51:8b:97:6d:50:92:8f:
+                    60:06:42:22:fb:75:33:06:6a:17:02:10:6b:77:7a:
+                    a9:89:19:40:fe:c3:83:d6:6f:ce:80:83:ea:01:36:
+                    94:03:00:31:2f:3c:12:fc:30:4d:32:59:2e:c5:3b:
+                    34:9a:53:cc:97:94:33:67:fe:d9:04:0e:c3:7c:d5:
+                    90:1a:be:f1:55:d8:2b:24:ae:3e:7a:95:01:29:3a:
+                    3c:1f:7b:83:53:f3:87:78:11:0e:42:fc:f9:f0:cc:
+                    ee:17:c5:cc:97:5a:86:e2:f1:21:e7:8f:76:1a:7e:
+                    5e:18:cb:1b:f8:fd:7b:e5:db:58:c6:7f:24:ca:04:
+                    43:bf
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Subject Key Identifier: 
+                51:07:A4:17:B0:40:D3:CE:E8:28:6C:2E:CA:24:AD:6A:57:EC:83:9E
+            X509v3 Authority Key Identifier: 
+                51:07:A4:17:B0:40:D3:CE:E8:28:6C:2E:CA:24:AD:6A:57:EC:83:9E
+            X509v3 Basic Constraints: critical
+                CA:TRUE
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        30:7d:9d:6a:fd:77:09:54:b6:dc:e6:6e:e6:f9:91:55:c6:c4:
+        31:bb:75:7d:10:87:24:8c:25:eb:fe:59:5b:50:08:f3:c2:a8:
+        60:bf:8f:03:2c:63:dd:a1:b3:1f:d0:92:a5:da:58:98:eb:18:
+        06:67:3a:e5:93:a9:e7:15:35:ee:aa:65:bc:7a:97:40:9b:09:
+        69:34:31:3e:5e:0d:b5:d7:43:74:69:01:f3:ce:34:fc:bb:b1:
+        62:e8:bc:ef:6b:3d:16:a7:6e:97:c9:6c:20:31:35:e5:2c:53:
+        f2:f4:f3:24:48:43:7e:44:42:1e:62:67:07:62:31:2e:b2:c1:
+        6e:ba:eb:8b:1d:0b:a8:9c:d8:c6:58:02:7a:93:6f:39:ec:a8:
+        6d:ce:b6:4c:de:ba:89:65:20:d7:89:db:ae:21:b2:59:9e:d2:
+        ec:b8:d2:43:6a:aa:b4:57:33:70:87:81:c3:ae:7c:90:7a:ad:
+        2e:ef:a7:c9:58:de:5e:73:94:f0:c0:0a:37:7f:ac:19:40:0d:
+        03:06:2d:4c:2b:bf:1c:10:2a:cb:fc:83:fd:73:df:e3:9a:cf:
+        53:54:c5:c3:7f:01:e5:d1:d5:72:d5:41:b3:f8:9f:45:35:9a:
+        0e:a1:61:35:c1:aa:50:d8:25:76:9d:b9:12:d5:30:3f:d4:24:
+        92:54:ac:32

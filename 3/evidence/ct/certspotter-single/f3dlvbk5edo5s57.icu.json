@@ -1,0 +1,144 @@
+[
+	{
+		"id": "17607202977",
+		"tbs_sha256": "4b00bcecb451ef500a490f91b26af9992a31f96e21e7bd539bdfa29f3d2e66b9",
+		"cert_sha256": "d097790723ae021625dd8d79d11b87b567c4ab4d6940135a779996308ce40fc3",
+		"dns_names": [
+			"admin.bflcios.cc",
+			"f3dlvbk5edo5s57.icu",
+			"lx4vb9ey1824rtl.icu",
+			"oskal2.cc",
+			"user.bflcios.cc"
+		],
+		"pubkey_sha256": "84f10f6cfa0a8a255874da96b26982d7409a2458cf43911de626aa4b7cab7d84",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-10-05T20:59:19Z",
+		"not_after": "2027-01-03T20:59:18Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17627124471",
+		"tbs_sha256": "909c811053916f7421ffd9a94edcc4cca33047b545130f9075b83f0d71d8a6a0",
+		"cert_sha256": "fe1f340ddb63f40838279a8c05a8d69595b73477c87ce7a1aaa0b79ea55c4f1d",
+		"dns_names": [
+			"8bvme4wf56zvd7jdjb8xhw.net",
+			"admin.bflcios.cc",
+			"au3ygj3wbax6yb0nr-2wbcy.net",
+			"f3dlvbk5edo5s57.icu",
+			"lx4vb9ey1824rtl.icu",
+			"oskal2.cc",
+			"user.bflcios.cc"
+		],
+		"pubkey_sha256": "a9cc35c4a5b525e74c28de0f945db0a0fdcc82a85436d575077fc24113ae00dd",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-10-06T20:08:46Z",
+		"not_after": "2027-01-04T20:08:45Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17627604014",
+		"tbs_sha256": "a212da91c350f29d35e405a29a25688b6325755b14280b39d6c7d36708ddaf95",
+		"cert_sha256": "2244ceeeec985b083f2a02e8ba25d4e5ccbad5bd521e10a1c63747660a33b195",
+		"dns_names": [
+			"8bvme4wf56zvd7jdjb8xhw.net",
+			"admin.bflcios.cc",
+			"au3ygj3wbax6yb0nr-2wbcy.net",
+			"f3dlvbk5edo5s57.icu",
+			"lx4vb9ey1824rtl.icu",
+			"oskal2.cc",
+			"user.bflcios.cc",
+			"www.8bvme4wf56zvd7jdjb8xhw.net",
+			"www.au3ygj3wbax6yb0nr-2wbcy.net"
+		],
+		"pubkey_sha256": "69fc9f9c7b92cdfdc2c986d243697bdbfaab1686756850974139b365773ae955",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-10-06T20:45:00Z",
+		"not_after": "2027-01-04T20:44:59Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18020273100",
+		"tbs_sha256": "15cfe80fa060fd0d40e813a62482f7cc6579075ef55bb969e7d3218279220a7e",
+		"cert_sha256": "08940005b09c2c78456b4c60d9834f9b2b73d43b342d4d4d979dbe2b08b62768",
+		"dns_names": [
+			"*.f3dlvbk5edo5s57.icu",
+			"f3dlvbk5edo5s57.icu"
+		],
+		"pubkey_sha256": "7f7124eddb3d94acb13418657d7b92d17f4a3baadd44ccdcfa204a2efad19f5b",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-27T19:30:04Z",
+		"not_after": "2027-01-25T20:27:53Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18088483932",
+		"tbs_sha256": "c77c5063169ef347a8a58770afe1bd37a41c413793b048b7d37dbdcb30eddad1",
+		"cert_sha256": "e53a3101d8147b5a6d6ad857dc8a105a4bffdb4cb8f0c8fa5556b48a22491826",
+		"dns_names": [
+			"*.f3dlvbk5edo5s57.icu",
+			"f3dlvbk5edo5s57.icu"
+		],
+		"pubkey_sha256": "4f180f9999ecc7eb6707df229884f0f93378a59ca040035f30b3acde39daafee",
+		"issuer": {
+			"friendly_name": "Sectigo",
+			"pubkey_sha256": "6526a0bc3ce396d2e47b05c406e0f1233a56fdda55c3526ebef99dd21864cdd6",
+			"name": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36"
+		},
+		"not_before": "2026-10-31T00:00:00Z",
+		"not_after": "2027-01-25T21:13:11Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18846305139",
+		"tbs_sha256": "7600da753a07dca6377f83d24e787c4677f4783e831ce877069f98f08e71c1e2",
+		"cert_sha256": "def01f1543fe0a70cb076609367ad252ce715592495b98280534772a7b31f9bd",
+		"dns_names": [
+			"8bvme4wf56zvd7jdjb8xhw.net",
+			"admin.bflcios.cc",
+			"au3ygj3wbax6yb0nr-2wbcy.net",
+			"f3dlvbk5edo5s57.icu",
+			"lx4vb9ey1824rtl.icu",
+			"oskal2.cc",
+			"user.bflcios.cc",
+			"www.8bvme4wf56zvd7jdjb8xhw.net",
+			"www.au3ygj3wbax6yb0nr-2wbcy.net"
+		],
+		"pubkey_sha256": "b5cc8585683398732cacb5bf687f658d203032421453e7bb975d9d161466f193",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-06T05:08:48Z",
+		"not_after": "2027-03-06T05:08:47Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

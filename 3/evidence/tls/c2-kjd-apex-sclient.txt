@@ -1,0 +1,5 @@
+# started_utc=2026-12-25T16:00:08.192679Z alias=c2-kjd-apex sni=kjd-ptd.com connect=kjd-ptd.com rc=1
+
+--- STDERR ---
+40874EAB8B7F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:No address associated with hostname
+connect:errno=22

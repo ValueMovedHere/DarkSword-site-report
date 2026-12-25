@@ -1,0 +1,169 @@
+{
+  "obs_id": "99vv89_root",
+  "phase": "lure",
+  "timestamp_utc": "2026-12-25T15:50:19Z",
+  "request": {
+    "method": "GET",
+    "url": "https://99vv89.com/",
+    "follow_redirects": true,
+    "user_agent_profile": "iphone_18_7",
+    "referer": null,
+    "notes": "landing root"
+  },
+  "hops": [
+    {
+      "hop": 0,
+      "timestamp_utc_start": "2026-12-25T15:50:19Z",
+      "timestamp_utc_end": "2026-12-25T15:50:20Z",
+      "request_url": "https://99vv89.com/",
+      "method": "GET",
+      "status": 200,
+      "status_line": "HTTP/2 200",
+      "headers_file": "3/evidence/http/lure/headers/99vv89_root.hdr",
+      "headers": {
+        "server": [
+          "nginx"
+        ],
+        "date": [
+          "Fri, 25 Dec 2026 15:50:19 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "PHP/7.4.33"
+        ],
+        "set-cookie": [
+          "PHPSESSID=ogc7438v9cghk201fevg81l8fh; path=/; domain=.99vv89.com; SameSite=Lax"
+        ],
+        "expires": [
+          "Thu, 19 Nov 1981 08:52:00 GMT"
+        ],
+        "cache-control": [
+          "no-store, no-cache, must-revalidate"
+        ],
+        "pragma": [
+          "no-cache"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "http_version": "2",
+      "remote_ip": "64.32.9.195",
+      "remote_port": "443",
+      "ssl_verify_result": "0",
+      "wire_size_download": "11505",
+      "body_wire_or_tmp_size": 89240,
+      "body_size": 89240,
+      "body_sha256": "44075b2627c4529e74202e9329cd16e8bbb5c17c7836ebed7aef856b19274356",
+      "content_type": "text/html; charset=utf-8",
+      "location": null,
+      "etag": null,
+      "last_modified": null,
+      "server": "nginx",
+      "via": null,
+      "set_cookie": [
+        "PHPSESSID=ogc7438v9cghk201fevg81l8fh; path=/; domain=.99vv89.com; SameSite=Lax"
+      ],
+      "curl": {
+        "curl_rc": 0,
+        "curl_stderr": "",
+        "elapsed_s": 1.122,
+        "method": "GET",
+        "sent_headers": {
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+          "Accept-Language": "en-US,en;q=0.9",
+          "Accept-Encoding": "gzip, deflate, br",
+          "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+        }
+      },
+      "body_file": "3/evidence/http/lure/pages/99vv89_root.html",
+      "body_saved": true,
+      "body_name": "99vv89_root.html"
+    }
+  ],
+  "final": {
+    "hop": 0,
+    "timestamp_utc_start": "2026-12-25T15:50:19Z",
+    "timestamp_utc_end": "2026-12-25T15:50:20Z",
+    "request_url": "https://99vv89.com/",
+    "method": "GET",
+    "status": 200,
+    "status_line": "HTTP/2 200",
+    "headers_file": "3/evidence/http/lure/headers/99vv89_root.hdr",
+    "headers": {
+      "server": [
+        "nginx"
+      ],
+      "date": [
+        "Fri, 25 Dec 2026 15:50:19 GMT"
+      ],
+      "content-type": [
+        "text/html; charset=utf-8"
+      ],
+      "vary": [
+        "Accept-Encoding"
+      ],
+      "x-powered-by": [
+        "PHP/7.4.33"
+      ],
+      "set-cookie": [
+        "PHPSESSID=ogc7438v9cghk201fevg81l8fh; path=/; domain=.99vv89.com; SameSite=Lax"
+      ],
+      "expires": [
+        "Thu, 19 Nov 1981 08:52:00 GMT"
+      ],
+      "cache-control": [
+        "no-store, no-cache, must-revalidate"
+      ],
+      "pragma": [
+        "no-cache"
+      ],
+      "content-encoding": [
+        "gzip"
+      ]
+    },
+    "http_version": "2",
+    "remote_ip": "64.32.9.195",
+    "remote_port": "443",
+    "ssl_verify_result": "0",
+    "wire_size_download": "11505",
+    "body_wire_or_tmp_size": 89240,
+    "body_size": 89240,
+    "body_sha256": "44075b2627c4529e74202e9329cd16e8bbb5c17c7836ebed7aef856b19274356",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "etag": null,
+    "last_modified": null,
+    "server": "nginx",
+    "via": null,
+    "set_cookie": [
+      "PHPSESSID=ogc7438v9cghk201fevg81l8fh; path=/; domain=.99vv89.com; SameSite=Lax"
+    ],
+    "curl": {
+      "curl_rc": 0,
+      "curl_stderr": "",
+      "elapsed_s": 1.122,
+      "method": "GET",
+      "sent_headers": {
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Encoding": "gzip, deflate, br",
+        "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+      }
+    },
+    "body_file": "3/evidence/http/lure/pages/99vv89_root.html",
+    "body_saved": true,
+    "body_name": "99vv89_root.html"
+  },
+  "redirect_chain": [
+    "https://99vv89.com/"
+  ],
+  "final_url": "https://99vv89.com/",
+  "_meta_path": "3/evidence/http/lure/meta/99vv89_root.json",
+  "parsed_file": "3/evidence/http/lure/meta/99vv89_root.parsed.json"
+}

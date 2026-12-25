@@ -1,0 +1,13 @@
+HTTP/2 200 
+server: nginx
+date: Fri, 25 Dec 2026 15:57:04 GMT
+content-type: image/x-icon
+last-modified: Fri, 21 Aug 2015 23:05:19 GMT
+vary: Accept-Encoding
+expires: Sun, 24 Jan 2027 15:57:04 GMT
+cache-control: max-age=2592000
+pragma: public
+cache-control: max-age=31536000, public
+vary: Accept-Encoding
+content-encoding: gzip
+

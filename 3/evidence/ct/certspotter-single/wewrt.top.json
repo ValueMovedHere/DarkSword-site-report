@@ -1,0 +1,42 @@
+[
+	{
+		"id": "18381605432",
+		"tbs_sha256": "fb1ab686aff8ba12e0153aa399e4294e13bdfa3b4211e66ba56e622e54b7666d",
+		"cert_sha256": "94d578b68144ceefa7e9a915876aadb43cc8604f7db33c0bae2f36b89303ac1f",
+		"dns_names": [
+			"*.wewrt.top",
+			"wewrt.top"
+		],
+		"pubkey_sha256": "b00ea10b63430c293011306bcb0b6fe3bb4f6e68a1cbdef3af0c97082e06b39f",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-11-14T19:48:40Z",
+		"not_after": "2027-02-12T19:48:39Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18991648408",
+		"tbs_sha256": "75167172e35c85186d74f8e168e2acef0fb7c40649d1e84aa44b606ee415769b",
+		"cert_sha256": "2b7f01bc75ab9dfcf22c05972154e34fd17abff385a5383bc90d42d6cdab5bee",
+		"dns_names": [
+			"*.wewrt.top",
+			"wewrt.top"
+		],
+		"pubkey_sha256": "b99567353423271fbdd288569dbcbe328f5f83297bbca24c334208bcdbbabd12",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-12-13T09:22:50Z",
+		"not_after": "2027-03-13T09:22:49Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

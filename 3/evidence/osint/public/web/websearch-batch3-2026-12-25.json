@@ -1,0 +1,68 @@
+{
+  "collected_at_utc": "2026-12-25T15:58:35.867Z",
+  "queries": [
+    "\"rce_worker_26.3.js\"",
+    "\"GhostWave\" \"RESEARCH_HIGH\" OR \"GhostWave\" iOS 26 darksword",
+    "\"HL5Y\" darksword OR ghostwave OR ios",
+    "\"khanhduytran0/coruna\"",
+    "\"ayxpg.com\"",
+    "\"hlwi17.com\"",
+    "\"aeg-apim-prd-001\"",
+    "\"cbo38.org\" OR \"abcmakemoney8.com\""
+  ],
+  "result": {
+    "sources": [
+      {
+        "url": "https://github.com/aels/coruna-darksword-grabber-weaponized#1",
+        "title": "aels/coruna-darksword-grabber-weaponized",
+        "snippet": "# reverse/ — DarkSword / Coruna exploit chain\n│   ├── pe-worker.js               original:\n## Assets that return HTTP 404 on the server (2026-11-16)\n`/next-chain/rce_worker_18.7.js`, `/next-chain/rce_worker_26.x.js`,\n`/next-chain/rce_worker_26.3.js`, `/next-chain/pe_post.js`, `/next-chain/pe_stage1.js`,"
+      },
+      {
+        "url": "https://ohey.ca/threats/ios-exploits/darksword/#2",
+        "title": "DarkSword: the iOS 18 exploit kit, its gates and iOS 26 Ohey - GitLab's and Zoom's Optimizely files and minute-ly's loader still carried it at 21:10 UTC on 16 November",
+        "snippet": "C10 is GhostWave's iOS 26 route, a fork of DarkSword's chain. It loads evil_43818.heic, rce_loader.js and rce_worker_26.x.js, whose header calls it a \"GhostWave 26.x lab fork\" of the iOS 18.7 worker. The chain logs its progress to /api/log, and its own log reads usable_grade=DEAD weaponized=false.\n## Reaching iOS 26"
+      },
+      {
+        "url": "https://gbhackers.com/coruna-and-darksword-malware/#1",
+        "title": "Coruna and DarkSword Malware Threatens iPhones Through Hidden Website Scripts",
+        "snippet": "# Coruna and DarkSword Malware Threatens iPhones Through Hidden Website Scripts\nCoruna and DarkSword, two iOS exploit kits first described by Google Threat Intelligence Group in March 2026, are now being served from compromised and purpose-built web pages.\nIt held darksword on 480 URLs and out_of_scope on 39, with coruna, ghostwave and pre184 appearing occasionally.\ndarksword.” The scanner’s device therefore changes the report."
+      },
+      {
+        "url": "https://github.com/khanhduytran0/coruna#1",
+        "title": "GitHub - khanhduytran0/coruna: The leaked exploit toolkit for various iOS versions · GitHub",
+        "snippet": "# GitHub - khanhduytran0/coruna: The leaked exploit toolkit for various iOS versions · GitHub\nThis repository hosts captured malicious payloads and is intended for educational and research purposes only. While all C2 URLs have been shut down, the payloads may still contain potentially harmful code.\nExtracted from `https://sadjd.mijieqi[.]cn/group.html`\nNote that this only includes exploit chains for tested devices.\n## Analysis\n## Tested on"
+      },
+      {
+        "url": "https://uk.trustpilot.com/users/6b293f021259b2fea9017400",
+        "title": "Larry",
+        "snippet": "# Larry\nUnited States\n## Reviews\n## This is a scam absolutely do not use\nThis is a scam absolutely do not use. They will charge you create a shipping label but will not ship your purchase. Their only support contact is a bot email that replies if you can get that much of a response. Reporting as a scam to my credit card\n21 December 2026\nUnprompted review"
+      },
+      {
+        "url": "https://www.hlwy.net.cn/gywm#1",
+        "title": "关于我们-企业官网",
+        "snippet": "关于我们\n我们是一家专注商用密码应用、应用软件开发以及信息技术服务的高新技术企业，是陕西省商用密码协会理事单位。\n以自主创新\n我们在西安设有软件研发中心，并与西交大、西北大、西电科大等高校紧密合作不断实现成果转化。公司始终以技术为核心竞争力，高学历高技术的研发和技术类员工占比在 80%以上，其中有多名行业资深技术专家、产品开发专业人员，强大的技术力量为公司的发展奠定了坚实的基础。"
+      },
+      {
+        "url": "https://urlscan.io/result/01a1db0e-918b-763e-bc17-60fce9c37bf7/dom/#1",
+        "title": "aeg-apim-prd-001.azure-api.net 20.13.41.108 Public Scan Open in urlscan Pro",
+        "snippet": "# aeg-apim-prd-001.azure-api.net\n20.13.41.108 Public Scan Open in urlscan Pro \nSubmitted URL:\nhttp://aeg-apim-prd-001.azure-api.net/ 3yr old\nEffective URL:\nSubmission: On November 14 via api (November 14th 2026, 5:15:27 pm UTC) from NL — Scanned from PT Go Pro"
+      },
+      {
+        "url": "https://urlscan.io/ip/104.21.64.144#1",
+        "title": "104.21.64.144 CLOUDFLARENET - Cloudflare, Inc., US",
+        "snippet": "# 104.21.64.144\n### Direct hits\n### Incoming hits\nSummary of pages that talked to this IP\n#### Recent scans (5 total) Show all\nURL | Age | Size | IPs \nwww.abcmakemoney8.com/channel/L.A.OJ/weifile/weifile.html  | 24d | 40 KB | 9  | 3 | 1 "
+      },
+      {
+        "url": "https://sploitus.com/exploit?id=E56E0431-507D-54C5-B48A-BED2A5CB6426#1",
+        "title": "💀 coruna-darksword-grabber-weaponized — PoC exploit Sploitus",
+        "snippet": "# Exploit for coruna-darksword-grabber-weaponized\n# reverse/ — DarkSword / Coruna exploit chain\npe_worker.js  (webpack bundle, s1..s6 stages)\n## Assets that return HTTP 404 on the server (2026-11-16)\n`/next-chain/rce_worker_26.3.js`, `/next-chain/pe_post.js`, `/next-chain/pe_stage1.js`,"
+      },
+      {
+        "url": "https://medium.com/@singhjirohan014/analyzing-an-ios-exploit-chain-coruna-darksword-ghostwave-and-silkpath-technical-deep-dive-e1f052034488",
+        "title": "Analyzing an iOS Exploit Chain: Coruna, DarkSword, GhostWave and SilkPath -Technical Deep Dive",
+        "snippet": "# Analyzing an iOS Exploit Chain: Coruna, DarkSword, GhostWave and SilkPath -Technical Deep Dive\n## The interesting part: Coruna, SilkPath, DarkSword and GhostWave\n## DarkSword\n## GhostWave\nGhostWave is particularly interesting because the source treats it differently from the preceding classifications.\nThe loader extends its research classification to versions beginning at iOS 18.7.3 and extending through its configured upper range.\nRESEARCH\nRESEARCH_HIGH"
+      }
+    ],
+    "truncated": true
+  }
+}

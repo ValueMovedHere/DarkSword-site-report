@@ -1,0 +1,17 @@
+HTTP/2 200 
+date: Fri, 25 Dec 2026 15:53:59 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+vary: Accept-Encoding
+x-powered-by: PHP/5.6.40
+set-cookie: PHPSESSID=fnhd66992b4s99e7vhblo6v697; path=/; domain=.zgg77.com
+set-cookie: kt_ips=194.29.186.134; expires=Sat, 26-Dec-2026 15:53:59 GMT; Max-Age=86400; path=/; domain=.zgg77.com
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+pragma: no-cache
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=dSezmhZX4TOrRxDYYVfNu3qlDU7j3eh8qOmVw0Ck5hJ%2BnCi%2BtavRO9UJMsWkma09WssRxs0BYsDerrZepxtHp76V%2BWY2KuK0foqARq%2FjqqIoi89tjklyWweKb6fRMff6"}]}
+cf-ray: a6f9058d3d9f861c-HKG
+alt-svc: h3=":443"; ma=86400
+

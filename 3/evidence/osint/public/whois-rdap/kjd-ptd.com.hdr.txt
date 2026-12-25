@@ -1,0 +1,25 @@
+HTTP/2 302 
+date: Fri, 25 Dec 2026 15:59:50 GMT
+content-type: text/html
+location: https://rdap.verisign.com/com/v1/domain/kjd-ptd.com
+access-control-allow-origin: *
+server: cloudflare
+expires: Sat, 26 Dec 2026 03:59:50 GMT
+cache-control: public, max-age=28800
+referrer-policy: origin
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+via: 1.1 fly.io, 1.1 fly.io
+fly-request-id: 01MAPYW4E0F5JME4PZ3KFHEBE6-nrt
+cf-cache-status: MISS
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=sgZL6HdNpde%2FIYnJ%2Faf3NhJ8yl0fIXBMVzwTOMOI571UURIULOwFxOQZwPKcePS5yb4XMVuEZ2vHFlFDD0DoauRAn1Lv7hDocDMS8Bsa%2FpEw6FiRKQV7sF7Ssbm3AbzdzKcvLnbbwg%3D%3D"}]}
+cf-ray: a6f90e229d379a58-HKG
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 200 OK
+Content-Length: 2521
+Content-Type: application/rdap+json
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+

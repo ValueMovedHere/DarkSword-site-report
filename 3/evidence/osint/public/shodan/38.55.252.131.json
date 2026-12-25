@@ -1,0 +1,1 @@
+{"cpes":["cpe:/o:canonical:ubuntu_linux","cpe:/o:linux:linux_kernel","cpe:/a:openbsd:openssh:9.6p1","cpe:/a:f5:nginx:1.24.0"],"hostnames":["trx3.lol","meetyou.lol","trx1.lol"],"ip":"38.55.252.131","ports":[22,80,443],"tags":["eol-product","pqc"],"vulns":["CVE-2023-44487","CVE-2025-23419"]}

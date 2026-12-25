@@ -1,0 +1,5431 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/pe_worker.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/pe_worker.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T09:27:33.918Z",
+        "uuid": "01a29d13-bee6-7228-8c87-acb1855d3c78",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/pe_worker.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/pe_worker.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29d13-bee6-7228-8c87-acb1855d3c78",
+      "_score": null,
+      "sort": [
+        1797931653918,
+        "01a29d13-bee6-7228-8c87-acb1855d3c78"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29d13-bee6-7228-8c87-acb1855d3c78/",
+      "screenshot": "https://urlscan.io/screenshots/01a29d13-bee6-7228-8c87-acb1855d3c78.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/js/sbx0_main_27.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/js/sbx0_main_27.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T09:27:18.994Z",
+        "uuid": "01a29d13-7d67-765f-ae40-e4a57a977090",
+        "url": "https://aeg-apim-prd-001.azure-api.net/js/sbx0_main_27.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/js/sbx0_main_27.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29d13-7d67-765f-ae40-e4a57a977090",
+      "_score": null,
+      "sort": [
+        1797931638994,
+        "01a29d13-7d67-765f-ae40-e4a57a977090"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29d13-7d67-765f-ae40-e4a57a977090/",
+      "screenshot": "https://urlscan.io/screenshots/01a29d13-7d67-765f-ae40-e4a57a977090.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/pe_main.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/pe_main.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T09:27:18.930Z",
+        "uuid": "01a29d13-7e28-72d8-a032-a3d54a32b787",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/pe_main.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/pe_main.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29d13-7e28-72d8-a032-a3d54a32b787",
+      "_score": null,
+      "sort": [
+        1797931638930,
+        "01a29d13-7e28-72d8-a032-a3d54a32b787"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29d13-7e28-72d8-a032-a3d54a32b787/",
+      "screenshot": "https://urlscan.io/screenshots/01a29d13-7e28-72d8-a032-a3d54a32b787.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/.env.example"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/.env.example"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T09:06:25.528Z",
+        "uuid": "01a29d00-62db-7159-8983-a62795632880",
+        "url": "http://aeg-apim-prd-001.azure-api.net/.env.example"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/.env.example",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29d00-62db-7159-8983-a62795632880",
+      "_score": null,
+      "sort": [
+        1797930385528,
+        "01a29d00-62db-7159-8983-a62795632880"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29d00-62db-7159-8983-a62795632880/",
+      "screenshot": "https://urlscan.io/screenshots/01a29d00-62db-7159-8983-a62795632880.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/.env.example"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/.env.example"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T09:06:23.083Z",
+        "uuid": "01a29d00-5a73-718e-9cd7-6d77acd718e4",
+        "url": "http://aeg-apim-prd-001.azure-api.net/.env.example"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/.env.example",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29d00-5a73-718e-9cd7-6d77acd718e4",
+      "_score": null,
+      "sort": [
+        1797930383083,
+        "01a29d00-5a73-718e-9cd7-6d77acd718e4"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29d00-5a73-718e-9cd7-6d77acd718e4/",
+      "screenshot": "https://urlscan.io/screenshots/01a29d00-5a73-718e-9cd7-6d77acd718e4.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/@id/__vite-browser-external:rlprobed6671645"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/@id/__vite-browser-external:rlprobed6671645"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T08:19:02.841Z",
+        "uuid": "01a29cd5-06c8-74f9-aeee-3ae8319f4387",
+        "url": "http://aeg-apim-prd-001.azure-api.net/@id/__vite-browser-external:rlprobed6671645"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/@id/__vite-browser-external:rlprobed6671645",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cd5-06c8-74f9-aeee-3ae8319f4387",
+      "_score": null,
+      "sort": [
+        1797927542841,
+        "01a29cd5-06c8-74f9-aeee-3ae8319f4387"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cd5-06c8-74f9-aeee-3ae8319f4387/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cd5-06c8-74f9-aeee-3ae8319f4387.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/pe_worker.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/pe_worker.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T08:10:56.100Z",
+        "uuid": "01a29ccd-97cc-700a-8085-81d72514814a",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/pe_worker.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/pe_worker.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29ccd-97cc-700a-8085-81d72514814a",
+      "_score": null,
+      "sort": [
+        1797927056100,
+        "01a29ccd-97cc-700a-8085-81d72514814a"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29ccd-97cc-700a-8085-81d72514814a/",
+      "screenshot": "https://urlscan.io/screenshots/01a29ccd-97cc-700a-8085-81d72514814a.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/27x/index.html"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/27x/index.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T08:10:13.620Z",
+        "uuid": "01a29ccc-f2a3-727a-9408-324bce561b4c",
+        "url": "https://aeg-apim-prd-001.azure-api.net/27x/index.html"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/27x/index.html",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29ccc-f2a3-727a-9408-324bce561b4c",
+      "_score": null,
+      "sort": [
+        1797927013620,
+        "01a29ccc-f2a3-727a-9408-324bce561b4c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29ccc-f2a3-727a-9408-324bce561b4c/",
+      "screenshot": "https://urlscan.io/screenshots/01a29ccc-f2a3-727a-9408-324bce561b4c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/27x/ios26_gadgets.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/27x/ios26_gadgets.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T08:09:57.618Z",
+        "uuid": "01a29ccc-b311-720a-91ae-c92c50ca6bca",
+        "url": "https://aeg-apim-prd-001.azure-api.net/27x/ios26_gadgets.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/27x/ios26_gadgets.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29ccc-b311-720a-91ae-c92c50ca6bca",
+      "_score": null,
+      "sort": [
+        1797926997618,
+        "01a29ccc-b311-720a-91ae-c92c50ca6bca"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29ccc-b311-720a-91ae-c92c50ca6bca/",
+      "screenshot": "https://urlscan.io/screenshots/01a29ccc-b311-720a-91ae-c92c50ca6bca.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/rce/ios26_profiles.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/rce/ios26_profiles.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T08:08:23.234Z",
+        "uuid": "01a29ccb-4065-742a-a4c0-3cf64c421c6e",
+        "url": "https://aeg-apim-prd-001.azure-api.net/rce/ios26_profiles.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/rce/ios26_profiles.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29ccb-4065-742a-a4c0-3cf64c421c6e",
+      "_score": null,
+      "sort": [
+        1797926903234,
+        "01a29ccb-4065-742a-a4c0-3cf64c421c6e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29ccb-4065-742a-a4c0-3cf64c421c6e/",
+      "screenshot": "https://urlscan.io/screenshots/01a29ccb-4065-742a-a4c0-3cf64c421c6e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/sbx0_main_27.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/sbx0_main_27.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T08:08:06.510Z",
+        "uuid": "01a29ccb-011f-76dc-bb01-6ddcb5a1455b",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/sbx0_main_27.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/sbx0_main_27.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29ccb-011f-76dc-bb01-6ddcb5a1455b",
+      "_score": null,
+      "sort": [
+        1797926886510,
+        "01a29ccb-011f-76dc-bb01-6ddcb5a1455b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29ccb-011f-76dc-bb01-6ddcb5a1455b/",
+      "screenshot": "https://urlscan.io/screenshots/01a29ccb-011f-76dc-bb01-6ddcb5a1455b.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/rce_module_27.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/rce_module_27.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T08:07:49.375Z",
+        "uuid": "01a29cca-beed-714e-94b7-27a05502d19b",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/rce_module_27.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/rce_module_27.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cca-beed-714e-94b7-27a05502d19b",
+      "_score": null,
+      "sort": [
+        1797926869375,
+        "01a29cca-beed-714e-94b7-27a05502d19b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cca-beed-714e-94b7-27a05502d19b/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cca-beed-714e-94b7-27a05502d19b.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/pe_main.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/pe_main.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T08:07:32.625Z",
+        "uuid": "01a29cca-7d36-71e1-97a0-ae34ff781f10",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/pe_main.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/pe_main.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cca-7d36-71e1-97a0-ae34ff781f10",
+      "_score": null,
+      "sort": [
+        1797926852625,
+        "01a29cca-7d36-71e1-97a0-ae34ff781f10"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cca-7d36-71e1-97a0-ae34ff781f10/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cca-7d36-71e1-97a0-ae34ff781f10.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/rce/ios26_symbols.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/rce/ios26_symbols.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T08:07:11.688Z",
+        "uuid": "01a29cca-27e6-7561-9f52-1c02dff3865c",
+        "url": "https://aeg-apim-prd-001.azure-api.net/rce/ios26_symbols.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/rce/ios26_symbols.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cca-27e6-7561-9f52-1c02dff3865c",
+      "_score": null,
+      "sort": [
+        1797926831688,
+        "01a29cca-27e6-7561-9f52-1c02dff3865c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cca-27e6-7561-9f52-1c02dff3865c/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cca-27e6-7561-9f52-1c02dff3865c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/150"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/150"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:37:04.453Z",
+        "uuid": "01a29cae-983a-7288-bab3-d0adc7e626ab",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/150"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/150",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cae-983a-7288-bab3-d0adc7e626ab",
+      "_score": null,
+      "sort": [
+        1797925024453,
+        "01a29cae-983a-7288-bab3-d0adc7e626ab"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cae-983a-7288-bab3-d0adc7e626ab/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cae-983a-7288-bab3-d0adc7e626ab.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/526"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/526"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:36:43.453Z",
+        "uuid": "01a29cae-44d0-7098-827e-9033e834fe2f",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/526"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/526",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cae-44d0-7098-827e-9033e834fe2f",
+      "_score": null,
+      "sort": [
+        1797925003453,
+        "01a29cae-44d0-7098-827e-9033e834fe2f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cae-44d0-7098-827e-9033e834fe2f/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cae-44d0-7098-827e-9033e834fe2f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/432"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/432"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:36:27.177Z",
+        "uuid": "01a29cae-0680-7719-b958-d0f64ddef585",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/432"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/432",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cae-0680-7719-b958-d0f64ddef585",
+      "_score": null,
+      "sort": [
+        1797924987177,
+        "01a29cae-0680-7719-b958-d0f64ddef585"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cae-0680-7719-b958-d0f64ddef585/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cae-0680-7719-b958-d0f64ddef585.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/338"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/338"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:36:05.799Z",
+        "uuid": "01a29cad-b26e-7509-b8ae-575c299b25fb",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/338"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/338",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cad-b26e-7509-b8ae-575c299b25fb",
+      "_score": null,
+      "sort": [
+        1797924965799,
+        "01a29cad-b26e-7509-b8ae-575c299b25fb"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cad-b26e-7509-b8ae-575c299b25fb/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cad-b26e-7509-b8ae-575c299b25fb.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/244"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/244"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:35:48.061Z",
+        "uuid": "01a29cad-6c09-70d9-8cad-5902e8e1de6b",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/244"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/244",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cad-6c09-70d9-8cad-5902e8e1de6b",
+      "_score": null,
+      "sort": [
+        1797924948061,
+        "01a29cad-6c09-70d9-8cad-5902e8e1de6b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cad-6c09-70d9-8cad-5902e8e1de6b/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cad-6c09-70d9-8cad-5902e8e1de6b.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/197"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/197"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:35:32.099Z",
+        "uuid": "01a29cad-2cc0-700e-8313-30937179fd6c",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/197"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/197",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cad-2cc0-700e-8313-30937179fd6c",
+      "_score": null,
+      "sort": [
+        1797924932099,
+        "01a29cad-2cc0-700e-8313-30937179fd6c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cad-2cc0-700e-8313-30937179fd6c/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cad-2cc0-700e-8313-30937179fd6c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/2404"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/2404"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:35:14.916Z",
+        "uuid": "01a29cac-ebf8-7604-83a0-aa924d202464",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/2404"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/2404",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cac-ebf8-7604-83a0-aa924d202464",
+      "_score": null,
+      "sort": [
+        1797924914916,
+        "01a29cac-ebf8-7604-83a0-aa924d202464"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cac-ebf8-7604-83a0-aa924d202464/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cac-ebf8-7604-83a0-aa924d202464.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/902"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/902"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:34:59.226Z",
+        "uuid": "01a29cac-abec-73f7-bd1a-c9400c2e3bf3",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/902"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/902",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cac-abec-73f7-bd1a-c9400c2e3bf3",
+      "_score": null,
+      "sort": [
+        1797924899226,
+        "01a29cac-abec-73f7-bd1a-c9400c2e3bf3"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cac-abec-73f7-bd1a-c9400c2e3bf3/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cac-abec-73f7-bd1a-c9400c2e3bf3.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/3"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/3"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:34:47.851Z",
+        "uuid": "01a29cac-818d-776e-a9ec-c3c415b9cea9",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/3"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/3",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cac-818d-776e-a9ec-c3c415b9cea9",
+      "_score": null,
+      "sort": [
+        1797924887851,
+        "01a29cac-818d-776e-a9ec-c3c415b9cea9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cac-818d-776e-a9ec-c3c415b9cea9/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cac-818d-776e-a9ec-c3c415b9cea9.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/1470"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/1470"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:34:32.532Z",
+        "uuid": "01a29cac-42e4-73c4-a7dc-54b306aa937c",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/1470"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/1470",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cac-42e4-73c4-a7dc-54b306aa937c",
+      "_score": null,
+      "sort": [
+        1797924872532,
+        "01a29cac-42e4-73c4-a7dc-54b306aa937c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cac-42e4-73c4-a7dc-54b306aa937c/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cac-42e4-73c4-a7dc-54b306aa937c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/13"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/13"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:34:15.856Z",
+        "uuid": "01a29cac-02db-74d9-987c-76e081beb087",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/13"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/13",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cac-02db-74d9-987c-76e081beb087",
+      "_score": null,
+      "sort": [
+        1797924855856,
+        "01a29cac-02db-74d9-987c-76e081beb087"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cac-02db-74d9-987c-76e081beb087/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cac-02db-74d9-987c-76e081beb087.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/1937"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/1937"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:33:58.967Z",
+        "uuid": "01a29cab-c364-703e-b40b-dee4b16ff328",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/1937"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/1937",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cab-c364-703e-b40b-dee4b16ff328",
+      "_score": null,
+      "sort": [
+        1797924838967,
+        "01a29cab-c364-703e-b40b-dee4b16ff328"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cab-c364-703e-b40b-dee4b16ff328/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cab-c364-703e-b40b-dee4b16ff328.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/9409"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/9409"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:33:42.656Z",
+        "uuid": "01a29cab-83c3-7371-862a-363a1aeaf8f7",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/9409"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/9409",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cab-83c3-7371-862a-363a1aeaf8f7",
+      "_score": null,
+      "sort": [
+        1797924822656,
+        "01a29cab-83c3-7371-862a-363a1aeaf8f7"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cab-83c3-7371-862a-363a1aeaf8f7/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cab-83c3-7371-862a-363a1aeaf8f7.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/620"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/620"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:33:21.893Z",
+        "uuid": "01a29cab-3005-7706-8160-3a34de6280e8",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/620"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/620",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29cab-3005-7706-8160-3a34de6280e8",
+      "_score": null,
+      "sort": [
+        1797924801893,
+        "01a29cab-3005-7706-8160-3a34de6280e8"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29cab-3005-7706-8160-3a34de6280e8/",
+      "screenshot": "https://urlscan.io/screenshots/01a29cab-3005-7706-8160-3a34de6280e8.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/808"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/808"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T07:33:05.175Z",
+        "uuid": "01a29caa-f1f8-741d-a96a-1eed61de4ea5",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/808"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/product/808",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29caa-f1f8-741d-a96a-1eed61de4ea5",
+      "_score": null,
+      "sort": [
+        1797924785175,
+        "01a29caa-f1f8-741d-a96a-1eed61de4ea5"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29caa-f1f8-741d-a96a-1eed61de4ea5/",
+      "screenshot": "https://urlscan.io/screenshots/01a29caa-f1f8-741d-a96a-1eed61de4ea5.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/config.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/config.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T07:00:13.108Z",
+        "uuid": "01a29c8c-dc58-7772-a2f1-ee8f768fddfb",
+        "url": "http://aeg-apim-prd-001.azure-api.net/config.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/config.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29c8c-dc58-7772-a2f1-ee8f768fddfb",
+      "_score": null,
+      "sort": [
+        1797922813108,
+        "01a29c8c-dc58-7772-a2f1-ee8f768fddfb"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29c8c-dc58-7772-a2f1-ee8f768fddfb/",
+      "screenshot": "https://urlscan.io/screenshots/01a29c8c-dc58-7772-a2f1-ee8f768fddfb.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/pe_worker.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/pe_worker.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T06:16:03.002Z",
+        "uuid": "01a29c64-491a-74ba-a910-ed3c1d31c99f",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/pe_worker.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/pe_worker.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29c64-491a-74ba-a910-ed3c1d31c99f",
+      "_score": null,
+      "sort": [
+        1797920163002,
+        "01a29c64-491a-74ba-a910-ed3c1d31c99f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29c64-491a-74ba-a910-ed3c1d31c99f/",
+      "screenshot": "https://urlscan.io/screenshots/01a29c64-491a-74ba-a910-ed3c1d31c99f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/ios26_gadgets.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/ios26_gadgets.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T06:15:33.155Z",
+        "uuid": "01a29c63-f5da-72ee-8783-4010963bf1c9",
+        "url": "https://aeg-apim-prd-001.azure-api.net/ios26_gadgets.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/ios26_gadgets.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29c63-f5da-72ee-8783-4010963bf1c9",
+      "_score": null,
+      "sort": [
+        1797920133155,
+        "01a29c63-f5da-72ee-8783-4010963bf1c9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29c63-f5da-72ee-8783-4010963bf1c9/",
+      "screenshot": "https://urlscan.io/screenshots/01a29c63-f5da-72ee-8783-4010963bf1c9.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/rce_module.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/rce_module.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T06:15:15.758Z",
+        "uuid": "01a29c63-b456-71eb-bca8-9e2f8cf04564",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/rce_module.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/rce_module.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29c63-b456-71eb-bca8-9e2f8cf04564",
+      "_score": null,
+      "sort": [
+        1797920115758,
+        "01a29c63-b456-71eb-bca8-9e2f8cf04564"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29c63-b456-71eb-bca8-9e2f8cf04564/",
+      "screenshot": "https://urlscan.io/screenshots/01a29c63-b456-71eb-bca8-9e2f8cf04564.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/index.html"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/index.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T04:18:37.305Z",
+        "uuid": "01a29bf8-eb3d-77a6-8dc3-c74b75a11562",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/index.html"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/index.html",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29bf8-eb3d-77a6-8dc3-c74b75a11562",
+      "_score": null,
+      "sort": [
+        1797913117305,
+        "01a29bf8-eb3d-77a6-8dc3-c74b75a11562"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29bf8-eb3d-77a6-8dc3-c74b75a11562/",
+      "screenshot": "https://urlscan.io/screenshots/01a29bf8-eb3d-77a6-8dc3-c74b75a11562.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/rce/pe_worker.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/rce/pe_worker.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T04:18:20.613Z",
+        "uuid": "01a29bf8-aafe-7128-998a-dd54642e6e5b",
+        "url": "https://aeg-apim-prd-001.azure-api.net/rce/pe_worker.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/rce/pe_worker.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29bf8-aafe-7128-998a-dd54642e6e5b",
+      "_score": null,
+      "sort": [
+        1797913100613,
+        "01a29bf8-aafe-7128-998a-dd54642e6e5b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29bf8-aafe-7128-998a-dd54642e6e5b/",
+      "screenshot": "https://urlscan.io/screenshots/01a29bf8-aafe-7128-998a-dd54642e6e5b.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/ios26_symbols.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/ios26_symbols.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T04:12:53.631Z",
+        "uuid": "01a29bf3-acd8-70ff-92c6-c8d512f6b14c",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/ios26_symbols.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/assets/js/26x/ios26_symbols.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 28,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29bf3-acd8-70ff-92c6-c8d512f6b14c",
+      "_score": null,
+      "sort": [
+        1797912773631,
+        "01a29bf3-acd8-70ff-92c6-c8d512f6b14c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29bf3-acd8-70ff-92c6-c8d512f6b14c/",
+      "screenshot": "https://urlscan.io/screenshots/01a29bf3-acd8-70ff-92c6-c8d512f6b14c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/.claude"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/.claude"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T03:48:04.201Z",
+        "uuid": "01a29bdc-f229-713e-9321-9b49ab65f17c",
+        "url": "http://aeg-apim-prd-001.azure-api.net/.claude/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/.claude/",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29bdc-f229-713e-9321-9b49ab65f17c",
+      "_score": null,
+      "sort": [
+        1797911284201,
+        "01a29bdc-f229-713e-9321-9b49ab65f17c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29bdc-f229-713e-9321-9b49ab65f17c/",
+      "screenshot": "https://urlscan.io/screenshots/01a29bdc-f229-713e-9321-9b49ab65f17c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/rce/sbx1_main.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/rce/sbx1_main.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:48:15.694Z",
+        "uuid": "01a29ba6-2cb3-76fc-bc7a-69c75f0d7dc2",
+        "url": "https://aeg-apim-prd-001.azure-api.net/rce/sbx1_main.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/rce/sbx1_main.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29ba6-2cb3-76fc-bc7a-69c75f0d7dc2",
+      "_score": null,
+      "sort": [
+        1797907695694,
+        "01a29ba6-2cb3-76fc-bc7a-69c75f0d7dc2"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29ba6-2cb3-76fc-bc7a-69c75f0d7dc2/",
+      "screenshot": "https://urlscan.io/screenshots/01a29ba6-2cb3-76fc-bc7a-69c75f0d7dc2.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/rce_worker_27.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/rce_worker_27.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T02:48:03.216Z",
+        "uuid": "01a29ba6-005f-776c-9802-6ffe29882a72",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/rce_worker_27.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/26x/rce_worker_27.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29ba6-005f-776c-9802-6ffe29882a72",
+      "_score": null,
+      "sort": [
+        1797907683216,
+        "01a29ba6-005f-776c-9802-6ffe29882a72"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29ba6-005f-776c-9802-6ffe29882a72/",
+      "screenshot": "https://urlscan.io/screenshots/01a29ba6-005f-776c-9802-6ffe29882a72.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/rce/index.html"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/rce/index.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:39:49.938Z",
+        "uuid": "01a29b9e-7930-72cf-bf12-4dd89d3744c7",
+        "url": "https://aeg-apim-prd-001.azure-api.net/rce/index.html"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/rce/index.html",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b9e-7930-72cf-bf12-4dd89d3744c7",
+      "_score": null,
+      "sort": [
+        1797907189938,
+        "01a29b9e-7930-72cf-bf12-4dd89d3744c7"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b9e-7930-72cf-bf12-4dd89d3744c7/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b9e-7930-72cf-bf12-4dd89d3744c7.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/27x/ios26_symbols.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/27x/ios26_symbols.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:39:29.528Z",
+        "uuid": "01a29b9e-262d-76cb-8fd1-c1102ff16022",
+        "url": "https://aeg-apim-prd-001.azure-api.net/27x/ios26_symbols.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/27x/ios26_symbols.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b9e-262d-76cb-8fd1-c1102ff16022",
+      "_score": null,
+      "sort": [
+        1797907169528,
+        "01a29b9e-262d-76cb-8fd1-c1102ff16022"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b9e-262d-76cb-8fd1-c1102ff16022/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b9e-262d-76cb-8fd1-c1102ff16022.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/sbx1_main.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/sbx1_main.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:39:12.856Z",
+        "uuid": "01a29b9d-e875-729e-88f2-2214d261bef5",
+        "url": "https://aeg-apim-prd-001.azure-api.net/sbx1_main.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/sbx1_main.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b9d-e875-729e-88f2-2214d261bef5",
+      "_score": null,
+      "sort": [
+        1797907152856,
+        "01a29b9d-e875-729e-88f2-2214d261bef5"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b9d-e875-729e-88f2-2214d261bef5/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b9d-e875-729e-88f2-2214d261bef5.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/js/pe_main.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/js/pe_main.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:38:56.767Z",
+        "uuid": "01a29b9d-a99d-76cc-a4e2-9d9f86489c50",
+        "url": "https://aeg-apim-prd-001.azure-api.net/js/pe_main.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/js/pe_main.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b9d-a99d-76cc-a4e2-9d9f86489c50",
+      "_score": null,
+      "sort": [
+        1797907136767,
+        "01a29b9d-a99d-76cc-a4e2-9d9f86489c50"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b9d-a99d-76cc-a4e2-9d9f86489c50/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b9d-a99d-76cc-a4e2-9d9f86489c50.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/config/.env.production/.git/HEAD/.env"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/config/.env.production/.git/HEAD/.env"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:01:26.570Z",
+        "uuid": "01a29b7b-52e3-71d9-ac33-ebc74964fd70",
+        "url": "http://aeg-apim-prd-001.azure-api.net/config/.env.production/.git/HEAD/.env"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/config/.env.production/.git/HEAD/.env",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b7b-52e3-71d9-ac33-ebc74964fd70",
+      "_score": null,
+      "sort": [
+        1797904886570,
+        "01a29b7b-52e3-71d9-ac33-ebc74964fd70"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b7b-52e3-71d9-ac33-ebc74964fd70/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b7b-52e3-71d9-ac33-ebc74964fd70.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/config/.env.production/.git/HEAD/.env"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/config/.env.production/.git/HEAD/.env"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:01:12.582Z",
+        "uuid": "01a29b7b-1a7e-77ed-8258-dfcd8461fc71",
+        "url": "http://aeg-apim-prd-001.azure-api.net/config/.env.production/.git/HEAD/.env"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/config/.env.production/.git/HEAD/.env",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b7b-1a7e-77ed-8258-dfcd8461fc71",
+      "_score": null,
+      "sort": [
+        1797904872582,
+        "01a29b7b-1a7e-77ed-8258-dfcd8461fc71"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b7b-1a7e-77ed-8258-dfcd8461fc71/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b7b-1a7e-77ed-8258-dfcd8461fc71.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/@fs/opt/app/.env"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/@fs/opt/app/.env"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:01:10.814Z",
+        "uuid": "01a29b7b-136f-77f8-b7e2-74015804ce0f",
+        "url": "http://aeg-apim-prd-001.azure-api.net/@fs/opt/app/.env"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/@fs/opt/app/.env",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b7b-136f-77f8-b7e2-74015804ce0f",
+      "_score": null,
+      "sort": [
+        1797904870814,
+        "01a29b7b-136f-77f8-b7e2-74015804ce0f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b7b-136f-77f8-b7e2-74015804ce0f/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b7b-136f-77f8-b7e2-74015804ce0f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/@fs/opt/app/.env"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/@fs/opt/app/.env"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:00:54.949Z",
+        "uuid": "01a29b7a-d718-75fa-bdb4-a07349ecc69e",
+        "url": "http://aeg-apim-prd-001.azure-api.net/@fs/opt/app/.env"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/@fs/opt/app/.env",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b7a-d718-75fa-bdb4-a07349ecc69e",
+      "_score": null,
+      "sort": [
+        1797904854949,
+        "01a29b7a-d718-75fa-bdb4-a07349ecc69e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b7a-d718-75fa-bdb4-a07349ecc69e/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b7a-d718-75fa-bdb4-a07349ecc69e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/backend/.env"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/backend/.env"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:00:53.867Z",
+        "uuid": "01a29b7a-d3e8-7209-99bd-0ead989bfc4e",
+        "url": "http://aeg-apim-prd-001.azure-api.net/backend/.env"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/backend/.env",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b7a-d3e8-7209-99bd-0ead989bfc4e",
+      "_score": null,
+      "sort": [
+        1797904853867,
+        "01a29b7a-d3e8-7209-99bd-0ead989bfc4e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b7a-d3e8-7209-99bd-0ead989bfc4e/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b7a-d3e8-7209-99bd-0ead989bfc4e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/backend/.env"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/backend/.env"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:00:38.470Z",
+        "uuid": "01a29b7a-97a0-724b-8af7-4e37c2519e8c",
+        "url": "http://aeg-apim-prd-001.azure-api.net/backend/.env"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/backend/.env",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b7a-97a0-724b-8af7-4e37c2519e8c",
+      "_score": null,
+      "sort": [
+        1797904838470,
+        "01a29b7a-97a0-724b-8af7-4e37c2519e8c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b7a-97a0-724b-8af7-4e37c2519e8c/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b7a-97a0-724b-8af7-4e37c2519e8c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/v1/.env.production/.env"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/v1/.env.production/.env"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:00:35.236Z",
+        "uuid": "01a29b7a-8bf0-74a7-8d0c-8dfeb2960253",
+        "url": "http://aeg-apim-prd-001.azure-api.net/v1/.env.production/.env"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/v1/.env.production/.env",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b7a-8bf0-74a7-8d0c-8dfeb2960253",
+      "_score": null,
+      "sort": [
+        1797904835236,
+        "01a29b7a-8bf0-74a7-8d0c-8dfeb2960253"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b7a-8bf0-74a7-8d0c-8dfeb2960253/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b7a-8bf0-74a7-8d0c-8dfeb2960253.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/.claude/.credentials.json"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/.claude/.credentials.json"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:00:30.291Z",
+        "uuid": "01a29b7a-7869-7048-ae37-54fc1f49624f",
+        "url": "http://aeg-apim-prd-001.azure-api.net/.claude/.credentials.json"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/.claude/.credentials.json",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b7a-7869-7048-ae37-54fc1f49624f",
+      "_score": null,
+      "sort": [
+        1797904830291,
+        "01a29b7a-7869-7048-ae37-54fc1f49624f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b7a-7869-7048-ae37-54fc1f49624f/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b7a-7869-7048-ae37-54fc1f49624f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/website/.env"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/website/.env"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:00:22.318Z",
+        "uuid": "01a29b7a-582e-7318-a189-4d6201f95f11",
+        "url": "http://aeg-apim-prd-001.azure-api.net/website/.env"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/website/.env",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b7a-582e-7318-a189-4d6201f95f11",
+      "_score": null,
+      "sort": [
+        1797904822318,
+        "01a29b7a-582e-7318-a189-4d6201f95f11"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b7a-582e-7318-a189-4d6201f95f11/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b7a-582e-7318-a189-4d6201f95f11.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/mail/.env"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/mail/.env"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:00:19.102Z",
+        "uuid": "01a29b7a-4b94-7020-9309-eb4b1b7413ca",
+        "url": "http://aeg-apim-prd-001.azure-api.net/mail/.env"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/mail/.env",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b7a-4b94-7020-9309-eb4b1b7413ca",
+      "_score": null,
+      "sort": [
+        1797904819102,
+        "01a29b7a-4b94-7020-9309-eb4b1b7413ca"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b7a-4b94-7020-9309-eb4b1b7413ca/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b7a-4b94-7020-9309-eb4b1b7413ca.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/.git/config"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/.git/config"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:00:12.360Z",
+        "uuid": "01a29b7a-30d8-77fb-8954-33cfb12fc31c",
+        "url": "http://aeg-apim-prd-001.azure-api.net/.git/config"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/.git/config",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b7a-30d8-77fb-8954-33cfb12fc31c",
+      "_score": null,
+      "sort": [
+        1797904812360,
+        "01a29b7a-30d8-77fb-8954-33cfb12fc31c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b7a-30d8-77fb-8954-33cfb12fc31c/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b7a-30d8-77fb-8954-33cfb12fc31c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/newsletter/.env/.git/info/refs.tar.gz"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/newsletter/.env/.git/info/refs.tar.gz"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:00:05.749Z",
+        "uuid": "01a29b7a-17f0-76a0-80c1-6a1f876fb10f",
+        "url": "http://aeg-apim-prd-001.azure-api.net/newsletter/.env/.git/info/refs.tar.gz"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/newsletter/.env/.git/info/refs.tar.gz",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b7a-17f0-76a0-80c1-6a1f876fb10f",
+      "_score": null,
+      "sort": [
+        1797904805749,
+        "01a29b7a-17f0-76a0-80c1-6a1f876fb10f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b7a-17f0-76a0-80c1-6a1f876fb10f/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b7a-17f0-76a0-80c1-6a1f876fb10f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/app/.env.7z"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/app/.env.7z"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T02:00:02.284Z",
+        "uuid": "01a29b7a-0abc-7558-8107-167ab8922d03",
+        "url": "http://aeg-apim-prd-001.azure-api.net/app/.env.7z"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/app/.env.7z",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b7a-0abc-7558-8107-167ab8922d03",
+      "_score": null,
+      "sort": [
+        1797904802284,
+        "01a29b7a-0abc-7558-8107-167ab8922d03"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b7a-0abc-7558-8107-167ab8922d03/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b7a-0abc-7558-8107-167ab8922d03.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/.ssh"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/.ssh"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:59:50.787Z",
+        "uuid": "01a29b79-dda1-75d9-93e8-6de66cc28941",
+        "url": "http://aeg-apim-prd-001.azure-api.net/.ssh/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/.ssh/",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b79-dda1-75d9-93e8-6de66cc28941",
+      "_score": null,
+      "sort": [
+        1797904790787,
+        "01a29b79-dda1-75d9-93e8-6de66cc28941"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b79-dda1-75d9-93e8-6de66cc28941/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b79-dda1-75d9-93e8-6de66cc28941.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vue/.env"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vue/.env"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T01:59:46.213Z",
+        "uuid": "01a29b79-cbcc-7435-b946-2bb450fe2f5d",
+        "url": "http://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vue/.env"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vue/.env",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b79-cbcc-7435-b946-2bb450fe2f5d",
+      "_score": null,
+      "sort": [
+        1797904786213,
+        "01a29b79-cbcc-7435-b946-2bb450fe2f5d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b79-cbcc-7435-b946-2bb450fe2f5d/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b79-cbcc-7435-b946-2bb450fe2f5d.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/api/shared/.env"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/api/shared/.env"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:59:44.694Z",
+        "uuid": "01a29b79-c5f1-75ac-b373-4cca1cd35329",
+        "url": "http://aeg-apim-prd-001.azure-api.net/api/shared/.env/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/api/shared/.env/",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b79-c5f1-75ac-b373-4cca1cd35329",
+      "_score": null,
+      "sort": [
+        1797904784694,
+        "01a29b79-c5f1-75ac-b373-4cca1cd35329"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b79-c5f1-75ac-b373-4cca1cd35329/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b79-c5f1-75ac-b373-4cca1cd35329.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/reports/rwservlet/showenv"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/reports/rwservlet/showenv"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:49:52.730Z",
+        "uuid": "01a29b70-bdad-727b-b84b-3022349abee4",
+        "url": "https://aeg-apim-prd-001.azure-api.net/reports/rwservlet/showenv"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/reports/rwservlet/showenv",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b70-bdad-727b-b84b-3022349abee4",
+      "_score": null,
+      "sort": [
+        1797904192730,
+        "01a29b70-bdad-727b-b84b-3022349abee4"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b70-bdad-727b-b84b-3022349abee4/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b70-bdad-727b-b84b-3022349abee4.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/wpsolr-search-engine/readme.txt"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/wpsolr-search-engine/readme.txt"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:49:36.398Z",
+        "uuid": "01a29b70-7f00-735e-a1a7-acd7ff8245bc",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/wpsolr-search-engine/readme.txt"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/wpsolr-search-engine/readme.txt",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b70-7f00-735e-a1a7-acd7ff8245bc",
+      "_score": null,
+      "sort": [
+        1797904176398,
+        "01a29b70-7f00-735e-a1a7-acd7ff8245bc"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b70-7f00-735e-a1a7-acd7ff8245bc/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b70-7f00-735e-a1a7-acd7ff8245bc.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/plugins/editors/jckeditor/plugins/jtreelink/dialogs/links.php"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/plugins/editors/jckeditor/plugins/jtreelink/dialogs/links.php"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:49:20.965Z",
+        "uuid": "01a29b70-4165-700b-b85b-6c10e1dd2247",
+        "url": "https://aeg-apim-prd-001.azure-api.net/plugins/editors/jckeditor/plugins/jtreelink/dialogs/links.php"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/plugins/editors/jckeditor/plugins/jtreelink/dialogs/links.php",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b70-4165-700b-b85b-6c10e1dd2247",
+      "_score": null,
+      "sort": [
+        1797904160965,
+        "01a29b70-4165-700b-b85b-6c10e1dd2247"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b70-4165-700b-b85b-6c10e1dd2247/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b70-4165-700b-b85b-6c10e1dd2247.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/new-year-firework/readme.txt"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/new-year-firework/readme.txt"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:48:59.525Z",
+        "uuid": "01a29b6f-ed11-724c-b172-ac19e144a7d2",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/new-year-firework/readme.txt"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/new-year-firework/readme.txt",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b6f-ed11-724c-b172-ac19e144a7d2",
+      "_score": null,
+      "sort": [
+        1797904139525,
+        "01a29b6f-ed11-724c-b172-ac19e144a7d2"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b6f-ed11-724c-b172-ac19e144a7d2/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b6f-ed11-724c-b172-ac19e144a7d2.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/js/rce_module_27.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/js/rce_module_27.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T01:48:43.917Z",
+        "uuid": "01a29b6f-affb-767e-8f61-2ae992897f56",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/js/rce_module_27.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/js/rce_module_27.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b6f-affb-767e-8f61-2ae992897f56",
+      "_score": null,
+      "sort": [
+        1797904123917,
+        "01a29b6f-affb-767e-8f61-2ae992897f56"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b6f-affb-767e-8f61-2ae992897f56/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b6f-affb-767e-8f61-2ae992897f56.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/whizz/readme.txt"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/whizz/readme.txt"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:48:42.925Z",
+        "uuid": "01a29b6f-ac56-768d-b0d7-535952b9e5bd",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/whizz/readme.txt"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/whizz/readme.txt",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b6f-ac56-768d-b0d7-535952b9e5bd",
+      "_score": null,
+      "sort": [
+        1797904122925,
+        "01a29b6f-ac56-768d-b0d7-535952b9e5bd"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b6f-ac56-768d-b0d7-535952b9e5bd/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b6f-ac56-768d-b0d7-535952b9e5bd.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/wp-planet/rss.class/scripts/magpie_debug.php"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/wp-planet/rss.class/scripts/magpie_debug.php"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:48:25.751Z",
+        "uuid": "01a29b6f-1e7b-7248-a1d2-6302c785aae4",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/wp-planet/rss.class/scripts/magpie_debug.php"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/wp-planet/rss.class/scripts/magpie_debug.php",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b6f-1e7b-7248-a1d2-6302c785aae4",
+      "_score": null,
+      "sort": [
+        1797904105751,
+        "01a29b6f-1e7b-7248-a1d2-6302c785aae4"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b6f-1e7b-7248-a1d2-6302c785aae4/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b6f-1e7b-7248-a1d2-6302c785aae4.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/27x/rce_module.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/27x/rce_module.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:48:22.343Z",
+        "uuid": "01a29b6f-5b5e-7109-a7c8-96871c1c0eee",
+        "url": "https://aeg-apim-prd-001.azure-api.net/27x/rce_module.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/27x/rce_module.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b6f-5b5e-7109-a7c8-96871c1c0eee",
+      "_score": null,
+      "sort": [
+        1797904102343,
+        "01a29b6f-5b5e-7109-a7c8-96871c1c0eee"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b6f-5b5e-7109-a7c8-96871c1c0eee/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b6f-5b5e-7109-a7c8-96871c1c0eee.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/rce/index.html"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/rce/index.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T01:48:05.635Z",
+        "uuid": "01a29b6f-1a2d-7447-b40a-1cfaa1e00479",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/rce/index.html"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/rce/index.html",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b6f-1a2d-7447-b40a-1cfaa1e00479",
+      "_score": null,
+      "sort": [
+        1797904085635,
+        "01a29b6f-1a2d-7447-b40a-1cfaa1e00479"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b6f-1a2d-7447-b40a-1cfaa1e00479/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b6f-1a2d-7447-b40a-1cfaa1e00479.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/web/google_analytics.php"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/web/google_analytics.php"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:47:55.275Z",
+        "uuid": "01a29b6e-f2d9-758d-be92-44cce297faae",
+        "url": "https://aeg-apim-prd-001.azure-api.net/web/google_analytics.php"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/web/google_analytics.php",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b6e-f2d9-758d-be92-44cce297faae",
+      "_score": null,
+      "sort": [
+        1797904075275,
+        "01a29b6e-f2d9-758d-be92-44cce297faae"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b6e-f2d9-758d-be92-44cce297faae/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b6e-f2d9-758d-be92-44cce297faae.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/showbizpro/temp/update_extract/q0ukn.php"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/showbizpro/temp/update_extract/q0ukn.php"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:46:23.463Z",
+        "uuid": "01a29b6d-81f5-76fb-97e3-813ef8a05406",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/showbizpro/temp/update_extract/q0ukn.php"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/showbizpro/temp/update_extract/q0ukn.php",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b6d-81f5-76fb-97e3-813ef8a05406",
+      "_score": null,
+      "sort": [
+        1797903983463,
+        "01a29b6d-81f5-76fb-97e3-813ef8a05406"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b6d-81f5-76fb-97e3-813ef8a05406/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b6d-81f5-76fb-97e3-813ef8a05406.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/parsi-font/readme.txt"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/parsi-font/readme.txt"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:46:04.638Z",
+        "uuid": "01a29b6d-43d1-7286-be25-e128ec71456a",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/parsi-font/readme.txt"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/parsi-font/readme.txt",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b6d-43d1-7286-be25-e128ec71456a",
+      "_score": null,
+      "sort": [
+        1797903964638,
+        "01a29b6d-43d1-7286-be25-e128ec71456a"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b6d-43d1-7286-be25-e128ec71456a/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b6d-43d1-7286-be25-e128ec71456a.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/_snapshot/test2"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/_snapshot/test2"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:45:43.942Z",
+        "uuid": "01a29b6c-efb9-777b-8f5c-ee759bd92aa2",
+        "url": "https://aeg-apim-prd-001.azure-api.net/_snapshot/test2"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/_snapshot/test2",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b6c-efb9-777b-8f5c-ee759bd92aa2",
+      "_score": null,
+      "sort": [
+        1797903943942,
+        "01a29b6c-efb9-777b-8f5c-ee759bd92aa2"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b6c-efb9-777b-8f5c-ee759bd92aa2/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b6c-efb9-777b-8f5c-ee759bd92aa2.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/_snapshot/test2"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/_snapshot/test2"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T01:45:27.410Z",
+        "uuid": "01a29b6c-b03e-7693-8704-e8007ef7b244",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/_snapshot/test2"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/_snapshot/test2",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b6c-b03e-7693-8704-e8007ef7b244",
+      "_score": null,
+      "sort": [
+        1797903927410,
+        "01a29b6c-b03e-7693-8704-e8007ef7b244"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b6c-b03e-7693-8704-e8007ef7b244/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b6c-b03e-7693-8704-e8007ef7b244.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/wp-content/plugins/hero-maps-pro/readme.txt"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/wp-content/plugins/hero-maps-pro/readme.txt"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T01:45:05.592Z",
+        "uuid": "01a29b6c-5c5c-70ba-a8ed-6b47e7d935cd",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/wp-content/plugins/hero-maps-pro/readme.txt"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/wp-content/plugins/hero-maps-pro/readme.txt",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b6c-5c5c-70ba-a8ed-6b47e7d935cd",
+      "_score": null,
+      "sort": [
+        1797903905592,
+        "01a29b6c-5c5c-70ba-a8ed-6b47e7d935cd"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b6c-5c5c-70ba-a8ed-6b47e7d935cd/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b6c-5c5c-70ba-a8ed-6b47e7d935cd.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/hdw-tube/readme.txt"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/wp-content/plugins/hdw-tube/readme.txt"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T01:44:49.870Z",
+        "uuid": "01a29b6c-1cb6-70fd-b226-13236e726144",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/hdw-tube/readme.txt"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/wp-content/plugins/hdw-tube/readme.txt",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b6c-1cb6-70fd-b226-13236e726144",
+      "_score": null,
+      "sort": [
+        1797903889870,
+        "01a29b6c-1cb6-70fd-b226-13236e726144"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b6c-1cb6-70fd-b226-13236e726144/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b6c-1cb6-70fd-b226-13236e726144.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/aurora/c/portal.php"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/aurora/c/portal.php"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T01:24:18.326Z",
+        "uuid": "01a29b59-537f-723c-93a6-f988f03fa2aa",
+        "url": "http://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/aurora/c/portal.php"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/aurora/c/portal.php",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b59-537f-723c-93a6-f988f03fa2aa",
+      "_score": null,
+      "sort": [
+        1797902658326,
+        "01a29b59-537f-723c-93a6-f988f03fa2aa"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b59-537f-723c-93a6-f988f03fa2aa/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b59-537f-723c-93a6-f988f03fa2aa.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/rmxportal/c/portal.php"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/rmxportal/c/portal.php"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T01:24:02.100Z",
+        "uuid": "01a29b59-143d-7682-b601-b54539637b73",
+        "url": "http://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/rmxportal/c/portal.php"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "redirected": "https-only",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/rmxportal/c/portal.php",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b59-143d-7682-b601-b54539637b73",
+      "_score": null,
+      "sort": [
+        1797902642100,
+        "01a29b59-143d-7682-b601-b54539637b73"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b59-143d-7682-b601-b54539637b73/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b59-143d-7682-b601-b54539637b73.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vendor/phpunit/phpunit/LICENSE.7z"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vendor/phpunit/phpunit/LICENSE.7z"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T00:57:55.537Z",
+        "uuid": "01a29b41-2d86-723a-8cc8-2cc55f0dc247",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vendor/phpunit/phpunit/LICENSE.7z"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vendor/phpunit/phpunit/LICENSE.7z",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b41-2d86-723a-8cc8-2cc55f0dc247",
+      "_score": null,
+      "sort": [
+        1797901075537,
+        "01a29b41-2d86-723a-8cc8-2cc55f0dc247"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b41-2d86-723a-8cc8-2cc55f0dc247/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b41-2d86-723a-8cc8-2cc55f0dc247.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src/Util/PHP.7z"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src/Util/PHP.7z"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:57:34.382Z",
+        "uuid": "01a29b40-da3c-7773-92f2-124b97fbc7de",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src/Util/PHP.7z"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src/Util/PHP.7z",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b40-da3c-7773-92f2-124b97fbc7de",
+      "_score": null,
+      "sort": [
+        1797901054382,
+        "01a29b40-da3c-7773-92f2-124b97fbc7de"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b40-da3c-7773-92f2-124b97fbc7de/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b40-da3c-7773-92f2-124b97fbc7de.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src.rar"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src.rar"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:57:18.042Z",
+        "uuid": "01a29b40-9abd-7185-b029-03ec75dcb046",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src.rar"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src.rar",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b40-9abd-7185-b029-03ec75dcb046",
+      "_score": null,
+      "sort": [
+        1797901038042,
+        "01a29b40-9abd-7185-b029-03ec75dcb046"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b40-9abd-7185-b029-03ec75dcb046/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b40-9abd-7185-b029-03ec75dcb046.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src/Util.tar"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src/Util.tar"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:57:01.527Z",
+        "uuid": "01a29b40-5b33-71cd-b408-2a50dc059bb9",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src/Util.tar"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src/Util.tar",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b40-5b33-71cd-b408-2a50dc059bb9",
+      "_score": null,
+      "sort": [
+        1797901021527,
+        "01a29b40-5b33-71cd-b408-2a50dc059bb9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b40-5b33-71cd-b408-2a50dc059bb9/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b40-5b33-71cd-b408-2a50dc059bb9.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor.rar"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor.rar"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:56:45.549Z",
+        "uuid": "01a29b40-1bbb-730c-9237-a617cfc34132",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor.rar"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor.rar",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b40-1bbb-730c-9237-a617cfc34132",
+      "_score": null,
+      "sort": [
+        1797901005549,
+        "01a29b40-1bbb-730c-9237-a617cfc34132"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b40-1bbb-730c-9237-a617cfc34132/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b40-1bbb-730c-9237-a617cfc34132.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit.7z"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit.7z"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:56:29.335Z",
+        "uuid": "01a29b3f-dc10-7019-9e4e-417e7ca86722",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit.7z"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit.7z",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3f-dc10-7019-9e4e-417e7ca86722",
+      "_score": null,
+      "sort": [
+        1797900989335,
+        "01a29b3f-dc10-7019-9e4e-417e7ca86722"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3f-dc10-7019-9e4e-417e7ca86722/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3f-dc10-7019-9e4e-417e7ca86722.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src.7z"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src.7z"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:56:13.180Z",
+        "uuid": "01a29b3f-9cbc-75bd-9d2b-cf142512302b",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src.7z"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src.7z",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3f-9cbc-75bd-9d2b-cf142512302b",
+      "_score": null,
+      "sort": [
+        1797900973180,
+        "01a29b3f-9cbc-75bd-9d2b-cf142512302b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3f-9cbc-75bd-9d2b-cf142512302b/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3f-9cbc-75bd-9d2b-cf142512302b.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vendor/phpunit/phpunit.tar.gz"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vendor/phpunit/phpunit.tar.gz"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T00:55:56.797Z",
+        "uuid": "01a29b3f-5cd7-7222-b542-6abe0db0903e",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vendor/phpunit/phpunit.tar.gz"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vendor/phpunit/phpunit.tar.gz",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3f-5cd7-7222-b542-6abe0db0903e",
+      "_score": null,
+      "sort": [
+        1797900956797,
+        "01a29b3f-5cd7-7222-b542-6abe0db0903e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3f-5cd7-7222-b542-6abe0db0903e/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3f-5cd7-7222-b542-6abe0db0903e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vendor/phpunit/phpunit/LICENSE.rar"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vendor/phpunit/phpunit/LICENSE.rar"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T00:55:40.273Z",
+        "uuid": "01a29b3f-1c9e-7241-a035-61ad9fcf68bb",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vendor/phpunit/phpunit/LICENSE.rar"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/vendor/phpunit/phpunit/LICENSE.rar",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3f-1c9e-7241-a035-61ad9fcf68bb",
+      "_score": null,
+      "sort": [
+        1797900940273,
+        "01a29b3f-1c9e-7241-a035-61ad9fcf68bb"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3f-1c9e-7241-a035-61ad9fcf68bb/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3f-1c9e-7241-a035-61ad9fcf68bb.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/mailjet.7z"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/mailjet.7z"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T00:55:24.014Z",
+        "uuid": "01a29b3e-dcf5-751e-ae71-092c6cb619b6",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/mailjet.7z"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/mailjet.7z",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3e-dcf5-751e-ae71-092c6cb619b6",
+      "_score": null,
+      "sort": [
+        1797900924014,
+        "01a29b3e-dcf5-751e-ae71-092c6cb619b6"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3e-dcf5-751e-ae71-092c6cb619b6/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3e-dcf5-751e-ae71-092c6cb619b6.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor.zip"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor.zip"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:55:07.575Z",
+        "uuid": "01a29b3e-9ce1-745c-9fd0-242a94ab82c6",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor.zip"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor.zip",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3e-9ce1-745c-9fd0-242a94ab82c6",
+      "_score": null,
+      "sort": [
+        1797900907575,
+        "01a29b3e-9ce1-745c-9fd0-242a94ab82c6"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3e-9ce1-745c-9fd0-242a94ab82c6/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3e-9ce1-745c-9fd0-242a94ab82c6.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src/Util.zip"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src/Util.zip"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:54:51.658Z",
+        "uuid": "01a29b3e-5f3c-778a-94d4-d15c9285696e",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src/Util.zip"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit/src/Util.zip",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3e-5f3c-778a-94d4-d15c9285696e",
+      "_score": null,
+      "sort": [
+        1797900891658,
+        "01a29b3e-5f3c-778a-94d4-d15c9285696e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3e-5f3c-778a-94d4-d15c9285696e/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3e-5f3c-778a-94d4-d15c9285696e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit.tar.gz"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit.tar.gz"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:54:35.198Z",
+        "uuid": "01a29b3e-1f9f-7281-a922-7d0f45bd5a31",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit.tar.gz"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/vendor/phpunit/phpunit.tar.gz",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3e-1f9f-7281-a922-7d0f45bd5a31",
+      "_score": null,
+      "sort": [
+        1797900875198,
+        "01a29b3e-1f9f-7281-a922-7d0f45bd5a31"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3e-1f9f-7281-a922-7d0f45bd5a31/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3e-1f9f-7281-a922-7d0f45bd5a31.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/angular.7z"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net/angular.7z"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "time": "2026-12-22T00:54:14.255Z",
+        "uuid": "01a29b3d-cc1d-7041-af20-365b8feb045e",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/angular.7z"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1126,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001-westeurope-01.regional.azure-api.net/angular.7z",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001-westeurope-01.regional.azure-api.net",
+        "apexDomain": "regional.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3d-cc1d-7041-af20-365b8feb045e",
+      "_score": null,
+      "sort": [
+        1797900854255,
+        "01a29b3d-cc1d-7041-af20-365b8feb045e"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3d-cc1d-7041-af20-365b8feb045e/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3d-cc1d-7041-af20-365b8feb045e.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/simple.php"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/simple.php"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:51:39.612Z",
+        "uuid": "01a29b3b-700e-744f-8347-167f5cc6c415",
+        "url": "https://aeg-apim-prd-001.azure-api.net/simple.php"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/simple.php",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3b-700e-744f-8347-167f5cc6c415",
+      "_score": null,
+      "sort": [
+        1797900699612,
+        "01a29b3b-700e-744f-8347-167f5cc6c415"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3b-700e-744f-8347-167f5cc6c415/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3b-700e-744f-8347-167f5cc6c415.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/krs.php"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/krs.php"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:51:23.001Z",
+        "uuid": "01a29b3b-308f-71a8-bdf8-7eb17e9773d8",
+        "url": "https://aeg-apim-prd-001.azure-api.net/krs.php"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/krs.php",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3b-308f-71a8-bdf8-7eb17e9773d8",
+      "_score": null,
+      "sort": [
+        1797900683001,
+        "01a29b3b-308f-71a8-bdf8-7eb17e9773d8"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3b-308f-71a8-bdf8-7eb17e9773d8/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3b-308f-71a8-bdf8-7eb17e9773d8.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/gkmdbkoc.php"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/gkmdbkoc.php"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:51:07.273Z",
+        "uuid": "01a29b3a-f25d-741a-92e2-a43c25899bdd",
+        "url": "https://aeg-apim-prd-001.azure-api.net/gkmdbkoc.php"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/gkmdbkoc.php",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3a-f25d-741a-92e2-a43c25899bdd",
+      "_score": null,
+      "sort": [
+        1797900667273,
+        "01a29b3a-f25d-741a-92e2-a43c25899bdd"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3a-f25d-741a-92e2-a43c25899bdd/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3a-f25d-741a-92e2-a43c25899bdd.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/arcgis"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/arcgis"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:50:39.605Z",
+        "uuid": "01a29b3a-8431-7629-b464-d13dd8f4fdb0",
+        "url": "https://aeg-apim-prd-001.azure-api.net/arcgis"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/arcgis",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3a-8431-7629-b464-d13dd8f4fdb0",
+      "_score": null,
+      "sort": [
+        1797900639605,
+        "01a29b3a-8431-7629-b464-d13dd8f4fdb0"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3a-8431-7629-b464-d13dd8f4fdb0/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3a-8431-7629-b464-d13dd8f4fdb0.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/shell_cf9e3d567ad00792.jsp"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/shell_cf9e3d567ad00792.jsp"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:50:28.496Z",
+        "uuid": "01a29b3a-5af6-702f-949d-3578225be234",
+        "url": "https://aeg-apim-prd-001.azure-api.net/shell_cf9e3d567ad00792.jsp"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/shell_cf9e3d567ad00792.jsp",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3a-5af6-702f-949d-3578225be234",
+      "_score": null,
+      "sort": [
+        1797900628496,
+        "01a29b3a-5af6-702f-949d-3578225be234"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3a-5af6-702f-949d-3578225be234/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3a-5af6-702f-949d-3578225be234.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/assets/js/message.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/assets/js/message.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:50:22.648Z",
+        "uuid": "01a29b3a-44c3-763a-a569-2c97b17c5b9b",
+        "url": "https://aeg-apim-prd-001.azure-api.net/assets/js/message.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/assets/js/message.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3a-44c3-763a-a569-2c97b17c5b9b",
+      "_score": null,
+      "sort": [
+        1797900622648,
+        "01a29b3a-44c3-763a-a569-2c97b17c5b9b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3a-44c3-763a-a569-2c97b17c5b9b/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3a-44c3-763a-a569-2c97b17c5b9b.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:50:11.354Z",
+        "uuid": "01a29b3a-16ab-747c-80c2-44a451b665d1",
+        "url": "https://aeg-apim-prd-001.azure-api.net/ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/ecp/Current/exporttool/microsoft.exchange.ediscovery.exporttool.application",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3a-16ab-747c-80c2-44a451b665d1",
+      "_score": null,
+      "sort": [
+        1797900611354,
+        "01a29b3a-16ab-747c-80c2-44a451b665d1"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3a-16ab-747c-80c2-44a451b665d1/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3a-16ab-747c-80c2-44a451b665d1.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/js/qrcode_twint.js"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/js/qrcode_twint.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:50:06.363Z",
+        "uuid": "01a29b3a-0376-708e-a1d9-03192ab20b8c",
+        "url": "https://aeg-apim-prd-001.azure-api.net/js/qrcode_twint.js"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/js/qrcode_twint.js",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b3a-0376-708e-a1d9-03192ab20b8c",
+      "_score": null,
+      "sort": [
+        1797900606363,
+        "01a29b3a-0376-708e-a1d9-03192ab20b8c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b3a-0376-708e-a1d9-03192ab20b8c/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b3a-0376-708e-a1d9-03192ab20b8c.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "aeg-apim-prd-001.azure-api.net/ifdkgovb.php"
+        },
+        "page": {
+          "url": "aeg-apim-prd-001.azure-api.net/ifdkgovb.php"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "time": "2026-12-22T00:49:55.150Z",
+        "uuid": "01a29b39-d833-747e-ab2b-601ca3ecb76b",
+        "url": "https://aeg-apim-prd-001.azure-api.net/ifdkgovb.php"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 108,
+        "encodedDataLength": 492,
+        "requests": 2
+      },
+      "page": {
+        "country": "NL",
+        "ip": "20.13.41.108",
+        "apexDomainAgeDays": 1065,
+        "language": "en",
+        "mimeType": "application/json",
+        "url": "https://aeg-apim-prd-001.azure-api.net/ifdkgovb.php",
+        "tlsValidDays": 99,
+        "tlsAgeDays": 27,
+        "domainAgeDays": 1065,
+        "tlsValidFrom": "2026-11-24T03:59:16.000Z",
+        "domain": "aeg-apim-prd-001.azure-api.net",
+        "apexDomain": "aeg-apim-prd-001.azure-api.net",
+        "asnname": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+        "asn": "AS8075",
+        "tlsIssuer": "Microsoft TLS G2 RSA CA OCSP 04",
+        "status": "404"
+      },
+      "labels": [],
+      "_id": "01a29b39-d833-747e-ab2b-601ca3ecb76b",
+      "_score": null,
+      "sort": [
+        1797900595150,
+        "01a29b39-d833-747e-ab2b-601ca3ecb76b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29b39-d833-747e-ab2b-601ca3ecb76b/",
+      "screenshot": "https://urlscan.io/screenshots/01a29b39-d833-747e-ab2b-601ca3ecb76b.png"
+    }
+  ],
+  "total": 7711,
+  "took": 17,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

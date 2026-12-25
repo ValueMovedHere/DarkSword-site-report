@@ -1,0 +1,36 @@
+{
+ "generated_utc": "2026-12-25T16:08:00Z",
+ "note": "Root domains from WHOIS list whose base MX/TXT/NS records were not in the main target list (claims/subdomain-only hosts had been queried).",
+ "types": [
+  "A",
+  "AAAA",
+  "CNAME",
+  "NS",
+  "MX",
+  "TXT",
+  "SOA",
+  "CAA"
+ ],
+ "hosts": [
+  {
+   "name": "test6688.net",
+   "group": "extra_roots"
+  },
+  {
+   "name": "mncs01.com",
+   "group": "extra_roots"
+  },
+  {
+   "name": "walletc.me",
+   "group": "extra_roots"
+  },
+  {
+   "name": "zqykfz.cn",
+   "group": "extra_roots"
+  },
+  {
+   "name": "gklate.cn",
+   "group": "extra_roots"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+HTTP/2 302 
+date: Fri, 25 Dec 2026 15:59:09 GMT
+content-type: text/html
+location: https://rdap.verisign.com/com/v1/domain/scriptcachehub.com
+access-control-allow-origin: *
+server: cloudflare
+expires: Sat, 26 Dec 2026 03:59:09 GMT
+cache-control: public, max-age=28800
+referrer-policy: origin
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+via: 1.1 fly.io, 1.1 fly.io
+fly-request-id: 01MAPYTW2ZXQG3RQQQ9V8JCNNE-nrt
+cf-cache-status: MISS
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ZgcRMgMzcZttSJNQujM4Xmfnj62U7xkIvuTO4f30Euue5hzqA0DfSj2pb0Jm6tr9%2BE55tUNArikUtCDqEvZ2qK2uYqvMkcY%2BOPKd1%2BtT3pHXMFBtlu2u0o0rNb0qolrlqKaBJavGuA%3D%3D"}]}
+cf-ray: a6f90d1f5b703947-HKG
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 200 OK
+Content-Length: 2605
+Content-Type: application/rdap+json
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+

@@ -1,0 +1,191 @@
+{
+ "collected_utc": "2026-12-25T15:47:53.070753+00:00",
+ "source": "https://internetdb.shodan.io/<ip>",
+ "results": {
+  "156.225.81.133": {
+   "http_status": 200,
+   "json": {
+    "cpes": [
+     "cpe:/a:openresty:openresty",
+     "cpe:/a:f5:nginx"
+    ],
+    "hostnames": [
+     "www.66219zy.vip",
+     "www.biying-ai.com",
+     "www.66878zy.vip",
+     "66219dh.com",
+     "nsdj.dljfuyb8jnbbakdn.app",
+     "66878kjkj.com",
+     "6049zy.app",
+     "www.tk88567kj.com",
+     "biying-ai.com",
+     "wwww.tk67888kj.com",
+     "www.66219dh.com",
+     "66878zy.com",
+     "www.66219zy.com",
+     "shunzi.wanke-ai.com",
+     "m.tk67888kj.com",
+     "www.6049zy.app",
+     "884949.vip",
+     "66878zy.vip",
+     "www.66878zy.com",
+     "ffiutyruypff88497.baidusogouyahu.app",
+     "baidusogouyahu.app",
+     "baidusoso.tk67888kj.com",
+     "wwww.tk88567kj.com",
+     "www.66878dh.com",
+     "admin.tk88567kj.com",
+     "www.66878kjkj.com",
+     "66219zy.com",
+     "wanke-ai.com",
+     "66878dh.com",
+     "tk67888kj.com",
+     "www.884949.vip",
+     "baidusogou.tk88567kj.com",
+     "49215qita.6049zy.app",
+     "wwww.66878kjkj.com",
+     "www.wanke-ai.com",
+     "www.tk67888kj.com",
+     "tk88567kj.com",
+     "66219zy.vip",
+     "baidu.66878kjkj.com",
+     "dljfuyb8jnbbakdn.app"
+    ],
+    "ip": "156.225.81.133",
+    "ports": [
+     80,
+     443,
+     5432,
+     5995,
+     7302
+    ],
+    "tags": [
+     "pqc",
+     "self-signed"
+    ],
+    "vulns": []
+   }
+  },
+  "64.32.9.195": {
+   "http_status": 200,
+   "json": {
+    "cpes": [
+     "cpe:/a:pureftpd:pure-ftpd",
+     "cpe:/a:f5:nginx"
+    ],
+    "hostnames": [
+     "customer.sharktech.net"
+    ],
+    "ip": "64.32.9.195",
+    "ports": [
+     21,
+     80,
+     161,
+     443
+    ],
+    "tags": [
+     "self-signed"
+    ],
+    "vulns": []
+   }
+  },
+  "170.178.180.235": {
+   "http_status": 200,
+   "json": {
+    "cpes": [
+     "cpe:/a:pureftpd:pure-ftpd",
+     "cpe:/a:openbsd:openssh:9.9",
+     "cpe:/a:f5:nginx"
+    ],
+    "hostnames": [
+     "slot5.whateverwhen.com"
+    ],
+    "ip": "170.178.180.235",
+    "ports": [
+     21,
+     22,
+     80,
+     161,
+     443,
+     6556
+    ],
+    "tags": [
+     "self-signed"
+    ],
+    "vulns": [
+     "CVE-2026-106583",
+     "CVE-2026-35414",
+     "CVE-2026-123158",
+     "CVE-2026-73283",
+     "CVE-2026-106555",
+     "CVE-2026-59998",
+     "CVE-2025-32728",
+     "CVE-2026-59995",
+     "CVE-2008-3844",
+     "CVE-2007-2768",
+     "CVE-2026-73281",
+     "CVE-2026-106587",
+     "CVE-2025-26466",
+     "CVE-2026-35388",
+     "CVE-2023-51767",
+     "CVE-2026-106582",
+     "CVE-2026-106585",
+     "CVE-2026-59996",
+     "CVE-2026-59997",
+     "CVE-2026-106584",
+     "CVE-2026-60002",
+     "CVE-2026-59999",
+     "CVE-2026-60000",
+     "CVE-2026-106553",
+     "CVE-2025-26465",
+     "CVE-2026-106552",
+     "CVE-2026-60001",
+     "CVE-2026-106586",
+     "CVE-2026-73282",
+     "CVE-2026-35385",
+     "CVE-2026-35387"
+    ]
+   }
+  },
+  "47.76.127.217": {
+   "http_status": 404,
+   "json": {
+    "detail": "No information available"
+   }
+  },
+  "47.91.170.222": {
+   "http_status": 200,
+   "json": {
+    "cpes": [],
+    "hostnames": [
+     "inbounds.trafficmanager.net"
+    ],
+    "ip": "47.91.170.222",
+    "ports": [
+     80
+    ],
+    "tags": [
+     "cloud"
+    ],
+    "vulns": []
+   }
+  },
+  "8.218.208.240": {
+   "http_status": 200,
+   "json": {
+    "cpes": [],
+    "hostnames": [
+     "paysdk.baidu.com"
+    ],
+    "ip": "8.218.208.240",
+    "ports": [
+     80
+    ],
+    "tags": [
+     "cloud"
+    ],
+    "vulns": []
+   }
+  }
+ }
+}

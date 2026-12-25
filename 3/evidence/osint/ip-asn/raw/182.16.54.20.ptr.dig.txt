@@ -1,0 +1,11 @@
+# queried_at_utc=2026-12-25T15:48:20Z cmd=dig @1.1.1.1 -x 182.16.54.20
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 59026
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; AUTHORITY SECTION:
+54.16.182.in-addr.arpa.	86400	IN	SOA	ns1.simcentric.com. sysadmin.simcentric.com. 2025061900 3600 7200 1209600 86400
+
+

@@ -1,0 +1,54 @@
+{
+  "obs_id": "favicon_zgg77_com",
+  "timestamp_utc": "2026-12-25T15:54:17Z",
+  "timestamp_utc_end": "2026-12-25T15:54:19Z",
+  "url": "https://zgg77.com/favicon.ico",
+  "status": 301,
+  "headers": {
+    "date": [
+      "Fri, 25 Dec 2026 15:54:19 GMT"
+    ],
+    "content-type": [
+      "text/html"
+    ],
+    "location": [
+      "https://www.zgg77.com/favicon.ico"
+    ],
+    "server": [
+      "cloudflare"
+    ],
+    "cache-control": [
+      "max-age=14400"
+    ],
+    "cf-cache-status": [
+      "EXPIRED"
+    ],
+    "report-to": [
+      "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5XuC41136nbppB0kM0BPabERHNHyShtd%2BdrMSii6EEDU%2FAQ7r10js9cnZwMDTu%2F9Bpiwq2KXVgnhKCzZx01y8M3MrX8IgCiTUfoS2jnODO8KvpkWwn1j%2BfCWzGA%3D\"}]}"
+    ],
+    "nel": [
+      "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+    ],
+    "cf-ray": [
+      "a6f9060dcdab8607-HKG"
+    ],
+    "alt-svc": [
+      "h3=\":443\"; ma=86400"
+    ]
+  },
+  "headers_file": "3/evidence/http/lure/headers/favicon_zgg77_com.hdr",
+  "body_file": "3/evidence/http/lure/favicon/favicon_zgg77_com.html",
+  "content_type": "text/html",
+  "size": 162,
+  "hashes": {
+    "sha256": "9e17cb15dd75bbbd5dbb984eda674863c3b10ab72613cf8a39a00c3e11a8492a",
+    "md5": "4f8e702cc244ec5d4de32740c0ecbd97",
+    "size": 162,
+    "mmh3_shodan": 340187348,
+    "mmh3_shodan_unsigned": 340187348,
+    "b64_len": 219
+  },
+  "curl_rc": 0,
+  "curl_stderr": "",
+  "notes": "default /favicon.ico"
+}

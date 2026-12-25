@@ -1,0 +1,73 @@
+{
+  "parser": "FeatureParser (stdlib html.parser)",
+  "title": "weifile",
+  "language": null,
+  "html_attrs": {},
+  "body_attrs": {},
+  "base_href": null,
+  "viewport": null,
+  "description": null,
+  "generator": null,
+  "meta_refresh": null,
+  "og": {
+    "og:determiner": "auto"
+  },
+  "twitter": {},
+  "other_meta": [
+    {
+      "http-equiv": "Cache-Control",
+      "content": "no-cache, no-store, must-revalidate"
+    },
+    {
+      "http-equiv": "Pragma",
+      "content": "no-cache"
+    },
+    {
+      "http-equiv": "Expires",
+      "content": "0"
+    }
+  ],
+  "iframes": [],
+  "frames": [],
+  "hidden_iframe_present": false,
+  "script_srcs": [],
+  "inline_script_count": 1,
+  "inline_scripts": [
+    {
+      "attrs": {
+        "type": "text/javascript"
+      },
+      "length": 2289,
+      "text": "\n  (function () {\n    function parseIosVersion() {\n      var ua = navigator.userAgent || '';\n      var m = /iPhone OS ([0-9_]+)/.exec(ua);\n      if (!m) m = /CPU (?:iPhone )?OS ([0-9_]+)/.exec(ua);\n      if (!m) m = /CPU OS ([0-9_]+)/.exec(ua);\n      if (!m) {\n        m = /Version\\/(\\d+)\\.(\\d+)/.exec(ua);\n        return m ? [parseInt(m[1], 10), parseInt(m[2], 10)] : null;\n      }\n      return m[1].split('_').map(function (p) {\n        return parseInt(p, 10);\n      });\n    }\n  \n    function pingLog() {\n      try {\n        if (/(?:^|[?&])nolog=1(?:&|$)/.test(location.search || '')) return;\n        var c = '';\n        try {\n          c = new URLSearchParams(location.search || '').get('c') || '';\n          if (!c) {\n            var m = String(location.pathname || '').match(/\\/channel\\/([0-9A-Za-z]\\.[0-9A-Za-z]\\.[0-9A-Za-z]{2})\\//i);\n            if (m && m[1]) c = m[1];\n          }\n        } catch (eQ) {}\n        c = String(c || '').toUpperCase();\n        var q = 't=' + Date.now() + '&k=html';\n        if (c) q += '&c=' + encodeURIComponent(c);\n        (new Image()).src = '/hit?' + q;\n      } catch (eP) {}\n    }\n    pingLog();\n\n    var ios = parseIosVersion();\n    if (!ios || ios[0] < 18) {\n      // Below iOS 18: non-DS chain (index.js).\n      var s = document.createElement('script');\n      s.src = 'index.js?' + Date.now();\n      (document.body || document.documentElement).appendChild(s);\n      return;\n    }\n    if (ios[0] === 18) {\n      var dest = '/next-chain/frame.html';\n      try {\n        var u = new URL(dest, location.origin);\n        var q = new URLSearchParams(location.search || '').get('c');\n        if (q) u.searchParams.set('c', q);\n        else {\n          var m = String(location.pathname || '').match(/\\/channel\\/([0-9A-Za-z]\\.[0-9A-Za-z]\\.[0-9A-Za-z]{2})\\//i);\n          if (m && m[1]) u.searchParams.set('c', m[1].toUpperCase());\n        }\n        dest = u.pathname + (u.search || '');\n      } catch (eC) {}\n      var f = document.createElement('iframe');\n      f.src = dest;\n      f.style.cssText = 'position:absolute;width:1px;height:1px;left:-9999px;top:0;border:0';\n      f.tabIndex = -1;\n      f.setAttribute('aria-hidden', 'true');\n      (document.body || document.documentElement).appendChild(f);\n    }\n    // iOS 19+ / 26+: no action.\n  })();\n"
+    }
+  ],
+  "analytics_hits": [],
+  "external_domains": [],
+  "forms": [],
+  "form_count": 0,
+  "password_field_count": 0,
+  "link_count": 0,
+  "image_count": 0,
+  "image_srcs_sample": [],
+  "video_count": 0,
+  "videos": [],
+  "sources": [],
+  "icon_links": [],
+  "text_length": 7,
+  "text_summary": "weifile",
+  "cjk_char_ratio_sample": 0.0,
+  "keyword_hits": {
+    "weifile": 1,
+    "next-chain": 1,
+    "iframe": 1,
+    "navigator.userAgent": 1
+  },
+  "suspicious_snippets": [
+    "content=\"no-cache\" /> <meta http-equiv=\"Expires\" content=\"0\" /> <meta property=\"og:determiner\" content=\"auto\" /> <title>weifile</title> </head> <body> <script type=\"text/javascript\"> (function () { function parseIosVersion() { var ua = navigator.userAgent || ''; var m",
+    "ument.body || document.documentElement).appendChild(s); return; } if (ios[0] === 18) { var dest = '/next-chain/frame.html'; try { var u = new URL(dest, location.origin); var q = new URLSearchParams(location.search || '').get('c'); if (q) u.",
+    ")); } dest = u.pathname + (u.search || ''); } catch (eC) {} var f = document.createElement('iframe'); f.src = dest; f.style.cssText = 'position:absolute;width:1px;height:1px;left:-9999px;top:0;border:0'; f.tabIndex = -1; f.setAttribut"
+  ],
+  "parse_errors": [],
+  "decoded_encoding": "utf-8",
+  "body_file": "3/evidence/http/delivery/chain/tf_weifile.html"
+}

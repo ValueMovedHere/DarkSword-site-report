@@ -1,0 +1,42 @@
+[
+	{
+		"id": "18381605115",
+		"tbs_sha256": "bb30448c3f8240c23682465137ef1af7da5ae1724949a6e37e94bd4b417d13cc",
+		"cert_sha256": "fcb85b4422ee1bdf38ae57321e20cdd83714b82c2dd576a1f7b72d1e3220ab67",
+		"dns_names": [
+			"*.hsykfz.cn",
+			"hsykfz.cn"
+		],
+		"pubkey_sha256": "bbc63d633403fa5fe2907f59257883f105e25f64f63b817b4c677d2acb212d3f",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-11-14T19:48:40Z",
+		"not_after": "2027-02-12T19:48:39Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18991941118",
+		"tbs_sha256": "842a5f48023827d0dc44d629c3c2c605b5171424f9478e4987120dc87f36dc04",
+		"cert_sha256": "caafca424f3c540a1f143a265f47e2306311816e5203d7867c1671c5113dd899",
+		"dns_names": [
+			"*.hsykfz.cn",
+			"hsykfz.cn"
+		],
+		"pubkey_sha256": "c1ae1a201f7d00d61c32f8dc7c603e5a5e1b5d7f5d219589ac9b3ab545650971",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-12-13T09:46:28Z",
+		"not_after": "2027-03-13T09:46:27Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

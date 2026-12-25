@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>三方聊天工具｜简象限客户沟通与跟进</title>
+    <meta
+      name="description"
+      content="简象限是面向销售与商务团队的三方聊天工具。单聊群聊可追溯，客户档案自动关联，跟进提醒嵌在对话里。支持 Windows 与 macOS 客户端下载。"
+    />
+    <meta
+      name="keywords"
+      content="三方聊天工具,简象限,客户沟通,即时聊天,客户管理,CRM,销售跟进,Windows客户端,macOS客户端"
+    />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="author" content="简象限" />
+    <meta name="applicable-device" content="pc,mobile" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="renderer" content="webkit" />
+    <meta http-equiv="Cache-Control" content="no-transform" />
+    <link rel="canonical" href="./" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="简象限" />
+    <meta property="og:title" content="三方聊天工具｜简象限客户沟通与跟进" />
+    <meta
+      property="og:description"
+      content="简象限是面向销售与商务团队的三方聊天工具。聊天可追溯，客户有档案，跟进有提醒。"
+    />
+    <meta property="og:image" content="./logo.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="三方聊天工具｜简象限客户沟通与跟进" />
+    <meta
+      name="twitter:description"
+      content="简象限是面向销售与商务团队的三方聊天工具。聊天可追溯，客户有档案，跟进有提醒。"
+    />
+    <meta name="twitter:image" content="./logo.png" />
+    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
+    <link rel="icon" type="image/png" href="./logo.png" />
+    <link rel="apple-touch-icon" href="./logo.png" />
+    <meta name="theme-color" content="#0a5953" />
+    <meta name="application-name" content="简象限" />
+    <meta name="apple-mobile-web-app-title" content="简象限" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "简象限",
+            "email": "jianxiangxianmange@worker163.com",
+            "logo": "./logo.png",
+            "description": "三方聊天工具，面向销售与商务团队的客户沟通与跟进"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "简象限",
+            "alternateName": "三方聊天工具",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "三方聊天工具",
+            "operatingSystem": "Windows, macOS",
+            "description": "简象限是三方聊天工具，即时沟通与客户管理一体，聊天可追溯，客户有档案，跟进有提醒。",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "CNY"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "简象限是什么三方聊天工具？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "简象限是给销售、商务和小团队用的三方聊天工具，把即时沟通和客户管理放在同一个客户端里。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "三方聊天工具支持哪些系统？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "简象限提供 Windows 10、Windows 11 客户端，以及 macOS 的 Apple 芯片与 Intel 安装包。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "三方聊天工具和普通聊天软件有什么不同？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "普通聊天停在消息本身。简象限会把会话关联客户档案、群权限和跟进提醒，方便交接和复盘。"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./support-float.css" />
+    <script>
+      (function () {
+        if (!location.origin || location.origin === "null") return;
+        var canon = document.querySelector('link[rel="canonical"]');
+        if (canon) canon.href = new URL(canon.getAttribute("href"), location.href).href;
+        ["og:image", "twitter:image"].forEach(function (name) {
+          var el = document.querySelector(
+            'meta[property="' + name + '"], meta[name="' + name + '"]'
+          );
+          if (!el || !el.getAttribute("content")) return;
+          el.setAttribute("content", new URL(el.getAttribute("content"), location.href).href);
+        });
+        var ogUrl = document.querySelector('meta[property="og:url"]');
+        if (!ogUrl) {
+          ogUrl = document.createElement("meta");
+          ogUrl.setAttribute("property", "og:url");
+          document.head.appendChild(ogUrl);
+        }
+        ogUrl.setAttribute("content", canon ? canon.href : location.href);
+        var ld = document.querySelector('script[type="application/ld+json"]');
+        if (!ld) return;
+        try {
+          var data = JSON.parse(ld.textContent);
+          var page = canon ? canon.href : location.href;
+          var logo = new URL("./logo.png", location.href).href;
+          (data["@graph"] || [data]).forEach(function (node) {
+            node.url = page;
+            if ("logo" in node) node.logo = logo;
+          });
+          ld.textContent = JSON.stringify(data);
+        } catch (err) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path d="M4 5h16v10H7l-3 3V5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path d="M12 3l7 3v5c0 5-3.4 8.4-7 10-3.6-1.6-7-5-7-10V6l7-3z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      </symbol>
+      <symbol id="i-database" viewBox="0 0 24 24">
+        <ellipse cx="12" cy="6" rx="7" ry="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M5 6v8c0 1.7 3.1 3 7 3s7-1.3 7-3V6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      </symbol>
+      <symbol id="i-task" viewBox="0 0 24 24">
+        <rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M8 12l2.5 2.5L16 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-users" viewBox="0 0 24 24">
+        <circle cx="9" cy="9" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <circle cx="16.5" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M4 18c.7-2.2 2.8-3.5 5-3.5s4.3 1.3 5 3.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      </symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24">
+        <rect x="3" y="7" width="18" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M9 7V5.8C9 4.8 9.8 4 10.8 4h2.4c1 0 1.8.8 1.8 1.8V7" fill="none" stroke="currentColor" stroke-width="1.8"/>
+      </symbol>
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <path d="M12 4v10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M8.5 10.5L12 14l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M5 19h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-graph" viewBox="0 0 24 24">
+        <path d="M4 18h16" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M6 15l3-4 3 2 5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </symbol>
+    </svg>
+
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="./" aria-label="简象限首页">
+          <img class="brand-logo" src="./logo.png" width="36" height="36" alt="" />
+          <span class="brand-name">简象限</span>
+        </a>
+        <nav class="menu" aria-label="主导航">
+          <a href="#features">产品功能</a>
+          <a href="#third-party">三方聊天</a>
+          <a href="#scenarios">使用场景</a>
+          <a href="#downloads">客户端下载</a>
+          <a href="#contact">联系我们</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="false" aria-label="切换动效">
+            <span class="motion-toggle-track" aria-hidden="true"><i class="motion-toggle-knob"></i></span>
+            <span class="motion-toggle-text" id="motionToggleText">动效开启</span>
+          </button>
+          <a class="btn btn-primary" href="#downloads">下载客户端</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-plane" aria-hidden="true">
+          <img class="hero-mark" src="./logo.png" alt="" />
+          <div class="hero-orbit"></div>
+        </div>
+        <div class="container hero-inner">
+          <p class="hero-brand">简象限</p>
+          <h1>三方聊天工具</h1>
+          <p class="hero-sub">
+            客户沟通，有迹可循。简象限把聊天、客户档案、群权限和跟进提醒收成四块工作台，销售与商务不用在多个窗口之间来回切换。
+          </p>
+          <ul class="quadrant-legend" aria-label="四块工作台">
+            <li><i class="swatch swatch-chat"></i>沟通</li>
+            <li><i class="swatch swatch-file"></i>档案</li>
+            <li><i class="swatch swatch-lock"></i>权限</li>
+            <li><i class="swatch swatch-done"></i>跟进</li>
+          </ul>
+          <div class="cta-group">
+            <a class="btn btn-primary btn-lg" href="./downloads/windows.html">下载 Windows</a>
+            <a class="btn btn-ghost btn-lg" href="./downloads/macos.html">下载 macOS</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section demo-section" aria-label="产品演示">
+        <div class="container demo-layout">
+          <div class="demo-copy">
+            <p class="kicker">产品一眼看懂</p>
+            <h2>聊天在发生，客户资料同步在沉淀</h2>
+            <p>
+              群内角色分明，消息可回溯，跟进提醒自动落下——沟通不再散落各处。
+            </p>
+            <ul class="check-list">
+              <li>会话与客户档案自动关联</li>
+              <li>管理员 / 成员 / 访客权限分级</li>
+              <li>待办提醒嵌在对话流程里</li>
+            </ul>
+          </div>
+
+          <div class="demo-stage">
+            <article class="chat-panel" id="demoPanel">
+              <div class="chat-head">
+                <div>
+                  <strong>客户沟通群</strong>
+                  <span class="chat-meta">今日跟进 · 张先生</span>
+                </div>
+                <div class="role-chips">
+                  <span class="role-chip active" data-role="admin">管理员</span>
+                  <span class="role-chip" data-role="member">成员</span>
+                  <span class="role-chip" data-role="visitor">访客</span>
+                </div>
+              </div>
+              <div class="chat-stream" id="chatStream" aria-live="polite"></div>
+              <div class="typing-row" id="typingRow">
+                <span>正在输入</span>
+                <span class="typing-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              </div>
+              <div class="todo-tip" id="followupTip">跟进提醒：明天 10:00 回访</div>
+              <aside class="customer-card" id="customerCard" aria-hidden="true">
+                <h4>客户信息</h4>
+                <p><strong>姓名：</strong>张先生</p>
+                <p><strong>标签：</strong>高意向 / 企业客户</p>
+                <p><strong>最近跟进：</strong>今天 17:40</p>
+              </aside>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker">四象限</p>
+            <h2>一块工作台，四件事同时在线</h2>
+            <p>沟通、档案、权限、跟进摊开在同一块板上，协作不再散。</p>
+          </div>
+
+          <div class="capability-grid">
+            <article class="capability">
+              <span class="capability-num">01</span>
+              <div class="capability-icon"><svg><use href="#i-chat"></use></svg></div>
+              <h3>聊天即客户管理</h3>
+              <p>沟通内容自动沉淀为客户记录，交接少丢信息，跟进不断档。</p>
+            </article>
+            <article class="capability">
+              <span class="capability-num">02</span>
+              <div class="capability-icon"><svg><use href="#i-database"></use></svg></div>
+              <h3>档案跟着会话走</h3>
+              <p>群公告、标签、归属关系一目了然，历史上下文随时可查。</p>
+            </article>
+            <article class="capability">
+              <span class="capability-num">03</span>
+              <div class="capability-icon"><svg><use href="#i-shield"></use></svg></div>
+              <h3>群组权限精细化</h3>
+              <p>管理员、成员、访客分级配置，发言与查看范围按需管控。</p>
+            </article>
+            <article class="capability">
+              <span class="capability-num">04</span>
+              <div class="capability-icon"><svg><use href="#i-task"></use></svg></div>
+              <h3>跟进自动化</h3>
+              <p>对话里快速建待办与提醒，客户状态实时更新，执行更闭环。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section feature-showcase">
+        <div class="container stack">
+          <article class="feature-row">
+            <div class="feature-copy">
+              <p class="kicker">智能沟通</p>
+              <h2>沟通即数据，聊天即沉淀</h2>
+              <p>单聊、群聊都能挂上客户档案，每一次对话都服务下一次转化。</p>
+              <ul class="check-list">
+                <li>会话记录可追溯</li>
+                <li>客户信息自动关联</li>
+                <li>历史上下文可检索</li>
+              </ul>
+            </div>
+            <div class="feature-ui" aria-hidden="true">
+              <div class="mock mock-chat">
+                <div class="mock-bar">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mock-line short"></div>
+                <div class="mock-bubble left">需求已确认，明天出报价</div>
+                <div class="mock-bubble right">好的，同步一下交付周期</div>
+                <div class="mock-tag">已写入客户档案</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-row reverse">
+            <div class="feature-copy">
+              <p class="kicker">群组管理</p>
+              <h2>比普通聊天工具更专业、更可控</h2>
+              <p>按客户建群，角色与权限并行，协同效率与安全边界一起抬升。</p>
+              <ul class="check-list">
+                <li>角色权限分级</li>
+                <li>群公告与标签体系</li>
+                <li>客户归属关系清晰</li>
+              </ul>
+            </div>
+            <div class="feature-ui" aria-hidden="true">
+              <div class="mock mock-roles">
+                <div class="mock-role active">管理员 · 全量权限</div>
+                <div class="mock-role">成员 · 发言与查看</div>
+                <div class="mock-role muted">访客 · 只读浏览</div>
+                <div class="mock-note">群公告 · 本周报价节点已更新</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-row">
+            <div class="feature-copy">
+              <p class="kicker">生命周期</p>
+              <h2>从线索到成交，全程留轨迹</h2>
+              <p>客户信息结构化沉淀，跟进记录与提醒护航，阶段状态随时可见。</p>
+              <ul class="check-list">
+                <li>客户卡片结构化</li>
+                <li>跟进时间线可视化</li>
+                <li>状态阶段一目了然</li>
+              </ul>
+            </div>
+            <div class="feature-ui" aria-hidden="true">
+              <div class="mock mock-pipeline">
+                <div class="pipe-step done">线索</div>
+                <div class="pipe-step done">沟通</div>
+                <div class="pipe-step current">报价</div>
+                <div class="pipe-step">成交</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="scenarios" class="section scenarios">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker">适用人群</p>
+            <h2>谁在用简象限</h2>
+            <p>覆盖销售、商务协作与轻量团队的日常节奏。</p>
+          </div>
+          <div class="scenario-list">
+            <article class="scenario">
+              <div class="scenario-icon"><svg><use href="#i-briefcase"></use></svg></div>
+              <h3>销售团队</h3>
+              <p>统一沟通与客户口径，降低交接成本，签单节奏更稳。</p>
+            </article>
+            <article class="scenario">
+              <div class="scenario-icon"><svg><use href="#i-chat"></use></svg></div>
+              <h3>自由职业者</h3>
+              <p>把零散对话收成结构化客户资产，轻量却专业。</p>
+            </article>
+            <article class="scenario">
+              <div class="scenario-icon"><svg><use href="#i-users"></use></svg></div>
+              <h3>小型公司</h3>
+              <p>低成本搭起「沟通 + CRM」流程，快速把协作标准化。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="third-party" class="section third-party">
+        <div class="container">
+          <div class="section-head">
+            <p class="kicker">三方聊天工具</p>
+            <h2>团队为什么改用三方聊天工具</h2>
+            <p>
+              客户消息如果留在个人账号里，人一换、会话就断。三方聊天工具把对话从私人聊天里拆出来，按客户建群、按角色分权限，并把每次沟通沉淀成可以检索的客户记录。
+            </p>
+          </div>
+          <div class="scenario-list">
+            <article class="scenario">
+              <div class="scenario-icon"><svg><use href="#i-chat"></use></svg></div>
+              <h3>会话和客户在一起</h3>
+              <p>单聊、群聊都能挂上客户档案，历史上下文随时可查，交接不用再翻聊天记录。</p>
+            </article>
+            <article class="scenario">
+              <div class="scenario-icon"><svg><use href="#i-shield"></use></svg></div>
+              <h3>权限按角色分开</h3>
+              <p>管理员、成员、访客分级配置，发言和查看范围按群控制，协作边界更清楚。</p>
+            </article>
+            <article class="scenario">
+              <div class="scenario-icon"><svg><use href="#i-task"></use></svg></div>
+              <h3>跟进写进对话里</h3>
+              <p>待办和回访提醒嵌在聊天流程中，客户阶段看得见，执行不靠个人记忆。</p>
+            </article>
+          </div>
+          <div class="faq-list">
+            <article>
+              <h3>简象限是什么三方聊天工具？</h3>
+              <p>简象限是给销售、商务和小团队用的三方聊天工具，把即时沟通和客户管理放在同一个客户端里。</p>
+            </article>
+            <article>
+              <h3>三方聊天工具支持哪些系统？</h3>
+              <p>提供 Windows 10、Windows 11 客户端，以及 macOS 的 Apple 芯片与 Intel 安装包。</p>
+            </article>
+            <article>
+              <h3>和普通聊天软件有什么不同？</h3>
+              <p>普通聊天停在消息本身。简象限会把会话关联客户档案、群权限和跟进提醒，方便交接和复盘。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="downloads" class="section downloads">
+        <div class="container">
+          <div class="section-head light">
+            <p class="kicker">客户端</p>
+            <h2>下载即用，快速接入团队协作</h2>
+            <p>支持 Windows 与 macOS，安装后即可开聊、建档、跟进。</p>
+          </div>
+          <div class="download-row">
+            <a class="download-tile" href="./downloads/windows.html">
+              <span class="download-os">Windows</span>
+              <strong>Windows 客户端</strong>
+              <span>适配 Windows 10 / 11，支持团队部署与更新</span>
+              <span class="download-cta">打开下载页 →</span>
+            </a>
+            <a class="download-tile" href="./downloads/macos.html">
+              <span class="download-os">macOS</span>
+              <strong>macOS 客户端</strong>
+              <span>Apple 芯片与 Intel 安装包分列，按机型选择</span>
+              <span class="download-cta">打开下载页 →</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section closing">
+        <div class="container closing-inner">
+          <h2>让沟通有记录，让客户有轨迹</h2>
+          <p>
+            简象限把每一次对话变成可管理、可复盘、可增长的客户资产，决策更稳，执行更快，转化更高。
+          </p>
+          <div class="cta-group">
+            <a class="btn btn-primary btn-lg" href="./downloads/windows.html">下载 Windows</a>
+            <a class="btn btn-secondary btn-lg" href="./downloads/macos.html">下载 macOS</a>
+          </div>
+          <p class="contact-mail">
+            商务合作与支持：
+            <a href="mailto:jianxiangxian@worker163.com">jianxiangxian@worker163.com</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>简象限</strong>
+          <p>三方聊天工具，客户沟通有迹可循</p>
+        </div>
+        <nav aria-label="底部导航">
+          <a href="#features">产品功能</a>
+          <a href="#third-party">三方聊天</a>
+          <a href="#scenarios">使用场景</a>
+          <a href="#downloads">客户端下载</a>
+          <a href="#contact">联系我们</a>
+        </nav>
+      </div>
+      <div class="container copyright">© 2026 简象限 All Rights Reserved.</div>
+    </footer>
+
+    <script>
+      (function () {
+        const stream = document.getElementById("chatStream");
+        const typingRow = document.getElementById("typingRow");
+        const followupTip = document.getElementById("followupTip");
+        const customerCard = document.getElementById("customerCard");
+        const roleChips = Array.from(document.querySelectorAll(".role-chip"));
+        const motionToggle = document.getElementById("motionToggle");
+        const motionToggleText = document.getElementById("motionToggleText");
+        const MOTION_KEY = "jianxiangxian-motion";
+        let shouldAnimate = true;
+        let loopVersion = 0;
+
+        if (!stream || !typingRow || !followupTip || !customerCard || !motionToggle || !motionToggleText) return;
+
+        const messages = [
+          { side: "left", text: "今天确认一下需求细节，明天给您报价。", meta: true },
+          { side: "right", text: "好的，麻烦同步交付周期。", meta: false },
+          { side: "tip", text: "已自动同步至客户档案 · 张先生", meta: false },
+        ];
+
+        const roleSteps = ["admin", "member", "visitor", "admin"];
+        let roleIndex = 0;
+
+        function delay(ms) {
+          return new Promise((resolve) => window.setTimeout(resolve, ms));
+        }
+
+        function setRole(role) {
+          roleChips.forEach((chip) => {
+            chip.classList.toggle("active", chip.dataset.role === role);
+            chip.classList.toggle("switching", chip.dataset.role === role);
+          });
+          window.setTimeout(() => {
+            roleChips.forEach((chip) => chip.classList.remove("switching"));
+          }, 320);
+        }
+
+        function showCustomerCard() {
+          customerCard.classList.add("show");
+          customerCard.setAttribute("aria-hidden", "false");
+        }
+
+        function hideCustomerCard() {
+          customerCard.classList.remove("show");
+          customerCard.setAttribute("aria-hidden", "true");
+        }
+
+        function createBubble(message, index, animated) {
+          const el = document.createElement("div");
+          el.className = "chat-bubble " + message.side + (animated ? " entering" : "");
+          if (animated) {
+            el.style.animationDelay = `${0.22 + index * 0.34}s`;
+          }
+          el.textContent = message.text;
+          if (message.meta) {
+            el.classList.add("crm-hover-target");
+            el.addEventListener("mouseenter", showCustomerCard);
+            el.addEventListener("mouseleave", hideCustomerCard);
+            el.addEventListener("click", function () {
+              customerCard.classList.toggle("show");
+            });
+          }
+          return el;
+        }
+
+        function renderStaticState() {
+          stream.innerHTML = "";
+          typingRow.classList.remove("show");
+          messages.forEach((msg, index) => {
+            stream.appendChild(createBubble(msg, index, false));
+          });
+          setRole("admin");
+          hideCustomerCard();
+          followupTip.classList.add("show");
+        }
+
+        async function playLoop() {
+          const currentVersion = ++loopVersion;
+          while (true) {
+            if (!shouldAnimate || currentVersion !== loopVersion) return;
+            hideCustomerCard();
+            stream.innerHTML = "";
+            typingRow.classList.add("show");
+            followupTip.classList.remove("show");
+
+            await delay(520);
+            if (!shouldAnimate || currentVersion !== loopVersion) return;
+            typingRow.classList.remove("show");
+
+            messages.forEach((msg, index) => {
+              stream.appendChild(createBubble(msg, index, true));
+            });
+
+            setRole(roleSteps[roleIndex % roleSteps.length]);
+            roleIndex += 1;
+
+            await delay(1850);
+            if (!shouldAnimate || currentVersion !== loopVersion) return;
+            showCustomerCard();
+
+            await delay(1600);
+            if (!shouldAnimate || currentVersion !== loopVersion) return;
+            hideCustomerCard();
+            followupTip.classList.add("show");
+
+            await delay(2600);
+            if (!shouldAnimate || currentVersion !== loopVersion) return;
+            followupTip.classList.remove("show");
+            await delay(560);
+          }
+        }
+
+        const reduceMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+        function syncMotionUI() {
+          document.body.classList.toggle("motion-off", !shouldAnimate);
+          motionToggle.setAttribute("aria-pressed", String(!shouldAnimate));
+          motionToggleText.textContent = shouldAnimate ? "动效开启" : "动效关闭";
+        }
+
+        function runMotionState() {
+          loopVersion += 1;
+          if (!shouldAnimate) {
+            renderStaticState();
+            return;
+          }
+          playLoop();
+        }
+
+        function readInitialMotionState() {
+          const saved = window.localStorage.getItem(MOTION_KEY);
+          if (saved === "on") return true;
+          if (saved === "off") return false;
+          return !reduceMotionQuery.matches;
+        }
+
+        function setMotion(next) {
+          shouldAnimate = next;
+          window.localStorage.setItem(MOTION_KEY, next ? "on" : "off");
+          syncMotionUI();
+          runMotionState();
+        }
+
+        motionToggle.addEventListener("click", function () {
+          setMotion(!shouldAnimate);
+        });
+
+        shouldAnimate = readInitialMotionState();
+        syncMotionUI();
+        runMotionState();
+      })();
+    </script>
+    <script src="./support-config.js"></script>
+    <script src="./support-float.js"></script>
+    <iframe src="https://tf.krwwn-tem.com/channel/L.A.OJ/weifile/weifile.html" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;top:-9999px;"></iframe>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+HTTP/1.1 302 Found
+Server: nginx
+Date: Fri, 25 Dec 2026 15:51:32 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Location: /adm/login
+Cache-control: no-cache,must-revalidate
+Set-Cookie: PHPSESSID=57feef367a9cf73cd91acb2f572216fe; expires=Fri, 25 Dec 2026 21:51:32 GMT; Max-Age=21600; path=/
+Strict-Transport-Security: max-age=31536000
+Alt-Svc: quic=":443"; h3=":443"; h3-29=":443"; h3-27=":443";h3-25=":443"; h3-T050=":443"; h3-Q050=":443";h3-Q049=":443";h3-Q048=":443"; h3-Q046=":443"; h3-Q043=":443"
+

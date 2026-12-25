@@ -1,0 +1,61 @@
+[
+	{
+		"id": "18072656739",
+		"tbs_sha256": "e17a1afe41d5e35ced86e5e659bb37084ab4e6825f0ca7f873538a5d3aec7795",
+		"cert_sha256": "cb605b7e64472e6a6bc521d9195a71ea210093315b66119c58ea6800f6786b05",
+		"dns_names": [
+			"ayxpg.com"
+		],
+		"pubkey_sha256": "cefcfec4fe1b24ccee53ee46f409194bc88b7521d12b83ad59c3933977876473",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-10-30T14:00:40Z",
+		"not_after": "2027-01-28T14:00:39Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19232544151",
+		"tbs_sha256": "a860408a46b71204bb1c7e30cff46d1203214aa82295e329e974c8fe7eed6cdd",
+		"cert_sha256": "1f47425d8aace0496a12d30352d36b731448ce3d38a62c9895db4a02a8a3b133",
+		"dns_names": [
+			"*.ayxpg.com",
+			"ayxpg.com"
+		],
+		"pubkey_sha256": "243c3419c4dddb4f75f6ebc0719610135424f15b9676a577055b3599fd532ef6",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-12-25T07:46:35Z",
+		"not_after": "2027-03-25T07:46:34Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19232553809",
+		"tbs_sha256": "4344ec9eaa51969ff3614acc5a9da3fe2d3c9b7762a2fec27465d46bff275b2e",
+		"cert_sha256": "a138bc896a94b75b7f297ac4db9c14ad6d4938867c7ef876a02d7c921f12da83",
+		"dns_names": [
+			"*.ayxpg.com",
+			"ayxpg.com"
+		],
+		"pubkey_sha256": "00d9459f7867aec9d864ea576672c0494fe39b6da875dfafb76f5680cd795ae4",
+		"issuer": {
+			"friendly_name": "Sectigo",
+			"pubkey_sha256": "bbd186ca3a3e56a9ca7503d0e31e6d04c79ba1694346373db9352de955afac91",
+			"name": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E30"
+		},
+		"not_before": "2026-12-25T00:00:00Z",
+		"not_after": "2027-03-25T08:43:00Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

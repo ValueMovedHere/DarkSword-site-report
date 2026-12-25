@@ -1,0 +1,121 @@
+{
+ "generated_utc": "2026-12-25T15:57:00Z",
+ "note": "Candidate names discovered from URLScan/InternetDB during 2026-12-25 collection; supplementary to main targets-2026-12-25.json.",
+ "types": [
+  "A",
+  "AAAA",
+  "CNAME",
+  "NS",
+  "MX",
+  "TXT",
+  "SOA",
+  "CAA"
+ ],
+ "resolvers": [
+  "dig@1.1.1.1 (UDP/53)",
+  "Google DoH (dns.google JSON)",
+  "Cloudflare DoH (cloudflare-dns.com JSON)"
+ ],
+ "hosts": [
+  {
+   "name": "admin.ayxpg.com",
+   "group": "candidate_new_ayxpg"
+  },
+  {
+   "name": "www.ayxpg.com",
+   "group": "candidate_new_ayxpg"
+  },
+  {
+   "name": "i9top.com",
+   "group": "candidate_new_i9top"
+  },
+  {
+   "name": "www.i9top.com",
+   "group": "candidate_new_i9top"
+  },
+  {
+   "name": "vmt.i9top.com",
+   "group": "candidate_new_i9top"
+  },
+  {
+   "name": "qfz.i9top.com",
+   "group": "candidate_new_i9top"
+  },
+  {
+   "name": "hgp.i9top.com",
+   "group": "candidate_new_i9top"
+  },
+  {
+   "name": "brk.i9top.com",
+   "group": "candidate_new_i9top"
+  },
+  {
+   "name": "ndswj.i9top.com",
+   "group": "candidate_new_i9top"
+  },
+  {
+   "name": "trx1.lol",
+   "group": "candidate_new_trx1"
+  },
+  {
+   "name": "www.trx1.lol",
+   "group": "candidate_new_trx1"
+  },
+  {
+   "name": "trxusdtvip.vip",
+   "group": "candidate_new_trxusdt"
+  },
+  {
+   "name": "seddatat.shop",
+   "group": "candidate_new_trxusdt"
+  },
+  {
+   "name": "managerdata.shop",
+   "group": "candidate_new_trxusdt"
+  },
+  {
+   "name": "1fz5rysiddcwml8.icu",
+   "group": "candidate_new_trxusdt"
+  },
+  {
+   "name": "fdgdfgdgh.info",
+   "group": "candidate_new_other"
+  },
+  {
+   "name": "hvnxxldmzj70xcu.icu",
+   "group": "candidate_new_other"
+  },
+  {
+   "name": "yjulcvyk6z60wsh.icu",
+   "group": "candidate_new_other"
+  },
+  {
+   "name": "jcimdkrj7hp1qv4.icu",
+   "group": "candidate_new_other"
+  },
+  {
+   "name": "2zem3e5c3n8gr8h.icu",
+   "group": "candidate_new_other"
+  },
+  {
+   "name": "555590kn90b4f44.icu",
+   "group": "candidate_new_other"
+  },
+  {
+   "name": "admin.auuabuub.top",
+   "group": "candidate_new_other"
+  },
+  {
+   "name": "ymxim-shd.com",
+   "group": "candidate_new_other"
+  },
+  {
+   "name": "trx3.lol",
+   "group": "candidate_new_trx1"
+  },
+  {
+   "name": "meetyou.lol",
+   "group": "candidate_new_trx1"
+  }
+ ]
+}

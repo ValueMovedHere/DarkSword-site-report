@@ -1,0 +1,12 @@
+# queried_at_utc=2026-12-25T15:52:42Z url=https://ipinfo.io/43.109.129.210/json http_status=200
+{
+  "ip": "43.109.129.210",
+  "city": "Hong Kong",
+  "region": "Hong Kong",
+  "country": "HK",
+  "loc": "22.2783,114.1747",
+  "org": "AS24429 Zhejiang Taobao Network Co.,Ltd",
+  "postal": "999077",
+  "timezone": "Asia/Hong_Kong",
+  "readme": "https://ipinfo.io/missingauth"
+}

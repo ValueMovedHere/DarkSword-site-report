@@ -1,0 +1,28 @@
+[
+	{
+		"id": "18151219013",
+		"tbs_sha256": "80b225ce3ed49bedafb79ec09ae48f3c1687294b88b9527a87a0c8a77fc46606",
+		"cert_sha256": "3f223586a485b96224ec79b0774c485ddf5fad92bdfc76a60d5e2a465ad7df2e",
+		"dns_names": [
+			"2zem3e5c3n8gr8h.icu",
+			"555590kn90b4f44.icu",
+			"fdgdfgdgh.info",
+			"hvnxxldmzj70xcu.icu",
+			"jcimdkrj7hp1qv4.icu",
+			"trxusdtvip.com",
+			"trxusdtvip.vip",
+			"yjulcvyk6z60wsh.icu"
+		],
+		"pubkey_sha256": "522197570ceda8e8408c0c53147e7cea1c64d80c5e6856addf80b4634eebcd36",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-11-03T14:34:17Z",
+		"not_after": "2027-02-01T14:34:16Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

@@ -1,0 +1,11 @@
+# queried_at_utc=2026-12-25T15:54:21Z cmd=dig @1.1.1.1 -x 207.2.122.86
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 2258
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; ANSWER SECTION:
+86.122.2.207.in-addr.arpa. 3600	IN	PTR	207-2-122-86.hostedby.layer.ae.
+
+

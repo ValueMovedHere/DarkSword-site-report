@@ -1,0 +1,215 @@
+{
+ "OPTIONS /": {
+  "method": "OPTIONS",
+  "path": "/",
+  "status": 204,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:50:43 GMT",
+   "Content-Type": "text/html; charset=UTF-8",
+   "Connection": "keep-alive",
+   "Access-Control-Allow-Origin": "*",
+   "Access-Control-Allow-Headers": "*",
+   "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+   "Strict-Transport-Security": "max-age=31536000",
+   "Alt-Svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\""
+  },
+  "body": ""
+ },
+ "OPTIONS /beacon": {
+  "method": "OPTIONS",
+  "path": "/beacon",
+  "status": 204,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:50:45 GMT",
+   "Content-Type": "text/html; charset=UTF-8",
+   "Connection": "keep-alive",
+   "Access-Control-Allow-Origin": "*",
+   "Access-Control-Allow-Methods": "GET, POST, HEAD, OPTIONS",
+   "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Device-UUID, X-Ts",
+   "Strict-Transport-Security": "max-age=31536000",
+   "Alt-Svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\""
+  },
+  "body": ""
+ },
+ "OPTIONS /result": {
+  "method": "OPTIONS",
+  "path": "/result",
+  "status": 204,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:50:47 GMT",
+   "Content-Type": "text/html; charset=UTF-8",
+   "Connection": "keep-alive",
+   "Access-Control-Allow-Origin": "*",
+   "Access-Control-Allow-Methods": "GET, POST, HEAD, OPTIONS",
+   "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Device-UUID, X-Ts",
+   "Strict-Transport-Security": "max-age=31536000",
+   "Alt-Svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\""
+  },
+  "body": ""
+ },
+ "OPTIONS /kbd": {
+  "method": "OPTIONS",
+  "path": "/kbd",
+  "status": 204,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:50:49 GMT",
+   "Content-Type": "text/html; charset=UTF-8",
+   "Connection": "keep-alive",
+   "Access-Control-Allow-Origin": "*",
+   "Access-Control-Allow-Methods": "GET, POST, HEAD, OPTIONS",
+   "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Device-UUID, X-Ts",
+   "Strict-Transport-Security": "max-age=31536000",
+   "Alt-Svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\""
+  },
+  "body": ""
+ },
+ "OPTIONS /p": {
+  "method": "OPTIONS",
+  "path": "/p",
+  "status": 204,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:50:50 GMT",
+   "Content-Type": "text/html; charset=UTF-8",
+   "Connection": "keep-alive",
+   "Access-Control-Allow-Origin": "*",
+   "Access-Control-Allow-Methods": "GET, POST, HEAD, OPTIONS",
+   "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Ts",
+   "Strict-Transport-Security": "max-age=31536000",
+   "Alt-Svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\""
+  },
+  "body": ""
+ },
+ "OPTIONS /war": {
+  "method": "OPTIONS",
+  "path": "/war",
+  "status": 204,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:50:52 GMT",
+   "Content-Type": "text/html; charset=UTF-8",
+   "Connection": "keep-alive",
+   "Access-Control-Allow-Origin": "*",
+   "Access-Control-Allow-Methods": "GET, POST, HEAD, OPTIONS",
+   "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Device-UUID, X-Ts",
+   "Strict-Transport-Security": "max-age=31536000",
+   "Alt-Svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\""
+  },
+  "body": ""
+ },
+ "OPTIONS /adm": {
+  "method": "OPTIONS",
+  "path": "/adm",
+  "status": 405,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:50:54 GMT",
+   "Content-Type": "text/html",
+   "Content-Length": "150",
+   "Connection": "keep-alive"
+  },
+  "body": "<html>\r\n<head><title>405 Not Allowed</title></head>\r\n<body>\r\n<center><h1>405 Not Allowed</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+ },
+ "HEAD /": {
+  "method": "HEAD",
+  "path": "/",
+  "status": 302,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:50:55 GMT",
+   "Content-Type": "text/html; charset=UTF-8",
+   "Connection": "keep-alive",
+   "Cache-Control": "no-store",
+   "Location": "https://www.baidu.com/",
+   "Strict-Transport-Security": "max-age=31536000",
+   "Alt-Svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\""
+  },
+  "body": ""
+ },
+ "HEAD /beacon": {
+  "method": "HEAD",
+  "path": "/beacon",
+  "status": 405,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:50:57 GMT",
+   "Content-Type": "application/json; charset=utf-8",
+   "Connection": "keep-alive",
+   "Access-Control-Allow-Origin": "*"
+  },
+  "body": ""
+ },
+ "HEAD /result": {
+  "method": "HEAD",
+  "path": "/result",
+  "status": 405,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:50:59 GMT",
+   "Content-Type": "application/json; charset=utf-8",
+   "Connection": "keep-alive",
+   "Access-Control-Allow-Origin": "*"
+  },
+  "body": ""
+ },
+ "HEAD /kbd": {
+  "method": "HEAD",
+  "path": "/kbd",
+  "status": 405,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:51:01 GMT",
+   "Content-Type": "application/json; charset=utf-8",
+   "Connection": "keep-alive",
+   "Access-Control-Allow-Origin": "*"
+  },
+  "body": ""
+ },
+ "HEAD /p": {
+  "method": "HEAD",
+  "path": "/p",
+  "status": 200,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:51:03 GMT",
+   "Content-Type": "text/html; charset=UTF-8",
+   "Connection": "keep-alive",
+   "Vary": "Accept-Encoding",
+   "Strict-Transport-Security": "max-age=31536000",
+   "Alt-Svc": "quic=\":443\"; h3=\":443\"; h3-29=\":443\"; h3-27=\":443\";h3-25=\":443\"; h3-T050=\":443\"; h3-Q050=\":443\";h3-Q049=\":443\";h3-Q048=\":443\"; h3-Q046=\":443\"; h3-Q043=\":443\"",
+   "Content-Encoding": "gzip"
+  },
+  "body": ""
+ },
+ "HEAD /war": {
+  "method": "HEAD",
+  "path": "/war",
+  "status": 405,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:51:04 GMT",
+   "Content-Type": "application/json; charset=utf-8",
+   "Connection": "keep-alive",
+   "Access-Control-Allow-Origin": "*"
+  },
+  "body": ""
+ },
+ "HEAD /adm": {
+  "method": "HEAD",
+  "path": "/adm",
+  "status": 404,
+  "headers": {
+   "Server": "nginx",
+   "Date": "Fri, 25 Dec 2026 15:51:06 GMT",
+   "Content-Type": "text/html",
+   "Content-Length": "138",
+   "Connection": "keep-alive",
+   "ETag": "\"6aa46630-8a\""
+  },
+  "body": ""
+ }
+}

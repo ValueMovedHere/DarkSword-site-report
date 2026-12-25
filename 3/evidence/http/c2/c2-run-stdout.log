@@ -1,0 +1,156 @@
+REQ 37ole-root https://37ole7no82xtgse.icu/ GET chrome
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.46.96 827779 None 
+REQ 37ole-adm https://37ole7no82xtgse.icu/adm GET chrome
+  hop 0 404 3.0.239.81 138 None 
+REQ 37ole-adm-slash https://37ole7no82xtgse.icu/adm/ GET chrome
+  hop 0 404 3.0.239.81 138 None 
+REQ 37ole-robots https://37ole7no82xtgse.icu/robots.txt GET chrome
+  hop 0 404 3.0.239.81 138 None 
+REQ 37ole-favicon https://37ole7no82xtgse.icu/favicon.ico GET chrome
+  hop 0 404 3.0.239.81 138 None 
+REQ 37ole-beacon-get https://37ole7no82xtgse.icu/beacon GET chrome
+  hop 0 405 3.0.239.81 41 None 
+REQ 37ole-result-get https://37ole7no82xtgse.icu/result GET chrome
+  hop 0 405 3.0.239.81 41 None 
+REQ 37ole-head-root https://37ole7no82xtgse.icu/ HEAD chrome
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+REQ ryh0-root https://ryh0o60i5lem3xs.icu/ GET chrome
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.46.96 827011 None 
+REQ ryh0-adm https://ryh0o60i5lem3xs.icu/adm GET chrome
+  hop 0 404 3.0.239.81 138 None 
+REQ ryh0-adm-slash https://ryh0o60i5lem3xs.icu/adm/ GET chrome
+  hop 0 404 3.0.239.81 138 None 
+REQ ryh0-robots https://ryh0o60i5lem3xs.icu/robots.txt GET chrome
+  hop 0 404 3.0.239.81 138 None 
+REQ ryh0-favicon https://ryh0o60i5lem3xs.icu/favicon.ico GET chrome
+  hop 0 404 3.0.239.81 138 None 
+REQ ryh0-beacon-get https://ryh0o60i5lem3xs.icu/beacon GET chrome
+  hop 0 405 3.0.239.81 41 None 
+REQ ryh0-result-get https://ryh0o60i5lem3xs.icu/result GET chrome
+  hop 0 405 3.0.239.81 41 None 
+REQ ryh0-head-root https://ryh0o60i5lem3xs.icu/ HEAD chrome
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+REQ asfdgf-root https://asfdgf.kjd-ptd.com/ GET chrome
+  hop 0 302 3.0.239.81 0 /adm 
+  hop 1 302 3.0.239.81 0 /adm/login 
+  hop 2 200 3.0.239.81 799 None 
+REQ asfdgf-adm https://asfdgf.kjd-ptd.com/adm GET chrome
+  hop 0 302 3.0.239.81 0 /adm/login 
+  hop 1 200 3.0.239.81 799 None 
+REQ asfdgf-adm-slash https://asfdgf.kjd-ptd.com/adm/ GET chrome
+  hop 0 302 3.0.239.81 0 /adm/login 
+  hop 1 200 3.0.239.81 799 None 
+REQ asfdgf-robots https://asfdgf.kjd-ptd.com/robots.txt GET chrome
+  hop 0 200 3.0.239.81 24 None 
+REQ asfdgf-favicon https://asfdgf.kjd-ptd.com/favicon.ico GET chrome
+  hop 0 200 3.0.239.81 5434 None 
+REQ asfdgf-beacon-get https://asfdgf.kjd-ptd.com/beacon GET chrome
+  hop 0 404 3.0.239.81 548 None 
+REQ asfdgf-result-get https://asfdgf.kjd-ptd.com/result GET chrome
+  hop 0 404 3.0.239.81 548 None 
+REQ asfdgf-head-root https://asfdgf.kjd-ptd.com/ HEAD chrome
+  hop 0 302 3.0.239.81 0 /adm 
+REQ 37ole-health https://37ole7no82xtgse.icu/health GET chrome
+  hop 0 404 3.0.239.81 138 None 
+REQ 37ole-api https://37ole7no82xtgse.icu/api GET chrome
+  hop 0 404 3.0.239.81 138 None 
+REQ 37ole-api-status https://37ole7no82xtgse.icu/api/status GET chrome
+  hop 0 404 3.0.239.81 138 None 
+REQ asfdgf-health https://asfdgf.kjd-ptd.com/health GET chrome
+  hop 0 404 3.0.239.81 548 None 
+REQ 37ole-root-iphone https://37ole7no82xtgse.icu/ GET Mozilla/5.0 (iPhone;
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.46.96 81902 None 
+REQ 37ole-root-curl https://37ole7no82xtgse.icu/ GET curl/8.24.0
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.47.188 2443 None 
+REQ 37ole-root-googlebot https://37ole7no82xtgse.icu/ GET Mozilla/5.0 (compati
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.47.188 17143 None 
+REQ 37ole-root-refchain https://37ole7no82xtgse.icu/ GET chrome
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.47.188 827026 None 
+REQ 37ole-root-refchain-iphone https://37ole7no82xtgse.icu/ GET Mozilla/5.0 (iPhone;
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.47.188 81859 None 
+REQ asfdgf-root-iphone https://asfdgf.kjd-ptd.com/ GET Mozilla/5.0 (iPhone;
+  hop 0 302 3.0.239.81 0 /adm 
+  hop 1 302 3.0.239.81 0 /adm/login 
+  hop 2 200 3.0.239.81 799 None 
+REQ asfdgf-root-curl https://asfdgf.kjd-ptd.com/ GET curl/8.24.0
+  hop 0 302 3.0.239.81 0 /adm 
+  hop 1 302 3.0.239.81 0 /adm/login 
+  hop 2 200 3.0.239.81 799 None 
+REQ asfdgf-root-googlebot https://asfdgf.kjd-ptd.com/ GET Mozilla/5.0 (compati
+  hop 0 302 3.0.239.81 0 /adm 
+  hop 1 302 3.0.239.81 0 /adm/login 
+  hop 2 200 3.0.239.81 799 None 
+REQ asfdgf-root-refchain https://asfdgf.kjd-ptd.com/ GET chrome
+  hop 0 302 3.0.239.81 0 /adm 
+  hop 1 302 3.0.239.81 0 /adm/login 
+  hop 2 200 3.0.239.81 799 None 
+REQ asfdgf-adm-iphone https://asfdgf.kjd-ptd.com/adm GET Mozilla/5.0 (iPhone;
+  hop 0 302 3.0.239.81 0 /adm/login 
+  hop 1 200 3.0.239.81 799 None 
+REQ asfdgf-adm-refchain https://asfdgf.kjd-ptd.com/adm GET chrome
+  hop 0 302 3.0.239.81 0 /adm/login 
+  hop 1 200 3.0.239.81 799 None 
+REQ asfdgf-adm-slash-iphone https://asfdgf.kjd-ptd.com/adm/ GET Mozilla/5.0 (iPhone;
+  hop 0 302 3.0.239.81 0 /adm/login 
+  hop 1 200 3.0.239.81 799 None 
+REQ asfdgf-adm-slash-refchain https://asfdgf.kjd-ptd.com/adm/ GET chrome
+  hop 0 302 3.0.239.81 0 /adm/login 
+  hop 1 200 3.0.239.81 799 None 
+REQ ryh0-root-iphone https://ryh0o60i5lem3xs.icu/ GET Mozilla/5.0 (iPhone;
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.46.96 81659 None 
+REQ ryh0-root-refchain https://ryh0o60i5lem3xs.icu/ GET chrome
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.46.96 827020 None 
+REQ ip-c2-default-https https://3.0.239.81/ GET chrome
+  hop 0 None 3.0.239.81 0 None curl: (92) HTTP/2 stream 1 reset by server (error 0x1 PROTOCOL_ERROR)
+REQ ip-c2-default-http http://3.0.239.81/ GET chrome
+  hop 0 200 3.0.239.81 138 None 
+REQ ip-c2-host37ole-sniip https://3.0.239.81/ GET chrome
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.46.96 827863 None 
+REQ ip-c2-hostasfdgf-sniip https://3.0.239.81/ GET chrome
+  hop 0 302 3.0.239.81 0 /adm 
+  hop 1 302 3.0.239.81 0 /adm/login 
+  hop 2 200 3.0.239.81 799 None 
+REQ ip-c2-37ole-https-resolve https://37ole7no82xtgse.icu/ GET chrome
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.46.96 827032 None 
+REQ ip-c2-37ole-http-resolve http://37ole7no82xtgse.icu/ GET chrome
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.46.96 827924 None 
+REQ ip-c2-ryh0-https-resolve https://ryh0o60i5lem3xs.icu/ GET chrome
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.46.96 829285 None 
+REQ ip-c2-ryh0-http-resolve http://ryh0o60i5lem3xs.icu/ GET chrome
+  hop 0 302 3.0.239.81 0 https://www.baidu.com/ 
+  hop 1 200 103.235.46.96 827023 None 
+REQ ip-c2-asfdgf-https-resolve https://asfdgf.kjd-ptd.com/ GET chrome
+  hop 0 302 3.0.239.81 0 /adm 
+  hop 1 302 3.0.239.81 0 /adm/login 
+  hop 2 200 3.0.239.81 799 None 
+REQ ip-c2-asfdgf-http-resolve http://asfdgf.kjd-ptd.com/ GET chrome
+  hop 0 302 3.0.239.81 0 /adm 
+  hop 1 302 3.0.239.81 0 /adm/login 
+  hop 2 200 3.0.239.81 799 None 
+REQ ip-c2-kjd-back-sh-d-resolve https://back-sh-d.kjd-ptd.com/ GET chrome
+  hop 0 None 3.0.239.81 0 None curl: (92) HTTP/2 stream 1 reset by server (error 0x1 PROTOCOL_ERROR)
+REQ ip-c2-kjd-file-sh-d-resolve https://file-sh-d.kjd-ptd.com/ GET chrome
+  hop 0 None 3.0.239.81 0 None curl: (92) HTTP/2 stream 1 reset by server (error 0x1 PROTOCOL_ERROR)
+REQ ip-c2-kjd-merww-sh-d-resolve https://merww-sh-d.kjd-ptd.com/ GET chrome
+  hop 0 None 3.0.239.81 0 None curl: (92) HTTP/2 stream 1 reset by server (error 0x1 PROTOCOL_ERROR)
+REQ ip54-default-https https://54.254.139.54/ GET chrome
+Traceback (most recent call last):
+  File "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/c2/_scripts/c2-run.py", line 65, in <module>
+    R('ip54-default-https', 'https://54.254.139.54/', **T)
+    ~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kali/cybersec-test/darksword-site-report/3/evidence/http/c2/_scripts/c2-run.py", line 11, in R
+    rec = c.request(name, url, **kw)
+TypeError: Collector.request() got an unexpected keyword argument 'connect_timeout'

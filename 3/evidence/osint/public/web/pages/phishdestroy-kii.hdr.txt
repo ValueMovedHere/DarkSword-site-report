@@ -1,0 +1,31 @@
+HTTP/2 200 
+date: Fri, 25 Dec 2026 15:54:10 GMT
+content-type: text/html; charset=UTF-8
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=m%2B2AMekTAlCvpI1OdYHHxArSoYYcVuzCmKOtgv%2BXU338gmIP27SIBHEzG7Rax3FHiA7M%2B3EiaW54vnBfoxSqiS6g%2FYvgzG4E56pFNXUUtRo5kdFAgKOnnWDIKyO6IGgOuw%3D%3D"}]}
+cache-control: public, max-age=0, must-revalidate, no-transform
+cdn-cache-control: public, max-age=3600, must-revalidate
+x-permitted-cross-domain-policies: none
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-language: en
+content-security-policy: default-src 'self'; base-uri 'self'; object-src 'none'; media-src 'self' data:; form-action 'self' https://*.destroy.tools; script-src 'self' 'sha256-V3JGU6nsR0XvMRb77St5wvJ1UULzeTYg6hMywd8Jxq4=' 'sha256-h5e84246DnghPJHz6L6B8liIaogOfddAEyaI+wL3C1Y=' 'sha256-eWAFQebA/CUHxclQb1xXdv7ponDttmc/CVRIymvmPCs=' 'sha256-ue3i3wzidFGXkK3HXK6KpwptingCO9scpvcJvw+eRvw=' 'sha256-/mMGIjeI3ks/V0AYPoF0A7s7EuyT8H/EbA5a/qO/Wl0=' 'sha256-vV2rN5Za432pVg5kKY7s+x9CfsUANhXIX4kRgHK4V0s=' 'sha256-WlpgFIgVrkAvdBadU0QE1PQQBDAKGNLlKyICRLgPUP0=' 'sha256-0X10mcPpP4yA58caTjA8Ih1jD9I5F8luwId0NndYbi4=' 'sha256-AA5gghgh6UtkjcFdwsMynh9AqhiOQUS7ROGH6MXDJ1I=' 'sha256-BmBJ+1OGfjjWr/k5jn6jNa29oz9wvHjrQ0lV/6W4p8I=' 'sha256-dxygC/AI0vqFNxXky1puBrT7YAaYhD/Kmml1rzLRQAw=' 'sha256-+E1dgKGfu3zbVlr3DYFaVJoh3oRbMeSgvxHZzBosFBw=' 'sha256-fBmZHDWIPhcX6+2jB6QgrKIi6I2T2M9NhBcL0QplN4o=' 'sha256-FjDpK7fBbmDZGeixUIORFPmMqqK2T3r1ptGo/yWn/Co=' 'sha256-J+uZSRDtEPEnhRGDiiKIbnuzF7fV4LEpREdJA0H8M5s=' 'sha256-m0VcCrb0S8J10fShgM2DbY3QYH6HgmP1QbccWAODYes=' 'sha256-Nabm4XzkadLiCyex/rKknNIhxua4hFnhuwfHjRHW1HA=' 'sha256-NFsl5EVDtgkFNDEgnnThD8+CTYcgt/5w77eg7OZPZ1I=' 'sha256-nfZYLCv7xhxvBIllvn7C+3vIbvaekQWP9Me8GGTz2ZE=' 'sha256-/NsgYe+M4tcC5axl//muUoIo9d84d4HFSSHFXXn/gbg=' 'sha256-Q8IxWbHc3B3JHy9xznAsnTVxxJtgKwRubLVVqzSa9go=' 'sha256-RRBIdkpVGmEDoTZdqnv7l+Pk/9NMaaRDAj/d6q+mCSk=' 'sha256-teVOlSCscU6ST0XWBNmlsNS2f8GbiWBysJHtrt38Y+k=' 'sha256-vdl8min3VJY2rgfbqsTrrt6icuM55RqhkqSUtfLjwW0=' 'sha256-vJq+br4q8kweYU6n2N1PNiAxBQz+cx9byIzKYQl7UVg=' 'sha256-6lB33/GfBRvpyNNxeeN6j2e0mwaEUxOAb+ZD5kDKL6g=' 'sha256-Mr6ex1kQ1D26mQqdMQ0czDNQjhCfK/kaEGcBNWisWbY=' 'sha256-ur0g+yhLfNb3sacSdtaT6ETieRgLXzjrn7TPSc85utY=' 'sha256-vvdXFSVEMKzdk0XuM60WO8poSP/yuzvBb7XCJai6h2c=' 'sha256-mxtBUpj+DNR/bXpUEE5Ma0ZONoc4KomliiJB6DxCM9M=' https://esm.sh https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://unpkg.com https://*.hcaptcha.com https://challenges.cloudflare.com https://static.cloudflareinsights.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://unpkg.com https://*.hcaptcha.com https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com data: https://*.hcaptcha.com https://fonts.gstatic.com; frame-src 'self' https://*.hcaptcha.com https://challenges.cloudflare.com; connect-src 'self' https://esm.sh https://*.hcaptcha.com https://challenges.cloudflare.com https://api.github.com https://raw.githubusercontent.com https://cdn.jsdelivr.net https://*.destroy.tools https://*.phishdestroy.workers.dev https://*.pd-tools.workers.dev; frame-ancestors 'none'; upgrade-insecure-requests; report-uri /api/csp-report.php
+content-security-policy-report-only: default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://static.cloudflareinsights.com 'unsafe-inline'; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://urlscan.io https://i.ibb.co https://screenshots.phishdestroy.io https://og.phishdestroy.io https://flagcdn.com https://favicons.phishdestroy.io https://urlquery.net https://www.google.com; font-src 'self' data:; connect-src 'self' https://api.destroy.tools https://screenshots.phishdestroy.io https://i.ibb.co; media-src 'self' data:; frame-src 'none'; worker-src 'self' blob:; form-action 'self'; frame-ancestors 'none'; report-uri /api/csp-report.php; report-to csp
+cross-origin-embedder-policy: credentialless
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-site
+last-modified: Mon, 19 Oct 2026 09:13:35 GMT
+link: </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json", </.well-known/openapi.json>; rel="service-desc"; type="application/json", </api/>; rel="service-doc"; type="text/html", </llms.txt>; rel="describedby"; type="text/plain", </.well-known/agent.json>; rel="service-meta"; type="application/json", </api/stats.php>; rel="status"; type="application/json", </feed-threats.xml>; rel="alternate"; type="application/atom+xml", </.well-known/ai-catalog.json>; rel="ai-catalog"; type="application/json", </.well-known/ard.json>; rel="ard"; type="application/ard+json"
+permissions-policy: accelerometer=(), autoplay=(), camera=(), clipboard-read=(), geolocation=(), gyroscope=(), hid=(), magnetometer=(), microphone=(), midi=(), payment=(), usb=()
+referrer-policy: strict-origin-when-cross-origin
+reporting-endpoints: csp="https://phishdestroy.io/api/csp-report.php"
+server: cloudflare
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+vary: Accept-Encoding,Accept
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: DENY
+x-robots-tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+cf-cache-status: EXPIRED
+speculation-rules: "/cdn-cgi/speculation"
+cf-ray: a6f905d5abaaae9e-HKG
+alt-svc: h3=":443"; ma=86400
+

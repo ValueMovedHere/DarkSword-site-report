@@ -1,0 +1,13 @@
+# queried_at_utc=2026-12-25T15:48:01Z url=https://ipinfo.io/94.74.125.84/json http_status=200
+{
+  "ip": "94.74.125.84",
+  "hostname": "ecs-94-74-125-84.compute.hwclouds-dns.com",
+  "city": "Hong Kong",
+  "region": "Hong Kong",
+  "country": "HK",
+  "loc": "22.2783,114.1747",
+  "org": "AS136907 HUAWEI CLOUDS",
+  "postal": "999077",
+  "timezone": "Asia/Hong_Kong",
+  "readme": "https://ipinfo.io/missingauth"
+}

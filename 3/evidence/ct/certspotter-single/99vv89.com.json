@@ -1,0 +1,22 @@
+[
+	{
+		"id": "18683903232",
+		"tbs_sha256": "6d567ecbc339ada90ea06ade9bdb0422be024286bfc7634cffcd3fe79a12b0f8",
+		"cert_sha256": "45be33595f8cdf01af43947d96874beaa1fb2e24420d08c39e4bf6d946493f83",
+		"dns_names": [
+			"99vv89.com",
+			"www.99vv89.com"
+		],
+		"pubkey_sha256": "9c4d92f0872ae69f4875f4c0fc09b00e41e6b67fec6bbe0f510fe7efc72fc4c1",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-11-28T15:23:39Z",
+		"not_after": "2027-02-26T15:23:38Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

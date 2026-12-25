@@ -1,0 +1,12 @@
+# queried_at_utc=2026-12-25T16:04:36Z url=https://ipinfo.io/130.94.6.173/json http_status=200
+{
+  "ip": "130.94.6.173",
+  "city": "Ho Chi Minh City",
+  "region": "Ho Chi Minh City (HCMC)",
+  "country": "VN",
+  "loc": "10.8230,106.6296",
+  "org": "AS154177 LIGHT NODE LIMITED",
+  "postal": "700000",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "readme": "https://ipinfo.io/missingauth"
+}

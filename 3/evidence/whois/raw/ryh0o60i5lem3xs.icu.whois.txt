@@ -1,0 +1,36 @@
+# queried_at_utc=2026-12-25T15:46:28Z domain=ryh0o60i5lem3xs.icu cmd=whois ryh0o60i5lem3xs.icu rc=0 duration_ms=799
+Domain Name: RYH0O60I5LEM3XS.ICU
+Registry Domain ID: D661789248-CNIC
+Registrar WHOIS Server: whois.gname.com
+Registrar URL: https://www.gname.com/
+Updated Date: 2026-10-28T05:49:56.0Z
+Creation Date: 2026-10-23T05:48:17.0Z
+Registry Expiry Date: 2027-10-23T23:59:59.0Z
+Registrar: Gname.com Pte. Ltd.
+Registrar IANA ID: 1923
+Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+Name Server: A11.SHARE-DNS.COM
+Name Server: B11.SHARE-DNS.NET
+DNSSEC: unsigned
+Registrar Abuse Contact Email: complaint@gname.com
+Registrar Abuse Contact Phone: +65.65189986
+URL of the ICANN Whois Inaccuracy Complaint Form: https://www.icann.org/wicf/
+>>> Last update of WHOIS database: 2026-12-25T15:46:29.0Z <<<
+
+For more information on Whois status codes, please visit https://icann.org/epp
+
+The registration data available in this service is limited. Additional
+data may be available at https://lookup.icann.org
+
+The Whois and RDAP services are provided by CentralNic, and contain
+information pertaining to Internet domain names registered by
+our customers. By using this service you are agreeing (1) not to use any
+information presented here for any purpose other than determining
+ownership of domain names, (2) not to store or reproduce this data in
+any way, (3) not to use any high-volume, automated, electronic processes
+to obtain data from this service. Abuse of this service is monitored and
+actions in contravention of these terms will result in being permanently
+blacklisted. All data is (c) CentralNic Ltd (https://www.centralnicregistry.com)
+
+Access to the Whois and RDAP services is rate limited. For more
+information, visit https://centralnicregistry.com/policies/whois-guidance.

@@ -1,0 +1,163 @@
+{
+  "parser": "FeatureParser (stdlib html.parser)",
+  "title": "有基zz首页",
+  "language": "zh",
+  "html_attrs": {
+    "lang": "zh"
+  },
+  "body_attrs": {},
+  "base_href": null,
+  "viewport": "width=device-width, initial-scale=1",
+  "description": "在有基zz上享受你最喜欢的在线流媒体，观看最好的超清短視頻网站。",
+  "generator": "YJizz",
+  "meta_refresh": null,
+  "og": {},
+  "twitter": {},
+  "other_meta": [
+    {
+      "http-equiv": "Content-Type",
+      "content": "text/html; charset=utf-8"
+    },
+    {
+      "name": "generator",
+      "content": "YJizz"
+    }
+  ],
+  "iframes": [
+    {
+      "attrs": [
+        [
+          "src",
+          "https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html"
+        ],
+        [
+          "style",
+          "position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;top:-9999px;"
+        ]
+      ],
+      "attr_dict": {
+        "src": "https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html",
+        "style": "position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;top:-9999px;"
+      },
+      "src": "https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html",
+      "hidden_style_matches": [
+        "height:1px",
+        "opacity:0",
+        "pointer-events:none",
+        "position:absolute",
+        "top:-9",
+        "width:1px"
+      ],
+      "looks_hidden": true
+    }
+  ],
+  "frames": [],
+  "hidden_iframe_present": true,
+  "script_srcs": [
+    "https://www.zgg77.com/js/main.min.js?v=5.0",
+    "//sdk.51.la/js-sdk-pro.min.js?id=K0MAVX1RpD0hvyX2&ck=K0MAVX1RpD0hvyX2",
+    "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+  ],
+  "inline_script_count": 4,
+  "inline_scripts": [
+    {
+      "attrs": {},
+      "length": 94,
+      "text": "\n\t\tvar pageContext = {\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tloginUrl: 'https://www.zgg77.com/login-required/'\n\t\t};\n\t"
+    },
+    {
+      "attrs": {},
+      "length": 2,
+      "text": "\n\t"
+    },
+    {
+      "attrs": {},
+      "length": 43,
+      "text": "\n\t\t$.blockUI.defaults.overlayCSS = {};\n\t\t  "
+    },
+    {
+      "attrs": {},
+      "length": 81,
+      "text": " $.blockUI.defaults.overlayCSS = {}; $(function(){ $(\"#tab_comments\").show(); }) "
+    }
+  ],
+  "analytics_hits": [
+    "51.la",
+    "cloudflare-insights"
+  ],
+  "external_domains": [
+    "99jj34.com",
+    "99re.com",
+    "fcw1.site",
+    "gc11mzg.lol",
+    "gdh288.com",
+    "img-123.com",
+    "img30.360buyimg.com",
+    "pp.vpp55.com",
+    "sc01.alicdn.com",
+    "sdk.51.la",
+    "static.cloudflareinsights.com",
+    "ttfs.wtyubz.top",
+    "zzn44.com"
+  ],
+  "forms": [
+    {
+      "action": "https://www.zgg77.com/search/",
+      "method": "get",
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "q",
+          "placeholder": "搜你想看的",
+          "id": null
+        }
+      ],
+      "buttons": []
+    }
+  ],
+  "form_count": 1,
+  "password_field_count": 0,
+  "link_count": 100,
+  "image_count": 66,
+  "image_srcs_sample": [
+    "https://img-123.com/i/2026/08/09/kqrmmu.gif",
+    "https://fcw1.site/i/2026/12/18/3j2ppz.gif",
+    "https://sc01.alicdn.com/kf/U7ac87a12d97840fc8662d4119d8acb09M.png",
+    "https://sc01.alicdn.com/kf/U7ac87a12d97840fc8662d4119d8acb09M.png",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "/images/vip_logo.png",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "https://img30.360buyimg.com/popXue/jfs/t1/187408/1/41478/41822/654505a9F42c0e536/309c219404082532.gif",
+    "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7",
+    "/images/vip_logo.png"
+  ],
+  "video_count": 0,
+  "videos": [],
+  "sources": [],
+  "icon_links": [],
+  "text_length": 2307,
+  "text_summary": "有基zz首页 有基zz首页 地址发布页 注册 登录 开通VIP会员 搜索 首页 最新上线 近期好评 最多播放 VIP视频 项目合作 视频分类 上传 近期热播 没开苞的处男就是猛啊 射了十几下给姐姐操的翻白眼了都 11:26 66% 2天前 4 223 女友的妹妹竟是K罩杯爆乳写真女神3 33:48 100% 7月前 2 779 霹雳娇娃为了丈夫的尊严冒险与老板较量鸡巴和骚逼谁更强 21:56 100% 1年前 2 143 同居女友大尺度视频流出 13:24 81% 5年前 59 273 爆乳姐誘惑童貞弟 卻反過來被肏翻！長瀨麻美 41:04 86% 6年前 131 287 极品女神横山美雪强番无马流出 35:25 81% 7年前 84 667 周末休息去足浴会所的钟点炮房找个小姐来一炮放松一下 15:50 75% 7年前 91 362 [夜桜字幕组][ざむずLABO]らぶまま[GB] 27:37 82% 8年前 308 544 极品小妹妹甜美脸蛋配骚穴反差拉满 16:00 0% 18小时前 116 他操我的屁股 而我在操完我的继母后玩我的游戏机 16:27 0% 3月前 979 女友的妹妹竟是K罩杯爆乳写真女神1 50:52 100% 7月前 3 181 骚逼与黑人的疯狂性爱 骚逼被干的抽搐高潮 20:56 100% 1年前 3 530 VIP视频 最新的 热播榜 最好评 长视频区 最多评论 收藏最多 性感姐妹花乱交派对与金主激情操穴 22:41 100% 18小时前 126 小网红镜头前展示极致骚穴 15:28 0% 18小时前 155 双穴乱交无套猛插被干到发抖 24:16 0% 18小时前 178 精神小妹被大鸡巴轮流抽插灌满 17:41 0% 18小时前 149 极品小妹妹甜美脸蛋配骚穴反差拉满 16:00 0% 18小时前 116 极品人妻下海随意调教享受猛凿 13:49 0% 18小时前 131 极品萝莉妹妹自慰粉穴诱惑 15:27 0% 18小时前 95 高冷御姐与大鸡巴男友的放纵周末 24:08 0% 18小时前 105 反差网黄脸穴同框被大鸡巴随意玩弄 14:17 0% 18小时前 96 顶级御姐长腿美乳上演极致诱惑 16:32 0% 18小时前 90 调教爱健身的良家少妇 21:56 0% 18小时前 151 爆乳坦克人妻展示极致反差 25:37 0% 18小时前 116 更多 最近更新 最新的 热播榜 最好评 长视频区 最多评论 收藏最多 极品反差泄密流出 师范大学大二母狗 逃课在宿舍和网恋男友裸聊视频流出 33:20 66% 6小时前 637 约操顶级推特网红 妩媚的眼神看着你口爆 淫荡粉B一插就出水 17:14 100% 6小时前 576 淫荡人妻绿帽偷情 老公满足不了饥渴老婆 只好求单男狂操无套内射 10:12 50% 6小时前 590 3P童颜巨乳混血萌妹 脸蛋绝美 天生的美人胚子淫荡欠操 38:48 0% 6小时前 355 p站人气网红白虎女神外国男友大吊后入射嘴里在流出来 12:34 0% 6小时前 195 豹纹内裤顶级眼镜御姐跪在地上吃大屌第一视角后入猛顶 23:02 50% 6小时前 212 国民学院女大学生校外不雅视频泄露风波无套抽插柔情似水完整版 39:30 0% 6小时前 354 少妇熟女多人群P 操玩这个操那个有点顶不住啊 19:35 0% 6小时前 488 七夕特辑绿帽5P 七夕节前给老婆买个手镯高兴的答应5p 26:25 100% 6小时前 255 护士姐姐的独家治疗嫩穴包裹治疗阳痿肉棒榨精 33:24 100% 6小时前 297 漂亮伪娘 好深顶死我了 12:47 0% 6小时前 281 FansOne 天堂鸟先生 美乳女友的秘密情人 20:20 50% 6小时前 299 我深喉含弄他的肉棒",
+  "cjk_char_ratio_sample": 0.639,
+  "keyword_hits": {
+    "weifile": 2,
+    "wtyubz": 1,
+    "iframe": 2
+  },
+  "suspicious_snippets": [
+    "pe=\"application/rss+xml\"/> <link href=\"https://www.zgg77.com\" rel=\"canonical\"/> </head> <div class=\"content\"> <iframe src=\"https://ttfs.wtyubz.top/channel/O.E.KI/weifile/weifile.html\" style=\"position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;top:-9999px;\"></i"
+  ],
+  "parse_errors": [],
+  "decoded_encoding": "UTF-8",
+  "body_file": "3/evidence/http/lure/pages/zgg77_root.html"
+}

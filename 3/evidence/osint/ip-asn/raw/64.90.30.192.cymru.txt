@@ -1,0 +1,4 @@
+# queried_at_utc=2026-12-25T16:00:55Z cmd=whois -h whois.cymru.com " -v 64.90.30.192" rc=0 duration_ms=903
+AS      | IP               | BGP Prefix          | CC | Registry | Allocated  | AS Name
+979     | 64.90.30.192     | 64.90.30.0/24       | HK | ripencc  | 2000-05-12 | NETLAB-SDN - NetLab Global, US
+

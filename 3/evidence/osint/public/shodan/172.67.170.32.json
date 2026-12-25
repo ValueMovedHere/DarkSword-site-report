@@ -1,0 +1,1 @@
+{"cpes":["cpe:/a:cloudflare:cloudflare"],"hostnames":["www.aus-55.com"],"ip":"172.67.170.32","ports":[80,443,2052,2082,2083,2086,2087,2095,2096,8080,8443,8880],"tags":["cdn"],"vulns":[]}

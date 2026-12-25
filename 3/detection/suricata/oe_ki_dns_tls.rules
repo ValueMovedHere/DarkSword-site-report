@@ -1,0 +1,41 @@
+# DarkSword / O.E.KI - DNS and TLS rules (Suricata 6/7 syntax)
+# C2 uses TLS on 443; SNI rules cover encrypted traffic without interception.
+# Defensive indicators only. SIDs 2026122570-2026122599.
+
+alert dns any any -> any any (msg:"DarkSword O.E.KI C2 DNS query 37ole7no82xtgse.icu"; dns.query; content:"37ole7no82xtgse.icu"; nocase; fast_pattern; classtype:malware-cnc; reference:url,attack.mitre.org/techniques/T1583/001/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Critical, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1583.001; sid:2026122570; rev:1;)
+
+alert dns any any -> any any (msg:"DarkSword O.E.KI C2 DNS query ryh0o60i5lem3xs.icu"; dns.query; content:"ryh0o60i5lem3xs.icu"; nocase; fast_pattern; classtype:malware-cnc; reference:url,attack.mitre.org/techniques/T1583/001/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Critical, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1583.001; sid:2026122571; rev:1;)
+
+alert dns any any -> any any (msg:"DarkSword O.E.KI C2-IP hostname DNS query asfdgf.kjd-ptd.com"; dns.query; content:"asfdgf.kjd-ptd.com"; nocase; fast_pattern; classtype:malware-cnc; reference:url,attack.mitre.org/techniques/T1583/001/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Critical, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1583.001; sid:2026122572; rev:1;)
+
+alert dns any any -> any any (msg:"DarkSword O.E.KI probable C2/shell domain DNS query kjd-ptd.com"; dns.query; content:"kjd-ptd.com"; nocase; fast_pattern; classtype:malware-cnc; reference:url,attack.mitre.org/techniques/T1583/001/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Major, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1583.001; sid:2026122573; rev:1;)
+
+alert dns any any -> any any (msg:"DarkSword O.E.KI delivery host DNS query tf.dzhkfz.cn"; dns.query; content:"tf.dzhkfz.cn"; nocase; fast_pattern; classtype:trojan-activity; reference:url,attack.mitre.org/techniques/T1583/001/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Major, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1583.001; sid:2026122574; rev:1;)
+
+alert dns any any -> any any (msg:"DarkSword O.E.KI delivery host DNS query ttfs.wtyubz.top"; dns.query; content:"ttfs.wtyubz.top"; nocase; fast_pattern; classtype:trojan-activity; reference:url,attack.mitre.org/techniques/T1583/001/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Major, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1583.001; sid:2026122575; rev:1;)
+
+alert dns any any -> any any (msg:"DarkSword O.E.KI shell/backend domain DNS query"; dns.query; pcre:"/(^|\.)(dzhkfz\.cn|wtyubz\.top|hsykfz\.cn|shebvb\.cn|zxcmnbd\.top|wewrt\.top|ajhsftee\.top|sddfgth\.top)$/i"; classtype:trojan-activity; reference:url,attack.mitre.org/techniques/T1583/001/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Major, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1583.001; sid:2026122576; rev:1;)
+
+alert dns any any -> any any (msg:"DarkSword O.E.KI recorded landing-site DNS query (hunting only; compromised sites)"; dns.query; pcre:"/(^|\.)(gepvh\.com|99vv89\.com|99vv82\.com|qyul30\.com|99jj16\.com|qyl0016\.com|99re\.me|zgg77\.com)$/i"; classtype:policy-violation; reference:url,attack.mitre.org/techniques/T1608/004/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Informational, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1608.004; sid:2026122577; rev:1;)
+
+alert tls $HOME_NET any -> $EXTERNAL_NET any (msg:"DarkSword O.E.KI C2 TLS SNI 37ole7no82xtgse.icu"; flow:established,to_server; tls.sni; content:"37ole7no82xtgse.icu"; nocase; fast_pattern; classtype:malware-cnc; reference:url,attack.mitre.org/techniques/T1573/002/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Critical, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1573.002; sid:2026122578; rev:1;)
+
+alert tls $HOME_NET any -> $EXTERNAL_NET any (msg:"DarkSword O.E.KI C2 TLS SNI ryh0o60i5lem3xs.icu"; flow:established,to_server; tls.sni; content:"ryh0o60i5lem3xs.icu"; nocase; fast_pattern; classtype:malware-cnc; reference:url,attack.mitre.org/techniques/T1573/002/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Critical, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1573.002; sid:2026122579; rev:1;)
+
+alert tls $HOME_NET any -> $EXTERNAL_NET any (msg:"DarkSword O.E.KI C2-IP TLS SNI under kjd-ptd.com"; flow:established,to_server; tls.sni; content:"kjd-ptd.com"; nocase; fast_pattern; classtype:malware-cnc; reference:url,attack.mitre.org/techniques/T1573/002/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Critical, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1573.002; sid:2026122580; rev:1;)
+
+alert tls $HOME_NET any -> $EXTERNAL_NET any (msg:"DarkSword O.E.KI delivery TLS SNI tf.dzhkfz.cn"; flow:established,to_server; tls.sni; content:"tf.dzhkfz.cn"; nocase; fast_pattern; classtype:trojan-activity; reference:url,attack.mitre.org/techniques/T1583/001/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Major, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1583.001; sid:2026122581; rev:1;)
+
+alert tls $HOME_NET any -> $EXTERNAL_NET any (msg:"DarkSword O.E.KI delivery TLS SNI ttfs.wtyubz.top"; flow:established,to_server; tls.sni; content:"ttfs.wtyubz.top"; nocase; fast_pattern; classtype:trojan-activity; reference:url,attack.mitre.org/techniques/T1583/001/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Major, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1583.001; sid:2026122582; rev:1;)
+
+alert tls $HOME_NET any -> $EXTERNAL_NET any (msg:"DarkSword O.E.KI shell-domain TLS SNI"; flow:established,to_server; tls.sni; pcre:"/(^|\.)(dzhkfz\.cn|wtyubz\.top|hsykfz\.cn|shebvb\.cn)$/i"; classtype:trojan-activity; reference:url,attack.mitre.org/techniques/T1583/001/; metadata: attack_target Client_Endpoint, deployment Perimeter, signature_severity Major, created_at 2026_12_25, updated_at 2026_12_25, mitre_technique T1583.001; sid:2026122583; rev:1;)
+
+# Optional certificate-fingerprint rules (require a Suricata build with tls.cert_fingerprint support;
+# field format/availability varies by version - test before enabling):
+# C2 leaf cert SHA-256: 49:b6:e8:78:a5:62:9a:ce:10:e5:ba:1f:49:ed:35:d8:0c:2c:5c:92:4b:20:7d:68:28:e8:8d:4d:9f:13:60:cf
+#   valid 2026-12-22..2027-03-22, SAN 37ole7no82xtgse.icu + ryh0o60i5lem3xs.icu, serial 055BE2BCCAAFF56ED6DF82AC08FE4B570856
+# Delivery certs: tf.dzhkfz.cn = 1b:f1:65:0e:5e:28:69:80:b7:bf:92:a2:75:cd:02:0d:17:94:f1:d4:04:0c:80:53:4c:b3:77:e5:b7:40:02:c3
+#                 ttfs.wtyubz.top = 6f:f4:af:46:73:20:e8:d2:cf:f3:a3:0f:db:db:e1:78:8a:41:ef:03:40:cc:b8:ce:f8:eb:c1:91:fe:1d:cb:aa
+# Example (verify support in your Suricata version):
+# alert tls $HOME_NET any -> $EXTERNAL_NET any (msg:"DarkSword O.E.KI C2 certificate SHA-256"; flow:established,to_server; tls.cert_fingerprint; content:"49:b6:e8:78:a5:62:9a:ce:10:e5:ba:1f:49:ed:35:d8:0c:2c:5c:92:4b:20:7d:68:28:e8:8d:4d:9f:13:60:cf"; classtype:malware-cnc; sid:2026122590; rev:1;)
+# JARM (from task-3): tf.dzhkfz.cn and ttfs.wtyubz.top = 40d40d40d0000001dc42d43d00041d96b25fa87f7e8a2ebdf899bba8a536a3 (shared ESA/CDN fingerprint; corroborating only).

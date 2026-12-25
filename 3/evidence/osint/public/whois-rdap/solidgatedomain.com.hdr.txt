@@ -1,0 +1,25 @@
+HTTP/2 302 
+date: Fri, 25 Dec 2026 15:58:59 GMT
+content-type: text/html
+location: https://rdap.verisign.com/com/v1/domain/solidgatedomain.com
+access-control-allow-origin: *
+server: cloudflare
+expires: Sat, 26 Dec 2026 03:58:59 GMT
+cache-control: public, max-age=28800
+referrer-policy: origin
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+via: 1.1 fly.io, 1.1 fly.io
+fly-request-id: 01MAPYTK227C4R348JDMN4SB7A-nrt
+cf-cache-status: MISS
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5XCeXnHeEZfCigX8CCMLi6KiPDjgNhPDWNsJ68EMSiEEsuyPmWzZQ8xiIxxT8gabcnP7efOWZ%2FEm8%2BtT0TFt1nslemD%2Fh1Ka1rM3fS59%2F6A%2FghxJknBWsEIE9M6W9zL3YpFMG1gtXQ%3D%3D"}]}
+cf-ray: a6f90ce69d6c02c2-HKG
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 200 OK
+Content-Length: 2620
+Content-Type: application/rdap+json
+Access-Control-Allow-Origin: *
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+

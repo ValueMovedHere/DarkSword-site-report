@@ -1,0 +1,133 @@
+{
+  "host": "gepvh.com",
+  "timestamp_utc": "2026-12-25T15:54:59Z",
+  "timestamp_utc_end": "2026-12-25T15:55:00Z",
+  "peer_ipv4_resolved": [
+    "104.21.81.200",
+    "172.67.146.65"
+  ],
+  "resolve_error": null,
+  "openssl_rc": 0,
+  "openssl_stderr": "Connecting to 104.21.81.200\ndepth=2 C=US, O=Google Trust Services LLC, CN=GTS Root R4\nverify return:1\ndepth=1 C=US, O=Google Trust Services, CN=WE1\nverify return:1\ndepth=0 CN=gepvh.com\nverify return:1\nDONE",
+  "openssl_cmd": "echo | timeout 25 openssl s_client -4 -connect gepvh.com:443 -servername gepvh.com -showcerts -trace",
+  "handshake_trace_file": "3/evidence/tls/lure-delivery/handshakes/gepvh.com_showcerts_trace.txt",
+  "pem_blocks_in_sclient_output": 3,
+  "handshake_summary": {
+    "protocol": "TLSv1.3",
+    "cipher_is": "TLS_AES_256_GCM_SHA384",
+    "cipher_line": null,
+    "verify_return_code": "0 (ok)",
+    "server_temp_key": null
+  },
+  "server_hello": {
+    "trace_lines": [
+      "    ServerHello, Length=1206",
+      "      server_version=0x303 (TLS 1.2)",
+      "      Random:",
+      "        gmt_unix_time=0xA959BA88",
+      "        random_bytes (len=28): A683DA54F825A2D494EE4C140CEF5AB9EA3324F7BD94016A18B75386",
+      "      session_id (len=32): 2FFBC938CC58CB2650E892E2622F92BCA92C88EABC482AE57206B41B534D5EB0",
+      "      cipher_suite {0x13, 0x02} TLS_AES_256_GCM_SHA384",
+      "      compression_method: No Compression (0x00)",
+      "      extensions, length = 1134",
+      "        extension_type=key_share(51), length=1124",
+      "            NamedGroup: X25519MLKEM768 (4588)",
+      "            key_exchange:  (len=1120): 83D4B32F8340A0EBB1C3B43EDDBCFED26A70791C4D435A6E329C42CADA0DD922A369FB008A761B44D538839404F4F5BC563CDBE74F6DA3DE53B4A8BEC24D66092E73120345041BA2F9FE9F91619DFE0D7617AA69A5FE25FEE18F2C6AB17FDB51082F40593701058FEBCA745BDA5D66400F990078763BA90AEAEF3B20B45F67BEAE1CB55B556DC9CFEE9A79F2E855EA5347469A1759B42760FE3D94402ED82E6482DA63A1B5767592149631B84892A975D0CEDA5FA82924D211C07FA67B87739A7635F11CDB1A7A4724032F60C58610F99DB4F54BEA3E24DCD8AF27AE262147AED7BFA10B67A53DF276923A11AFEE17406527FC857590C9B14138120A60C65CF7B11AC144429EC2BCE37BE01D3F2E69B6A2EA2072B3AB3A92751552F8951D4D186524C21A1815358293F39BB46019BE522563AA44BB03AEA36501184F1917A3FBB92044403A83606ACFEF6EC8F088457357F9955C1F17F588E76E753C6ACF76F15082A5FF04EA95FAFBFDD78B175B7B9235DAC83A559E473C46C2B49F75E62DAC6C90FB607788FA3F131D141BFB8F5F438561498A113EFD6B21DC167E574558417FB2E082F1774D5729C803A571F987DEBDECD2DA04167DDDBD3AFAF7C0D839A1821A98FFA521CE1BC8BE2B1FC1B382121CCA1F34304E8A83695A47A9ED8E9130C03634DA981590B26347C877B308F313AF4CAA077EF71E16BDB8ED9B5D4BA6C7E11D4C44D0C55DAAABC18E8DCC73C72E4007D0DD8C45231484E81499474838C4CAC6FAC5FDF8AAAEBC213A1618B4F73F0C5C1EE0165319A0F7C04A27A63BD92D98B3CB4CCC050394266B02EEED1F4D516BB32FB41938A8664B6E62EB52A956ACCA96B9C12BE0053FD54ABFAD85E398A6C1DF0EDA7B4CFD686F6D9B31EAC7EDC6D5A58317DADBBEFCA825EA7AF23FD0652071BEA4D4192F774AF3EA29B531E533F0DBD2DF978094F87615A65BAE6C4A3F07BC1FFB2F89B6161BEAC5202A9F56A6379CA0494A4B06BC6122245737FAF58EC844DF6CFAACA316C4118D442AD6E00E353C79A7BD40592DE11DB684ABFE04221098E2CE7053FC9CDA69E59D310A429B2C6A2464B7B4E82B5A879F5D3D514D863BF8B934BA1F30F4BA7C635B59F250C091B8496B8A63DB8515A4EED36F41412FF1C794C5F95D9D2374E7E2BD20B5C9108FF59174B0E989C2FFC2757D580ACE5C3737A3A42828F5D9EA11A3B989C311514BAC6DAE2192DDE087CD6A5026CAF3C00689B3533B6809F75A24DFDE1AF4AB98CDBBFADA569AA8DE1B2A45728066E7248D6C05B35D383F499518F492CEABC5F7517945574FCFAEBA1BC53B570A2CA5A7A6B9891C97D953E3DCA5EA3FB0210E2E1975B3BAE3904AD0F546102DC9FABA2B61E0AB6D0A5554B7DA32460EF27536334B4CEA67775C9002D2BF3ECF5CBBFD4839BB407CE3CCA1CD5BFE7ABD8B3A65A52DCAFD0D17683716B3ED7C2043205300832309D089E231E52DAF60AC695EB28B22F193FCF4C8A468DC50BC70DB32DEA128EC903008FB28D7C8B39316D801C5DD16D6DE3F38CA46E1384AB106E13BE5DCBE9378E360C566F8647022A83C0F2C30",
+      "        extension_type=supported_versions(43), length=2",
+      "            TLS 1.3 (772)",
+      "",
+      "Received TLS Record"
+    ],
+    "server_version_hex": "0x303",
+    "server_version_dec": 771,
+    "cipher_hex": "1302",
+    "cipher_dec": 4866,
+    "extension_ids": [
+      51,
+      43
+    ],
+    "extension_names": [
+      "key_share",
+      "supported_versions"
+    ],
+    "grease_excluded": true,
+    "ja3s_full": "771,4866,51-43",
+    "ja3s": "907bf3ecef1c987c889946b737b43de8"
+  },
+  "certificates": [
+    {
+      "subject": "CN=gepvh.com",
+      "issuer": "CN=WE1,O=Google Trust Services,C=US",
+      "serial_hex": "2606F55E933314E40E931EE65A3F2D26",
+      "not_before_utc": "2026-11-05T14:37:20Z",
+      "not_after_utc": "2027-02-03T15:35:55Z",
+      "sans": [
+        "gepvh.com",
+        "*.gepvh.com"
+      ],
+      "sha256_fingerprint": "72:F0:00:6C:34:3E:24:C5:CA:E6:A5:FE:E8:A1:40:A7:59:58:D6:ED:8B:0A:FE:BF:02:9E:B1:B8:84:A8:85:C0",
+      "sha256_fingerprint_compact": "72F0006C343E24C5CAE6A5FEE8A140A75958D6ED8B0AFEBF029EB1B884A885C0",
+      "sha1_fingerprint": "C3:47:B8:71:B1:9A:4B:5E:0F:49:C3:9A:1A:22:96:6A:56:43:80:CE",
+      "signature_algorithm": "ecdsa-with-SHA256",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": true,
+      "public_key_bits": 256,
+      "basic_constraints_ca": false,
+      "basic_constraints_path_length": null,
+      "extended_key_usage": [
+        "serverAuth"
+      ],
+      "chain_index": 0
+    },
+    {
+      "subject": "CN=WE1,O=Google Trust Services,C=US",
+      "issuer": "CN=GTS Root R4,O=Google Trust Services LLC,C=US",
+      "serial_hex": "7FF31977972C224A76155D13B6D685E3",
+      "not_before_utc": "2023-12-13T09:00:00Z",
+      "not_after_utc": "2029-02-20T14:00:00Z",
+      "sans": [],
+      "sha256_fingerprint": "1D:FC:16:05:FB:AD:35:8D:8B:C8:44:F7:6D:15:20:3F:AC:9C:A5:C1:A7:9F:D4:85:7F:FA:F2:86:4F:BE:BF:96",
+      "sha256_fingerprint_compact": "1DFC1605FBAD358D8BC844F76D15203FAC9CA5C1A79FD4857FFAF2864FBEBF96",
+      "sha1_fingerprint": "10:8F:BF:79:4E:18:EC:53:47:A4:14:E4:37:0C:C4:50:6C:29:7A:B2",
+      "signature_algorithm": "ecdsa-with-SHA384",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": false,
+      "public_key_bits": 256,
+      "basic_constraints_ca": true,
+      "basic_constraints_path_length": 0,
+      "extended_key_usage": [
+        "serverAuth",
+        "clientAuth"
+      ],
+      "chain_index": 1
+    },
+    {
+      "subject": "CN=GTS Root R4,O=Google Trust Services LLC,C=US",
+      "issuer": "CN=GlobalSign Root CA,OU=Root CA,O=GlobalSign nv-sa,C=BE",
+      "serial_hex": "7FE530BF331343BEDD821610493D8A1B",
+      "not_before_utc": "2023-11-15T03:43:21Z",
+      "not_after_utc": "2028-01-28T00:00:42Z",
+      "sans": [],
+      "sha256_fingerprint": "76:B2:7B:80:A5:80:27:DC:3C:F1:DA:68:DA:C1:70:10:ED:93:99:7D:0B:60:3E:2F:AD:BE:85:01:24:93:B5:A7",
+      "sha256_fingerprint_compact": "76B27B80A58027DC3CF1DA68DAC17010ED93997D0B603E2FADBE85012493B5A7",
+      "sha1_fingerprint": "93:2B:ED:33:9A:A6:92:12:C8:93:75:B7:93:04:B4:75:49:0B:89:A0",
+      "signature_algorithm": "sha256WithRSAEncryption",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": false,
+      "public_key_bits": 384,
+      "basic_constraints_ca": true,
+      "basic_constraints_path_length": null,
+      "extended_key_usage": [
+        "serverAuth",
+        "clientAuth"
+      ],
+      "chain_index": 2
+    }
+  ],
+  "leaf_pem_file": "3/evidence/tls/lure-delivery/certs/gepvh.com_leaf.pem",
+  "chain_pem_file": "3/evidence/tls/lure-delivery/certs/gepvh.com_chain.pem",
+  "cert_json_file": "3/evidence/tls/lure-delivery/certs/gepvh.com.json"
+}

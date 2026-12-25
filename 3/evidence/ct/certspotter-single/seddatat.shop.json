@@ -1,0 +1,51 @@
+[
+	{
+		"id": "18036697097",
+		"tbs_sha256": "e427142cb8820887ad4be1df129bcf69ae7e22efbfe40296867c59eca4747437",
+		"cert_sha256": "4bec48ca380bda22e69becb9f31d0c687506e10ff33e825ae20e7690cf6a8560",
+		"dns_names": [
+			"managerdata.shop",
+			"seddatao.shop",
+			"seddatat.shop",
+			"www.managerdata.shop",
+			"www.seddatao.shop",
+			"www.seddatat.shop"
+		],
+		"pubkey_sha256": "8b229a6ec56c1548d19f5f323ba9b6ceb16f8c0f480bcd76fbcd7e801867843e",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-10-28T15:58:30Z",
+		"not_after": "2027-01-26T15:58:29Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18037136858",
+		"tbs_sha256": "4e0eaaf0efac7e82f7fb99ccbd369ecdb54af53e6b50b698784a0852794ef41b",
+		"cert_sha256": "3717f99a94ac82d5a6d10fdf7be7a1bb279ce2d07d595b0f3a332ec4e31f4432",
+		"dns_names": [
+			"1fz5rysiddcwml8.icu",
+			"managerdata.shop",
+			"seddatao.shop",
+			"seddatat.shop",
+			"www.managerdata.shop",
+			"www.seddatao.shop",
+			"www.seddatat.shop"
+		],
+		"pubkey_sha256": "3251b8168d3c05dce6011d0726900c5596d65acfd89b2777a125bd858bf9ed9e",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-10-28T16:27:29Z",
+		"not_after": "2027-01-26T16:27:28Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

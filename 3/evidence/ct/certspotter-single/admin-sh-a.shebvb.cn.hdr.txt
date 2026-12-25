@@ -1,0 +1,13 @@
+HTTP/2 200 
+access-control-allow-origin: *
+cache-control: public, max-age=14400, must-revalidate
+content-type: application/json
+link: <https://api.certspotter.com/issuances?after=19081922901&domain=admin-sh-a.shebvb.cn&expand=dns_names&expand=issuer&include_subdomains=false>; rel="next"; results="false"
+server: sslmatehttpd
+vary: Authorization
+x-content-type-options: nosniff
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 88
+content-length: 660
+date: Fri, 25 Dec 2026 15:57:00 GMT
+

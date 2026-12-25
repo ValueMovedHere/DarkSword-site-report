@@ -1,0 +1,338 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "prime.xingxingyouxi.com/bgefx/login"
+        },
+        "page": {
+          "url": "qfz.i9top.com/prlmezza"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "prime.xingxingyouxi.com",
+        "apexDomain": "xingxingyouxi.com",
+        "time": "2026-12-25T02:14:34.167Z",
+        "uuid": "01a2aafa-585d-76ee-a3d4-925ad4c36335",
+        "url": "https://prime.xingxingyouxi.com/bgefx/login"
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 3,
+        "dataLength": 415685,
+        "encodedDataLength": 173371,
+        "requests": 26
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "104.21.77.251",
+        "apexDomainAgeDays": 776,
+        "language": "ja",
+        "mimeType": "text/html",
+        "url": "https://qfz.i9top.com/prlmezza/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-12-24T02:46:36.000Z",
+        "domain": "qfz.i9top.com",
+        "apexDomain": "i9top.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2aafa-585d-76ee-a3d4-925ad4c36335",
+      "_score": null,
+      "sort": [
+        1798164874167,
+        "01a2aafa-585d-76ee-a3d4-925ad4c36335"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2aafa-585d-76ee-a3d4-925ad4c36335/",
+      "screenshot": "https://urlscan.io/screenshots/01a2aafa-585d-76ee-a3d4-925ad4c36335.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "prime.xingxingyouxi.com/bgefx/login"
+        },
+        "page": {
+          "url": "qfz.i9top.com/prlmezza"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "prime.xingxingyouxi.com",
+        "apexDomain": "xingxingyouxi.com",
+        "time": "2026-12-25T02:14:32.789Z",
+        "uuid": "01a2aafa-5b4f-76e7-8283-eee7632e7b97",
+        "url": "https://prime.xingxingyouxi.com/bgefx/login"
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 4,
+        "dataLength": 415657,
+        "encodedDataLength": 173312,
+        "requests": 26
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "172.67.214.16",
+        "apexDomainAgeDays": 776,
+        "language": "ja",
+        "mimeType": "text/html",
+        "url": "https://qfz.i9top.com/prlmezza/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-12-24T02:46:36.000Z",
+        "domain": "qfz.i9top.com",
+        "apexDomain": "i9top.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2aafa-5b4f-76e7-8283-eee7632e7b97",
+      "_score": null,
+      "sort": [
+        1798164872789,
+        "01a2aafa-5b4f-76e7-8283-eee7632e7b97"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2aafa-5b4f-76e7-8283-eee7632e7b97/",
+      "screenshot": "https://urlscan.io/screenshots/01a2aafa-5b4f-76e7-8283-eee7632e7b97.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "prime.xingxingyouxi.com/jhgl8r/login"
+        },
+        "page": {
+          "url": "ndswj.i9top.com/prlmezza"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "prime.xingxingyouxi.com",
+        "apexDomain": "xingxingyouxi.com",
+        "time": "2026-12-25T00:57:55.113Z",
+        "uuid": "01a2aab1-c0fe-716a-b5be-519b5bab28b5",
+        "url": "https://prime.xingxingyouxi.com/jhgl8r/login"
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 4,
+        "dataLength": 415651,
+        "encodedDataLength": 173352,
+        "requests": 26
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "172.67.214.16",
+        "apexDomainAgeDays": 776,
+        "language": "ja",
+        "mimeType": "text/html",
+        "url": "https://ndswj.i9top.com/prlmezza/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-12-24T02:46:36.000Z",
+        "domain": "ndswj.i9top.com",
+        "apexDomain": "i9top.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2aab1-c0fe-716a-b5be-519b5bab28b5",
+      "_score": null,
+      "sort": [
+        1798160275113,
+        "01a2aab1-c0fe-716a-b5be-519b5bab28b5"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2aab1-c0fe-716a-b5be-519b5bab28b5/",
+      "screenshot": "https://urlscan.io/screenshots/01a2aab1-c0fe-716a-b5be-519b5bab28b5.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "prime.xingxingyouxi.com/jhgl8r/login"
+        },
+        "page": {
+          "url": "ndswj.i9top.com/prlmezza"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "prime.xingxingyouxi.com",
+        "apexDomain": "xingxingyouxi.com",
+        "time": "2026-12-25T00:55:13.839Z",
+        "uuid": "01a2aab1-c0e2-7479-a6df-77cee23eba27",
+        "url": "https://prime.xingxingyouxi.com/jhgl8r/login"
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 4,
+        "dataLength": 415651,
+        "encodedDataLength": 173302,
+        "requests": 26
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "172.67.214.16",
+        "apexDomainAgeDays": 776,
+        "language": "ja",
+        "mimeType": "text/html",
+        "url": "https://ndswj.i9top.com/prlmezza/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-12-24T02:46:36.000Z",
+        "domain": "ndswj.i9top.com",
+        "apexDomain": "i9top.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2aab1-c0e2-7479-a6df-77cee23eba27",
+      "_score": null,
+      "sort": [
+        1798160113839,
+        "01a2aab1-c0e2-7479-a6df-77cee23eba27"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2aab1-c0e2-7479-a6df-77cee23eba27/",
+      "screenshot": "https://urlscan.io/screenshots/01a2aab1-c0e2-7479-a6df-77cee23eba27.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "prime.xingxingyouxi.com/jfeetn/login"
+        },
+        "page": {
+          "url": "hgp.i9top.com/prlmezza"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "prime.xingxingyouxi.com",
+        "apexDomain": "xingxingyouxi.com",
+        "time": "2026-12-25T00:54:46.190Z",
+        "uuid": "01a2aab1-137f-74bf-989c-c09e4b9d61d2",
+        "url": "https://prime.xingxingyouxi.com/jfeetn/login"
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 4,
+        "dataLength": 415651,
+        "encodedDataLength": 173227,
+        "requests": 26
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "172.67.214.16",
+        "apexDomainAgeDays": 776,
+        "language": "ja",
+        "mimeType": "text/html",
+        "url": "https://hgp.i9top.com/prlmezza/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-12-24T02:46:36.000Z",
+        "domain": "hgp.i9top.com",
+        "apexDomain": "i9top.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2aab1-137f-74bf-989c-c09e4b9d61d2",
+      "_score": null,
+      "sort": [
+        1798160086190,
+        "01a2aab1-137f-74bf-989c-c09e4b9d61d2"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2aab1-137f-74bf-989c-c09e4b9d61d2/",
+      "screenshot": "https://urlscan.io/screenshots/01a2aab1-137f-74bf-989c-c09e4b9d61d2.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "prime.xingxingyouxi.com/jfeetn/login"
+        },
+        "page": {
+          "url": "hgp.i9top.com/prlmezza"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "prime.xingxingyouxi.com",
+        "apexDomain": "xingxingyouxi.com",
+        "time": "2026-12-25T00:54:29.602Z",
+        "uuid": "01a2aab1-1221-7508-9a42-37b9514643e9",
+        "url": "https://prime.xingxingyouxi.com/jfeetn/login"
+      },
+      "stats": {
+        "uniqIPs": 4,
+        "uniqCountries": 4,
+        "dataLength": 415651,
+        "encodedDataLength": 173953,
+        "requests": 26
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "off-domain",
+        "ip": "172.67.214.16",
+        "apexDomainAgeDays": 776,
+        "language": "ja",
+        "mimeType": "text/html",
+        "url": "https://hgp.i9top.com/prlmezza/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-12-24T02:46:36.000Z",
+        "domain": "hgp.i9top.com",
+        "apexDomain": "i9top.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2aab1-1221-7508-9a42-37b9514643e9",
+      "_score": null,
+      "sort": [
+        1798160069602,
+        "01a2aab1-1221-7508-9a42-37b9514643e9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2aab1-1221-7508-9a42-37b9514643e9/",
+      "screenshot": "https://urlscan.io/screenshots/01a2aab1-1221-7508-9a42-37b9514643e9.png"
+    }
+  ],
+  "total": 6,
+  "took": 746,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

@@ -1,0 +1,31 @@
+HTTP/2 302 
+date: Fri, 25 Dec 2026 15:58:51 GMT
+content-type: text/html
+location: https://rdap.zdnsgtld.com/top/domain/sddfgth.top
+access-control-allow-origin: *
+server: cloudflare
+expires: Sat, 26 Dec 2026 12:18:43 GMT
+cache-control: public, max-age=28800
+referrer-policy: origin
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+via: 1.1 fly.io, 1.1 fly.io
+fly-request-id: 01MAN90X3XKDEW56WDT6XNQGSC-sin
+age: 56408
+cf-cache-status: HIT
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=y%2F7%2FMfHabMxJejDBCFXcxwh0x07QlDW8QTbL0nUzFTUARliDlcJD4PN39tnZTNAmgNVci4%2FQXTpGWQhgd2c%2B3gq%2FF4nM2zmVcD2Bgh7gJ83UVwgVDw%2Bl1Z5gUYA9zwqjwfl1pL2x4Q%3D%3D"}]}
+cf-ray: a6f90cb52b1206e4-HKG
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 200 
+Server: nginx/1.20.1
+Date: Fri, 25 Dec 2026 15:58:53 GMT
+Content-Type: application/rdap+json
+Transfer-Encoding: chunked
+Connection: keep-alive
+X-Request-ID: 6a460243d1674a1b842454bc5b3476d8
+X-Protected-By: OpenRASP
+P3P: CP="CAO PSA OUR"
+Access-Control-Allow-Origin: *
+

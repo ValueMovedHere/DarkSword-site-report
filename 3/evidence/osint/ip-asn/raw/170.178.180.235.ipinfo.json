@@ -1,0 +1,13 @@
+# queried_at_utc=2026-12-25T15:47:27Z url=https://ipinfo.io/170.178.180.235/json http_status=200
+{
+  "ip": "170.178.180.235",
+  "hostname": "slot5.whateverwhen.com",
+  "city": "Los Angeles",
+  "region": "California",
+  "country": "US",
+  "loc": "34.0522,-118.2437",
+  "org": "AS46844 Sharktech",
+  "postal": "90013",
+  "timezone": "America/Los_Angeles",
+  "readme": "https://ipinfo.io/missingauth"
+}

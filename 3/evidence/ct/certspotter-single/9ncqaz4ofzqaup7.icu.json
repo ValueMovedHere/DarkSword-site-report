@@ -1,0 +1,42 @@
+[
+	{
+		"id": "18790321863",
+		"tbs_sha256": "5fcdc0b0df37950172a7775df7f4c98798b0ac57f83df93d06f6011ab6427284",
+		"cert_sha256": "ada64178de97d0307929e87240fec19fb31b33bc3d554f0e86e4e5e68bb751d1",
+		"dns_names": [
+			"9ncqaz4ofzqaup7.icu",
+			"fufod5swwp0stcs.icu"
+		],
+		"pubkey_sha256": "0c35e0b59205f308dbbabfb9db531f3f2d165244efb42b8a41147fa0140f03ca",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-12-03T13:20:25Z",
+		"not_after": "2027-03-03T13:20:24Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18790368153",
+		"tbs_sha256": "c5923562dde8a43a7d5bbc8645e983aa90e61763092142efcd3dd75526eab166",
+		"cert_sha256": "75c878822c4f0d0f21b02352efbbb255dead72d67ff1b3afea66bb64be0bf502",
+		"dns_names": [
+			"9ncqaz4ofzqaup7.icu",
+			"fufod5swwp0stcs.icu"
+		],
+		"pubkey_sha256": "a91474f40ac34a928c60e6138675ce0935edd752ecfe52fed55155c00746a8af",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-03T13:21:04Z",
+		"not_after": "2027-03-03T13:21:03Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

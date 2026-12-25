@@ -1,0 +1,207 @@
+{
+  "obs_id": "99jj16_root",
+  "phase": "lure",
+  "timestamp_utc": "2026-12-25T15:50:23Z",
+  "request": {
+    "method": "GET",
+    "url": "https://99jj16.com/",
+    "follow_redirects": true,
+    "user_agent_profile": "iphone_18_7",
+    "referer": null,
+    "notes": "landing root"
+  },
+  "hops": [
+    {
+      "hop": 0,
+      "timestamp_utc_start": "2026-12-25T15:50:23Z",
+      "timestamp_utc_end": "2026-12-25T15:50:25Z",
+      "request_url": "https://99jj16.com/",
+      "method": "GET",
+      "status": 200,
+      "status_line": "HTTP/2 200",
+      "headers_file": "3/evidence/http/lure/headers/99jj16_root.hdr",
+      "headers": {
+        "date": [
+          "Fri, 25 Dec 2026 15:50:24 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "nel": [
+          "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "PHP/7.4.33"
+        ],
+        "set-cookie": [
+          "PHPSESSID=fa301clso5vfabhka248p8f5qi; path=/; domain=.99jj16.com; SameSite=Lax"
+        ],
+        "expires": [
+          "Thu, 19 Nov 1981 08:52:00 GMT"
+        ],
+        "cache-control": [
+          "no-store, no-cache, must-revalidate"
+        ],
+        "pragma": [
+          "no-cache"
+        ],
+        "report-to": [
+          "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AI3UBBGhpi2TZGMz0N10z%2F2oMeYb9pBT%2BfqXgDF5i22CECvGFFmlaTPBvF1dJMOfFhRdOnVjbvOH85KYZQmj5GlzO%2FonzG1xbcmSe5ewFHqZ9Km0HsE5Ctz8%2FILYn\"}]}"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server-timing": [
+          "cfCacheStatus;desc=\"DYNAMIC\"",
+          "cfEdge;dur=36,cfOrigin;dur=160"
+        ],
+        "content-encoding": [
+          "br"
+        ],
+        "cf-ray": [
+          "a6f90054ead12442-HKG"
+        ],
+        "alt-svc": [
+          "h3=\":443\"; ma=86400"
+        ]
+      },
+      "http_version": "2",
+      "remote_ip": "104.21.11.42",
+      "remote_port": "443",
+      "ssl_verify_result": "0",
+      "wire_size_download": "11439",
+      "body_wire_or_tmp_size": 89270,
+      "body_size": 89270,
+      "body_sha256": "40acf58781fd671f463442d546373581ddf7eb8c10914da02a7b567928ef18f7",
+      "content_type": "text/html; charset=utf-8",
+      "location": null,
+      "etag": null,
+      "last_modified": null,
+      "server": "cloudflare",
+      "via": null,
+      "set_cookie": [
+        "PHPSESSID=fa301clso5vfabhka248p8f5qi; path=/; domain=.99jj16.com; SameSite=Lax"
+      ],
+      "curl": {
+        "curl_rc": 0,
+        "curl_stderr": "",
+        "elapsed_s": 1.422,
+        "method": "GET",
+        "sent_headers": {
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+          "Accept-Language": "en-US,en;q=0.9",
+          "Accept-Encoding": "gzip, deflate, br",
+          "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+        }
+      },
+      "body_file": "3/evidence/http/lure/pages/99jj16_root.html",
+      "body_saved": true,
+      "body_name": "99jj16_root.html"
+    }
+  ],
+  "final": {
+    "hop": 0,
+    "timestamp_utc_start": "2026-12-25T15:50:23Z",
+    "timestamp_utc_end": "2026-12-25T15:50:25Z",
+    "request_url": "https://99jj16.com/",
+    "method": "GET",
+    "status": 200,
+    "status_line": "HTTP/2 200",
+    "headers_file": "3/evidence/http/lure/headers/99jj16_root.hdr",
+    "headers": {
+      "date": [
+        "Fri, 25 Dec 2026 15:50:24 GMT"
+      ],
+      "content-type": [
+        "text/html; charset=utf-8"
+      ],
+      "server": [
+        "cloudflare"
+      ],
+      "nel": [
+        "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+      ],
+      "vary": [
+        "Accept-Encoding"
+      ],
+      "x-powered-by": [
+        "PHP/7.4.33"
+      ],
+      "set-cookie": [
+        "PHPSESSID=fa301clso5vfabhka248p8f5qi; path=/; domain=.99jj16.com; SameSite=Lax"
+      ],
+      "expires": [
+        "Thu, 19 Nov 1981 08:52:00 GMT"
+      ],
+      "cache-control": [
+        "no-store, no-cache, must-revalidate"
+      ],
+      "pragma": [
+        "no-cache"
+      ],
+      "report-to": [
+        "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AI3UBBGhpi2TZGMz0N10z%2F2oMeYb9pBT%2BfqXgDF5i22CECvGFFmlaTPBvF1dJMOfFhRdOnVjbvOH85KYZQmj5GlzO%2FonzG1xbcmSe5ewFHqZ9Km0HsE5Ctz8%2FILYn\"}]}"
+      ],
+      "cf-cache-status": [
+        "DYNAMIC"
+      ],
+      "server-timing": [
+        "cfCacheStatus;desc=\"DYNAMIC\"",
+        "cfEdge;dur=36,cfOrigin;dur=160"
+      ],
+      "content-encoding": [
+        "br"
+      ],
+      "cf-ray": [
+        "a6f90054ead12442-HKG"
+      ],
+      "alt-svc": [
+        "h3=\":443\"; ma=86400"
+      ]
+    },
+    "http_version": "2",
+    "remote_ip": "104.21.11.42",
+    "remote_port": "443",
+    "ssl_verify_result": "0",
+    "wire_size_download": "11439",
+    "body_wire_or_tmp_size": 89270,
+    "body_size": 89270,
+    "body_sha256": "40acf58781fd671f463442d546373581ddf7eb8c10914da02a7b567928ef18f7",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "etag": null,
+    "last_modified": null,
+    "server": "cloudflare",
+    "via": null,
+    "set_cookie": [
+      "PHPSESSID=fa301clso5vfabhka248p8f5qi; path=/; domain=.99jj16.com; SameSite=Lax"
+    ],
+    "curl": {
+      "curl_rc": 0,
+      "curl_stderr": "",
+      "elapsed_s": 1.422,
+      "method": "GET",
+      "sent_headers": {
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Encoding": "gzip, deflate, br",
+        "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+      }
+    },
+    "body_file": "3/evidence/http/lure/pages/99jj16_root.html",
+    "body_saved": true,
+    "body_name": "99jj16_root.html"
+  },
+  "redirect_chain": [
+    "https://99jj16.com/"
+  ],
+  "final_url": "https://99jj16.com/",
+  "_meta_path": "3/evidence/http/lure/meta/99jj16_root.json",
+  "parsed_file": "3/evidence/http/lure/meta/99jj16_root.parsed.json"
+}

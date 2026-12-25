@@ -1,0 +1,121 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "egiftcenter.com"
+        },
+        "page": {
+          "url": "egiftcenter.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "egiftcenter.com",
+        "apexDomain": "egiftcenter.com",
+        "time": "2026-12-24T22:09:37.112Z",
+        "uuid": "01a2aa1a-299f-733e-9b52-c2d6fe3f6903",
+        "url": "http://egiftcenter.com/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 11437,
+        "encodedDataLength": 6655,
+        "requests": 4
+      },
+      "page": {
+        "country": "BG",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "91.215.152.234",
+        "apexDomainAgeDays": 1409,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "B&H Holiday eGift",
+        "url": "https://egiftcenter.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 4,
+        "ptr": "garre227213.vds",
+        "domainAgeDays": 1409,
+        "tlsValidFrom": "2026-12-20T12:42:02.000Z",
+        "domain": "egiftcenter.com",
+        "apexDomain": "egiftcenter.com",
+        "asnname": "ITL-BG ROUTE 95 LLC, US",
+        "asn": "AS59729",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2aa1a-299f-733e-9b52-c2d6fe3f6903",
+      "_score": null,
+      "sort": [
+        1798150177112,
+        "01a2aa1a-299f-733e-9b52-c2d6fe3f6903"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2aa1a-299f-733e-9b52-c2d6fe3f6903/",
+      "screenshot": "https://urlscan.io/screenshots/01a2aa1a-299f-733e-9b52-c2d6fe3f6903.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "egiftcenter.com"
+        },
+        "page": {
+          "url": "egiftcenter.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "egiftcenter.com",
+        "apexDomain": "egiftcenter.com",
+        "time": "2026-12-24T19:55:57.967Z",
+        "uuid": "01a2a99f-cda2-769b-8f40-d765cdffb1a4",
+        "url": "https://egiftcenter.com/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 11437,
+        "encodedDataLength": 6656,
+        "requests": 4
+      },
+      "page": {
+        "country": "BG",
+        "server": "nginx",
+        "ip": "91.215.152.234",
+        "apexDomainAgeDays": 1408,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "B&H Holiday eGift",
+        "url": "https://egiftcenter.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 4,
+        "ptr": "garre227213.vds",
+        "domainAgeDays": 1408,
+        "tlsValidFrom": "2026-12-20T12:42:02.000Z",
+        "domain": "egiftcenter.com",
+        "apexDomain": "egiftcenter.com",
+        "asnname": "ITL-BG ROUTE 95 LLC, US",
+        "asn": "AS59729",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a99f-cda2-769b-8f40-d765cdffb1a4",
+      "_score": null,
+      "sort": [
+        1798142157967,
+        "01a2a99f-cda2-769b-8f40-d765cdffb1a4"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a99f-cda2-769b-8f40-d765cdffb1a4/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a99f-cda2-769b-8f40-d765cdffb1a4.png"
+    }
+  ],
+  "total": 2,
+  "took": 35,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

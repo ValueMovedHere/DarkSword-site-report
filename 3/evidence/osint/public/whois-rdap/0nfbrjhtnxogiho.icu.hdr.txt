@@ -1,0 +1,36 @@
+HTTP/2 302 
+date: Fri, 25 Dec 2026 15:59:38 GMT
+content-type: text/html
+location: https://rdap.centralnic.com/icu/domain/0nfbrjhtnxogiho.icu
+access-control-allow-origin: *
+server: cloudflare
+expires: Sat, 26 Dec 2026 03:59:38 GMT
+cache-control: public, max-age=28800
+referrer-policy: origin
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+via: 1.1 fly.io, 1.1 fly.io
+fly-request-id: 01MAPYVR2YEHE51NG3WT1AAZ11-nrt
+cf-cache-status: MISS
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3TrcREZnBOYqWgvBlzNPREPoy9Ybw5o%2BabtE98962gHoVXai5QEQDZXfpVYw6k3whnonh5gO%2BddU7kqIhzbBdsPFUxVcTZPkNsNUxsng1facpa9i47zPf0vgH5nNkXbk9UGfboPBHg%3D%3D"}]}
+cf-ray: a6f90dd3882310a0-HKG
+alt-svc: h3=":443"; ma=86400
+
+HTTP/2 200 
+date: Fri, 25 Dec 2026 15:59:39 GMT
+content-type: application/rdap+json
+content-length: 4970
+server: Apache
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+referrer-policy: same-origin
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+content-security-policy: default-src 'none'; object-src 'none'
+cache-control: public, max-age=120
+expires: Fri, 25 Dec 2026 16:01:39 +0000
+etag: 99cd3f2ba864a2ab914516ffb23604f6e048e5bb
+content-language: en
+access-control-allow-origin: *
+vary: Accept-Encoding
+

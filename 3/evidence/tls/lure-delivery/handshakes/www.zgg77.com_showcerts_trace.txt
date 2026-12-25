@@ -1,0 +1,608 @@
+CONNECTED(00000003)
+Sent TLS Record
+Header:
+  Version = TLS 1.0 (0x301)
+  Content Type = Handshake (22)
+  Length = 1675
+    ClientHello, Length=1671
+      client_version=0x303 (TLS 1.2)
+      Random:
+        gmt_unix_time=0x91340054
+        random_bytes (len=28): 2C5EAE17655E25CE9B83CA69B4B66D3C892DB0AB3C41296949D5E31A
+      session_id (len=32): 46F2678F9F2D27B24AF8B9B3AD9E7D0E73A4402113C1E93A3DFE740CD984A195
+      cipher_suites (len=182)
+        {0x13, 0x02} TLS_AES_256_GCM_SHA384
+        {0x13, 0x03} TLS_CHACHA20_POLY1305_SHA256
+        {0x13, 0x01} TLS_AES_128_GCM_SHA256
+        {0xC0, 0x2C} TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384
+        {0xC0, 0x30} TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+        {0x00, 0xA3} TLS_DHE_DSS_WITH_AES_256_GCM_SHA384
+        {0x00, 0x9F} TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+        {0xCC, 0xA9} TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256
+        {0xCC, 0xA8} TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+        {0xCC, 0xAA} TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+        {0xC0, 0xAD} TLS_ECDHE_ECDSA_WITH_AES_256_CCM
+        {0xC0, 0x9F} TLS_DHE_RSA_WITH_AES_256_CCM
+        {0xC0, 0x5D} TLS_ECDHE_ECDSA_WITH_ARIA_256_GCM_SHA384
+        {0xC0, 0x61} TLS_ECDHE_RSA_WITH_ARIA_256_GCM_SHA384
+        {0xC0, 0x57} TLS_DHE_DSS_WITH_ARIA_256_GCM_SHA384
+        {0xC0, 0x53} TLS_DHE_RSA_WITH_ARIA_256_GCM_SHA384
+        {0x00, 0xA7} TLS_DH_anon_WITH_AES_256_GCM_SHA384
+        {0xC0, 0x2B} TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256
+        {0xC0, 0x2F} TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+        {0x00, 0xA2} TLS_DHE_DSS_WITH_AES_128_GCM_SHA256
+        {0x00, 0x9E} TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+        {0xC0, 0xAC} TLS_ECDHE_ECDSA_WITH_AES_128_CCM
+        {0xC0, 0x9E} TLS_DHE_RSA_WITH_AES_128_CCM
+        {0xC0, 0x5C} TLS_ECDHE_ECDSA_WITH_ARIA_128_GCM_SHA256
+        {0xC0, 0x60} TLS_ECDHE_RSA_WITH_ARIA_128_GCM_SHA256
+        {0xC0, 0x56} TLS_DHE_DSS_WITH_ARIA_128_GCM_SHA256
+        {0xC0, 0x52} TLS_DHE_RSA_WITH_ARIA_128_GCM_SHA256
+        {0x00, 0xA6} TLS_DH_anon_WITH_AES_128_GCM_SHA256
+        {0xC0, 0xAF} TLS_ECDHE_ECDSA_WITH_AES_256_CCM_8
+        {0xC0, 0xAE} TLS_ECDHE_ECDSA_WITH_AES_128_CCM_8
+        {0xC0, 0xA3} TLS_DHE_RSA_WITH_AES_256_CCM_8
+        {0xC0, 0xA2} TLS_DHE_RSA_WITH_AES_128_CCM_8
+        {0xC0, 0x24} TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384
+        {0xC0, 0x28} TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+        {0x00, 0x6B} TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+        {0x00, 0x6A} TLS_DHE_DSS_WITH_AES_256_CBC_SHA256
+        {0xC0, 0x73} TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_CBC_SHA384
+        {0xC0, 0x77} TLS_ECDHE_RSA_WITH_CAMELLIA_256_CBC_SHA384
+        {0x00, 0xC4} TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA256
+        {0x00, 0xC3} TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA256
+        {0x00, 0x6D} TLS_DH_anon_WITH_AES_256_CBC_SHA256
+        {0x00, 0xC5} TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA256
+        {0xC0, 0x23} TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256
+        {0xC0, 0x27} TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+        {0x00, 0x67} TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+        {0x00, 0x40} TLS_DHE_DSS_WITH_AES_128_CBC_SHA256
+        {0xC0, 0x72} TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_CBC_SHA256
+        {0xC0, 0x76} TLS_ECDHE_RSA_WITH_CAMELLIA_128_CBC_SHA256
+        {0x00, 0xBE} TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA256
+        {0x00, 0xBD} TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA256
+        {0x00, 0x6C} TLS_DH_anon_WITH_AES_128_CBC_SHA256
+        {0x00, 0xBF} TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA256
+        {0xC0, 0x0A} TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA
+        {0xC0, 0x14} TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+        {0x00, 0x39} TLS_DHE_RSA_WITH_AES_256_CBC_SHA
+        {0x00, 0x38} TLS_DHE_DSS_WITH_AES_256_CBC_SHA
+        {0x00, 0x88} TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA
+        {0x00, 0x87} TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA
+        {0xC0, 0x19} TLS_ECDH_anon_WITH_AES_256_CBC_SHA
+        {0x00, 0x3A} TLS_DH_anon_WITH_AES_256_CBC_SHA
+        {0x00, 0x89} TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA
+        {0xC0, 0x09} TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA
+        {0xC0, 0x13} TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+        {0x00, 0x33} TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+        {0x00, 0x32} TLS_DHE_DSS_WITH_AES_128_CBC_SHA
+        {0x00, 0x9A} TLS_DHE_RSA_WITH_SEED_CBC_SHA
+        {0x00, 0x99} TLS_DHE_DSS_WITH_SEED_CBC_SHA
+        {0x00, 0x45} TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA
+        {0x00, 0x44} TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA
+        {0xC0, 0x18} TLS_ECDH_anon_WITH_AES_128_CBC_SHA
+        {0x00, 0x34} TLS_DH_anon_WITH_AES_128_CBC_SHA
+        {0x00, 0x9B} TLS_DH_anon_WITH_SEED_CBC_SHA
+        {0x00, 0x46} TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA
+        {0x00, 0x9D} TLS_RSA_WITH_AES_256_GCM_SHA384
+        {0xC0, 0x9D} TLS_RSA_WITH_AES_256_CCM
+        {0xC0, 0x51} TLS_RSA_WITH_ARIA_256_GCM_SHA384
+        {0x00, 0x9C} TLS_RSA_WITH_AES_128_GCM_SHA256
+        {0xC0, 0x9C} TLS_RSA_WITH_AES_128_CCM
+        {0xC0, 0x50} TLS_RSA_WITH_ARIA_128_GCM_SHA256
+        {0xC0, 0xA1} TLS_RSA_WITH_AES_256_CCM_8
+        {0xC0, 0xA0} TLS_RSA_WITH_AES_128_CCM_8
+        {0x00, 0x3D} TLS_RSA_WITH_AES_256_CBC_SHA256
+        {0x00, 0xC0} TLS_RSA_WITH_CAMELLIA_256_CBC_SHA256
+        {0x00, 0x3C} TLS_RSA_WITH_AES_128_CBC_SHA256
+        {0x00, 0xBA} TLS_RSA_WITH_CAMELLIA_128_CBC_SHA256
+        {0x00, 0x35} TLS_RSA_WITH_AES_256_CBC_SHA
+        {0x00, 0x84} TLS_RSA_WITH_CAMELLIA_256_CBC_SHA
+        {0x00, 0x2F} TLS_RSA_WITH_AES_128_CBC_SHA
+        {0x00, 0x96} TLS_RSA_WITH_SEED_CBC_SHA
+        {0x00, 0x41} TLS_RSA_WITH_CAMELLIA_128_CBC_SHA
+        {0x00, 0xFF} TLS_EMPTY_RENEGOTIATION_INFO_SCSV
+      compression_methods (len=1)
+        No Compression (0x00)
+      extensions, length = 1416
+        extension_type=server_name(0), length=18
+          0000 - 00 10 00 00 0d 77 77 77-2e 7a 67 67 37 37 2e   .....www.zgg77.
+          000f - 63 6f 6d                                       com
+        extension_type=ec_point_formats(11), length=2
+          uncompressed (0)
+        extension_type=supported_groups(10), length=18
+          X25519MLKEM768 (4588)
+          ecdh_x25519 (29)
+          secp256r1 (P-256) (23)
+          ecdh_x448 (30)
+          secp384r1 (P-384) (24)
+          secp521r1 (P-521) (25)
+          ffdhe2048 (256)
+          ffdhe3072 (257)
+        extension_type=session_ticket(35), length=0
+        extension_type=encrypt_then_mac(22), length=0
+        extension_type=extended_master_secret(23), length=0
+        extension_type=signature_algorithms(13), length=60
+          mldsa65 (0x0905)
+          mldsa87 (0x0906)
+          mldsa44 (0x0904)
+          ecdsa_secp256r1_sha256 (0x0403)
+          ecdsa_secp384r1_sha384 (0x0503)
+          ecdsa_secp521r1_sha512 (0x0603)
+          ed25519 (0x0807)
+          ed448 (0x0808)
+          ecdsa_brainpoolP256r1tls13_sha256 (0x081a)
+          ecdsa_brainpoolP384r1tls13_sha384 (0x081b)
+          ecdsa_brainpoolP512r1tls13_sha512 (0x081c)
+          rsa_pss_pss_sha256 (0x0809)
+          rsa_pss_pss_sha384 (0x080a)
+          rsa_pss_pss_sha512 (0x080b)
+          rsa_pss_rsae_sha256 (0x0804)
+          rsa_pss_rsae_sha384 (0x0805)
+          rsa_pss_rsae_sha512 (0x0806)
+          rsa_pkcs1_sha256 (0x0401)
+          rsa_pkcs1_sha384 (0x0501)
+          rsa_pkcs1_sha512 (0x0601)
+          ecdsa_sha224 (0x0303)
+          ecdsa_sha1 (0x0203)
+          rsa_pkcs1_sha224 (0x0301)
+          rsa_pkcs1_sha1 (0x0201)
+          dsa_sha224 (0x0302)
+          dsa_sha1 (0x0202)
+          dsa_sha256 (0x0402)
+          dsa_sha384 (0x0502)
+          dsa_sha512 (0x0602)
+        extension_type=supported_versions(43), length=9
+          TLS 1.3 (772)
+          TLS 1.2 (771)
+          TLS 1.1 (770)
+          TLS 1.0 (769)
+        extension_type=psk_key_exchange_modes(45), length=2
+          psk_dhe_ke (1)
+        extension_type=key_share(51), length=1258
+            NamedGroup: X25519MLKEM768 (4588)
+            key_exchange:  (len=1216): F9F8737DB9ABA67475952AB81C2292EEC8CE1CA5B366701A1C9B4F0BA04D6D651A8115078A009CC1BA05BFCCB233B7BE52E890D0CB7926AC2F9019CF8E2432BB166AD01067D9AC3076586230A3AB6B18674F5AA9836A4ECDC7027785932E087C0979718E6974BE7B6024C6CD04EA7AF24AA150BB4649EC36302C7DD5C644D901CF8C2010B706AB29F08FFDF81BA7A68A5788C7445079F9805582C122CAC78489D25CFF3AC0F65B40920CB99CF72B1B0835D59C233103C33B4A2A78D21A95CB00600088660C1F0984A33E318FE1D2836E0B38B6D669F51904CA07440246B0D1353CF185896F17ABFC1611512B696B338D48F2A6DF7127D75B6EC58454E402D0EDD46F16B4765CB4A80B27AF685AC741D4154B27AD66DB63BDFC4B17835DBAAA7A7956CB3B93C932F623A7E4589D1C59BDECBAE729B356F279EC585EDFEC8DAA1CC405AC4E5007B0C1AA999884C1959A68383B8AA54C9790299E05E8821684C103052643960A9B1C61797525308490D360837668558B24BD0EE34C79917C5905AC6ABB68A29C8A8638B4CC0B5D1DD05E033BA3F5339FB9FB3B581C15AC065929E67706517109FA690C4035A3F95136434C7380C2F642101F47C7FF531EBB69892C89C699E654ACA3ADF43531CFC1CF0CDC35F1C12038D3022C8AB55E6A39DAC292A532BD15EB64953C35202A56506C8C2673C5AD37B5C29633CF4B0E1BA42804281F7251AFC3C30C6FDC0BEB1A95B03BA6A12811ED967A27AA302961675E60A7388B1913CA7FBB67B90EF8385A1790CF81182E581461FA70C32B843B615A00F29B26E59643CC078C78BB5E22B59539AC53A42DDF2C308BF89C79231925801C7BC8B64544C2F64C73ECD01797684619363C3EA3A1123851D47374C58A8D855425C17C870A7362DC9A573B93016089A3F68783B77C46BF4891B50C56CBB53EF417A39EEAB022D4C7B9446A1F8520A89C8F0778C8CA8C93ADC728D53A5CE2258AFABA48B354BD77A1A98DEA9C20D0B2B1572A3F772904054A518307CD3B7D20992DE3844F45E5973536929E981A696A0FC92B48280359F59214DBDB5C07C529A057BBFE51030581AB277BC4167C2423F98EEA4B2EA823A8C6C345F5FC71D20B7119174F64776D44110B53C29DAFD94D1B6372F916706BAA12DDD53749878D31A94DCB345CEAB52A28C6CABE551898D4BEDD9A959F2BB9CF49A645637FADB59517B35309B7914C33CB82CB0499A0ABDA170CC4376E3A1A2CD3696E0EF9B9F13CCB29999CB054C7BD03ACD8C6B0CE821F07D95363EC169B2884760720D7CA0D7C590239C48AC1758518C87E33EA0AB2FAB4D6085A73C297AE2C3607B113F5547353B82EE539832F3A0DC39C5612BCB11426015ECAA1F3277FDD18CB3027B8BCB87030B428B1B62F719B3C68AB2CEB801AE2108B3891309D42B056F9ACBC807761931F347A387F77A83B6C316D712671955021F82E47449EB36654EF7C93C932961AFB44C5339BDD139C36D63C18108649F801F48BB035FB9B517C549BBBCD66F39E2F57BCC773556FF12B995CBE28D15A462B0E5F6C5BDC235BCC2005461766FF175B83FB3273F5C27F32CD6A7A3ECFA2BD32675293F1AAE5B73513E05084515DBAA520296B7696494405A446FF035C09BFA99CEF053EF675A73CD746D00370AA4C17B273069413D2DEA161C01F004EEA242458EBBE9611C697408D56BE2938AA580C2E
+            NamedGroup: ecdh_x25519 (29)
+            key_exchange:  (len=32): 276B0D6D80CDD754A1CCBACCDF308D99FFA77A742535D697C42CCC202A9AA127
+        extension_type=compress_certificate(27), length=5
+          zlib (1)
+          zstd (3)
+
+Received TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = Handshake (22)
+  Length = 1210
+    ServerHello, Length=1206
+      server_version=0x303 (TLS 1.2)
+      Random:
+        gmt_unix_time=0xD6086B21
+        random_bytes (len=28): 44B0318F1E12E862C1214C76F998B0D914363B718DC1E0E165D8B976
+      session_id (len=32): 46F2678F9F2D27B24AF8B9B3AD9E7D0E73A4402113C1E93A3DFE740CD984A195
+      cipher_suite {0x13, 0x02} TLS_AES_256_GCM_SHA384
+      compression_method: No Compression (0x00)
+      extensions, length = 1134
+        extension_type=key_share(51), length=1124
+            NamedGroup: X25519MLKEM768 (4588)
+            key_exchange:  (len=1120): 8E639297BBCED88B1C3677A8EA09D7944B29E74EA1F71D59795C735C0EBCD299194D2B5B0962A9A2DCF5E9B50B614D9B3520F99E8FEAB762CCF24F3FBFD278B5B8E39A3ACA73B1E0774BD14F54E438316B0703C792D300F7FCB5FAFDCCE570E8C5A881FA65122CF6A423BA23BC4B7131FC97B2D7042DB1BDCCAD060F35DA8BB1DEA72E84AEF79ADF389D0C49E60EB73A9383518BFE5D928485F42A4F7873C4F81EF78000D7ADDE1F9B6C7192C9BC06A4834AEDC37F8F2C34A027A42CE125A3984C9BFD27F0509EDE8E3C1D0EB0529A785C979AE4956E96ABC930F3D26C624783717BE8AC5667C842B930F362A8A130261298A9DB9F9EE0ED17BD31DE2B59537497F763AF25FA61FAC6DAD1AF83EC869A735045307244CAAE95FE65B06AAC454F62FFE8724561D6D8DA75F7B693689CBDE60CF5D3E1BC1FA62790AF1EE08CEDD5F4010B63C304CC6A7B4B4028CE4495268071CCA09D401C62EDF84009322883675D450F64563FB42FFEAFFB6B2CD0EAA71F9E5B013790F8BC342C0CBE1170E79F63E7161C6FC93D1FBD7CDB56EAF5F481404BF84809040C11505033A062FB794B8DC7B2FAB5CAB471857F583AD3E97761A119A065AE7E061F9785361446C5453D92C0CB1BC2DECB6CCEAF2BB0E1969578E527F5CB2B8EB8E3129067BCABA2BD04C57EAD1BCBC8D0EE0459CE7BECD0BA7A928DE6B5D9462D08E49FF469042504D75F16C32A2FBB785595F381BD0600A974F91FF0631A001FA45517FCBFE67673ADCC30E81E9F84A57D5E0E4468E80BAA3204D6D71A7B6ED6F7B7575844F2ECBF57C204532B550A3095DAD14FDA522B8A94891B247B34356F93C4CEDDF45B9D96804FCABF6CF78781108E17CF48E2E0798706732A539C300A3CC786A9B90E866AEE2516B5731EE6BB08E4A779118059DE909CDE8AD1A3E52375630B87EF3C90186AD1BBDD3E3C329AE964A8EC6A1796A2979756A930A93D17307B31D1C7BE6E008BE7253993FCF385410C2DBFCE4F1D7F0C0959D3D7B508CA44740F0ED45AE777304F6CEFD85415AFB84E2B2F9B6ADF38F7EA0C9572982382507ECDA4A44DB50AB8BE1F662A215B6E1F6939469C9806A9F9A31E114CA2075362FD2D9BD3BB70A3E591FCFBD7E4857D4F67CBBCBC35A88FE84CED00C69C48ABCEC38327CC97D2FF99AD95823AA14A817AFE745623D19BCDB0817ED3EB0D4190C54A772C807700302B5B596E963137F6E2D3CA2E4729F121575A47CF68B7214C19485138CD0585BBFE7FABA74FE5D226A825C79A2F458F3BFA395F117791246F8EB3FCB1EDD664A58D092DD1BC3BBB4817E65054AD52259B5D5EF7AEADD0094A359EE504C072CB3CC1D276F7F180E2A8184B02B440A897A0077E5651DCE6906569F48978A2EAD7616E38E6AFE489AB478FD8796EE894A7007246E13907FC2A90DAE54F4FC89545E8B0DEC6269571576C1FB62DFF95EF59886BBB269BDD2A8B422C5F65C28F13114C22D1F38DA9E9CA70D4AD270FE56F620C878FE8BFD434269B7083CD5EF03DCF8FA40D8763E6D6C66AA1CF0C99E50E2C36FC31E62E8467DF5F2D56CD88A0D96A7E5B
+        extension_type=supported_versions(43), length=2
+            TLS 1.3 (772)
+
+Received TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ChangeCipherSpec (20)
+  Length = 1
+    change_cipher_spec (1)
+
+Received TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ApplicationData (23)
+  Length = 2647
+  Inner Content Type = Handshake (22)
+    EncryptedExtensions, Length=6
+      extensions, length = 4
+        extension_type=server_name(0), length=0
+
+    Certificate, Length=2485
+      context (len=0): 
+      certificate_list, length=2481
+        ASN.1Cert, length=897
+------details-----
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            01:da:45:14:ab:5b:26:11:13:09:59:d9:36:38:ee:4b
+        Signature Algorithm: ecdsa-with-SHA256
+        Issuer: C = US, O = Google Trust Services, CN = WE1
+        Validity
+            Not Before: Oct 28 14:27:44 2026 GMT
+            Not After : Jan 26 15:26:24 2027 GMT
+        Subject: CN = zgg77.com
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:64:f9:f2:d3:ec:df:5b:b8:54:80:d5:fa:f4:81:
+                    2c:6e:48:b3:f7:ee:d3:8e:2e:72:15:9d:d4:17:6d:
+                    97:03:70:7f:b4:e2:da:5e:03:eb:16:7a:cd:4f:1f:
+                    c3:40:02:43:a4:c2:13:f8:5b:bc:c8:54:e6:a9:f2:
+                    43:dc:16:5e:27
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                C7:53:65:1F:B4:30:2D:D3:F2:E0:43:BE:4C:4F:65:A2:E0:05:5D:1C
+            X509v3 Authority Key Identifier: 
+                90:77:92:35:67:C4:FF:A8:CC:A9:E6:7B:D9:80:79:7B:CC:93:F9:38
+            Authority Information Access: 
+                CA Issuers - URI:http://i.pki.goog/we1.crt
+            X509v3 Subject Alternative Name: 
+                DNS:zgg77.com, DNS:*.zgg77.com
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://c.pki.goog/we1/v1IggMWurP0.crl
+
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 1C:9F:68:2C:E9:FA:F0:45:69:50:F8:1B:96:8A:87:DD:
+                                DB:32:10:D8:4C:E6:C8:B2:E3:82:52:4A:C4:CF:59:9F
+                    Timestamp : Oct 28 15:27:44.934 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:0F:F2:6A:0E:FC:16:AB:9D:04:81:F3:67:
+                                92:29:DD:7D:6B:4F:12:CD:7F:AA:DA:C2:23:7E:DD:61:
+                                DA:F8:37:EA:02:21:00:B6:CB:74:80:F5:50:9C:02:A8:
+                                CD:34:90:11:1E:55:F8:A8:FC:E0:EC:1A:0D:04:9F:55:
+                                21:7B:BF:D1:2E:27:CF
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : A2:81:00:18:73:4E:17:6E:1D:47:E0:95:40:F3:81:BA:
+                                54:66:97:CD:63:A8:43:50:71:6E:B8:09:4E:DA:F1:0D
+                    Timestamp : Oct 28 15:27:45.087 2026 GMT
+                    Extensions: 00:00:05:00:30:B0:6C:61
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:21:00:EA:BC:57:71:52:A8:38:25:0B:EB:BE:
+                                AB:37:FB:43:65:F5:4F:60:77:9B:9A:9A:2F:16:AB:72:
+                                50:A8:C6:38:0C:02:20:70:44:21:FD:21:EC:06:56:1B:
+                                55:E7:04:42:0F:02:C6:74:95:9A:FC:59:95:D0:79:01:
+                                7C:61:9D:12:E3:FB:F5
+    Signature Algorithm: ecdsa-with-SHA256
+    Signature Value:
+        30:45:02:20:26:1c:da:05:4d:61:7f:09:3f:c6:b1:59:2d:9c:
+        29:37:ae:ca:4e:5a:43:7a:af:99:9f:7c:26:d9:5d:8d:45:b9:
+        02:21:00:cc:22:29:0e:da:c1:fe:8f:e6:1f:65:95:26:f4:51:
+        e9:4e:11:04:ab:b5:5f:7c:e2:6d:91:f9:87:dc:31:4d:aa
+-----BEGIN CERTIFICATE-----
+MIIDfTCCAyOgAwIBAgIQAdpFFKtbJhETCVnZNjjuSzAKBggqhkjOPQQDAjA7MQsw
+CQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNlcnZpY2VzMQwwCgYD
+VQQDEwNXRTEwHhcNMjYxMDI4MTQyNzQ0WhcNMjcwMTI2MTUyNjI0WjAUMRIwEAYD
+VQQDEwl6Z2c3Ny5jb20wWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARk+fLT7N9b
+uFSA1fr0gSxuSLP37tOOLnIVndQXbZcDcH+04tpeA+sWes1PH8NAAkOkwhP4W7zI
+VOap8kPcFl4no4ICLjCCAiowDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsG
+AQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFMdTZR+0MC3T8uBDvkxPZaLg
+BV0cMB8GA1UdIwQYMBaAFJB3kjVnxP+ozKnme9mAeXvMk/k4MDUGCCsGAQUFBwEB
+BCkwJzAlBggrBgEFBQcwAoYZaHR0cDovL2kucGtpLmdvb2cvd2UxLmNydDAhBgNV
+HREEGjAYggl6Z2c3Ny5jb22CCyouemdnNzcuY29tMBMGA1UdIAQMMAowCAYGZ4EM
+AQIBMDYGA1UdHwQvMC0wK6ApoCeGJWh0dHA6Ly9jLnBraS5nb29nL3dlMS92MUln
+Z01XdXJQMC5jcmwwggEMBgorBgEEAdZ5AgQCBIH9BIH6APgAdgAcn2gs6frwRWlQ
++BuWiofd2zIQ2EzmyLLjglJKxM9ZnwAAAaGDH9kmAAAEAwBHMEUCIA/yag78Fqud
+BIHzZ5Ip3X1rTxLNf6rawiN+3WHa+DfqAiEAtst0gPVQnAKozTSQER5V+Kj84Owa
+DQSfVSF7v9EuJ88AfgCigQAYc04Xbh1H4JVA84G6VGaXzWOoQ1BxbrgJTtrxDQAA
+AaGDH9m/AAgAAAUAMLBsYQQDAEcwRQIhAOq8V3FSqDglC+u+qzf7Q2X1T2B3m5qa
+LxarclCoxjgMAiBwRCH9IewGVhtV5wRCDwLGdJWa/FmV0HkBfGGdEuP79TAKBggq
+hkjOPQQDAgNIADBFAiAmHNoFTWF/CT/GsVktnCk3rspOWkN6r5mffCbZXY1FuQIh
+AMwiKQ7awf6P5h9llSb0UelOEQSrtV984m2R+YfcMU2q
+-----END CERTIFICATE-----
+------------------
+        No extensions
+        ASN.1Cert, length=675
+------details-----
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            7f:f3:19:77:97:2c:22:4a:76:15:5d:13:b6:d6:85:e3
+        Signature Algorithm: ecdsa-with-SHA384
+        Issuer: C = US, O = Google Trust Services LLC, CN = GTS Root R4
+        Validity
+            Not Before: Dec 13 09:00:00 2023 GMT
+            Not After : Feb 20 14:00:00 2029 GMT
+        Subject: C = US, O = Google Trust Services, CN = WE1
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (256 bit)
+                pub:
+                    04:6f:cd:3a:fe:67:57:47:4c:21:03:85:40:c2:47:
+                    5d:bb:58:47:0f:40:c1:5c:17:85:c6:19:37:e7:d5:
+                    7c:ed:86:4b:9b:81:d9:d7:1a:13:a5:0a:03:f8:98:
+                    c4:c6:e8:9e:ff:10:59:8f:2c:26:98:f5:e6:26:25:
+                    bb:0f:02:fa:56
+                ASN1 OID: prime256v1
+                NIST CURVE: P-256
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature, Certificate Sign, CRL Sign
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication, TLS Web Client Authentication
+            X509v3 Basic Constraints: critical
+                CA:TRUE, pathlen:0
+            X509v3 Subject Key Identifier: 
+                90:77:92:35:67:C4:FF:A8:CC:A9:E6:7B:D9:80:79:7B:CC:93:F9:38
+            X509v3 Authority Key Identifier: 
+                80:4C:D6:EB:74:FF:49:36:A3:D5:D8:FC:B5:3E:C5:6A:F0:94:1D:8C
+            Authority Information Access: 
+                CA Issuers - URI:http://i.pki.goog/r4.crt
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://c.pki.goog/r/r4.crl
+
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+    Signature Algorithm: ecdsa-with-SHA384
+    Signature Value:
+        30:65:02:31:00:e7:02:ab:51:d6:f7:43:95:ce:75:fe:d1:11:
+        94:d5:cc:40:41:7a:26:be:d8:0c:f3:32:2d:3d:90:ae:15:0f:
+        23:48:12:52:8f:3e:64:79:13:af:f5:a6:2c:02:6e:55:b1:02:
+        30:26:89:cc:68:01:62:e7:89:ab:7e:17:e8:14:d6:44:7e:e3:
+        4c:49:0e:bf:6c:80:62:34:b8:b2:a1:7e:3a:16:88:50:bc:a7:
+        88:a0:9f:7d:73:1e:ec:52:41:4d:ee:e2:56
+-----BEGIN CERTIFICATE-----
+MIICnzCCAiWgAwIBAgIQf/MZd5csIkp2FV0TttaF4zAKBggqhkjOPQQDAzBHMQsw
+CQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEU
+MBIGA1UEAxMLR1RTIFJvb3QgUjQwHhcNMjMxMjEzMDkwMDAwWhcNMjkwMjIwMTQw
+MDAwWjA7MQswCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNlcnZp
+Y2VzMQwwCgYDVQQDEwNXRTEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARvzTr+
+Z1dHTCEDhUDCR127WEcPQMFcF4XGGTfn1XzthkubgdnXGhOlCgP4mMTG6J7/EFmP
+LCaY9eYmJbsPAvpWo4H+MIH7MA4GA1UdDwEB/wQEAwIBhjAdBgNVHSUEFjAUBggr
+BgEFBQcDAQYIKwYBBQUHAwIwEgYDVR0TAQH/BAgwBgEB/wIBADAdBgNVHQ4EFgQU
+kHeSNWfE/6jMqeZ72YB5e8yT+TgwHwYDVR0jBBgwFoAUgEzW63T/STaj1dj8tT7F
+avCUHYwwNAYIKwYBBQUHAQEEKDAmMCQGCCsGAQUFBzAChhhodHRwOi8vaS5wa2ku
+Z29vZy9yNC5jcnQwKwYDVR0fBCQwIjAgoB6gHIYaaHR0cDovL2MucGtpLmdvb2cv
+ci9yNC5jcmwwEwYDVR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwMDaAAwZQIx
+AOcCq1HW90OVznX+0RGU1cxAQXomvtgM8zItPZCuFQ8jSBJSjz5keROv9aYsAm5V
+sQIwJonMaAFi54mrfhfoFNZEfuNMSQ6/bIBiNLiyoX46FohQvKeIoJ99cx7sUkFN
+7uJW
+-----END CERTIFICATE-----
+------------------
+        No extensions
+        ASN.1Cert, length=894
+------details-----
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            7f:e5:30:bf:33:13:43:be:dd:82:16:10:49:3d:8a:1b
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C = BE, O = GlobalSign nv-sa, OU = Root CA, CN = GlobalSign Root CA
+        Validity
+            Not Before: Nov 15 03:43:21 2023 GMT
+            Not After : Jan 28 00:00:42 2028 GMT
+        Subject: C = US, O = Google Trust Services LLC, CN = GTS Root R4
+        Subject Public Key Info:
+            Public Key Algorithm: id-ecPublicKey
+                Public-Key: (384 bit)
+                pub:
+                    04:f3:74:73:a7:68:8b:60:ae:43:b8:35:c5:81:30:
+                    7b:4b:49:9d:fb:c1:61:ce:e6:de:46:bd:6b:d5:61:
+                    18:35:ae:40:dd:73:f7:89:91:30:5a:eb:3c:ee:85:
+                    7c:a2:40:76:3b:a9:c6:b8:47:d8:2a:e7:92:91:6a:
+                    73:e9:b1:72:39:9f:29:9f:a2:98:d3:5f:5e:58:86:
+                    65:0f:a1:84:65:06:d1:dc:8b:c9:c7:73:c8:8c:6a:
+                    2f:e5:c4:ab:d1:1d:8a
+                ASN1 OID: secp384r1
+                NIST CURVE: P-384
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature, Certificate Sign, CRL Sign
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication, TLS Web Client Authentication
+            X509v3 Basic Constraints: critical
+                CA:TRUE
+            X509v3 Subject Key Identifier: 
+                80:4C:D6:EB:74:FF:49:36:A3:D5:D8:FC:B5:3E:C5:6A:F0:94:1D:8C
+            X509v3 Authority Key Identifier: 
+                60:7B:66:1A:45:0D:97:CA:89:50:2F:7D:04:CD:34:A8:FF:FC:FD:4B
+            Authority Information Access: 
+                CA Issuers - URI:http://i.pki.goog/gsr1.crt
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://c.pki.goog/r/gsr1.crl
+
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        18:42:bb:0f:06:d6:03:87:96:e3:3f:63:81:0f:09:a4:a1:68:
+        48:0c:39:22:73:9e:f8:cb:4e:2d:7f:31:e9:9f:e7:09:a1:d2:
+        36:0f:84:ac:79:eb:10:e9:b0:eb:6a:b6:7b:0b:7d:1d:74:b8:
+        9b:65:ab:68:2a:2c:2c:dd:42:fd:c6:71:0b:cf:87:2d:f7:6b:
+        c8:0f:6e:05:7d:56:e2:23:58:58:f9:25:ba:16:85:47:90:d7:
+        96:20:fd:06:09:b6:8c:e0:2e:ae:55:d1:79:75:35:2c:31:5b:
+        3f:65:bc:cd:9c:87:42:a7:91:b1:9b:1e:5e:8e:f1:1a:bb:ca:
+        2d:47:f0:ac:90:63:7e:86:bf:d6:e4:6b:d3:d6:d3:01:8e:05:
+        8a:67:58:b8:ff:f7:a6:84:0d:49:1b:50:5b:3f:3a:0b:25:0b:
+        f2:12:8b:5c:d3:79:57:8d:36:82:ce:ff:26:11:b7:a9:f1:1a:
+        99:ed:ad:82:3e:c8:11:6e:eb:d3:3c:1c:1c:38:c0:41:9a:e1:
+        5e:53:cf:3e:15:20:57:eb:ee:e2:3f:48:a5:f1:be:19:d1:01:
+        6a:23:0c:0c:1d:fb:3f:2f:a2:b5:bd:ea:6e:a3:1b:46:ce:2e:
+        02:67:af:33:26:98:aa:d5:4b:d2:a9:36:c5:26:3b:5b:0f:8b:
+        1e:88:c1:e5
+-----BEGIN CERTIFICATE-----
+MIIDejCCAmKgAwIBAgIQf+UwvzMTQ77dghYQST2KGzANBgkqhkiG9w0BAQsFADBX
+MQswCQYDVQQGEwJCRTEZMBcGA1UEChMQR2xvYmFsU2lnbiBudi1zYTEQMA4GA1UE
+CxMHUm9vdCBDQTEbMBkGA1UEAxMSR2xvYmFsU2lnbiBSb290IENBMB4XDTIzMTEx
+NTAzNDMyMVoXDTI4MDEyODAwMDA0MlowRzELMAkGA1UEBhMCVVMxIjAgBgNVBAoT
+GUdvb2dsZSBUcnVzdCBTZXJ2aWNlcyBMTEMxFDASBgNVBAMTC0dUUyBSb290IFI0
+MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAE83Rzp2iLYK5DuDXFgTB7S0md+8Fhzube
+Rr1r1WEYNa5A3XP3iZEwWus87oV8okB2O6nGuEfYKueSkWpz6bFyOZ8pn6KY019e
+WIZlD6GEZQbR3IvJx3PIjGov5cSr0R2Ko4H/MIH8MA4GA1UdDwEB/wQEAwIBhjAd
+BgNVHSUEFjAUBggrBgEFBQcDAQYIKwYBBQUHAwIwDwYDVR0TAQH/BAUwAwEB/zAd
+BgNVHQ4EFgQUgEzW63T/STaj1dj8tT7FavCUHYwwHwYDVR0jBBgwFoAUYHtmGkUN
+l8qJUC99BM00qP/8/UswNgYIKwYBBQUHAQEEKjAoMCYGCCsGAQUFBzAChhpodHRw
+Oi8vaS5wa2kuZ29vZy9nc3IxLmNydDAtBgNVHR8EJjAkMCKgIKAehhxodHRwOi8v
+Yy5wa2kuZ29vZy9yL2dzcjEuY3JsMBMGA1UdIAQMMAowCAYGZ4EMAQIBMA0GCSqG
+SIb3DQEBCwUAA4IBAQAYQrsPBtYDh5bjP2OBDwmkoWhIDDkic574y04tfzHpn+cJ
+odI2D4SseesQ6bDrarZ7C30ddLibZatoKiws3UL9xnELz4ct92vID24FfVbiI1hY
++SW6FoVHkNeWIP0GCbaM4C6uVdF5dTUsMVs/ZbzNnIdCp5Gxmx5ejvEau8otR/Cs
+kGN+hr/W5GvT1tMBjgWKZ1i4//emhA1JG1BbPzoLJQvyEotc03lXjTaCzv8mEbep
+8RqZ7a2CPsgRbuvTPBwcOMBBmuFeU88+FSBX6+7iP0il8b4Z0QFqIwwMHfs/L6K1
+vepuoxtGzi4CZ68zJpiq1UvSqTbFJjtbD4seiMHl
+-----END CERTIFICATE-----
+------------------
+        No extensions
+
+    CertificateVerify, Length=75
+      Signature Algorithm: ecdsa_secp256r1_sha256 (0x0403)
+      Signature (len=71): 3045022100B4C9A4588B9474C7B8813D273F5315BCA4053C56249137B0FC69B9AD75F0D65902207161D65500E76DAA5C2D8670E64AE4627E8A5CCF5BEFF63625942D743DAD27C5
+
+    Finished, Length=48
+      verify_data (len=48): A45E6612F5DC845063E3B0113095480000CFEB16F88517871BC0E1F97C3E00295FE585BB88C830A35437C98ED308ED35
+
+Sent TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ChangeCipherSpec (20)
+  Length = 1
+    change_cipher_spec (1)
+
+Sent TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ApplicationData (23)
+  Length = 69
+  Inner Content Type = Handshake (22)
+    Finished, Length=48
+      verify_data (len=48): 3773337D5C632C2B0213FDC74424A4D21BE3112F7F268A87731C839AB79497D177EAC9C85472C14FAE42070622E375A9
+
+---
+Certificate chain
+ 0 s:CN=zgg77.com
+   i:C=US, O=Google Trust Services, CN=WE1
+   a:PKEY: EC, (prime256v1); sigalg: ecdsa-with-SHA256
+   v:NotBefore: Oct 28 14:27:44 2026 GMT; NotAfter: Jan 26 15:26:24 2027 GMT
+-----BEGIN CERTIFICATE-----
+MIIDfTCCAyOgAwIBAgIQAdpFFKtbJhETCVnZNjjuSzAKBggqhkjOPQQDAjA7MQsw
+CQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNlcnZpY2VzMQwwCgYD
+VQQDEwNXRTEwHhcNMjYxMDI4MTQyNzQ0WhcNMjcwMTI2MTUyNjI0WjAUMRIwEAYD
+VQQDEwl6Z2c3Ny5jb20wWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARk+fLT7N9b
+uFSA1fr0gSxuSLP37tOOLnIVndQXbZcDcH+04tpeA+sWes1PH8NAAkOkwhP4W7zI
+VOap8kPcFl4no4ICLjCCAiowDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsG
+AQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFMdTZR+0MC3T8uBDvkxPZaLg
+BV0cMB8GA1UdIwQYMBaAFJB3kjVnxP+ozKnme9mAeXvMk/k4MDUGCCsGAQUFBwEB
+BCkwJzAlBggrBgEFBQcwAoYZaHR0cDovL2kucGtpLmdvb2cvd2UxLmNydDAhBgNV
+HREEGjAYggl6Z2c3Ny5jb22CCyouemdnNzcuY29tMBMGA1UdIAQMMAowCAYGZ4EM
+AQIBMDYGA1UdHwQvMC0wK6ApoCeGJWh0dHA6Ly9jLnBraS5nb29nL3dlMS92MUln
+Z01XdXJQMC5jcmwwggEMBgorBgEEAdZ5AgQCBIH9BIH6APgAdgAcn2gs6frwRWlQ
++BuWiofd2zIQ2EzmyLLjglJKxM9ZnwAAAaGDH9kmAAAEAwBHMEUCIA/yag78Fqud
+BIHzZ5Ip3X1rTxLNf6rawiN+3WHa+DfqAiEAtst0gPVQnAKozTSQER5V+Kj84Owa
+DQSfVSF7v9EuJ88AfgCigQAYc04Xbh1H4JVA84G6VGaXzWOoQ1BxbrgJTtrxDQAA
+AaGDH9m/AAgAAAUAMLBsYQQDAEcwRQIhAOq8V3FSqDglC+u+qzf7Q2X1T2B3m5qa
+LxarclCoxjgMAiBwRCH9IewGVhtV5wRCDwLGdJWa/FmV0HkBfGGdEuP79TAKBggq
+hkjOPQQDAgNIADBFAiAmHNoFTWF/CT/GsVktnCk3rspOWkN6r5mffCbZXY1FuQIh
+AMwiKQ7awf6P5h9llSb0UelOEQSrtV984m2R+YfcMU2q
+-----END CERTIFICATE-----
+ 1 s:C=US, O=Google Trust Services, CN=WE1
+   i:C=US, O=Google Trust Services LLC, CN=GTS Root R4
+   a:PKEY: EC, (prime256v1); sigalg: ecdsa-with-SHA384
+   v:NotBefore: Dec 13 09:00:00 2023 GMT; NotAfter: Feb 20 14:00:00 2029 GMT
+-----BEGIN CERTIFICATE-----
+MIICnzCCAiWgAwIBAgIQf/MZd5csIkp2FV0TttaF4zAKBggqhkjOPQQDAzBHMQsw
+CQYDVQQGEwJVUzEiMCAGA1UEChMZR29vZ2xlIFRydXN0IFNlcnZpY2VzIExMQzEU
+MBIGA1UEAxMLR1RTIFJvb3QgUjQwHhcNMjMxMjEzMDkwMDAwWhcNMjkwMjIwMTQw
+MDAwWjA7MQswCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNlcnZp
+Y2VzMQwwCgYDVQQDEwNXRTEwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARvzTr+
+Z1dHTCEDhUDCR127WEcPQMFcF4XGGTfn1XzthkubgdnXGhOlCgP4mMTG6J7/EFmP
+LCaY9eYmJbsPAvpWo4H+MIH7MA4GA1UdDwEB/wQEAwIBhjAdBgNVHSUEFjAUBggr
+BgEFBQcDAQYIKwYBBQUHAwIwEgYDVR0TAQH/BAgwBgEB/wIBADAdBgNVHQ4EFgQU
+kHeSNWfE/6jMqeZ72YB5e8yT+TgwHwYDVR0jBBgwFoAUgEzW63T/STaj1dj8tT7F
+avCUHYwwNAYIKwYBBQUHAQEEKDAmMCQGCCsGAQUFBzAChhhodHRwOi8vaS5wa2ku
+Z29vZy9yNC5jcnQwKwYDVR0fBCQwIjAgoB6gHIYaaHR0cDovL2MucGtpLmdvb2cv
+ci9yNC5jcmwwEwYDVR0gBAwwCjAIBgZngQwBAgEwCgYIKoZIzj0EAwMDaAAwZQIx
+AOcCq1HW90OVznX+0RGU1cxAQXomvtgM8zItPZCuFQ8jSBJSjz5keROv9aYsAm5V
+sQIwJonMaAFi54mrfhfoFNZEfuNMSQ6/bIBiNLiyoX46FohQvKeIoJ99cx7sUkFN
+7uJW
+-----END CERTIFICATE-----
+ 2 s:C=US, O=Google Trust Services LLC, CN=GTS Root R4
+   i:C=BE, O=GlobalSign nv-sa, OU=Root CA, CN=GlobalSign Root CA
+   a:PKEY: EC, (secp384r1); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Nov 15 03:43:21 2023 GMT; NotAfter: Jan 28 00:00:42 2028 GMT
+-----BEGIN CERTIFICATE-----
+MIIDejCCAmKgAwIBAgIQf+UwvzMTQ77dghYQST2KGzANBgkqhkiG9w0BAQsFADBX
+MQswCQYDVQQGEwJCRTEZMBcGA1UEChMQR2xvYmFsU2lnbiBudi1zYTEQMA4GA1UE
+CxMHUm9vdCBDQTEbMBkGA1UEAxMSR2xvYmFsU2lnbiBSb290IENBMB4XDTIzMTEx
+NTAzNDMyMVoXDTI4MDEyODAwMDA0MlowRzELMAkGA1UEBhMCVVMxIjAgBgNVBAoT
+GUdvb2dsZSBUcnVzdCBTZXJ2aWNlcyBMTEMxFDASBgNVBAMTC0dUUyBSb290IFI0
+MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAE83Rzp2iLYK5DuDXFgTB7S0md+8Fhzube
+Rr1r1WEYNa5A3XP3iZEwWus87oV8okB2O6nGuEfYKueSkWpz6bFyOZ8pn6KY019e
+WIZlD6GEZQbR3IvJx3PIjGov5cSr0R2Ko4H/MIH8MA4GA1UdDwEB/wQEAwIBhjAd
+BgNVHSUEFjAUBggrBgEFBQcDAQYIKwYBBQUHAwIwDwYDVR0TAQH/BAUwAwEB/zAd
+BgNVHQ4EFgQUgEzW63T/STaj1dj8tT7FavCUHYwwHwYDVR0jBBgwFoAUYHtmGkUN
+l8qJUC99BM00qP/8/UswNgYIKwYBBQUHAQEEKjAoMCYGCCsGAQUFBzAChhpodHRw
+Oi8vaS5wa2kuZ29vZy9nc3IxLmNydDAtBgNVHR8EJjAkMCKgIKAehhxodHRwOi8v
+Yy5wa2kuZ29vZy9yL2dzcjEuY3JsMBMGA1UdIAQMMAowCAYGZ4EMAQIBMA0GCSqG
+SIb3DQEBCwUAA4IBAQAYQrsPBtYDh5bjP2OBDwmkoWhIDDkic574y04tfzHpn+cJ
+odI2D4SseesQ6bDrarZ7C30ddLibZatoKiws3UL9xnELz4ct92vID24FfVbiI1hY
++SW6FoVHkNeWIP0GCbaM4C6uVdF5dTUsMVs/ZbzNnIdCp5Gxmx5ejvEau8otR/Cs
+kGN+hr/W5GvT1tMBjgWKZ1i4//emhA1JG1BbPzoLJQvyEotc03lXjTaCzv8mEbep
+8RqZ7a2CPsgRbuvTPBwcOMBBmuFeU88+FSBX6+7iP0il8b4Z0QFqIwwMHfs/L6K1
+vepuoxtGzi4CZ68zJpiq1UvSqTbFJjtbD4seiMHl
+-----END CERTIFICATE-----
+---
+Server certificate
+subject=CN=zgg77.com
+issuer=C=US, O=Google Trust Services, CN=WE1
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: ecdsa_secp256r1_sha256
+Negotiated TLS1.3 group: X25519MLKEM768
+---
+SSL handshake has read 3873 bytes and written 1760 bytes
+Verification: OK
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
+Server public key is 256 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 0 (ok)
+---
+Sent TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ApplicationData (23)
+  Length = 18
+  Inner Content Type = ApplicationData (23)
+Sent TLS Record
+Header:
+  Version = TLS 1.2 (0x303)
+  Content Type = ApplicationData (23)
+  Length = 19
+  Inner Content Type = Alert (21)
+    Level=warning(1), description=close notify(0)
+
+
+---STDERR---
+Connecting to 172.67.170.32
+depth=2 C=US, O=Google Trust Services LLC, CN=GTS Root R4
+verify return:1
+depth=1 C=US, O=Google Trust Services, CN=WE1
+verify return:1
+depth=0 CN=zgg77.com
+verify return:1
+DONE

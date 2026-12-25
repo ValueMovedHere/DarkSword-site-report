@@ -1,0 +1,733 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.cloudfff.com"
+        },
+        "page": {
+          "url": "qd.cloudfff.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "time": "2026-12-24T16:47:12.293Z",
+        "uuid": "01a2a8f2-e602-765b-98a8-3dacc47adbaa",
+        "url": "http://qd.cloudfff.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50779,
+        "encodedDataLength": 23318,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 8,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "http://qd.cloudfff.com/",
+        "domainAgeDays": 8,
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a8f2-e602-765b-98a8-3dacc47adbaa",
+      "_score": null,
+      "sort": [
+        1798130832293,
+        "01a2a8f2-e602-765b-98a8-3dacc47adbaa"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a8f2-e602-765b-98a8-3dacc47adbaa/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a8f2-e602-765b-98a8-3dacc47adbaa.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "jetgoalsafety.com"
+        },
+        "page": {
+          "url": "jetgoalsafety.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "jetgoalsafety.com",
+        "apexDomain": "jetgoalsafety.com",
+        "time": "2026-12-24T10:10:33.430Z",
+        "uuid": "01a2a787-b610-7299-922f-ca530f5f5239",
+        "url": "https://jetgoalsafety.com/",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 4,
+        "dataLength": 2754751,
+        "encodedDataLength": 1342085,
+        "requests": 42
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "parent-domain",
+        "ip": "50.118.228.68",
+        "apexDomainAgeDays": 959,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Traffic Cone, Speed Hump, Wheel Stopper, Cable Protector - Jetgoal",
+        "url": "https://www.jetgoalsafety.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 29,
+        "domainAgeDays": 846,
+        "tlsValidFrom": "2026-11-25T04:29:50.000Z",
+        "domain": "www.jetgoalsafety.com",
+        "apexDomain": "jetgoalsafety.com",
+        "asnname": "EGIHOSTING - EGIHosting, US",
+        "asn": "AS18779",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a787-b610-7299-922f-ca530f5f5239",
+      "_score": null,
+      "sort": [
+        1798107033430,
+        "01a2a787-b610-7299-922f-ca530f5f5239"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a787-b610-7299-922f-ca530f5f5239/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a787-b610-7299-922f-ca530f5f5239.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "jetgoalsafety.com"
+        },
+        "page": {
+          "url": "jetgoalsafety.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "jetgoalsafety.com",
+        "apexDomain": "jetgoalsafety.com",
+        "time": "2026-12-24T09:36:30.843Z",
+        "uuid": "01a2a768-9f9c-728d-8a21-a148e7214f2f",
+        "url": "http://jetgoalsafety.com/"
+      },
+      "stats": {
+        "uniqIPs": 5,
+        "uniqCountries": 4,
+        "dataLength": 2766091,
+        "encodedDataLength": 1353449,
+        "requests": 42
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "parent-domain",
+        "ip": "50.118.228.68",
+        "apexDomainAgeDays": 958,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Traffic Cone, Speed Hump, Wheel Stopper, Cable Protector - Jetgoal",
+        "url": "https://www.jetgoalsafety.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 29,
+        "domainAgeDays": 846,
+        "tlsValidFrom": "2026-11-25T04:29:50.000Z",
+        "domain": "www.jetgoalsafety.com",
+        "apexDomain": "jetgoalsafety.com",
+        "asnname": "EGIHOSTING - EGIHosting, US",
+        "asn": "AS18779",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a768-9f9c-728d-8a21-a148e7214f2f",
+      "_score": null,
+      "sort": [
+        1798104990843,
+        "01a2a768-9f9c-728d-8a21-a148e7214f2f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a768-9f9c-728d-8a21-a148e7214f2f/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a768-9f9c-728d-8a21-a148e7214f2f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.cloudfff.com"
+        },
+        "page": {
+          "url": "qd.cloudfff.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "time": "2026-12-24T09:33:16.802Z",
+        "uuid": "01a2a765-b4dc-76a9-8076-277293ac4676",
+        "url": "https://qd.cloudfff.com/",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50779,
+        "encodedDataLength": 22951,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 8,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.cloudfff.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 8,
+        "domainAgeDays": 8,
+        "tlsValidFrom": "2026-12-16T02:54:44.000Z",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a765-b4dc-76a9-8076-277293ac4676",
+      "_score": null,
+      "sort": [
+        1798104796802,
+        "01a2a765-b4dc-76a9-8076-277293ac4676"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a765-b4dc-76a9-8076-277293ac4676/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a765-b4dc-76a9-8076-277293ac4676.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.cloudfff.com"
+        },
+        "page": {
+          "url": "qd.cloudfff.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "time": "2026-12-23T11:16:29.760Z",
+        "uuid": "01a2a29d-da11-7483-8b77-b756a772072b",
+        "url": "http://qd.cloudfff.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50779,
+        "encodedDataLength": 22951,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 7,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.cloudfff.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 7,
+        "domainAgeDays": 7,
+        "tlsValidFrom": "2026-12-16T02:54:44.000Z",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a29d-da11-7483-8b77-b756a772072b",
+      "_score": null,
+      "sort": [
+        1798024589760,
+        "01a2a29d-da11-7483-8b77-b756a772072b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a29d-da11-7483-8b77-b756a772072b/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a29d-da11-7483-8b77-b756a772072b.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "greef-energy.com"
+        },
+        "page": {
+          "url": "greef-energy.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.greef-energy.com",
+        "apexDomain": "greef-energy.com",
+        "time": "2026-12-21T15:33:21.532Z",
+        "uuid": "01a2993c-2c30-754f-b929-a11356441ccd",
+        "url": "http://www.greef-energy.com/"
+      },
+      "stats": {
+        "uniqIPs": 12,
+        "uniqCountries": 4,
+        "dataLength": 16681495,
+        "encodedDataLength": 11769315,
+        "requests": 81
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "50.118.234.53",
+        "apexDomainAgeDays": 1406,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Permanent Magnet Generator | Custom Wind, Hydro & Solar Solutions",
+        "url": "https://www.greef-energy.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 33,
+        "domainAgeDays": 487,
+        "tlsValidFrom": "2026-11-17T18:32:51.000Z",
+        "domain": "www.greef-energy.com",
+        "apexDomain": "greef-energy.com",
+        "asnname": "EGIHOSTING - EGIHosting, US",
+        "asn": "AS18779",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2993c-2c30-754f-b929-a11356441ccd",
+      "_score": null,
+      "sort": [
+        1797867201532,
+        "01a2993c-2c30-754f-b929-a11356441ccd"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2993c-2c30-754f-b929-a11356441ccd/",
+      "screenshot": "https://urlscan.io/screenshots/01a2993c-2c30-754f-b929-a11356441ccd.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "sixindefoamer.com"
+        },
+        "page": {
+          "url": "sixindefoamer.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "www.sixindefoamer.com",
+        "apexDomain": "sixindefoamer.com",
+        "time": "2026-12-21T10:26:53.951Z",
+        "uuid": "01a29823-3321-7191-aaf3-a8cd9bfcc766",
+        "url": "https://www.sixindefoamer.com/"
+      },
+      "stats": {
+        "uniqIPs": 9,
+        "uniqCountries": 5,
+        "dataLength": 3344773,
+        "encodedDataLength": 1479634,
+        "requests": 58
+      },
+      "page": {
+        "country": "IT",
+        "server": "nginx",
+        "ip": "50.117.4.253",
+        "apexDomainAgeDays": 898,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Global Professional Defoamer Manufacturer - SIXIN",
+        "url": "https://www.sixindefoamer.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 36,
+        "domainAgeDays": 861,
+        "tlsValidFrom": "2026-11-15T04:27:49.000Z",
+        "domain": "www.sixindefoamer.com",
+        "apexDomain": "sixindefoamer.com",
+        "asnname": "EGIHOSTING - EGIHosting, US",
+        "asn": "AS18779",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a29823-3321-7191-aaf3-a8cd9bfcc766",
+      "_score": null,
+      "sort": [
+        1797848813951,
+        "01a29823-3321-7191-aaf3-a8cd9bfcc766"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29823-3321-7191-aaf3-a8cd9bfcc766/",
+      "screenshot": "https://urlscan.io/screenshots/01a29823-3321-7191-aaf3-a8cd9bfcc766.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "qd.cloudfff.com"
+        },
+        "page": {
+          "url": "qd.cloudfff.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "time": "2026-12-21T01:16:41.203Z",
+        "uuid": "01a2962b-fe2e-703f-ba1d-7abd934959fc",
+        "url": "http://qd.cloudfff.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50779,
+        "encodedDataLength": 22951,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 4,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.cloudfff.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 4,
+        "domainAgeDays": 4,
+        "tlsValidFrom": "2026-12-16T02:54:44.000Z",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2962b-fe2e-703f-ba1d-7abd934959fc",
+      "_score": null,
+      "sort": [
+        1797815801203,
+        "01a2962b-fe2e-703f-ba1d-7abd934959fc"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2962b-fe2e-703f-ba1d-7abd934959fc/",
+      "screenshot": "https://urlscan.io/screenshots/01a2962b-fe2e-703f-ba1d-7abd934959fc.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "sw.taojunhvac.com"
+        },
+        "page": {
+          "url": "sw.taojunhvac.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "sw.taojunhvac.com",
+        "apexDomain": "taojunhvac.com",
+        "time": "2026-12-20T08:28:49.054Z",
+        "uuid": "01a29290-9c48-760a-96f0-3ae117f5946f",
+        "url": "https://sw.taojunhvac.com/"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 5,
+        "dataLength": 26482356,
+        "encodedDataLength": 1322223,
+        "requests": 81
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "205.164.40.153",
+        "apexDomainAgeDays": 1404,
+        "language": "sw",
+        "mimeType": "text/html",
+        "title": "Kiyoyozi cha Friji, Kijiti cha Friji, Kikaushia Kichujio - Taojun",
+        "url": "https://sw.taojunhvac.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 39,
+        "domainAgeDays": 65,
+        "tlsValidFrom": "2026-11-11T00:12:17.000Z",
+        "domain": "sw.taojunhvac.com",
+        "apexDomain": "taojunhvac.com",
+        "asnname": "EGIHOSTING - EGIHosting, US",
+        "asn": "AS18779",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a29290-9c48-760a-96f0-3ae117f5946f",
+      "_score": null,
+      "sort": [
+        1797755329054,
+        "01a29290-9c48-760a-96f0-3ae117f5946f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29290-9c48-760a-96f0-3ae117f5946f/",
+      "screenshot": "https://urlscan.io/screenshots/01a29290-9c48-760a-96f0-3ae117f5946f.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "qd.cloudfff.com"
+        },
+        "page": {
+          "url": "qd.cloudfff.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "time": "2026-12-17T23:56:29.668Z",
+        "uuid": "01a2866f-6cb6-776a-b882-a1aab261a4eb",
+        "url": "http://qd.cloudfff.com/"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50779,
+        "encodedDataLength": 22951,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.cloudfff.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-12-16T02:54:44.000Z",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2866f-6cb6-776a-b882-a1aab261a4eb",
+      "_score": null,
+      "sort": [
+        1797551789668,
+        "01a2866f-6cb6-776a-b882-a1aab261a4eb"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2866f-6cb6-776a-b882-a1aab261a4eb/",
+      "screenshot": "https://urlscan.io/screenshots/01a2866f-6cb6-776a-b882-a1aab261a4eb.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "qd.cloudfff.com/channel/R.Q.AQ/weifile/weifile.html"
+        },
+        "page": {
+          "url": "qd.cloudfff.com/channel/R.Q.AQ/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "time": "2026-12-17T12:14:55.158Z",
+        "uuid": "01a283ed-2ec3-703e-bf3f-386b1d07d185",
+        "url": "https://qd.cloudfff.com/channel/R.Q.AQ/weifile/weifile.html?ref=https%3A%2F%2Fwww.flowmeterdtr.com%2Fwater-flow-meters%2F"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 52130,
+        "encodedDataLength": 23780,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.cloudfff.com/channel/R.Q.AQ/weifile/weifile.html?ref=https%3A%2F%2Fwww.flowmeterdtr.com%2Fwater-flow-meters%2F",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-12-16T02:54:44.000Z",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a283ed-2ec3-703e-bf3f-386b1d07d185",
+      "_score": null,
+      "sort": [
+        1797509695158,
+        "01a283ed-2ec3-703e-bf3f-386b1d07d185"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a283ed-2ec3-703e-bf3f-386b1d07d185/",
+      "screenshot": "https://urlscan.io/screenshots/01a283ed-2ec3-703e-bf3f-386b1d07d185.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.cloudfff.com/channel/R.Q.AQ/weifile/index.js"
+        },
+        "page": {
+          "url": "qd.cloudfff.com/channel/R.Q.AQ/weifile/index.js"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "time": "2026-12-17T05:36:08.731Z",
+        "uuid": "01a28278-2487-72b8-9ed6-89577dbb0178",
+        "url": "http://qd.cloudfff.com/channel/R.Q.AQ/weifile/index.js?1797480650571"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 47864,
+        "encodedDataLength": 21612,
+        "requests": 2
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1,
+        "mimeType": "application/javascript",
+        "url": "https://qd.cloudfff.com/channel/R.Q.AQ/weifile/index.js?1797480650571",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-12-16T02:54:44.000Z",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a28278-2487-72b8-9ed6-89577dbb0178",
+      "_score": null,
+      "sort": [
+        1797485768731,
+        "01a28278-2487-72b8-9ed6-89577dbb0178"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a28278-2487-72b8-9ed6-89577dbb0178/",
+      "screenshot": "https://urlscan.io/screenshots/01a28278-2487-72b8-9ed6-89577dbb0178.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "bygglass.com"
+        },
+        "page": {
+          "url": "bygglass.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "bygglass.com",
+        "apexDomain": "bygglass.com",
+        "time": "2026-12-17T04:10:50.392Z",
+        "uuid": "01a28231-d116-77ff-93b1-2cb5b170192b",
+        "url": "https://bygglass.com/"
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 4,
+        "dataLength": 35918456,
+        "encodedDataLength": 4469637,
+        "requests": 64
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "parent-domain",
+        "ip": "50.117.89.17",
+        "apexDomainAgeDays": 772,
+        "language": "en",
+        "mimeType": "text/html",
+        "title": "Tempered Glass, Insulated Glass, Art Glass - BYG.GLASS",
+        "url": "https://www.bygglass.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 87,
+        "domainAgeDays": 506,
+        "tlsValidFrom": "2026-09-20T17:50:54.000Z",
+        "domain": "www.bygglass.com",
+        "apexDomain": "bygglass.com",
+        "asnname": "EGIHOSTING - EGIHosting, US",
+        "asn": "AS18779",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a28231-d116-77ff-93b1-2cb5b170192b",
+      "_score": null,
+      "sort": [
+        1797480650392,
+        "01a28231-d116-77ff-93b1-2cb5b170192b"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a28231-d116-77ff-93b1-2cb5b170192b/",
+      "screenshot": "https://urlscan.io/screenshots/01a28231-d116-77ff-93b1-2cb5b170192b.png"
+    }
+  ],
+  "total": 13,
+  "took": 55,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

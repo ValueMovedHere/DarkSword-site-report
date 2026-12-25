@@ -1,0 +1,13 @@
+HTTP/2 200 
+server: nginx/1.24.0 (Ubuntu)
+date: Fri, 25 Dec 2026 15:56:38 GMT
+content-type: text/html
+content-length: 15694
+set-cookie: ds_uuid=ac5f6eb9570aebda945d249a0a598135; Path=/; Max-Age=2592000; SameSite=Lax
+access-control-allow-origin: null
+access-control-allow-methods: GET, POST, OPTIONS
+access-control-allow-headers: Content-Type
+cache-control: no-store, no-cache, must-revalidate
+x-content-type-options: nosniff
+x-frame-options: DENY
+

@@ -1,0 +1,236 @@
+{
+  "obs_id": "ttfs_pe_worker_head",
+  "phase": "delivery",
+  "timestamp_utc": "2026-12-25T15:51:08Z",
+  "request": {
+    "method": "HEAD",
+    "url": "https://ttfs.wtyubz.top/next-chain/pe_worker.js",
+    "follow_redirects": false,
+    "user_agent_profile": "iphone_18_7",
+    "referer": null,
+    "notes": "pe_worker HEAD"
+  },
+  "hops": [
+    {
+      "hop": 0,
+      "timestamp_utc_start": "2026-12-25T15:51:08Z",
+      "timestamp_utc_end": "2026-12-25T15:51:09Z",
+      "request_url": "https://ttfs.wtyubz.top/next-chain/pe_worker.js",
+      "method": "HEAD",
+      "status": 200,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers_file": "3/evidence/http/delivery/headers/ttfs_pe_worker_head.hdr",
+      "headers": {
+        "server": [
+          "ESA"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "connection": [
+          "keep-alive"
+        ],
+        "set-cookie": [
+          "acw_tc=a3b54e9e17982138690055172dbf03e388610fba5882ca8a1dbb92381f;path=/;HttpOnly;Max-Age=3600",
+          "cdn_sec_tc=a3b54e9e17982138690055172dbf03e388610fba5882ca8a1dbb92381f;path=/;HttpOnly;Max-Age=3600"
+        ],
+        "content-encoding": [
+          "gzip"
+        ],
+        "date": [
+          "Fri, 25 Dec 2026 15:51:09 GMT"
+        ],
+        "etag": [
+          "W/\"6b2ba6ab-d68db\""
+        ],
+        "last-modified": [
+          "Wed, 23 Dec 2026 10:47:07 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "via": [
+          "ens-cache5.l2hk11[140,0,DP], ens-cache5.l2hk11[140,140,200-0,M], ens-cache34.l2hk11[142,0], ens-cache9.hk24[143,0,DP], ens-cache9.hk24[145,144,200-0,M], ens-cache10.hk24[146,0]"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ],
+        "ali-swift-global-savetime": [
+          "1798213869"
+        ],
+        "x-site-cache-status": [
+          "BYPASS"
+        ],
+        "x-swift-savetime": [
+          "Fri, 25 Dec 2026 15:51:09 GMT"
+        ],
+        "x-swift-cachetime": [
+          "0"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "access-control-allow-methods": [
+          "*"
+        ],
+        "access-control-allow-headers": [
+          "*"
+        ],
+        "timing-allow-origin": [
+          "*"
+        ],
+        "eagleid": [
+          "a3b54e9e17982138690055172d"
+        ]
+      },
+      "http_version": "1.1",
+      "remote_ip": "163.181.78.172",
+      "remote_port": "443",
+      "ssl_verify_result": "0",
+      "wire_size_download": "0",
+      "body_wire_or_tmp_size": 1021,
+      "body_size": 1021,
+      "body_sha256": "2fbaf260a0d015a38ff77f4cc53a77fcf3bb21b47e913b878a12880d95659887",
+      "content_type": "application/javascript",
+      "location": null,
+      "etag": "W/\"6b2ba6ab-d68db\"",
+      "last_modified": "Wed, 23 Dec 2026 10:47:07 GMT",
+      "server": "ESA",
+      "via": "ens-cache5.l2hk11[140,0,DP], ens-cache5.l2hk11[140,140,200-0,M], ens-cache34.l2hk11[142,0], ens-cache9.hk24[143,0,DP], ens-cache9.hk24[145,144,200-0,M], ens-cache10.hk24[146,0]",
+      "set_cookie": [
+        "acw_tc=a3b54e9e17982138690055172dbf03e388610fba5882ca8a1dbb92381f;path=/;HttpOnly;Max-Age=3600",
+        "cdn_sec_tc=a3b54e9e17982138690055172dbf03e388610fba5882ca8a1dbb92381f;path=/;HttpOnly;Max-Age=3600"
+      ],
+      "curl": {
+        "curl_rc": 0,
+        "curl_stderr": "",
+        "elapsed_s": 0.743,
+        "method": "HEAD",
+        "sent_headers": {
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+          "Accept-Language": "en-US,en;q=0.9",
+          "Accept-Encoding": "gzip, deflate, br",
+          "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+        }
+      },
+      "body_file": null,
+      "body_saved": false
+    }
+  ],
+  "final": {
+    "hop": 0,
+    "timestamp_utc_start": "2026-12-25T15:51:08Z",
+    "timestamp_utc_end": "2026-12-25T15:51:09Z",
+    "request_url": "https://ttfs.wtyubz.top/next-chain/pe_worker.js",
+    "method": "HEAD",
+    "status": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "headers_file": "3/evidence/http/delivery/headers/ttfs_pe_worker_head.hdr",
+    "headers": {
+      "server": [
+        "ESA"
+      ],
+      "content-type": [
+        "application/javascript"
+      ],
+      "connection": [
+        "keep-alive"
+      ],
+      "set-cookie": [
+        "acw_tc=a3b54e9e17982138690055172dbf03e388610fba5882ca8a1dbb92381f;path=/;HttpOnly;Max-Age=3600",
+        "cdn_sec_tc=a3b54e9e17982138690055172dbf03e388610fba5882ca8a1dbb92381f;path=/;HttpOnly;Max-Age=3600"
+      ],
+      "content-encoding": [
+        "gzip"
+      ],
+      "date": [
+        "Fri, 25 Dec 2026 15:51:09 GMT"
+      ],
+      "etag": [
+        "W/\"6b2ba6ab-d68db\""
+      ],
+      "last-modified": [
+        "Wed, 23 Dec 2026 10:47:07 GMT"
+      ],
+      "vary": [
+        "Accept-Encoding"
+      ],
+      "via": [
+        "ens-cache5.l2hk11[140,0,DP], ens-cache5.l2hk11[140,140,200-0,M], ens-cache34.l2hk11[142,0], ens-cache9.hk24[143,0,DP], ens-cache9.hk24[145,144,200-0,M], ens-cache10.hk24[146,0]"
+      ],
+      "strict-transport-security": [
+        "max-age=31536000"
+      ],
+      "ali-swift-global-savetime": [
+        "1798213869"
+      ],
+      "x-site-cache-status": [
+        "BYPASS"
+      ],
+      "x-swift-savetime": [
+        "Fri, 25 Dec 2026 15:51:09 GMT"
+      ],
+      "x-swift-cachetime": [
+        "0"
+      ],
+      "cache-control": [
+        "no-cache"
+      ],
+      "access-control-allow-origin": [
+        "*"
+      ],
+      "access-control-allow-methods": [
+        "*"
+      ],
+      "access-control-allow-headers": [
+        "*"
+      ],
+      "timing-allow-origin": [
+        "*"
+      ],
+      "eagleid": [
+        "a3b54e9e17982138690055172d"
+      ]
+    },
+    "http_version": "1.1",
+    "remote_ip": "163.181.78.172",
+    "remote_port": "443",
+    "ssl_verify_result": "0",
+    "wire_size_download": "0",
+    "body_wire_or_tmp_size": 0,
+    "body_size": 0,
+    "body_sha256": null,
+    "content_type": "application/javascript",
+    "location": null,
+    "etag": "W/\"6b2ba6ab-d68db\"",
+    "last_modified": "Wed, 23 Dec 2026 10:47:07 GMT",
+    "server": "ESA",
+    "via": "ens-cache5.l2hk11[140,0,DP], ens-cache5.l2hk11[140,140,200-0,M], ens-cache34.l2hk11[142,0], ens-cache9.hk24[143,0,DP], ens-cache9.hk24[145,144,200-0,M], ens-cache10.hk24[146,0]",
+    "set_cookie": [
+      "acw_tc=a3b54e9e17982138690055172dbf03e388610fba5882ca8a1dbb92381f;path=/;HttpOnly;Max-Age=3600",
+      "cdn_sec_tc=a3b54e9e17982138690055172dbf03e388610fba5882ca8a1dbb92381f;path=/;HttpOnly;Max-Age=3600"
+    ],
+    "curl": {
+      "curl_rc": 0,
+      "curl_stderr": "",
+      "elapsed_s": 0.743,
+      "method": "HEAD",
+      "sent_headers": {
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Encoding": "gzip, deflate, br",
+        "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+      }
+    },
+    "body_file": null,
+    "body_saved": false,
+    "head_note": "curl --head with -o writes headers to the body temp; discarded; headers are in the .hdr file"
+  },
+  "redirect_chain": [
+    "https://ttfs.wtyubz.top/next-chain/pe_worker.js"
+  ],
+  "final_url": "https://ttfs.wtyubz.top/next-chain/pe_worker.js"
+}

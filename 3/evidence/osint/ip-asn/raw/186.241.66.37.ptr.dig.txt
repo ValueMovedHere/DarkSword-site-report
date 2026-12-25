@@ -1,0 +1,11 @@
+# queried_at_utc=2026-12-25T15:48:22Z cmd=dig @1.1.1.1 -x 186.241.66.37
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 4558
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; AUTHORITY SECTION:
+186.in-addr.arpa.	10800	IN	SOA	NS.LACNIC.NET. hostmaster.LACNIC.NET. 2026122724 1800 900 691200 10800
+
+

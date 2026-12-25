@@ -1,0 +1,23 @@
+[
+	{
+		"id": "19156394944",
+		"tbs_sha256": "34a56d8b50b25f454d5c0ddd282440d0953a6a753ff92955cf6de0b086abc24c",
+		"cert_sha256": "bd63493cada012fe2116b3f15ecb317efe12dc8f5894e27dbafbc35eb220c668",
+		"dns_names": [
+			"meetyou.lol",
+			"trx1.lol",
+			"trx3.lol"
+		],
+		"pubkey_sha256": "54bd7bcd0836dd3c0f29dd6f9985120d1a7d868d56b89a8e6ac74ae041cbc216",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-12-21T14:24:04Z",
+		"not_after": "2027-03-21T14:24:03Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

@@ -1,0 +1,113 @@
+== gepvh.com
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== 99vv89.com
+MX: 
+TXT: 
+_dmarc: "v=DMARC1; p=quarantine; adkim=r; aspf=r; rua=mailto:dmarc_rua@onsecureserver.net;";
+
+CAA: 
+== 99vv82.com
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== qyul30.com
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== 99jj16.com
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== qyl0016.com
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== 99re.me
+MX: ;; communications error to 1.1.1.1#53: timed out;
+TXT: 
+_dmarc: 
+CAA: 
+== zgg77.com
+MX: ;; communications error to 1.1.1.1#53: timed out;
+TXT: 
+_dmarc: 
+CAA: 
+== dzhkfz.cn
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== wtyubz.top
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== hsykfz.cn
+MX: 
+TXT: 
+_dmarc: ;; communications error to 1.1.1.1#53: timed out;
+
+CAA: 
+== shebvb.cn
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== zxcmnbd.top
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== wewrt.top
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== ajhsftee.top
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== sddfgth.top
+MX: 
+TXT: 
+_dmarc: expired.hichina.com.;
+
+CAA: 
+== hsylc888.com
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== kjd-ptd.com
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== 37ole7no82xtgse.icu
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== ryh0o60i5lem3xs.icu
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== kfsdljlows.com
+MX: 
+TXT: 
+_dmarc: 
+CAA: 
+== jx9adrpc5z8094di7.net
+MX: 
+TXT: 
+_dmarc: 
+CAA: 

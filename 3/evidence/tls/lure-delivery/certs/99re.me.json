@@ -1,0 +1,153 @@
+{
+  "host": "99re.me",
+  "timestamp_utc": "2026-12-25T15:55:08Z",
+  "timestamp_utc_end": "2026-12-25T15:55:09Z",
+  "peer_ipv4_resolved": [
+    "170.178.180.235"
+  ],
+  "resolve_error": null,
+  "openssl_rc": 0,
+  "openssl_stderr": "Connecting to 170.178.180.235\ndepth=3 C=US, O=Internet Security Research Group, CN=ISRG Root X2\nverify return:1\ndepth=2 C=US, O=ISRG, CN=Root YE\nverify return:1\ndepth=1 C=US, O=Let's Encrypt, CN=YE2\nverify return:1\ndepth=0 CN=99re.me\nverify return:1\nDONE",
+  "openssl_cmd": "echo | timeout 25 openssl s_client -4 -connect 99re.me:443 -servername 99re.me -showcerts -trace",
+  "handshake_trace_file": "3/evidence/tls/lure-delivery/handshakes/99re.me_showcerts_trace.txt",
+  "pem_blocks_in_sclient_output": 4,
+  "handshake_summary": {
+    "protocol": "TLSv1.3",
+    "cipher_is": "TLS_AES_256_GCM_SHA384",
+    "cipher_line": null,
+    "verify_return_code": "0 (ok)",
+    "server_temp_key": null
+  },
+  "server_hello": {
+    "trace_lines": [
+      "    ServerHello, Length=118",
+      "      server_version=0x303 (TLS 1.2)",
+      "      Random:",
+      "        gmt_unix_time=0xD06024B4",
+      "        random_bytes (len=28): BAA65D2B18EF316C04896BC8F8122236EAAB55486BA170BD5D481CA4",
+      "      session_id (len=32): 40C50C87E9F9E5B5A8DED21AE03F29C6CD4A6F5E74C8A056F73A1ED9EE90E0CB",
+      "      cipher_suite {0x13, 0x02} TLS_AES_256_GCM_SHA384",
+      "      compression_method: No Compression (0x00)",
+      "      extensions, length = 46",
+      "        extension_type=supported_versions(43), length=2",
+      "            TLS 1.3 (772)",
+      "        extension_type=key_share(51), length=36",
+      "            NamedGroup: ecdh_x25519 (29)",
+      "            key_exchange:  (len=32): 3DDBD0C9F971A47531ED8BA0F19EDEAC4FB20C2971FBAF3595C32BC8CD3F4260",
+      "",
+      "Received TLS Record"
+    ],
+    "server_version_hex": "0x303",
+    "server_version_dec": 771,
+    "cipher_hex": "1302",
+    "cipher_dec": 4866,
+    "extension_ids": [
+      43,
+      51
+    ],
+    "extension_names": [
+      "supported_versions",
+      "key_share"
+    ],
+    "grease_excluded": true,
+    "ja3s_full": "771,4866,43-51",
+    "ja3s": "15af977ce25de452b96affa2addb1036"
+  },
+  "certificates": [
+    {
+      "subject": "CN=99re.me",
+      "issuer": "CN=YE2,O=Let's Encrypt,C=US",
+      "serial_hex": "652966E68EE8A98DF8BF407BF5D9016FE37",
+      "not_before_utc": "2026-11-07T15:22:24Z",
+      "not_after_utc": "2027-02-05T15:22:23Z",
+      "sans": [
+        "99re.me",
+        "www.99re.me"
+      ],
+      "sha256_fingerprint": "DE:EE:FA:9F:A5:57:75:18:03:37:33:55:DB:33:75:BF:6C:0D:FD:59:97:F9:16:C1:E5:B9:88:3D:44:19:B6:E5",
+      "sha256_fingerprint_compact": "DEEEFA9FA557751803373355DB3375BF6C0DFD5997F916C1E5B9883D4419B6E5",
+      "sha1_fingerprint": "BA:A2:AB:1D:D4:94:7F:78:98:6B:D2:51:4F:8F:AA:70:CD:DB:4E:35",
+      "signature_algorithm": "ecdsa-with-SHA384",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": true,
+      "public_key_bits": 256,
+      "basic_constraints_ca": false,
+      "basic_constraints_path_length": null,
+      "extended_key_usage": [
+        "serverAuth"
+      ],
+      "chain_index": 0
+    },
+    {
+      "subject": "CN=YE2,O=Let's Encrypt,C=US",
+      "issuer": "CN=Root YE,O=ISRG,C=US",
+      "serial_hex": "4DF3B15DD6C0784C507CD37B58E6F115",
+      "not_before_utc": "2025-09-03T00:00:00Z",
+      "not_after_utc": "2028-09-02T23:59:59Z",
+      "sans": [],
+      "sha256_fingerprint": "97:65:8D:E8:C6:8D:FA:98:AC:E1:E5:02:8A:63:D5:4A:1A:AE:91:1B:3E:21:47:10:76:C6:85:0C:D0:8C:BA:B4",
+      "sha256_fingerprint_compact": "97658DE8C68DFA98ACE1E5028A63D54A1AAE911B3E21471076C6850CD08CBAB4",
+      "sha1_fingerprint": "F8:15:8C:A8:A3:A7:C5:DB:D7:84:22:18:F5:D9:49:CE:C8:3A:CD:BA",
+      "signature_algorithm": "ecdsa-with-SHA384",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": false,
+      "public_key_bits": 384,
+      "basic_constraints_ca": true,
+      "basic_constraints_path_length": 0,
+      "extended_key_usage": [
+        "serverAuth"
+      ],
+      "chain_index": 1
+    },
+    {
+      "subject": "CN=Root YE,O=ISRG,C=US",
+      "issuer": "CN=ISRG Root X2,O=Internet Security Research Group,C=US",
+      "serial_hex": "872165FC34B6E5FBA8ADD5B3705FB53A",
+      "not_before_utc": "2026-05-13T00:00:00Z",
+      "not_after_utc": "2032-09-02T23:59:59Z",
+      "sans": [],
+      "sha256_fingerprint": "0F:C0:90:1C:CA:2B:AE:9E:9F:DB:B0:2D:50:D0:2F:10:94:F7:B3:66:72:08:69:91:B9:E8:97:62:6D:C4:85:F0",
+      "sha256_fingerprint_compact": "0FC0901CCA2BAE9E9FDBB02D50D02F1094F7B36672086991B9E897626DC485F0",
+      "sha1_fingerprint": "F3:76:20:FC:4B:1C:DD:D2:A3:D7:4B:1D:5E:8D:B4:2E:24:4C:A0:06",
+      "signature_algorithm": "ecdsa-with-SHA384",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": false,
+      "public_key_bits": 384,
+      "basic_constraints_ca": true,
+      "basic_constraints_path_length": null,
+      "extended_key_usage": [
+        "serverAuth"
+      ],
+      "chain_index": 2
+    },
+    {
+      "subject": "CN=ISRG Root X2,O=Internet Security Research Group,C=US",
+      "issuer": "CN=ISRG Root X1,O=Internet Security Research Group,C=US",
+      "serial_hex": "6C8F1DC727C7117F7BAF853AC980F9CD",
+      "not_before_utc": "2026-05-13T00:00:00Z",
+      "not_after_utc": "2032-09-02T23:59:59Z",
+      "sans": [],
+      "sha256_fingerprint": "EE:5F:7A:BD:69:81:BB:02:55:63:2C:D8:F4:92:83:45:1B:4B:18:84:4D:12:04:0B:44:EE:00:F0:7B:8F:E2:C6",
+      "sha256_fingerprint_compact": "EE5F7ABD6981BB0255632CD8F49283451B4B18844D12040B44EE00F07B8FE2C6",
+      "sha1_fingerprint": "3C:34:E3:56:C7:FC:17:F5:AC:F0:48:24:BC:58:7C:6C:62:39:51:A2",
+      "signature_algorithm": "sha256WithRSAEncryption",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": false,
+      "public_key_bits": 384,
+      "basic_constraints_ca": true,
+      "basic_constraints_path_length": null,
+      "extended_key_usage": [
+        "serverAuth",
+        "clientAuth"
+      ],
+      "chain_index": 3
+    }
+  ],
+  "leaf_pem_file": "3/evidence/tls/lure-delivery/certs/99re.me_leaf.pem",
+  "chain_pem_file": "3/evidence/tls/lure-delivery/certs/99re.me_chain.pem",
+  "cert_json_file": "3/evidence/tls/lure-delivery/certs/99re.me.json"
+}

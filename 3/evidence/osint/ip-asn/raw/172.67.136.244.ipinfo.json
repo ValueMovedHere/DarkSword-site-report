@@ -1,0 +1,13 @@
+# queried_at_utc=2026-12-25T15:47:29Z url=https://ipinfo.io/172.67.136.244/json http_status=200
+{
+  "ip": "172.67.136.244",
+  "city": "San Francisco",
+  "region": "California",
+  "country": "US",
+  "loc": "37.7621,-122.3971",
+  "org": "AS13335 Cloudflare, Inc.",
+  "postal": "94107",
+  "timezone": "America/Los_Angeles",
+  "readme": "https://ipinfo.io/missingauth",
+  "anycast": true
+}

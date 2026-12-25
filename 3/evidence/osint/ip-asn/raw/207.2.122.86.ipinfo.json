@@ -1,0 +1,13 @@
+# queried_at_utc=2026-12-25T15:54:20Z url=https://ipinfo.io/207.2.122.86/json http_status=200
+{
+  "ip": "207.2.122.86",
+  "hostname": "207-2-122-86.hostedby.layer.ae",
+  "city": "Singapore",
+  "region": "Singapore",
+  "country": "SG",
+  "loc": "1.2897,103.8501",
+  "org": "AS216382 LAYER MARKETING SERVICES L.L.C",
+  "postal": "018989",
+  "timezone": "Asia/Singapore",
+  "readme": "https://ipinfo.io/missingauth"
+}

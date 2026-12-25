@@ -1,0 +1,164 @@
+{
+  "obs_id": "hitsq_4_frame_after",
+  "phase": "cloak",
+  "timestamp_utc": "2026-12-25T15:52:59Z",
+  "timestamp_utc_end": "2026-12-25T15:53:00Z",
+  "request": {
+    "method": "GET",
+    "url": "https://tf.dzhkfz.cn/next-chain/frame.html?c=O.E.KI",
+    "ua_profile": "iphone_18_7",
+    "cookie_jar": true,
+    "notes": "/hit behaviour sequence with persistent cookie jar"
+  },
+  "hops": [
+    {
+      "hop": 0,
+      "request_url": "https://tf.dzhkfz.cn/next-chain/frame.html?c=O.E.KI",
+      "method": "GET",
+      "status": 200,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers_file": "3/evidence/http/delivery/headers/hitsq_4_frame_after.hdr",
+      "headers": {
+        "server": [
+          "ESA"
+        ],
+        "content-type": [
+          "text/html"
+        ],
+        "transfer-encoding": [
+          "chunked"
+        ],
+        "connection": [
+          "keep-alive"
+        ],
+        "content-encoding": [
+          "gzip"
+        ],
+        "date": [
+          "Fri, 25 Dec 2026 15:53:00 GMT"
+        ],
+        "etag": [
+          "W/\"6ab63509-c72\""
+        ],
+        "last-modified": [
+          "Fri, 25 Sep 2026 08:47:05 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "via": [
+          "ens-cache12.l2sg8[1,0,DP], ens-cache28.l2hk7[36,0,DP], ens-cache7.hk24[39,0,DP], ens-cache7.hk24[40,0]"
+        ],
+        "x-site-cache-status": [
+          "DYNAMIC"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "access-control-allow-methods": [
+          "*"
+        ],
+        "access-control-allow-headers": [
+          "*"
+        ],
+        "timing-allow-origin": [
+          "*"
+        ],
+        "eagleid": [
+          "a3b54e9b17982139808227516d"
+        ]
+      },
+      "set_cookie": [],
+      "body_file": "3/evidence/http/delivery/pages/hitsq_4_frame_after.body",
+      "body_saved": true,
+      "body_size": 3186,
+      "body_sha256": "62fd9708c4d651de502ac7aa2524d66bfe83ec081e60b6382343b38f6aeeb5d5",
+      "etag": "W/\"6ab63509-c72\"",
+      "last_modified": "Fri, 25 Sep 2026 08:47:05 GMT",
+      "content_type": "text/html",
+      "curl_rc": 0,
+      "curl_stderr": ""
+    }
+  ],
+  "final": {
+    "hop": 0,
+    "request_url": "https://tf.dzhkfz.cn/next-chain/frame.html?c=O.E.KI",
+    "method": "GET",
+    "status": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "headers_file": "3/evidence/http/delivery/headers/hitsq_4_frame_after.hdr",
+    "headers": {
+      "server": [
+        "ESA"
+      ],
+      "content-type": [
+        "text/html"
+      ],
+      "transfer-encoding": [
+        "chunked"
+      ],
+      "connection": [
+        "keep-alive"
+      ],
+      "content-encoding": [
+        "gzip"
+      ],
+      "date": [
+        "Fri, 25 Dec 2026 15:53:00 GMT"
+      ],
+      "etag": [
+        "W/\"6ab63509-c72\""
+      ],
+      "last-modified": [
+        "Fri, 25 Sep 2026 08:47:05 GMT"
+      ],
+      "vary": [
+        "Accept-Encoding"
+      ],
+      "via": [
+        "ens-cache12.l2sg8[1,0,DP], ens-cache28.l2hk7[36,0,DP], ens-cache7.hk24[39,0,DP], ens-cache7.hk24[40,0]"
+      ],
+      "x-site-cache-status": [
+        "DYNAMIC"
+      ],
+      "strict-transport-security": [
+        "max-age=31536000"
+      ],
+      "cache-control": [
+        "no-cache"
+      ],
+      "access-control-allow-origin": [
+        "*"
+      ],
+      "access-control-allow-methods": [
+        "*"
+      ],
+      "access-control-allow-headers": [
+        "*"
+      ],
+      "timing-allow-origin": [
+        "*"
+      ],
+      "eagleid": [
+        "a3b54e9b17982139808227516d"
+      ]
+    },
+    "set_cookie": [],
+    "body_file": "3/evidence/http/delivery/pages/hitsq_4_frame_after.body",
+    "body_saved": true,
+    "body_size": 3186,
+    "body_sha256": "62fd9708c4d651de502ac7aa2524d66bfe83ec081e60b6382343b38f6aeeb5d5",
+    "etag": "W/\"6ab63509-c72\"",
+    "last_modified": "Fri, 25 Sep 2026 08:47:05 GMT",
+    "content_type": "text/html",
+    "curl_rc": 0,
+    "curl_stderr": ""
+  },
+  "final_url": "https://tf.dzhkfz.cn/next-chain/frame.html?c=O.E.KI"
+}

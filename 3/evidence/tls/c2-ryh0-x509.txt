@@ -1,0 +1,106 @@
+subject=CN=37ole7no82xtgse.icu
+issuer=C=US, O=Let's Encrypt, CN=YR2
+serial=055BE2BCCAAFF56ED6DF82AC08FE4B570856
+notBefore=Dec 22 16:05:50 2026 GMT
+notAfter=Mar 22 16:05:49 2027 GMT
+sha256 Fingerprint=49:B6:E8:78:A5:62:9A:CE:10:E5:BA:1F:49:ED:35:D8:0C:2C:5C:92:4B:20:7D:68:28:E8:8D:4D:9F:13:60:CF
+X509v3 Subject Alternative Name: 
+    DNS:37ole7no82xtgse.icu, DNS:ryh0o60i5lem3xs.icu
+
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            05:5b:e2:bc:ca:af:f5:6e:d6:df:82:ac:08:fe:4b:57:08:56
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=US, O=Let's Encrypt, CN=YR2
+        Validity
+            Not Before: Dec 22 16:05:50 2026 GMT
+            Not After : Mar 22 16:05:49 2027 GMT
+        Subject: CN=37ole7no82xtgse.icu
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:c4:a0:fc:a2:1d:09:5e:cd:8c:e3:11:16:b6:fb:
+                    ae:e9:0d:3c:ac:fc:73:64:92:2e:ef:e5:7c:e0:3f:
+                    fd:64:07:d7:77:90:84:37:ba:55:38:aa:a8:dc:ec:
+                    44:22:a4:df:e8:65:81:7e:80:5d:95:75:e9:f3:93:
+                    52:2f:ff:9d:68:fe:ef:5b:3d:05:0b:8b:85:27:25:
+                    c1:64:06:12:89:60:56:42:f6:24:7f:b0:cd:46:a9:
+                    d7:33:dd:33:b9:a2:7f:44:9f:73:f4:fa:11:d1:a9:
+                    df:66:87:7d:e4:d2:de:04:5b:72:c9:a8:b1:fd:ee:
+                    bb:e9:c6:1c:27:8c:a6:d6:ce:ca:3e:34:e0:13:75:
+                    b3:3b:ad:40:cd:9c:57:a5:a6:19:35:2b:d4:2e:e1:
+                    b0:2a:4a:d2:24:21:eb:a7:98:a4:be:d4:5e:13:6c:
+                    22:80:a4:fc:aa:08:61:a0:81:c0:b4:f3:91:88:9b:
+                    a2:f4:0f:00:ff:63:f9:e4:67:11:c9:dd:45:2b:73:
+                    fc:83:c3:06:80:cf:76:a7:ad:69:0e:0d:b0:44:ce:
+                    00:c3:1c:4d:46:22:78:53:0c:66:59:af:48:8b:80:
+                    cb:ec:f1:86:a0:ba:9d:68:21:9e:54:4e:30:f3:97:
+                    2d:8c:a1:f0:13:aa:45:b2:85:fb:a4:02:ad:96:65:
+                    82:e3
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                93:A8:2A:B1:FB:07:BE:89:67:0E:AC:D6:E6:F2:C6:DC:49:4C:44:1C
+            X509v3 Authority Key Identifier: 
+                40:15:2D:26:79:ED:32:20:9E:DF:9A:72:1D:D6:32:1F:81:0C:81:0C
+            Authority Information Access: 
+                CA Issuers - URI:http://yr2.i.lencr.org/
+            X509v3 Subject Alternative Name: 
+                DNS:37ole7no82xtgse.icu, DNS:ryh0o60i5lem3xs.icu
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://yr2.c.lencr.org/87.crl
+
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 00:1A:5D:1A:1C:2D:93:75:B6:48:55:78:F8:2F:71:A1:
+                                AE:6E:EF:39:7D:29:7C:8A:E3:15:7B:CA:DE:E1:A0:1E
+                    Timestamp : Dec 22 17:04:20.960 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:27:31:58:21:7C:BB:23:45:E9:46:5C:10:
+                                99:5E:32:79:8E:58:2B:B9:87:B0:86:0E:7B:FB:6E:32:
+                                90:3C:8F:DE:02:21:00:D7:A1:1D:C5:2F:5E:04:1C:E9:
+                                37:E4:61:FE:89:F2:86:96:3D:FD:BD:CC:13:11:5F:A1:
+                                2D:39:6D:8B:E0:65:97
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 59:6E:6C:33:86:94:B2:59:72:A2:56:C8:A0:E8:DD:90:
+                                4A:76:E8:08:3D:DA:87:3B:01:08:38:28:14:3C:EE:59
+                    Timestamp : Dec 22 17:04:23.192 2026 GMT
+                    Extensions: 00:00:05:00:4B:D8:24:A5
+                    Signature : ecdsa-with-SHA256
+                                30:44:02:20:46:44:5B:79:D3:8A:A3:8C:70:EA:3A:1F:
+                                EF:48:09:AD:46:7C:64:01:82:DC:50:46:BB:F5:C5:FD:
+                                52:98:5C:22:02:20:74:6D:D0:5B:ED:11:B5:64:44:B6:
+                                4B:A5:2D:B9:62:EE:9F:B5:38:8E:B8:31:5F:88:CD:C1:
+                                D8:80:65:E2:4F:3B
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        47:ad:c5:c2:bb:23:01:45:cb:de:65:e0:20:90:e1:66:b3:5b:
+        d8:90:2b:0c:73:87:45:f5:70:b0:85:dd:f9:c0:63:ec:f4:88:
+        79:86:4b:09:cc:68:91:2b:2b:4a:3b:14:a9:3d:1f:fd:84:d2:
+        ae:28:c4:d4:d0:a2:07:02:0a:e5:5b:65:70:d5:8e:76:24:76:
+        82:ba:61:5f:90:cc:0f:85:9c:dd:5e:9e:db:5f:bb:db:72:e3:
+        e0:29:9d:35:f3:9e:74:95:bf:7f:5d:ab:17:bc:f6:b9:01:07:
+        c1:7e:66:dd:00:0d:c3:47:a3:12:0c:23:16:c5:a6:68:63:85:
+        f5:7a:18:0c:f4:ea:e4:90:da:ef:24:e0:f5:78:45:53:80:1f:
+        cc:26:2f:c1:de:90:b6:2f:c8:97:b8:36:34:12:a8:35:3f:20:
+        4e:91:32:7a:47:06:9d:e7:fe:cb:07:be:36:14:65:6b:52:20:
+        61:ee:54:b9:40:8c:c2:7b:56:5d:32:a3:87:4a:f2:ee:13:48:
+        cf:42:90:6b:c1:97:e9:a5:34:3d:de:0b:bd:c0:0f:cf:50:97:
+        11:4c:df:fc:6c:19:1c:5d:ac:e9:1e:62:2d:f9:7f:75:59:23:
+        7d:84:30:0d:2a:43:00:8f:46:44:5d:b9:f3:7c:c2:35:61:03:
+        a2:d0:ad:64

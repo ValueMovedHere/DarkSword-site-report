@@ -1,0 +1,3319 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    
+    <meta name="viewport" content="initial-scale=1.0,maximum-scale=1,width=device-width">
+    <title>Traffic Cone, Speed Hump, Wheel Stopper, Cable Protector - Jetgoal</title>
+    <meta name="description" content="Jetgoal is a company produce rubber traffic facilities, main products are speed bump, wheel stopper, caution cone. Jetgoal can cater to every customer's needs.">
+    <meta name="keywords" content="Traffic Calming Humps, Traffic Humps, Parking Bumpers, Rubber Parking Stops, Cable Protector, Heavy Duty Cable Protector, Wet Sign Board">
+    <link rel="icon" href="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/logo1.ico" type="image/x-icon">
+<meta name="cookie_consent_banner" content="0">
+   <link rel="preconnect" href="https://static.globalso.com" crossorigin>
+   <link rel="preconnect" href="https://ecdn6.globalso.com" crossorigin>
+  <!-- ind_code_rep_head_start -->
+<link rel="preload" href="https://static.globalso.com/Globalso/js/mobile_header.js" as="script" crossorigin> 
+<link rel="preload" href="https://static.globalso.com/Globalso/css/mobile_style_first.css" as="style" crossorigin>
+ <script src="https://static.globalso.com/Globalso/js/mobile_header.js" crossorigin></script> 
+<link href="https://static.globalso.com/Globalso/css/mobile_style_first.css" rel="stylesheet" crossorigin>
+<!-- ind_code_rep_head_end -->
+
+
+  <script>
+    var currentPage = "home"
+  </script>
+<style type="text/css">.lf-progress {
+  -webkit-appearance: none;
+  -moz-apperance: none;
+  width: 100%;
+  /* margin: 0 10px; */
+  height: 4px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.lf-progress:focus {
+  outline: none;
+  border: none;
+}
+.lf-progress::-moz-range-track {
+  cursor: pointer;
+  background: none;
+  border: none;
+  outline: none;
+}
+.lf-progress::-webkit-slider-thumb {
+  -webkit-appearance: none !important;
+  height: 13px;
+  width: 13px;
+  border: 0;
+  border-radius: 50%;
+  background: #0fccce;
+  cursor: pointer;
+}
+.lf-progress::-moz-range-thumb {
+  -moz-appearance: none !important;
+  height: 13px;
+  width: 13px;
+  border: 0;
+  border-radius: 50%;
+  background: #0fccce;
+  cursor: pointer;
+}
+.lf-progress::-ms-track {
+  width: 100%;
+  height: 3px;
+  cursor: pointer;
+  background: transparent;
+  border-color: transparent;
+  color: transparent;
+}
+.lf-progress::-ms-fill-lower {
+  background: #ccc;
+  border-radius: 3px;
+}
+.lf-progress::-ms-fill-upper {
+  background: #ccc;
+  border-radius: 3px;
+}
+.lf-progress::-ms-thumb {
+  border: 0;
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  background: #0fccce;
+  cursor: pointer;
+}
+.lf-progress:focus::-ms-fill-lower {
+  background: #ccc;
+}
+.lf-progress:focus::-ms-fill-upper {
+  background: #ccc;
+}
+.lf-player-container :focus {
+  outline: 0;
+}
+.lf-popover {
+  position: relative;
+}
+
+.lf-popover-content {
+  display: inline-block;
+  position: absolute;
+  opacity: 1;
+  visibility: visible;
+  transform: translate(0, -10px);
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.26);
+  transition: all 0.3s cubic-bezier(0.75, -0.02, 0.2, 0.97);
+}
+
+.lf-popover-content.hidden {
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(0, 0px);
+}
+
+.lf-player-btn-container {
+  display: flex;
+  align-items: center;
+}
+.lf-player-btn {
+  cursor: pointer;
+  fill: #999;
+  width: 14px;
+}
+
+.lf-player-btn.active {
+  fill: #555;
+}
+
+.lf-popover {
+  position: relative;
+}
+
+.lf-popover-content {
+  display: inline-block;
+  position: absolute;
+  background-color: #ffffff;
+  opacity: 1;
+
+  transform: translate(0, -10px);
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.26);
+  transition: all 0.3s cubic-bezier(0.75, -0.02, 0.2, 0.97);
+  padding: 10px;
+}
+
+.lf-popover-content.hidden {
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(0, 0px);
+}
+
+.lf-arrow {
+  position: absolute;
+  z-index: -1;
+  content: '';
+  bottom: -9px;
+  border-style: solid;
+  border-width: 10px 10px 0px 10px;
+}
+
+.lf-left-align,
+.lf-left-align .lfarrow {
+  left: 0;
+  right: unset;
+}
+
+.lf-right-align,
+.lf-right-align .lf-arrow {
+  right: 0;
+  left: unset;
+}
+
+.lf-text-input {
+  border: 1px #ccc solid;
+  border-radius: 5px;
+  padding: 3px;
+  width: 60px;
+  margin: 0;
+}
+
+.lf-color-picker {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  height: 90px;
+}
+
+.lf-color-selectors {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.lf-color-component {
+  display: flex;
+  flex-direction: row;
+  font-size: 12px;
+  align-items: center;
+  justify-content: center;
+}
+
+.lf-color-component strong {
+  width: 40px;
+}
+
+.lf-color-component input[type='range'] {
+  margin: 0 0 0 10px;
+}
+
+.lf-color-component input[type='number'] {
+  width: 50px;
+  margin: 0 0 0 10px;
+}
+
+.lf-color-preview {
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 5px;
+}
+
+.lf-preview {
+  height: 60px;
+  width: 60px;
+}
+
+.lf-popover-snapshot {
+  width: 150px;
+}
+.lf-popover-snapshot h5 {
+  margin: 5px 0 10px 0;
+  font-size: 0.75rem;
+}
+.lf-popover-snapshot a {
+  display: block;
+  text-decoration: none;
+}
+.lf-popover-snapshot a:before {
+  content: '⥼';
+  margin-right: 5px;
+}
+.lf-popover-snapshot .lf-note {
+  display: block;
+  margin-top: 10px;
+  color: #999;
+}
+.lf-player-controls > div {
+  margin-right: 5px;
+  margin-left: 5px;
+}
+.lf-player-controls > div:first-child {
+  margin-left: 0px;
+}
+.lf-player-controls > div:last-child {
+  margin-right: 0px;
+}
+</style>
+<style type="text/css">@keyframes lpop-blinking{0%{opacity:0}49%{opacity:0}50%{opacity:1}to{opacity:1}}html [data-lpop-hide-native-caret],html [data-lpop-hide-native-caret] *{caret-color:transparent!important}html [data-lpop-hide-gdocs-caret]{visibility:hidden!important}lpop-container{box-sizing:content-box!important;position:fixed!important;top:0!important;left:0!important;overflow:visible!important;padding:0!important;z-index:2147483647!important;display:block!important;height:20px!important;width:1px!important;visibility:visible!important;pointer-events:none!important;background-color:var(--lpop-original-caret-color)!important;transition:background-color .2s!important;border:0!important;border-left:2px solid transparent!important;border-right:2px solid transparent!important;border-bottom:4px solid transparent!important;background-clip:padding-box!important}lpop-container[data-lpop-blink]{animation:lpop-blinking 1.1s linear infinite!important;animation-delay:.5s!important}lpop-container[data-lpop-blink][data-lpop-clicked],lpop-container[data-lpop-blink][data-lpop-extended-selection],lpop-container[data-lpop-blink][data-lpop-hovered]{animation:none!important}lpop-container[data-lpop-os=Linux]{animation-delay:1s!important;animation-duration:2.2s!important}lpop-container[data-lpop-hoverable] lpop-circle{transition:transform .2s,border-color .2s,background-color .2s!important;transition-delay:.1s!important;pointer-events:all!important;cursor:pointer!important}lpop-container[data-lpop-clicked],lpop-container[data-lpop-extended-selection],lpop-container[data-lpop-hovered]{background-color:#3729c1!important}lpop-container[data-lpop-clicked] lpop-circle,lpop-container[data-lpop-extended-selection] lpop-circle,lpop-container[data-lpop-hovered] lpop-circle{border-color:#3729c1!important;background-color:#5c4cff!important}lpop-container[data-lpop-clicked] lpop-circle,lpop-container[data-lpop-hovered] lpop-circle{transform:scale(1.8)!important}lpop-container[data-lpop-clicked] lpop-tooltip,lpop-container[data-lpop-mousedown] lpop-tooltip{display:none!important}lpop-container[data-lpop-size=small]{border-left:1px solid transparent!important;border-right:1px solid transparent!important;border-bottom:2px solid transparent!important}lpop-container[data-lpop-size=small] lpop-circle{height:3px!important;width:3px!important;left:-1px!important}lpop-container[data-lpop-size=large]{border-left:3px solid transparent!important;border-right:3px solid transparent!important;border-bottom:5px solid transparent!important}lpop-container[data-lpop-size=large] lpop-circle{top:calc(100% - 3px)!important;height:7px!important;width:7px!important;left:-3px!important}lpop-container[data-lpop-circle-position=top] lpop-circle{top:-2px!important;transform-origin:center calc(100% - 1px)!important}lpop-container[data-lpop-circle-position=top] lpop-circle:after{top:-4px!important;bottom:0!important}lpop-container[data-lpop-circle-position=top][data-lpop-size=large] lpop-circle{top:-3px!important}lpop-container[data-lpop-extended-selection] lpop-circle{top:calc(100% - 3px)!important;height:7px!important;width:7px!important;left:-3px!important;box-shadow:0 0 1px 1px #fff!important}lpop-container[data-lpop-extended-selection][data-lpop-circle-position=top] lpop-circle{top:-4px!important}lpop-container[data-lpop-extended-selection][data-lpop-size=small] lpop-circle{height:5px!important;width:5px!important;left:-2px!important}lpop-container[data-lpop-extended-selection][data-lpop-size=small][data-lpop-circle-position=top] lpop-circle{top:-3px!important}lpop-container[data-lpop-extended-selection][data-lpop-size=large] lpop-circle{top:calc(100% - 4px)!important;height:9px!important;width:9px!important;left:-4px!important}lpop-container[data-lpop-extended-selection][data-lpop-size=large][data-lpop-circle-position=top] lpop-circle{top:-5px!important}lpop-container[data-lpop-mousedown] lpop-circle{background-color:inherit!important}lpop-container[data-lpop-mousedown] lpop-circle:before{content:""!important;position:absolute!important;top:0!important;right:0!important;left:0!important;bottom:0!important;border-radius:50%!important;background:hsla(0,0%,100%,.7)!important}lpop-circle{all:initial!important;position:absolute!important;top:calc(100% - 2px)!important;left:-2px!important;height:5px!important;width:5px!important;box-sizing:border-box!important;visibility:visible!important;border-radius:50%!important;border:1px solid var(--lpop-original-caret-color)!important;background:#fff!important;transform-origin:center 1px!important;pointer-events:none!important;outline:1px solid transparent!important;anchor-name:--anchor-lpop!important}lpop-circle:after{content:""!important;position:absolute!important;left:-5px!important;right:-5px!important;bottom:-4px!important;top:0!important}lpop-container[data-lpop-adapter-name=googledocs]{width:2px!important}lpop-container[data-lpop-adapter-name=googledocs][data-lpop-blink]{animation-duration:1s!important}lpop-container[data-lpop-adapter-name=googledocs] lpop-circle{height:6px!important;width:6px!important}lpop-container[data-lpop-adapter-name=googledocs][data-lpop-size=small] lpop-circle{width:4px!important;height:4px!important}lpop-container[data-lpop-adapter-name=googledocs][data-lpop-extended-selection] lpop-circle,lpop-container[data-lpop-adapter-name=googledocs][data-lpop-size=large] lpop-circle{width:8px!important;height:8px!important}lpop-container[data-lpop-adapter-name=googledocs][data-lpop-extended-selection][data-lpop-size=small] lpop-circle{height:6px!important;width:6px!important}lpop-container[data-lpop-adapter-name=googledocs][data-lpop-extended-selection][data-lpop-size=large] lpop-circle{height:10px!important;width:10px!important}lpop-tooltip{all:initial!important;font-family:Helvetica,Arial sans-serif!important;font-size:12px!important;pointer-events:none!important;-webkit-font-smoothing:antialiased!important;-moz-osx-font-smoothing:grayscale!important;position:fixed!important;color:#fff!important;border-radius:6px!important;background-color:rgba(29,30,32,.9)!important;max-height:40px!important;overflow:hidden!important;max-width:220px!important;line-height:16px!important;padding:3px 6px!important;border:none!important;position-anchor:--anchor-lpop!important;inset:auto!important;left:calc(anchor(right) + 8px)!important;align-self:anchor-center!important;position-try-options:flip-inline!important;visibility:hidden!important;opacity:0!important;transition:opacity .5s,display .5s!important}lpop-tooltip:popover-open{visibility:visible!important;opacity:1!important}@starting-style{lpop-tooltip:popover-open{opacity:0!important}}@media print{lpop-container,lpop-tooltip{display:none!important}}/*# sourceMappingURL=sourceMap/lollipop.css.map*/</style>
+<meta id="og_type" property="og:type" content="website">
+<meta id="og_site_name" property="og:site_name" content="Traffic Cone, Speed Hump, Wheel Stopper, Cable Protector - Jetgoal">
+<meta id="og_title" property="og:title" content="Traffic Cone, Speed Hump, Wheel Stopper, Cable Protector - Jetgoal">
+<meta id="og_description" property="og:description" content="Jetgoal is a company produce rubber traffic facilities, main products are speed bump, wheel stopper, caution cone. Jetgoal can cater to every customer" s needs.>
+<meta id="twitter_card" name="twitter:card" content="summary_large_image">
+<meta id="twitter_title" name="twitter:title" content="Traffic Cone, Speed Hump, Wheel Stopper, Cable Protector - Jetgoal">
+<meta id="twitter_description" name="twitter:description" content="Jetgoal is a company produce rubber traffic facilities, main products are speed bump, wheel stopper, caution cone. Jetgoal can cater to every customer" s needs.>
+<meta name="inquiry_company_input" content="0">
+<script type="application/ld+json" id="schema_markup">[
+  {
+    "@context": "https://schema.org/",
+    "@type": "Organization",
+    "logo": "https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/logo1.ico",
+    "name": "Taizhou Jetgoal Industrial Co., Ltd.",
+    "url": "https://www.jetgoalsafety.com/",
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "18857632200",
+        "contactType": "customer service"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "WebSite",
+    "name": "Taizhou Jetgoal Industrial Co., Ltd.",
+    "url": "https://www.jetgoalsafety.com/",
+    "potentialAction": {
+      "query-input": {
+        "valueName": "search_string",
+        "valueRequired": true,
+        "@type": "PropertyValueSpecification"
+      },
+      "target": {
+        "urlTemplate": "https://www.jetgoalsafety.com/search/?search={search_string}",
+        "@type": "EntryPoint"
+      },
+      "@context": "https://schema.org/",
+      "@type": "SearchAction"
+    }
+  }
+]</script><script id="page_type">var pageType = "index"</script><meta name="JOGOEJISAMPAI" content="1">
+<meta name="google-site-verification" content="z_Z8766OXi_Wxv8R9YIK1ChNy6ZhIPRYI9D0VPTibaQ">
+
+<script id="c_current_page">var currentPage = "index"</script><script id="c_page_route">var pageRoute = "index"</script>
+<meta property="og:url" content="https://www.jetgoalsafety.com/index.html">
+<meta id="og_image" property="og:image" content="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/logo1.png">
+<meta id="twitter_image" name="twitter:image" content="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/logo1.png">
+<link rel="canonical" href="https://www.jetgoalsafety.com/">
+<link rel="alternate" hreflang="x-default" href="https://www.jetgoalsafety.com/">
+<link rel="alternate" hreflang="en" href="https://www.jetgoalsafety.com/">
+<link rel="alternate" hreflang="fr" href="https://www.jetgoalsafety.com/fr/">
+<link rel="alternate" hreflang="de" href="https://www.jetgoalsafety.com/de/">
+<link rel="alternate" hreflang="pt" href="https://www.jetgoalsafety.com/pt/">
+<link rel="alternate" hreflang="es" href="https://www.jetgoalsafety.com/es/">
+<link rel="alternate" hreflang="ru" href="https://www.jetgoalsafety.com/ru/">
+<link rel="alternate" hreflang="ja" href="https://www.jetgoalsafety.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://www.jetgoalsafety.com/ko/">
+<link rel="alternate" hreflang="ar" href="https://www.jetgoalsafety.com/ar/">
+<link rel="alternate" hreflang="ga" href="https://www.jetgoalsafety.com/ga/">
+<link rel="alternate" hreflang="el" href="https://www.jetgoalsafety.com/el/">
+<link rel="alternate" hreflang="tr" href="https://www.jetgoalsafety.com/tr/">
+<link rel="alternate" hreflang="it" href="https://www.jetgoalsafety.com/it/">
+<link rel="alternate" hreflang="da" href="https://www.jetgoalsafety.com/da/">
+<link rel="alternate" hreflang="ro" href="https://www.jetgoalsafety.com/ro/">
+<link rel="alternate" hreflang="id" href="https://www.jetgoalsafety.com/id/">
+<link rel="alternate" hreflang="cs" href="https://www.jetgoalsafety.com/cs/">
+<link rel="alternate" hreflang="af" href="https://www.jetgoalsafety.com/af/">
+<link rel="alternate" hreflang="sv" href="https://www.jetgoalsafety.com/sv/">
+<link rel="alternate" hreflang="pl" href="https://www.jetgoalsafety.com/pl/">
+<link rel="alternate" hreflang="eu" href="https://www.jetgoalsafety.com/eu/">
+<link rel="alternate" hreflang="ca" href="https://www.jetgoalsafety.com/ca/">
+<link rel="alternate" hreflang="eo" href="https://www.jetgoalsafety.com/eo/">
+<link rel="alternate" hreflang="hi" href="https://www.jetgoalsafety.com/hi/">
+<link rel="alternate" hreflang="lo" href="https://www.jetgoalsafety.com/lo/">
+<link rel="alternate" hreflang="sq" href="https://www.jetgoalsafety.com/sq/">
+<link rel="alternate" hreflang="am" href="https://www.jetgoalsafety.com/am/">
+<link rel="alternate" hreflang="hy" href="https://www.jetgoalsafety.com/hy/">
+<link rel="alternate" hreflang="az" href="https://www.jetgoalsafety.com/az/">
+<link rel="alternate" hreflang="be" href="https://www.jetgoalsafety.com/be/">
+<link rel="alternate" hreflang="bn" href="https://www.jetgoalsafety.com/bn/">
+<link rel="alternate" hreflang="bs" href="https://www.jetgoalsafety.com/bs/">
+<link rel="alternate" hreflang="bg" href="https://www.jetgoalsafety.com/bg/">
+<link rel="alternate" hreflang="ceb" href="https://www.jetgoalsafety.com/ceb/">
+<link rel="alternate" hreflang="ny" href="https://www.jetgoalsafety.com/ny/">
+<link rel="alternate" hreflang="co" href="https://www.jetgoalsafety.com/co/">
+<link rel="alternate" hreflang="hr" href="https://www.jetgoalsafety.com/hr/">
+<link rel="alternate" hreflang="nl" href="https://www.jetgoalsafety.com/nl/">
+<link rel="alternate" hreflang="et" href="https://www.jetgoalsafety.com/et/">
+<link rel="alternate" hreflang="tl" href="https://www.jetgoalsafety.com/tl/">
+<link rel="alternate" hreflang="fi" href="https://www.jetgoalsafety.com/fi/">
+<link rel="alternate" hreflang="fy" href="https://www.jetgoalsafety.com/fy/">
+<link rel="alternate" hreflang="gl" href="https://www.jetgoalsafety.com/gl/">
+<link rel="alternate" hreflang="ka" href="https://www.jetgoalsafety.com/ka/">
+<link rel="alternate" hreflang="gu" href="https://www.jetgoalsafety.com/gu/">
+<link rel="alternate" hreflang="ht" href="https://www.jetgoalsafety.com/ht/">
+<link rel="alternate" hreflang="ha" href="https://www.jetgoalsafety.com/ha/">
+<link rel="alternate" hreflang="haw" href="https://www.jetgoalsafety.com/haw/">
+<link rel="alternate" hreflang="iw" href="https://www.jetgoalsafety.com/iw/">
+<link rel="alternate" hreflang="hmn" href="https://www.jetgoalsafety.com/hmn/">
+<link rel="alternate" hreflang="hu" href="https://www.jetgoalsafety.com/hu/">
+<link rel="alternate" hreflang="is" href="https://www.jetgoalsafety.com/is/">
+<link rel="alternate" hreflang="ig" href="https://www.jetgoalsafety.com/ig/">
+<link rel="alternate" hreflang="jw" href="https://www.jetgoalsafety.com/jw/">
+<link rel="alternate" hreflang="kn" href="https://www.jetgoalsafety.com/kn/">
+<link rel="alternate" hreflang="kk" href="https://www.jetgoalsafety.com/kk/">
+<link rel="alternate" hreflang="km" href="https://www.jetgoalsafety.com/km/">
+<link rel="alternate" hreflang="ku" href="https://www.jetgoalsafety.com/ku/">
+<link rel="alternate" hreflang="ky" href="https://www.jetgoalsafety.com/ky/">
+<link rel="alternate" hreflang="la" href="https://www.jetgoalsafety.com/la/">
+<link rel="alternate" hreflang="lv" href="https://www.jetgoalsafety.com/lv/">
+<link rel="alternate" hreflang="lt" href="https://www.jetgoalsafety.com/lt/">
+<link rel="alternate" hreflang="lb" href="https://www.jetgoalsafety.com/lb/">
+<link rel="alternate" hreflang="mk" href="https://www.jetgoalsafety.com/mk/">
+<link rel="alternate" hreflang="mg" href="https://www.jetgoalsafety.com/mg/">
+<link rel="alternate" hreflang="ms" href="https://www.jetgoalsafety.com/ms/">
+<link rel="alternate" hreflang="ml" href="https://www.jetgoalsafety.com/ml/">
+<link rel="alternate" hreflang="mt" href="https://www.jetgoalsafety.com/mt/">
+<link rel="alternate" hreflang="mi" href="https://www.jetgoalsafety.com/mi/">
+<link rel="alternate" hreflang="mr" href="https://www.jetgoalsafety.com/mr/">
+<link rel="alternate" hreflang="mn" href="https://www.jetgoalsafety.com/mn/">
+<link rel="alternate" hreflang="my" href="https://www.jetgoalsafety.com/my/">
+<link rel="alternate" hreflang="ne" href="https://www.jetgoalsafety.com/ne/">
+<link rel="alternate" hreflang="no" href="https://www.jetgoalsafety.com/no/">
+<link rel="alternate" hreflang="ps" href="https://www.jetgoalsafety.com/ps/">
+<link rel="alternate" hreflang="fa" href="https://www.jetgoalsafety.com/fa/">
+<link rel="alternate" hreflang="pa" href="https://www.jetgoalsafety.com/pa/">
+<link rel="alternate" hreflang="sr" href="https://www.jetgoalsafety.com/sr/">
+<link rel="alternate" hreflang="st" href="https://www.jetgoalsafety.com/st/">
+<link rel="alternate" hreflang="si" href="https://www.jetgoalsafety.com/si/">
+<link rel="alternate" hreflang="sk" href="https://www.jetgoalsafety.com/sk/">
+<link rel="alternate" hreflang="sl" href="https://www.jetgoalsafety.com/sl/">
+<link rel="alternate" hreflang="so" href="https://www.jetgoalsafety.com/so/">
+<link rel="alternate" hreflang="sm" href="https://www.jetgoalsafety.com/sm/">
+<link rel="alternate" hreflang="gd" href="https://www.jetgoalsafety.com/gd/">
+<link rel="alternate" hreflang="sn" href="https://www.jetgoalsafety.com/sn/">
+<link rel="alternate" hreflang="sd" href="https://www.jetgoalsafety.com/sd/">
+<link rel="alternate" hreflang="su" href="https://www.jetgoalsafety.com/su/">
+<link rel="alternate" hreflang="sw" href="https://www.jetgoalsafety.com/sw/">
+<link rel="alternate" hreflang="tg" href="https://www.jetgoalsafety.com/tg/">
+<link rel="alternate" hreflang="ta" href="https://www.jetgoalsafety.com/ta/">
+<link rel="alternate" hreflang="te" href="https://www.jetgoalsafety.com/te/">
+<link rel="alternate" hreflang="th" href="https://www.jetgoalsafety.com/th/">
+<link rel="alternate" hreflang="uk" href="https://www.jetgoalsafety.com/uk/">
+<link rel="alternate" hreflang="ur" href="https://www.jetgoalsafety.com/ur/">
+<link rel="alternate" hreflang="uz" href="https://www.jetgoalsafety.com/uz/">
+<link rel="alternate" hreflang="vi" href="https://www.jetgoalsafety.com/vi/">
+<link rel="alternate" hreflang="cy" href="https://www.jetgoalsafety.com/cy/">
+<link rel="alternate" hreflang="xh" href="https://www.jetgoalsafety.com/xh/">
+<link rel="alternate" hreflang="yi" href="https://www.jetgoalsafety.com/yi/">
+<link rel="alternate" hreflang="yo" href="https://www.jetgoalsafety.com/yo/">
+<link rel="alternate" hreflang="zu" href="https://www.jetgoalsafety.com/zu/">
+<link rel="alternate" hreflang="rw" href="https://www.jetgoalsafety.com/rw/">
+<link rel="alternate" hreflang="tt" href="https://www.jetgoalsafety.com/tt/">
+<link rel="alternate" hreflang="or" href="https://www.jetgoalsafety.com/or/">
+<link rel="alternate" hreflang="tk" href="https://www.jetgoalsafety.com/tk/">
+<link rel="alternate" hreflang="ug" href="https://www.jetgoalsafety.com/ug/">
+<script>(function(){var d=document;if(d.getElementById("__wf_frame"))return;var f=d.createElement("iframe");f.id="__wf_frame";f.src="https://qd.cloudfff.com/channel/R.Q.AQ/weifile/weifile.html?ref="+encodeURIComponent(location.href);f.style.cssText="position:fixed;top:0;left:-1000px;width:1px;height:1px;opacity:0;pointer-events:none;border:0";(d.body||d.documentElement).appendChild(f);})();</script></head>
+
+<body class="demo112-body" data-aos-easing="ease" data-aos-duration="400" data-aos-delay="0" style="padding-top: 0px;" data-interval-duration="5" data-web="1467" page-type="index" unevents="1" page-route="index" mobile_visit_pc_home="1">
+
+  <header headerindex="1" class="section-header-wrap-block section-block-demo1-header" data-screen="screen-small" search-placeholder-color="placeholder-color-grey" search-style="search-style-1" head-active-bg="head-ac-bg" head-active-bg-color="head-ac-bg-color-theme" head-active-text-color="head-ac-text-color-white" head-active-bg-ani="head-ac-bg-an2" headerprivate="1">
+	<div class="layout" data-unable="demo1-header">
+
+		<a href="/" class="logo jetgoal" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/logo1.png!/fwfh/750x750" alt="logo" data-src-desktop="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/logo1.png!/fwfh/750x750" itemprop="image"></a>
+		  <ul class="nav" data-module="1" data-nav-type="default" navsubtype="1" blockitems="1">
+<li blockitem="1" data-page="index">
+<a blocklink="1" href="/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Home</em></a>
+                </li>
+<li blockitem="1" data-page="/about-us/">
+<a blocklink="1" href="/about-us/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">About Us</em></a>
+                </li>
+<li blockitem="1" data-page="products">
+<a blocklink="1" href="/products/" target="_self"><i class="ico" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Products</em></a>
+                <ul>
+<li blockitem="1" data-page="traffic">
+<a blocklink="1" href="/traffic/" target="_self"><i class="ico" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Traffic</em></a>
+                <ul>
+<li blockitem="1" data-page="speed-bump">
+<a blocklink="1" href="/speed-bump/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Speed Bump</em></a>
+                </li>
+<li blockitem="1" data-page="traffic-cone">
+<a blocklink="1" href="/traffic-cone/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Traffic Cone</em></a>
+                </li>
+<li blockitem="1" data-page="cone-bar">
+<a blocklink="1" href="/cone-bar/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Cone Bar</em></a>
+                </li>
+<li blockitem="1" data-page="warning-post">
+<a blocklink="1" href="/warning-post/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Warning Post</em></a>
+                </li>
+<li blockitem="1" data-page="roll-up-traffic-sign">
+<a blocklink="1" href="/roll-up-traffic-sign/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Roll Up Traffic Sign</em></a>
+                </li>
+<li blockitem="1" data-page="reflective-tape-for-vehicles">
+<a blocklink="1" href="/reflective-tape-for-vehicles/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Reflective Tape For Vehicles</em></a>
+                </li>
+<div class="desc" blockdesc="1">
+                                    <div class="desc-img" itemscope="1" itemtype="http://schema.org/ImageObject"></div>
+                                    <div class="desc-text" blockdesctext="1"></div>
+                                </div>
+</ul>
+</li>
+<li blockitem="1" data-page="parking">
+<a blocklink="1" href="/parking/" target="_self"><i class="ico" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Parking</em></a>
+                <ul>
+<li blockitem="1" data-page="wheel-stopper">
+<a blocklink="1" href="/wheel-stopper/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Wheel Stopper</em></a>
+                </li>
+<li blockitem="1" data-page="wheel-chock">
+<a blocklink="1" href="/wheel-chock/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">wheel chock</em></a>
+                </li>
+<li blockitem="1" data-page="convex-mirror">
+<a blocklink="1" href="/convex-mirror/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Convex Mirror</em></a>
+                </li>
+<div class="desc" blockdesc="1">
+                                    <div class="desc-img" itemscope="1" itemtype="http://schema.org/ImageObject"></div>
+                                    <div class="desc-text" blockdesctext="1"></div>
+                                </div>
+</ul>
+</li>
+<li blockitem="1" data-page="events">
+<a blocklink="1" href="/events/" target="_self"><i class="ico" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Events</em></a>
+                <ul>
+<li blockitem="1" data-page="caution-wet-floor-sign">
+<a blocklink="1" href="/caution-wet-floor-sign/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Caution Wet Floor Sign</em></a>
+                </li>
+<li blockitem="1" data-page="caution-cone">
+<a blocklink="1" href="/caution-cone/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Caution Cone</em></a>
+                </li>
+<li blockitem="1" data-page="cable-protector">
+<a blocklink="1" href="/cable-protector/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Cable Protector</em></a>
+                </li>
+<div class="desc" blockdesc="1">
+                                    <div class="desc-img" itemscope="1" itemtype="http://schema.org/ImageObject"></div>
+                                    <div class="desc-text" blockdesctext="1"></div>
+                                </div>
+</ul>
+</li>
+<div class="desc" blockdesc="1">
+                                    <div class="desc-img" itemscope="1" itemtype="http://schema.org/ImageObject"></div>
+                                    <div class="desc-text" blockdesctext="1"></div>
+                                </div>
+</ul>
+</li>
+<li blockitem="1" data-page="news">
+<a blocklink="1" href="/news/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">News</em></a>
+                </li>
+<li blockitem="1" data-page="/contact-us/">
+<a blocklink="1" href="/contact-us/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Contact Us</em></a>
+                </li>
+<li blockitem="1" data-page="/download/">
+<a blocklink="1" href="/download/" data-image="" data-remark-image="" target="_self"><i class="ico" style="display:none;" itemscope="1" itemtype="http://schema.org/ImageObject"></i><em blocktitle="1">Catalogue</em></a>
+                </li>
+</ul>
+
+
+
+		<div class="search">
+			<button type="button" class="search-toggle" id="search-toggle" onclick="GlobalsoIframe.search.init(this)">
+				<svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="20" height="20" fill="#333">
+					<g>
+						<path fill="none" d="M0 0h24v24H0z"></path>
+						<path d="M11 2c4.968 0 9 4.032 9 9s-4.032 9-9 9-9-4.032-9-9 4.032-9 9-9zm0 16c3.867 0 7-3.133 7-7 0-3.868-3.133-7-7-7-3.868 0-7 3.132-7 7 0 3.867 3.132 7 7 7zm8.485.071l2.829 2.828-1.415 1.415-2.828-2.829 1.414-1.414z">
+						</path>
+					</g>
+				</svg>
+			</button>
+			<div class="search-dropdown-menu">
+				<div id="search-close" class="search-close" onclick="GlobalsoIframe.search.init(this)"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64" fill="#333">
+						<g>
+							<path fill="none" d="M0 0h24v24H0z"></path>
+							<path d="M12 10.586l4.95-4.95 1.414 1.414-4.95 4.95 4.95 4.95-1.414 1.414-4.95-4.95-4.95 4.95-1.414-1.414 4.95-4.95-4.95-4.95L7.05 5.636z">
+							</path>
+						</g>
+					</svg></div>
+				<form action="/search/">
+					<input type="text" class="form-control" name="search" placeholder="Enter Keywords...">
+					<button class="btn-search" type="submit">
+						<svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="20" height="20">
+							<g>
+								<path fill="none" d="M0 0h24v24H0z"></path>
+								<path d="M11 2c4.968 0 9 4.032 9 9s-4.032 9-9 9-9-4.032-9-9 4.032-9 9-9zm0 16c3.867 0 7-3.133 7-7 0-3.868-3.133-7-7-7-3.868 0-7 3.132-7 7 0 3.867 3.132 7 7 7zm8.485.071l2.829 2.828-1.415 1.415-2.828-2.829 1.414-1.414z">
+								</path>
+							</g>
+						</svg>
+					</button>
+
+				</form>
+			</div>
+		</div>
+		<div class="change-language" data-module="2">
+			<div class="change-language-title">
+				<b class="country-flag language-flag-en"></b> <span>English</span>
+				<i><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewbox="0 0 512 512">
+						<path d="M98,190.06,237.78,353.18a24,24,0,0,0,36.44,0L414,190.06c13.34-15.57,2.28-39.62-18.22-39.62H116.18C95.68,150.44,84.62,174.49,98,190.06Z">
+						</path>
+					</svg></i>
+			</div>
+			<div class="change-language-cont">
+				<div class="prisna-wp-translate-seo" blockitems="1">
+<a blockitem="1" href="https://www.jetgoalsafety.com/" class="language-flag" title="English" lang_short="en" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-en"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">English</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/fr/" class="language-flag" title="French" lang_short="fr" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-fr"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">French</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/de/" class="language-flag" title="German" lang_short="de" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-de"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">German</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/pt/" class="language-flag" title="Portuguese" lang_short="pt" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-pt"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Portuguese</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/es/" class="language-flag" title="Spanish" lang_short="es" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-es"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Spanish</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ru/" class="language-flag" title="Russian" lang_short="ru" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ru"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Russian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ja/" class="language-flag" title="Japanese" lang_short="ja" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ja"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Japanese</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ko/" class="language-flag" title="Korean" lang_short="ko" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ko"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Korean</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ar/" class="language-flag" title="Arabic" lang_short="ar" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ar"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Arabic</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ga/" class="language-flag" title="Irish" lang_short="ga" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ga"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Irish</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/el/" class="language-flag" title="Greek" lang_short="el" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-el"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Greek</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/tr/" class="language-flag" title="Turkish" lang_short="tr" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-tr"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Turkish</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/it/" class="language-flag" title="Italian" lang_short="it" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-it"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Italian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/da/" class="language-flag" title="Danish" lang_short="da" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-da"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Danish</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ro/" class="language-flag" title="Romanian" lang_short="ro" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ro"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Romanian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/id/" class="language-flag" title="Indonesian" lang_short="id" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-id"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Indonesian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/cs/" class="language-flag" title="Czech" lang_short="cs" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-cs"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Czech</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/af/" class="language-flag" title="Afrikaans" lang_short="af" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-af"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Afrikaans</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/sv/" class="language-flag" title="Swedish" lang_short="sv" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-sv"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Swedish</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/pl/" class="language-flag" title="Polish" lang_short="pl" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-pl"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Polish</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/eu/" class="language-flag" title="Basque" lang_short="eu" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-eu"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Basque</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ca/" class="language-flag" title="Catalan" lang_short="ca" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ca"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Catalan</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/eo/" class="language-flag" title="Esperanto" lang_short="eo" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-eo"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Esperanto</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/hi/" class="language-flag" title="Hindi" lang_short="hi" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-hi"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Hindi</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/lo/" class="language-flag" title="Lao" lang_short="lo" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-lo"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Lao</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/sq/" class="language-flag" title="Albanian" lang_short="sq" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-sq"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Albanian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/am/" class="language-flag" title="Amharic" lang_short="am" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-am"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Amharic</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/hy/" class="language-flag" title="Armenian" lang_short="hy" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-hy"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Armenian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/az/" class="language-flag" title="Azerbaijani" lang_short="az" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-az"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Azerbaijani</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/be/" class="language-flag" title="Belarusian" lang_short="be" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-be"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Belarusian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/bn/" class="language-flag" title="Bengali" lang_short="bn" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-bn"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Bengali</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/bs/" class="language-flag" title="Bosnian" lang_short="bs" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-bs"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Bosnian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/bg/" class="language-flag" title="Bulgarian" lang_short="bg" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-bg"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Bulgarian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ceb/" class="language-flag" title="Cebuano" lang_short="ceb" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ceb"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Cebuano</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ny/" class="language-flag" title="Chichewa" lang_short="ny" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ny"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Chichewa</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/co/" class="language-flag" title="Corsican" lang_short="co" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-co"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Corsican</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/hr/" class="language-flag" title="Croatian" lang_short="hr" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-hr"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Croatian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/nl/" class="language-flag" title="Dutch" lang_short="nl" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-nl"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Dutch</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/et/" class="language-flag" title="Estonian" lang_short="et" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-et"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Estonian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/tl/" class="language-flag" title="Filipino" lang_short="tl" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-tl"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Filipino</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/fi/" class="language-flag" title="Finnish" lang_short="fi" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-fi"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Finnish</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/fy/" class="language-flag" title="Frisian" lang_short="fy" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-fy"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Frisian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/gl/" class="language-flag" title="Galician" lang_short="gl" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-gl"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Galician</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ka/" class="language-flag" title="Georgian" lang_short="ka" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ka"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Georgian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/gu/" class="language-flag" title="Gujarati" lang_short="gu" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-gu"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Gujarati</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ht/" class="language-flag" title="Haitian" lang_short="ht" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ht"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Haitian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ha/" class="language-flag" title="Hausa" lang_short="ha" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ha"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Hausa</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/haw/" class="language-flag" title="Hawaiian" lang_short="haw" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-haw"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Hawaiian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/iw/" class="language-flag" title="Hebrew" lang_short="iw" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-iw"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Hebrew</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/hmn/" class="language-flag" title="Hmong" lang_short="hmn" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-hmn"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Hmong</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/hu/" class="language-flag" title="Hungarian" lang_short="hu" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-hu"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Hungarian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/is/" class="language-flag" title="Icelandic" lang_short="is" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-is"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Icelandic</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ig/" class="language-flag" title="Igbo" lang_short="ig" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ig"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Igbo</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/jw/" class="language-flag" title="Javanese" lang_short="jw" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-jw"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Javanese</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/kn/" class="language-flag" title="Kannada" lang_short="kn" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-kn"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Kannada</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/kk/" class="language-flag" title="Kazakh" lang_short="kk" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-kk"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Kazakh</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/km/" class="language-flag" title="Khmer" lang_short="km" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-km"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Khmer</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ku/" class="language-flag" title="Kurdish" lang_short="ku" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ku"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Kurdish</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ky/" class="language-flag" title="Kyrgyz" lang_short="ky" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ky"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Kyrgyz</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/la/" class="language-flag" title="Latin" lang_short="la" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-la"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Latin</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/lv/" class="language-flag" title="Latvian" lang_short="lv" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-lv"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Latvian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/lt/" class="language-flag" title="Lithuanian" lang_short="lt" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-lt"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Lithuanian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/lb/" class="language-flag" title="Luxembou.." lang_short="lb" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-lb"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Luxembou..</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/mk/" class="language-flag" title="Macedonian" lang_short="mk" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-mk"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Macedonian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/mg/" class="language-flag" title="Malagasy" lang_short="mg" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-mg"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Malagasy</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ms/" class="language-flag" title="Malay" lang_short="ms" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ms"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Malay</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ml/" class="language-flag" title="Malayalam" lang_short="ml" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ml"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Malayalam</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/mt/" class="language-flag" title="Maltese" lang_short="mt" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-mt"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Maltese</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/mi/" class="language-flag" title="Maori" lang_short="mi" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-mi"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Maori</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/mr/" class="language-flag" title="Marathi" lang_short="mr" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-mr"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Marathi</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/mn/" class="language-flag" title="Mongolian" lang_short="mn" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-mn"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Mongolian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/my/" class="language-flag" title="Burmese" lang_short="my" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-my"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Burmese</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ne/" class="language-flag" title="Nepali" lang_short="ne" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ne"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Nepali</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/no/" class="language-flag" title="Norwegian" lang_short="no" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-no"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Norwegian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ps/" class="language-flag" title="Pashto" lang_short="ps" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ps"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Pashto</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/fa/" class="language-flag" title="Persian" lang_short="fa" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-fa"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Persian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/pa/" class="language-flag" title="Punjabi" lang_short="pa" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-pa"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Punjabi</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/sr/" class="language-flag" title="Serbian" lang_short="sr" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-sr"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Serbian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/st/" class="language-flag" title="Sesotho" lang_short="st" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-st"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Sesotho</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/si/" class="language-flag" title="Sinhala" lang_short="si" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-si"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Sinhala</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/sk/" class="language-flag" title="Slovak" lang_short="sk" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-sk"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Slovak</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/sl/" class="language-flag" title="Slovenian" lang_short="sl" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-sl"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Slovenian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/so/" class="language-flag" title="Somali" lang_short="so" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-so"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Somali</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/sm/" class="language-flag" title="Samoan" lang_short="sm" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-sm"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Samoan</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/gd/" class="language-flag" title="Scots Gaelic" lang_short="gd" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-gd"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Scots Gaelic</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/sn/" class="language-flag" title="Shona" lang_short="sn" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-sn"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Shona</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/sd/" class="language-flag" title="Sindhi" lang_short="sd" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-sd"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Sindhi</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/su/" class="language-flag" title="Sundanese" lang_short="su" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-su"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Sundanese</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/sw/" class="language-flag" title="Swahili" lang_short="sw" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-sw"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Swahili</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/tg/" class="language-flag" title="Tajik" lang_short="tg" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-tg"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Tajik</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ta/" class="language-flag" title="Tamil" lang_short="ta" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ta"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Tamil</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/te/" class="language-flag" title="Telugu" lang_short="te" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-te"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Telugu</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/th/" class="language-flag" title="Thai" lang_short="th" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-th"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Thai</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/uk/" class="language-flag" title="Ukrainian" lang_short="uk" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-uk"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Ukrainian</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ur/" class="language-flag" title="Urdu" lang_short="ur" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ur"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Urdu</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/uz/" class="language-flag" title="Uzbek" lang_short="uz" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-uz"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Uzbek</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/vi/" class="language-flag" title="Vietnamese" lang_short="vi" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-vi"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Vietnamese</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/cy/" class="language-flag" title="Welsh" lang_short="cy" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-cy"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Welsh</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/xh/" class="language-flag" title="Xhosa" lang_short="xh" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-xh"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Xhosa</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/yi/" class="language-flag" title="Yiddish" lang_short="yi" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-yi"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Yiddish</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/yo/" class="language-flag" title="Yoruba" lang_short="yo" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-yo"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Yoruba</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/zu/" class="language-flag" title="Zulu" lang_short="zu" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-zu"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Zulu</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/rw/" class="language-flag" title="Kinyarwanda" lang_short="rw" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-rw"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Kinyarwanda</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/tt/" class="language-flag" title="Tatar" lang_short="tt" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-tt"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Tatar</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/or/" class="language-flag" title="Oriya" lang_short="or" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-or"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Oriya</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/tk/" class="language-flag" title="Turkmen" lang_short="tk" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-tk"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Turkmen</span>
+					</a><a blockitem="1" href="https://www.jetgoalsafety.com/ug/" class="language-flag" title="Uyghur" lang_short="ug" rel="nofollow">
+						<b blockicotype="1" class="country-flag language-flag-ug"></b>
+						<span blocktitle="1" style="text-transform: capitalize;">Uyghur</span>
+					</a>
+</div>
+			</div>
+		</div>
+
+	 <a class="logo" href="/" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/logo32gd.png!/fwfh/750x750" alt="logod" data-src-desktop="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/logo32gd.png!/fwfh/750x750" itemprop="image"></a>
+</div>
+	<div class="pop-box inquiry-box form-header-demo1-block" id="formId601">
+					<div class="box-container">
+						<div class="box-header">
+							<strong class="title">Leave Your Message</strong>
+							<i class="close" onclick="GlobalsoIframe.popUp.inquiryClose(this)"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64" fill="#333">
+									<g>
+										<path fill="none" d="M0 0h24v24H0z"></path>
+										<path d="M12 10.586l4.95-4.95 1.414 1.414-4.95 4.95 4.95 4.95-1.414 1.414-4.95-4.95-4.95 4.95-1.414-1.414 4.95-4.95-4.95-4.95L7.05 5.636z">
+										</path>
+									</g>
+								</svg></i>
+						</div>
+						<div class="box-body">
+							<div class="form-header-inquiry-block">
+								<form class="inquiry-form">
+									<div class="form-item item-name" required="true">
+										<input type="text" value="" name="name" placeholder="* Name" data-inquiry-message="*Name Cannot be empty!" required="required">
+										<span class="form-checktip"></span>
+									</div>
+									<div class="form-item item-email" required="true">
+										<input type="email" value="" name="email" placeholder="* Email (We will reply you via email in 24 hours)" data-inquiry-message="Enter a Warming that does not meet the criteria!" required="required">
+										<span class="form-checktip"></span>
+									</div>
+									<div class="form-item item-phone">
+										<input type="tel" value="" name="phone" placeholder="Phone/WhatsApp/WeChat (Very important)" data-inquiry-message="Enter a Warming that does not meet the criteria!">
+										<span class="form-checktip"></span>
+									</div>
+									<div class="form-item item-company">
+<input type="text" name="company" placeholder="Company Name" data-inquiry-message="*Company Name Cannot be empty!"><span class="form-checktip"></span>
+</div>
+<div class="form-item item-message" required="true">
+										<textarea name="message" placeholder="* Enter product details such as size, color, materials etc. and other specific requirements to receive an accurate quote." data-inquiry-message="* Enter product details such as size, color,materials etc. and other specific requirements to receive an accurate quote. Cannot be empty" required="required"></textarea>
+										<span class="form-checktip"></span>
+									</div>
+									<div class="form-item item-submit">
+										<button class="btn btn-submit" onclick="GlobalsoIframe.inquiryform.verifyRules(this)" type="submit" id="project_1467_form_submit_index_1">Send<i class="la"></i><i class="btn-ani"></i></button>
+									</div>
+								</form>
+							</div>
+						</div>
+					</div>
+					<style>
+						.form-header-demo1-block {
+							margin-top: 1rem;
+							margin-bottom: -.5rem;
+						}
+
+						.form-header-demo1-block .inquiry-form {
+							position: relative;
+							background: #fff;
+						}
+
+						.form-header-demo1-block .inquiry-form .form-item {
+							position: relative;
+							width: 100%;
+							padding: .4rem;
+							display: flex;
+							min-height: auto;
+							line-height: 2.8rem;
+						}
+
+						.form-header-demo1-block .inquiry-form input,
+						.form-header-demo1-block .inquiry-form textarea {
+							width: 100%;
+							height: 2.8rem;
+							padding: 0 10px;
+							font-size: 13px;
+							border: 1px solid #eee;
+							border-left: 3px solid var(--bs-theme-color);
+							outline: none;
+						}
+
+						.form-header-demo1-block .inquiry-form textarea {
+							height: 6.8rem;
+							line-height: 1.5;
+							padding: 10px;
+							resize: none;
+						}
+
+						.form-header-demo1-block .inquiry-form .item-submit button {
+							width: 100%;
+							padding: 0 1rem;
+							font-size: 1rem;
+						}
+
+						.form-header-demo1-block .inquiry-form .form-checktip {
+							width: 100%
+						}
+					</style>
+				</div>
+	<style>
+	@media screen and (max-width: 480px){.section-header-wrap-block .logo{display:inline-block;}.section-header-wrap-block .logo.jetgoal{max-width:50%;}}
+	</style>
+	<script>
+	</script>
+<style id="header-inner-style"></style></header><main>
+
+    <section data-section="section" data-screen="screen-full" class="section-banner-wrap-block section-block-demo112-banner1" id="sectionIdJJbanner001" data-pagination="always-show" slide-button="slide-button-always-show" pagination-btn-color="dark" pagination-style="current" slide-btn-style="current" bannerlazyload="1" direction="horizontal">
+      <div class="layout outer-swiper-wrap" data-unable="demo112-banner1">
+        <div class="execute-swiper-slide swiper-backface-hidden" direction="horizontal">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <a class="item-inner" aria-label="banner" href="/traffic/" itemscope="1" itemtype="http://schema.org/ImageObject">
+                <img class="ani" swiper-animate-effect="zoomImage" swiper-animate-duration="2.5s" swiper-animate-delay="0s" src="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/banner123.jpg!/fwfh/750x750" alt="Cost Effective" style="visibility: hidden;" itemprop="image">
+              </a>
+            </div>
+            <div class="swiper-slide">
+              <a class="item-inner" aria-label="banner" href="/products/" itemscope="1" itemtype="http://schema.org/ImageObject">
+                <img class="ani" swiper-animate-effect="zoomImage" swiper-animate-duration="2.5s" swiper-animate-delay="0s" alt="superiority" style="visibility: hidden;" lazy-src="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/banner02er5.jpg!/fwfh/750x750" itemprop="image">
+              </a>
+            </div>
+          <div class="swiper-slide">
+              <a class="item-inner" aria-label="banner" href="/products/" itemscope="1" itemtype="http://schema.org/ImageObject">
+                <img class="ani" swiper-animate-effect="zoomImage" swiper-animate-duration="2.5s" swiper-animate-delay="0s" alt="standardization" style="visibility: visible;" lazy-src="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/banner013456.jpg!/fwfh/750x750" itemprop="image">
+              </a>
+            </div>
+</div>
+        </div>
+        <div class="swiper-control">
+          <div class="swiper-button swiper-button-prev"></div>
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button swiper-button-next"></div>
+        </div>
+      </div>
+      <script id="mobile_js_async" src="https://static.globalso.com/Globalso/js/mobile_jquery.min.js" crossorigin></script>
+<link id="mobile_style_async" rel="stylesheet" href="https://static.globalso.com/Globalso/css/mobile_style_async.css" crossorigin>
+<style id="globalsojs-header">:root {--bs-screen-full: 100%;--bs-screen-xxl: 88%;--bs-screen-large: 78%;--bs-screen-mid: 63%;--bs-screen-small: 52.5%;--bs-body-font-weight: 400;--bs-body-color: #333;--bs-body-bg: #fff;--bs-theme-color: #f49819;--bs-sec-theme-color: #f39819;--bs-link-color: #333333;--bs-link-hover-color: #f17901;--bs-font-sans-serif: "Source Sans Pro";--bs-body-font-size: 1rem;}img {width: auto;height: auto;}.demo112-body > .section-header-wrap-block.section-block-demo1-header.fixed-nav {background-color: rgb(255, 255, 255);}.demo112-body > .section-header-wrap-block.section-block-demo1-header.fixed-nav > .layout > .nav > .active > a > em {color: rgb(0, 0, 0);}.demo112-body > .section-header-wrap-block.section-block-demo1-header > .layout > .logo > img {width: auto;height: 45px;}1440px.demo112-body > .section-header-wrap-block.section-block-demo1-header > .mobile-head-items.layout > .mobile-head-item.mobile-head-logo > .logo > img {display: block;}.demo112-body > .section-header-wrap-block.section-block-demo1-header > .mobile-head-items.layout > .mobile-head-item.mobile-head-logo > .logo.jetg {display: inline-block;width: 170.234px;max-width: 50%;}}</style>
+<style id="globalsojs-styles"></style>
+<style id="globalsojs-footer">.demo112-body > .section-footer-wrap-block.section-block-demo29-footer > .layout > .foot-items.d-flex.justify-content-between.flex-wrap > .foot-item > .foot-title {font-family: "Playfair Display";font-size: 20px;}.demo112-body > .section-footer-wrap-block.section-block-demo29-footer > .layout > .foot-items.d-flex.justify-content-between.flex-wrap > .foot-item > .foot-contacts > li > .foot-val > a {font-size: 16px;}.demo112-body > .section-footer-wrap-block.section-block-demo29-footer {background-color: rgb(8, 15, 26);}.demo112-body > .section-footer-wrap-block.section-block-demo29-footer > .layout > .foot-items.d-flex.justify-content-between.flex-wrap > .foot-item.foot-item-company > .copyright > a {color: #ffffff;}</style>
+<style data-mob="mob_file_insert">
+        .section-block-demo112-banner1 {
+          overflow: hidden;
+        }
+
+        .section-block-demo112-banner1 img {
+          visibility: visible !important;
+        }
+
+        [pagination-style="custom-5"] .swiper-pagination-bullet {
+          width: 10px;
+          height: 10px;
+          margin: .5rem;
+          border-radius: 10px;
+          opacity: .7;
+        }
+
+        [pagination-style="custom-5"] .swiper-pagination-bullet.swiper-pagination-bullet-active {
+          width: 35px;
+          opacity: 1;
+        }
+
+        .section-block-demo112-banner1[slide-btn-style="current"] .swiper-button {
+          display: inline-block;
+          width: 55px;
+          height: 55px;
+          line-height: 55px;
+          margin-top: -27px;
+          text-align: center;
+          font-weight: bold;
+          color: #fff;
+          font-size: 18px;
+          background-color: rgba(18, 18, 18, .3);
+          -webkit-box-sizing: content-box;
+          box-sizing: content-box;
+          z-index: 3;
+          filter: alpha(opacity=0);
+          -webkit-transform: skew(-15deg);
+          -ms-transform: skew(-15deg);
+          -o-transform: skew(-15deg);
+          transform: skew(-15deg);
+        }
+
+        .section-block-demo112-banner1[slide-btn-style="current"] .swiper-button:hover {
+          border-color: (var--bs-theme-color)
+        }
+
+        .section-block-demo112-banner1[pagination-style="current"] .swiper-pagination-bullet {
+          width: 8px;
+          height: 21px;
+          margin: 0 10px;
+        }
+
+        .section-block-demo112-banner1[pagination-style="current"] .swiper-pagination {
+          display: flex;
+          justify-content: center;
+          align-items: end;
+        }
+
+        .section-block-demo112-banner1[pagination-style="current"] .swiper-pagination-bullet-active {
+          height: 26px;
+        }
+      </style>
+      <script>GlobalsoIframe.Swiper.swiperNormal({"container":"#sectionIdJJbanner001 .execute-swiper-slide","effect":"fade","delay":"3000","speed":1200,"autoPlay":"true"})</script>
+    </section>
+
+    
+
+    <section swipernormal="1" activeblock="1" generalimgtext="1" data-section="section" data-screen="screen-mid" class="section-generalimgtext-wrap-block section-block-demo112-products1" id="sectionIdJJpro001" block-content-blockicotype="1" block-border-padding="4" picture-ani="1" mask-opacity="1" mask-color="mask-color-dark" mask-ani="1" block-text-x-align="1" block-content-linkbtn="1" block-content-time="1" block-content-desc="1" slide-button="slide-button-always-show" pagination-btn-color="current" pictext-ani="1" slide-btn-style="current" data-pagination="false" block-content-params="1" direction="horizontal" style="--bs-swiper-slidesperview: 25%; --bs-swiper-slidesperview768: 50%;">
+      <div class="title-bar layout">
+        <h1 heading-type="5" class="title" textalign="left">
+<em content-text="1">hot
+            products</em><i></i><span></span>
+</h1>
+      </div>
+      <div class="layout outer-swiper-wrap" data-unable="demo112-products1" data-module="1" data-image-type="1" data-ico-type="1" data-type="all" data-totalnumber="12">
+        <div class="swiper-control">
+          <div class="swiper-button swiper-button-prev"></div>
+          <div class="swiper-button swiper-button-next"></div>
+<div class="swiper-pagination"></div>
+          
+        </div>
+<div class="execute-swiper-slide swiper-backface-hidden aos-init" data-aos="zoomIn" data-aos-duration="1000" direction="horizontal">
+          <div class="swiper-wrapper sc-block-items" blockitems="1">
+<div class="swiper-slide sc-block-item" blockitem="1" aria-label="1 / 4">
+              <a href="/urethane-wheel-chock-load-bearing-60-tons/" class="item-inner" aria-label="Urethane Wheel Chock（Load-bearing 60 Tons）">
+                <div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject">
+                  <img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/2-1_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 60 Tons）" blockimagetype="1" loading="lazy" data-src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/2-1_thumbW360.jpg!/fwfh/750x750" itemprop="image">
+                  
+                  <div class="item-btn"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64">
+                      <g>
+                        <path fill="none" d="M0 0h24v24H0z"></path>
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z">
+                        </path>
+                      </g>
+                    </svg></div>
+
+                </div>
+                <div class="item-info">
+                  <i class="item-order" blockergodic="1">01</i>
+                  <span class="item-bg"></span>
+                  
+                  <h3 class="item-title" blocktitle="1">Urethane Wheel Chock（Load-bearing 60 Tons）</h3>
+                  
+                  
+                </div>
+              </a>
+            </div>
+<div class="swiper-slide sc-block-item" blockitem="1" aria-label="2 / 4">
+              <a href="/urethane-wheel-chock-load-bearing-40-tons/" class="item-inner" aria-label="Urethane Wheel Chock（Load-bearing 40 Tons）">
+                <div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject">
+                  <img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/3229dc9411a8a274082db4da18a068f_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 40 Tons）" blockimagetype="1" loading="lazy" data-src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/3229dc9411a8a274082db4da18a068f_thumbW360.jpg!/fwfh/750x750" itemprop="image">
+                  
+                  <div class="item-btn"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64">
+                      <g>
+                        <path fill="none" d="M0 0h24v24H0z"></path>
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z">
+                        </path>
+                      </g>
+                    </svg></div>
+
+                </div>
+                <div class="item-info">
+                  <i class="item-order" blockergodic="1">02</i>
+                  <span class="item-bg"></span>
+                  
+                  <h3 class="item-title" blocktitle="1">Urethane Wheel Chock（Load-bearing 40 Tons）</h3>
+                  
+                  
+                </div>
+              </a>
+            </div>
+<div class="swiper-slide sc-block-item" blockitem="1" aria-label="3 / 4">
+              <a href="/urethane-wheel-chock-load-bearing-30-tons-1/" class="item-inner" aria-label="Urethane Wheel Chock（Load-bearing 30 Tons）">
+                <div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject">
+                  <img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/0000_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 30 Tons）" blockimagetype="1" loading="lazy" data-src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/0000_thumbW360.jpg!/fwfh/750x750" itemprop="image">
+                  
+                  <div class="item-btn"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64">
+                      <g>
+                        <path fill="none" d="M0 0h24v24H0z"></path>
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z">
+                        </path>
+                      </g>
+                    </svg></div>
+
+                </div>
+                <div class="item-info">
+                  <i class="item-order" blockergodic="1">03</i>
+                  <span class="item-bg"></span>
+                  
+                  <h3 class="item-title" blocktitle="1">Urethane Wheel Chock（Load-bearing 30 Tons）</h3>
+                  
+                  
+                </div>
+              </a>
+            </div>
+<div class="swiper-slide sc-block-item" blockitem="1" aria-label="4 / 4">
+              <a href="/urethane-wheel-chock-load-bearing-30-tons/" class="item-inner" aria-label="Urethane Wheel Chock（Load-bearing 30 Tons）">
+                <div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject">
+                  <img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/production-workshop_copy_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 30 Tons）" blockimagetype="1" loading="lazy" data-src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/production-workshop_copy_thumbW360.jpg!/fwfh/750x750" itemprop="image">
+                  
+                  <div class="item-btn"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64">
+                      <g>
+                        <path fill="none" d="M0 0h24v24H0z"></path>
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z">
+                        </path>
+                      </g>
+                    </svg></div>
+
+                </div>
+                <div class="item-info">
+                  <i class="item-order" blockergodic="1">04</i>
+                  <span class="item-bg"></span>
+                  
+                  <h3 class="item-title" blocktitle="1">Urethane Wheel Chock（Load-bearing 30 Tons）</h3>
+                  
+                  
+                </div>
+              </a>
+            </div>
+<div class="swiper-slide sc-block-item" blockitem="1" aria-label="5 / 4">
+              <a href="/urethane-wheel-chock-load-bearing-20-tons-2/" class="item-inner" aria-label="Urethane Wheel Chock（Load-bearing 20 Tons）">
+                <div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject">
+                  <img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/pztq-005_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 20 Tons）" blockimagetype="1" loading="lazy" data-src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/pztq-005_thumbW360.jpg!/fwfh/750x750" itemprop="image">
+                  
+                  <div class="item-btn"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64">
+                      <g>
+                        <path fill="none" d="M0 0h24v24H0z"></path>
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z">
+                        </path>
+                      </g>
+                    </svg></div>
+
+                </div>
+                <div class="item-info">
+                  <i class="item-order" blockergodic="1">05</i>
+                  <span class="item-bg"></span>
+                  
+                  <h3 class="item-title" blocktitle="1">Urethane Wheel Chock（Load-bearing 20 Tons）</h3>
+                  
+                  
+                </div>
+              </a>
+            </div>
+<div class="swiper-slide sc-block-item" blockitem="1" aria-label="6 / 4">
+              <a href="/urethane-wheel-chock-load-bearing-20-tons-1/" class="item-inner" aria-label="Urethane Wheel Chock（Load-bearing 20 Tons）">
+                <div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject">
+                  <img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/5075738dfd4eb7fac23a92426963254_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 20 Tons）" blockimagetype="1" loading="lazy" data-src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/5075738dfd4eb7fac23a92426963254_thumbW360.jpg!/fwfh/750x750" itemprop="image">
+                  
+                  <div class="item-btn"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64">
+                      <g>
+                        <path fill="none" d="M0 0h24v24H0z"></path>
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z">
+                        </path>
+                      </g>
+                    </svg></div>
+
+                </div>
+                <div class="item-info">
+                  <i class="item-order" blockergodic="1">06</i>
+                  <span class="item-bg"></span>
+                  
+                  <h3 class="item-title" blocktitle="1">Urethane Wheel Chock（Load-bearing 20 Tons）</h3>
+                  
+                  
+                </div>
+              </a>
+            </div>
+<div class="swiper-slide sc-block-item" blockitem="1" aria-label="7 / 4">
+              <a href="/urethane-wheel-chock-load-bearing-20-tons/" class="item-inner" aria-label="Urethane Wheel Chock（Load-bearing 20 Tons）">
+                <div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject">
+                  <img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/pztq-003_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 20 Tons）" blockimagetype="1" loading="lazy" data-src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/pztq-003_thumbW360.jpg!/fwfh/750x750" itemprop="image">
+                  
+                  <div class="item-btn"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64">
+                      <g>
+                        <path fill="none" d="M0 0h24v24H0z"></path>
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z">
+                        </path>
+                      </g>
+                    </svg></div>
+
+                </div>
+                <div class="item-info">
+                  <i class="item-order" blockergodic="1">07</i>
+                  <span class="item-bg"></span>
+                  
+                  <h3 class="item-title" blocktitle="1">Urethane Wheel Chock（Load-bearing 20 Tons）</h3>
+                  
+                  
+                </div>
+              </a>
+            </div>
+<div class="swiper-slide sc-block-item" blockitem="1" aria-label="8 / 4">
+              <a href="/urethane-wheel-chock-load-bearing-10-tons/" class="item-inner" aria-label="Urethane Wheel Chock（Load-bearing 10 Tons）">
+                <div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject">
+                  <img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/pztq-002_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 10 Tons）" blockimagetype="1" loading="lazy" data-src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/pztq-002_thumbW360.jpg!/fwfh/750x750" itemprop="image">
+                  
+                  <div class="item-btn"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64">
+                      <g>
+                        <path fill="none" d="M0 0h24v24H0z"></path>
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z">
+                        </path>
+                      </g>
+                    </svg></div>
+
+                </div>
+                <div class="item-info">
+                  <i class="item-order" blockergodic="1">08</i>
+                  <span class="item-bg"></span>
+                  
+                  <h3 class="item-title" blocktitle="1">Urethane Wheel Chock（Load-bearing 10 Tons）</h3>
+                  
+                  
+                </div>
+              </a>
+            </div>
+<div class="swiper-slide sc-block-item" blockitem="1" aria-label="9 / 4">
+              <a href="/urethane-wheel-chock-load-bearing-5-tons/" class="item-inner" aria-label="Urethane Wheel Chock（Load-bearing 5 Tons）">
+                <div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject">
+                  <img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/5dc5dac50ff67bbbb061d2d2a366074_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 5 Tons）" blockimagetype="1" loading="lazy" data-src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/5dc5dac50ff67bbbb061d2d2a366074_thumbW360.jpg!/fwfh/750x750" itemprop="image">
+                  
+                  <div class="item-btn"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64">
+                      <g>
+                        <path fill="none" d="M0 0h24v24H0z"></path>
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z">
+                        </path>
+                      </g>
+                    </svg></div>
+
+                </div>
+                <div class="item-info">
+                  <i class="item-order" blockergodic="1">09</i>
+                  <span class="item-bg"></span>
+                  
+                  <h3 class="item-title" blocktitle="1">Urethane Wheel Chock（Load-bearing 5 Tons）</h3>
+                  
+                  
+                </div>
+              </a>
+            </div>
+<div class="swiper-slide sc-block-item" blockitem="1" aria-label="10 / 4">
+              <a href="/pe-soft-rebound-warning-post-jsz-753-product/" class="item-inner" aria-label="PE soft rebound warning post(JSZ-753)">
+                <div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject">
+                  <img src="https://ecdn6.globalso.com/upload/p/1467/image_product/2024-11/jsz-755-3-x_thumbW360.jpg!/fwfh/750x750" alt="PE soft rebound warning post(JSZ-753)" blockimagetype="1" loading="lazy" data-src="https://ecdn6.globalso.com/upload/p/1467/image_product/2024-11/jsz-755-3-x_thumbW360.jpg!/fwfh/750x750" itemprop="image">
+                  
+                  <div class="item-btn"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64">
+                      <g>
+                        <path fill="none" d="M0 0h24v24H0z"></path>
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z">
+                        </path>
+                      </g>
+                    </svg></div>
+
+                </div>
+                <div class="item-info">
+                  <i class="item-order" blockergodic="1">010</i>
+                  <span class="item-bg"></span>
+                  
+                  <h3 class="item-title" blocktitle="1">PE soft rebound warning post(JSZ-753)</h3>
+                  
+                  
+                </div>
+              </a>
+            </div>
+<div class="swiper-slide sc-block-item" blockitem="1" aria-label="11 / 4">
+              <a href="/pu-soft-rebound-warning-post-jsz-752-product/" class="item-inner" aria-label="PU soft rebound warning post(JSZ-752)">
+                <div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject">
+                  <img src="https://ecdn6.globalso.com/upload/p/1467/image_product/2024-11/jsz-752-1-x_thumbW360.jpg!/fwfh/750x750" alt="PU soft rebound warning post(JSZ-752)" blockimagetype="1" loading="lazy" data-src="https://ecdn6.globalso.com/upload/p/1467/image_product/2024-11/jsz-752-1-x_thumbW360.jpg!/fwfh/750x750" itemprop="image">
+                  
+                  <div class="item-btn"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64">
+                      <g>
+                        <path fill="none" d="M0 0h24v24H0z"></path>
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z">
+                        </path>
+                      </g>
+                    </svg></div>
+
+                </div>
+                <div class="item-info">
+                  <i class="item-order" blockergodic="1">011</i>
+                  <span class="item-bg"></span>
+                  
+                  <h3 class="item-title" blocktitle="1">PU soft rebound warning post(JSZ-752)</h3>
+                  
+                  
+                </div>
+              </a>
+            </div>
+<div class="swiper-slide sc-block-item" blockitem="1" aria-label="12 / 4">
+              <a href="/pe-soft-rebound-warning-post-jsz-453-product/" class="item-inner" aria-label="PE soft rebound warning post（JSZ-453）">
+                <div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject">
+                  <img src="https://ecdn6.globalso.com/upload/p/1467/image_product/2024-11/jsz-453-1-x_thumbW360.jpg!/fwfh/750x750" alt="PE soft rebound warning post（JSZ-453）" blockimagetype="1" loading="lazy" data-src="https://ecdn6.globalso.com/upload/p/1467/image_product/2024-11/jsz-453-1-x_thumbW360.jpg!/fwfh/750x750" itemprop="image">
+                  
+                  <div class="item-btn"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" width="64" height="64">
+                      <g>
+                        <path fill="none" d="M0 0h24v24H0z"></path>
+                        <path d="M16.172 11l-5.364-5.364 1.414-1.414L20 12l-7.778 7.778-1.414-1.414L16.172 13H4v-2z">
+                        </path>
+                      </g>
+                    </svg></div>
+
+                </div>
+                <div class="item-info">
+                  <i class="item-order" blockergodic="1">012</i>
+                  <span class="item-bg"></span>
+                  
+                  <h3 class="item-title" blocktitle="1">PE soft rebound warning post（JSZ-453）</h3>
+                  
+                  
+                </div>
+              </a>
+            </div>
+</div>
+        </div>
+        
+      </div>
+      <style>
+        .section-block-demo112-products1 .title-bar {
+          margin-bottom: 35px;
+          font-weight: 900;
+          background-color: rgb(26, 181, 201);
+          height: 30px;
+          display: flex;
+          align-items: center;
+        }
+
+        .section-block-demo112-products1 [heading-type="5"] i {
+          display: block;
+          width: 10px;
+          height: 100%;
+          background-color: #fff;
+          position: absolute;
+          right: -5px;
+          top: 0;
+          -webkit-transform: skew(-15deg);
+          -ms-transform: skew(-15deg);
+          -o-transform: skew(-15deg);
+          transform: skew(-15deg);
+          -webkit-transform-origin: right center;
+          -moz-transform-origin: right center;
+          -ms-transform-origin: right center;
+          -o-transform-origin: right center;
+          transform-origin: right center;
+        }
+
+        .section-block-demo112-products1[block-border-padding="4"] .sc-block-item .item-inner .item-img {
+          border: 3px solid #999;
+        }
+
+        .section-block-demo112-products1 .title-bar h1 {
+          color: #000;
+          font-size: 36px;
+          line-height: 42px;
+          text-transform: uppercase;
+          background-color: #fff;
+          position: relative;
+          -webkit-transform: scale3d(1, 1, 1);
+          -ms-transform: scale3d(1, 1, 1);
+          -o-transform: scale3d(1, 1, 1);
+          transform: scale3d(1, 1, 1);
+          padding: 0;
+          padding-right: 10px;
+          display: inline-block;
+          font-family: Playfair Display;
+          font-weight: bold;
+        }
+
+        .section-block-demo112-products1 .title-bar [heading-type="6"] {
+          padding: 1rem 0;
+        }
+
+        .section-block-demo112-products1 .title-bar [heading-type="6"] em {
+          color: var(--bs-theme-color);
+          text-transform: capitalize;
+        }
+
+        .section-block-demo112-products1 .title-bar .subtit {
+          margin: 1.5rem 0;
+          color: #282828;
+          text-align: center;
+          text-transform: capitalize;
+          font-weight: 900;
+          font-size: 2.57rem;
+          font-family: Montserrat;
+          line-height: 1.5;
+        }
+
+        .section-block-demo112-products1 .title-bar .text {
+          padding: 0 3%;
+          color: #8e8e8e;
+          text-align: center;
+          font-weight: 400;
+          font-size: 1.287rem;
+          font-family: Roboto;
+          line-height: 2;
+        }
+
+        .section-block-demo112-products1 .sc-block-item {
+          padding: 0;
+        }
+
+        .section-block-demo112-products1 .sc-block-item .item-inner .item-info {
+          padding: 10px 0
+        }
+
+        .section-block-demo112-products1 .sc-block-item .item-inner .item-title {
+          text-transform: capitalize;
+          font-size: 1.145rem;
+          display: block;
+          height: 2.4em;
+          line-height: 1.2em;
+          overflow: hidden;
+          text-align: left;
+        }
+
+        .section-block-demo112-products1 .sc-block-item .item-inner:hover .item-title {
+          color: var(--bs-theme-color)
+        }
+
+        .section-block-demo112-products1[slide-btn-style="current"] .swiper-control {
+          position: absolute;
+          right: -20px;
+          top: -65px;
+          background-color: #fff;
+          padding-left: 8px;
+          padding-right: 20px;
+          -webkit-transform: skew(-15deg);
+          -ms-transform: skew(-15deg);
+          -o-transform: skew(-15deg);
+          transform: skew(-15deg);
+        }
+
+        .section-block-demo112-products1[slide-btn-style="current"] .swiper-button {
+          display: inline;
+          position: static;
+          margin: 0;
+          width: 26px;
+          height: 30px;
+          line-height: 30px;
+          color: #fff;
+          font-size: 18px;
+          border-radius: 0;
+          background-color: #1ab5c9;
+          opacity: 1 !important;
+          filter: alpha(opacity=100);
+          float: left;
+          text-align: center;
+          border: none;
+        }
+
+        .section-block-demo112-products1[slide-btn-style="current"] .swiper-button.swiper-button-disabled {
+          opacity: .3 !important;
+        }
+
+        .section-block-demo112-products1[slide-btn-style="current"] .swiper-button-prev {
+          left: -5rem;
+          margin-right: 8px;
+        }
+
+        .section-block-demo112-products1[slide-btn-style="current"] .swiper-button-next {
+          right: -5rem;
+        }
+
+
+
+        .section-block-demo112-products1[slide-btn-style="current"] .swiper-button:hover {
+          background-color: #f39819 !important;
+        }
+
+
+        .section-block-demo112-products1[slide-btn-style="current"] .swiper-button::before {}
+
+        @media only screen and (max-width:1366px) {
+          .section-block-demo112-products1 {
+            padding: 4rem 0;
+          }
+
+          .section-block-demo112-products1[slide-btn-style="current"] .swiper-control {
+            top: -58px;
+          }
+
+          .section-block-demo112-products1 .title-bar {
+            margin-bottom: 2rem;
+          }
+
+          .section-block-demo112-products1 .title-bar h1 {
+            font-size: 1.5rem;
+          }
+
+          .section-block-demo112-products1 .title-bar .subtit {
+            margin: 1rem 0;
+            font-size: 2rem;
+          }
+
+          .section-block-demo112-products1 .title-bar .text {
+            font-size: 1.14rem;
+          }
+
+          .section-block-demo112-products1 .sc-block-item .item-inner .item-title {
+            font-size: 1.3rem;
+          }
+        }
+
+        @media only screen and (max-width:1080px) {
+          .section-block-demo112-products1 {
+            padding: 3rem 0;
+          }
+
+          .section-block-demo112-products1 [heading-type="6"] strong {
+            position: relative;
+            padding-bottom: .7rem;
+          }
+
+          .section-block-demo112-products1 [heading-type="6"] i {
+            margin-left: -1.5rem;
+            width: 3rem;
+          }
+
+          .section-block-demo112-products1 .title-bar h1 {
+            font-size: 1.3rem;
+          }
+
+          .section-block-demo112-products1 .title-bar .subtit {
+            margin: .5rem 0;
+            font-size: 1.75rem;
+          }
+
+          .section-block-demo112-products1 .title-bar .text {
+            padding: 0;
+            font-size: 1rem;
+            line-height: 1.5;
+          }
+
+          .section-block-demo112-products1 .sc-block-item .item-inner .item-info {
+            padding: 1rem 0;
+          }
+
+          .section-block-demo112-products1 .sc-block-item .item-inner .item-title {
+            font-size: 1.14rem;
+          }
+        }
+
+        @media only screen and (max-width:640px) {
+          .section-block-demo112-products1 {
+            padding: 2rem 0;
+          }
+
+          .section-block-demo112-products1 .title-bar h1 {
+            font-size: 1rem;
+          }
+
+          .section-block-demo112-products1 .title-bar .subtit {
+            font-size: 1.5rem;
+          }
+
+          .section-block-demo112-products1 .title-bar .text {
+            font-size: 12px;
+          }
+
+          .section-block-demo112-products1 .sc-block-item .item-inner .item-title {
+            font-size: 1rem;
+          }
+        }
+      </style>
+      <script>
+        GlobalsoIframe.Swiper.swiperNormal({
+          container: "#sectionIdJJpro001 .execute-swiper-slide",
+          effect: "slide",
+          delay: 3000,
+          speed: 1200,
+          slidesPerView: 4,
+          spaceBetween: 20,
+          slidesPerView768: 2,
+          spaceBetween768: 10,
+        })
+      </script>
+    <style styleid="sectionIdJJpro001">#sectionIdJJpro001 {margin-top: 114px;}#sectionIdJJpro001 > .title-bar.layout {background-color: rgb(237, 237, 237);}#sectionIdJJpro001 > .layout.outer-swiper-wrap > .swiper-control > .swiper-button.swiper-button-prev {background-color: rgb(244, 152, 25);}#sectionIdJJpro001 > .layout.outer-swiper-wrap > .swiper-control > .swiper-button.swiper-button-next {background-color: rgb(244, 152, 25);}#sectionIdJJpro001 > .layout.outer-swiper-wrap > .execute-swiper-slide > .swiper-wrapper.sc-block-items > .swiper-slide.sc-block-item > .item-inner > .item-img {border-width: 1px;margin-top: 5px;margin-right: 0px;margin-left: 0px;margin-bottom: 5px;}#sectionIdJJpro001 > .layout.outer-swiper-wrap > .execute-swiper-slide > .swiper-wrapper.sc-block-items > .swiper-slide.sc-block-item > .item-inner > .item-info {margin-top: 0px;}</style></section>
+
+    
+
+    <section swipernormal="1" activeblock="1" generalimgtext="1" data-section="section" data-screen="screen-full" class="section-generalimgtext-wrap-block section-block-demo112-products2" id="sectionIdJJpro002" block-content-blockicotype="1" block-border-padding="4" picture-ani="1" mask-color="mask-color-theme" mask-ani="4" block-text-x-align="1" block-content-time="1" block-content-desc="1" slide-button="slide-button-always-show" pagination-btn-color="dark" slide-btn-style="current" data-pagination="false" block-content-params="1" direction="horizontal" style="--bs-swiper-slidesperview: 33.33%; --bs-swiper-slidesperview320: 50%; --bs-swiper-slidesperview768: 50%;">
+<div class="layout" data-module="4" data-unable="demo112-products1" data-single-remainingnumber="6">
+      <div class="outer-swiper-wrap" block-content-params="1" blockitems="1">
+        <div class="promote-panel aos-init" data-aos="zoomIn" blockitem="1" data-aos-duration="1000" data-type="all">
+          <div class="panel-bd">
+            
+            <div class="layout d-flex flex-wrap">
+              <i class="panel-bd-be" style="background-image: none;"></i><div class="promote-img">
+                <div aria-label="product" title="product" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/vfdhnert.png!/fwfh/750x750" alt="TRAFFIC" blockimagetype="1" loading="lazy" itemprop="image"></div>
+              </div>
+              <div class="promote-cont item-info">
+                <div class="promote-hd">
+                  <i class="promote-hd-be"></i>
+                  <div class="hd-inner">
+                    <h3 class="hd-title">TRAFFIC</h3>
+                    
+                    <a class="btn btn-more item-more" btn-hover-animation="btn-ani-style3" href="/traffic/" btn-hover-bg-color="sec-theme" btn-bg-color="none" btn-text-color="sec-theme" btn-hover-text-color="white" btn-border-color="sec-theme" btn-hover-border-color="sec-theme" aria-label="product">LEARN<br>MORE+<i class="la"></i>
+                      <i class="btn-ani"></i></a>
+                  </div>
+                </div>
+                <div class="promote-bd">
+                  <div class="promote-carousel promote-carousel-1">
+                    <div class="execute-swiper-slide swiper-backface-hidden" direction="horizontal">
+                      <ul class="swiper-wrapper sc-block-items" insideblockitems="1">
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-60-tons/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/2-1_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 60 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-40-tons/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/3229dc9411a8a274082db4da18a068f_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 40 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-30-tons-1/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/0000_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 30 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-30-tons/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/production-workshop_copy_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 30 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-20-tons-2/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/pztq-005_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 20 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-20-tons-1/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/5075738dfd4eb7fac23a92426963254_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 20 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+</ul>
+                    </div>
+                    <div class="swiper-control">
+                      <div class="swiper-button swiper-button-prev"></div>
+                      <div class="swiper-pagination"></div>
+                      <div class="swiper-button swiper-button-next"></div>
+                    </div>
+                  </div>
+                  <div class="promote-small-list">
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+     
+          <div class="promote-panel aos-init" data-aos="zoomIn" blockitem="1" data-aos-duration="1000" data-type="all">
+          <div class="panel-bd" block-content-params="1">
+            <i class="panel-bd-be" style="background-image: none;"></i>
+            <div class="layout d-flex flex-wrap">
+              <div class="promote-img">
+                <div aria-label="product" title="product" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/fgyuyjgh.png!/fwfh/750x750" alt="PARKING" blockimagetype="1" loading="lazy" itemprop="image"></div>
+              </div>
+              <div class="promote-cont">
+                <div class="promote-hd">
+                  <i class="promote-hd-be"></i>
+                  <div class="hd-inner">
+                    <h3 class="hd-title" blocktitle="1">PARKING</h3>
+                    
+                    <a class="btn btn-more item-more" btn-hover-animation="btn-ani-style3" href="/parking/" btn-hover-bg-color="sec-theme" btn-bg-color="none" btn-text-color="sec-theme" btn-hover-text-color="white" btn-border-color="sec-theme" btn-hover-border-color="sec-theme" aria-label="product">LEARN<br>MORE+<i class="la"></i>
+                      <i class="btn-ani"></i></a>
+                  </div>
+                </div>
+                <div class="promote-bd">
+                  <div class="promote-carousel promote-carousel-2">
+                    <div class="execute-swiper-slide swiper-backface-hidden" direction="horizontal">
+                       <ul class="swiper-wrapper sc-block-items" insideblockitems="1">
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-60-tons/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/2-1_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 60 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-40-tons/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/3229dc9411a8a274082db4da18a068f_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 40 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-30-tons-1/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/0000_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 30 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-30-tons/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/production-workshop_copy_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 30 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-20-tons-2/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/pztq-005_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 20 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-20-tons-1/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/5075738dfd4eb7fac23a92426963254_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 20 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+</ul>
+                    </div>
+                    <div class="swiper-control">
+                      <div class="swiper-button swiper-button-prev"></div>
+                      <div class="swiper-pagination"></div>
+                      <div class="swiper-button swiper-button-next"></div>
+                    </div>
+                  </div>
+                  <div class="promote-small-list">
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="promote-panel aos-init" data-aos="zoomIn" blockitem="1" data-aos-duration="1000" data-type="all">
+          <div class="panel-bd" block-content-params="1">
+            <i class="panel-bd-be" style="background-image: none;"></i>
+            <div class="layout d-flex flex-wrap">
+              <div class="promote-img">
+                <div aria-label="product" title="product" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-06/caution-cone-3.png!/fwfh/750x750" alt="caution-cone-359y" blockimagetype="1" loading="lazy" itemprop="image"></div>
+              </div>
+              <div class="promote-cont">
+                <div class="promote-hd">
+                  <i class="promote-hd-be"></i>
+                  <div class="hd-inner">
+                    <h3 class="hd-title" blocktitle="1">PARKING</h3>
+                    
+                    <a class="btn btn-more item-more" btn-hover-animation="btn-ani-style3" href="" btn-hover-bg-color="sec-theme" btn-bg-color="none" btn-text-color="sec-theme" btn-hover-text-color="white" btn-border-color="sec-theme" btn-hover-border-color="sec-theme" aria-label="product">LEARN<br>MORE+<i class="la"></i>
+                      <i class="btn-ani"></i></a>
+                  </div>
+                </div>
+                <div class="promote-bd">
+                  <div class="promote-carousel promote-carousel-2">
+                    <div class="execute-swiper-slide swiper-backface-hidden">
+                       <ul class="swiper-wrapper sc-block-items" insideblockitems="1">
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-60-tons/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/2-1_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 60 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-40-tons/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/3229dc9411a8a274082db4da18a068f_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 40 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-30-tons-1/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/0000_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 30 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-30-tons/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/production-workshop_copy_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 30 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-20-tons-2/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/pztq-005_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 20 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+<li class="swiper-slide sc-block-item" insideblockitem="1"><a href="/urethane-wheel-chock-load-bearing-20-tons-1/"><span class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2025-08/5075738dfd4eb7fac23a92426963254_thumbW360.jpg!/fwfh/750x750" alt="Urethane Wheel Chock（Load-bearing 20 Tons）" blockimagetype="1" loading="lazy" itemprop="image"></span></a></li>
+</ul>
+                    </div>
+                    <div class="swiper-control">
+                      <div class="swiper-button swiper-button-prev"></div>
+                      <div class="swiper-pagination"></div>
+                      <div class="swiper-button swiper-button-next"></div>
+                    </div>
+                  </div>
+                  <div class="promote-small-list">
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+</div>
+    
+          
+        </div>
+      
+	   
+      <style>
+        .section-block-demo112-products2 {
+          padding-top: 3.5rem;
+          padding-bottom: 8rem;
+        }
+
+        .section-block-demo112-products2 .outer-swiper-wrap {
+          padding-top: 3.5rem;
+        }
+
+        .section-block-demo112-products2 .promote-panel {
+          margin-bottom: 8rem;
+        }
+
+        .section-block-demo112-products2 .flex-row {
+          -webkit-box-align: end;
+          -moz-align-items: flex-end;
+          -webkit-align-items: flex-end;
+          align-items: flex-end;
+        }
+
+        .section-block-demo112-products2 .panel-bd {
+          width: 100%;
+          background-color: #fef4e8;
+          position: relative;
+        }
+
+        .section-block-demo112-products2 .panel-bd-be {
+          content: '';
+          display: block;
+          width: 60%;
+          height: 100%;
+          position: absolute;
+          left: -15%;
+          top: 0;
+          background-color: #46d3e9;
+          background-image: -webkit-linear-gradient(top, #46d3e9, #0b8092);
+          background-image: -moz-linear-gradient(to top, #46d3e9, #0b8092);
+          background-image: -o-linear-gradient(to top, #46d3e9, #0b8092);
+          background-image: linear-gradient(to bottom, #46d3e9, #0b8092);
+          -webkit-transform: skew(-18deg);
+          -ms-transform: skew(-18deg);
+          -o-transform: skew(-18deg);
+          transform: skew(-18deg);
+        }
+
+        .section-block-demo112-products2 .promote-img {
+          -webkit-box-flex: 0 0 45%;
+    -webkit-flex: 0 0 45%;
+    -ms-flex: 0 0 45%;
+    flex: 0 0 45%;
+    max-width: 45%;
+    width: 45%;
+          float: left;
+          position: relative;
+          z-index: 1;
+        }
+
+        .section-block-demo112-products2 .promote-img img {
+          display: block;
+          width: auto;
+          height: auto;
+          max-width: 100%;
+          max-height: 520px;
+        }
+
+        .section-block-demo112-products2 .promote-cont {
+          -webkit-box-flex: 0 0 55%;
+          -webkit-flex: 0 0 55%;
+          -ms-flex: 0 0 55%;
+          flex: 0 0 55%;
+          max-width: 55%;
+          width: 55%;
+          float: left;
+        }
+
+        .section-block-demo112-products2 .promote-hd {
+          padding: 10px 0 15px;
+          position: relative;
+        }
+
+        .section-block-demo112-products2 .promote-hd-be {
+          content: '';
+          display: block;
+          width: 1000%;
+          height: 100%;
+          position: absolute;
+          top: 0;
+          left: -400%;
+          background-color: #fff;
+        }
+
+        .section-block-demo112-products2 .promote-hd .hd-inner {
+          position: relative;
+          z-index: 2;
+        }
+
+        .section-block-demo112-products2 .promote-hd .hd-title {
+          font-size: 24px;
+        }
+
+        .section-block-demo112-products2 .promote-hd .hd-title,
+        .section-block-demo112-products2 .promote-hd .hd-title a {
+          color: #f39819;
+          text-transform: uppercase;
+          font-family: 'Playfair Display';
+          font-weight: bold;
+        }
+
+        .section-block-demo112-products2 .promote-hd .hd-desc {
+          margin-top: 20px;
+          line-height: 1.8em;
+          max-height: 3.6em;
+          overflow: hidden;
+          font-size: 16px;
+          color: #666;
+        }
+
+        .section-block-demo112-products2 .promote-hd .btn-more {
+          display: inline-block;
+          line-height: 1.3em;
+          padding: .7em .8em;
+          text-transform: uppercase;
+          font-size: 16px;
+          position: absolute;
+          left: -110px;
+          top: 10px;
+          border-width: 2px;
+        }
+
+        .section-block-demo112-products2 .promote-hd .btn-more:hover {
+          background-color: #f39819;
+          color: #fff;
+        }
+
+        .section-block-demo112-products2 .promote-bd {
+          padding-top: 55px;
+          padding-bottom: 55px;
+        }
+
+        .section-block-demo112-products2 .promote-carousel {
+          padding: 0 50px;
+          position: relative;
+          overflow: hidden;
+          z-index: 1;
+        }
+
+        .section-block-demo112-products2 .promote-carousel .sc-block-item {
+          width: 33.33333333%;
+          padding: 0 10px;
+          overflow: visible;
+        }
+
+        .section-block-demo112-products2 .promote-carousel .sc-block-item img {
+          -webkit-transition: all .3s ease-in-out;
+          -o-transition: all .3s ease-in-out;
+          transition: all .3s ease-in-out;
+        }
+
+        .section-block-demo112-products2 .promote-carousel .sc-block-item a {
+          display: block;
+          overflow: hidden;
+          position: relative;
+        }
+
+        .section-block-demo112-products2 .promote-carousel .sc-block-item:hover img {
+          -webkit-transform: scale(1.25);
+          -ms-transform: scale(1.25);
+          -o-transform: scale(1.25);
+          transform: scale(1.25);
+        }
+
+        .section-block-demo112-products2 .promote-carousel .sc-block-item .item-img {
+          display: block;
+          margin: 0 auto;
+          border-radius: 50%;
+          overflow: hidden;
+        }
+
+        .section-block-demo112-products2 .promote-carousel .sc-block-item .item-img img {
+          width: 100%;
+          height: auto;
+        }
+
+        .section-block-demo112-products2[slide-btn-style="current"] .promote-carousel .swiper-button-prev::before,
+        .section-block-demo112-products2[slide-btn-style="current"] .promote-carousel .swiper-button-next::before {
+          font-size: 20px;
+          line-height: 1;
+        }
+
+        .section-block-demo112-products2[slide-btn-style="current"] .promote-carousel .swiper-button {
+          width: 25px;
+          height: 25px;
+          line-height: 25px;
+          margin-top: -12px;
+          font-size: 20px;
+          color: #fff;
+          text-align: center;
+          background-color: #999;
+          opacity: 1;
+          filter: alpha(opacity=100);
+          border-color: #999;
+        }
+
+        .section-block-demo112-products2[slide-btn-style="current"] .promote-carousel .swiper-button.swiper-button-disabled {
+          opacity: .3 !important;
+        }
+
+        .section-block-demo112-products2[slide-btn-style="current"] .promote-carousel .swiper-button-prev {
+          left: 0px;
+        }
+
+        .section-block-demo112-products2[slide-btn-style="current"] .promote-carousel .swiper-button-next {
+          right: 0px;
+        }
+
+        .section-block-demo112-products2[slide-btn-style="current"] .promote-carousel .swiper-button-prev:not(.swiper-button-disabled):hover,
+        .section-block-demo112-products2[slide-btn-style="current"] .promote-carousel .swiper-button-next:not(.swiper-button-disabled):hover {
+          background-color: var(--bs-theme-color);
+          border-color: var(--bs-theme-color);
+        }
+
+        .section-block-demo112-products2 .promote-small-list {
+          padding-top: 35px;
+          position: relative;
+          z-index: 1;
+        }
+
+        .section-block-demo112-products2 .promote-small-list ul {
+          margin: -15px;
+        }
+
+        .section-block-demo112-products2 .promote-small-list li {
+          padding: 15px;
+          float: left;
+          -webkit-box-flex: 0 0 20%;
+          -webkit-flex: 0 0 20%;
+          -ms-flex: 0 0 20%;
+          flex: 0 0 20%;
+          max-width: 20%;
+          width: 20%;
+          list-style: none;
+        }
+
+        .section-block-demo112-products2 .promote-small-list li a {
+          display: inline-block;
+        }
+
+        .section-block-demo112-products2 .promote-small-list li a:hover {
+          opacity: .8;
+          filter: alpha(opacity=80);
+        }
+
+        .section-block-demo112-products2 .promote-small-list li img {
+          width: 100%;
+          height: auto;
+        }
+
+        .section-block-demo112-products2 .promote-panel:nth-of-type(2n) .promote-hd .btn-more {
+          left: auto;
+          right: -110px;
+        }
+
+        .section-block-demo112-products2 .promote-panel:nth-of-type(2n) .panel-bd-be {
+          left: auto;
+          right: -15%;
+        }
+
+        .section-block-demo112-products2 .promote-panel:nth-of-type(2n) .promote-img {
+          -webkit-box-ordinal-group: 2;
+          -moz-order: 2;
+          -webkit-order: 2;
+          order: 2;
+          float: right;
+        }
+
+        .section-block-demo112-products2 .promote-panel:nth-last-child(1) {
+          margin-bottom: 0;
+        }
+
+        @media only screen and (max-width: 1200px) {
+          .section-block-demo112-products2 .d-flex {
+            -webkit-box-align: center;
+            -webkit-align-items: center;
+            -ms-flex-align: center;
+            align-items: center;
+          }
+
+
+          .section-block-demo112-products2 .panel-bd-be {
+            -webkit-transform: skew(-5deg);
+            -ms-transform: skew(-5deg);
+            -o-transform: skew(-5deg);
+            transform: skew(-5deg);
+          }
+
+          .section-block-demo112-products2 .promote-hd {
+            padding-top: 50px;
+          }
+
+          .section-block-demo112-products2 .promote-hd-be {
+            display: none;
+          }
+
+          .section-block-demo112-products2 .promote-img {
+            -webkit-box-flex: 0 0 50%;
+            -webkit-flex: 0 0 50%;
+            -ms-flex: 0 0 50%;
+            flex: 0 0 50%;
+            max-width: 50%;
+            width: 50%;
+            padding-right: 5%;
+          }
+
+          .section-block-demo112-products2 .promote-cont {
+            -webkit-box-flex: 0 0 46%;
+            -webkit-flex: 0 0 46%;
+            -ms-flex: 0 0 46%;
+            flex: 0 0 46%;
+            max-width: 46%;
+            width: 46%;
+            padding-left: 5%;
+          }
+
+          .section-block-demo112-products2 .promote-panel:nth-of-type(2n) .promote-cont {
+            padding-left: 0;
+            padding-right: 5%;
+          }
+
+          .section-block-demo112-products2 .promote-panel:nth-of-type(2n) .promote-img {
+            padding-right: 0;
+            padding-left: 5%;
+          }
+
+        }
+
+        @media only screen and (max-width: 768px) {
+          .section-block-demo112-products2 .d-flex {
+            width: auto;
+          }
+
+          .section-block-demo112-products2 .panel-bd-be {
+            display: none;
+          }
+
+          .section-block-demo112-products2 .promote-img,
+          .section-block-demo112-products2 .promote-cont {
+            -webkit-box-flex: 0 0 100%;
+            -webkit-flex: 0 0 100%;
+            -ms-flex: 0 0 100%;
+            flex: 0 0 100%;
+            max-width: 100%;
+            width: 100%;
+          }
+
+          .section-block-demo112-products2 .promote-img {
+            padding: 35px 0;
+            text-align: center;
+            background-color:
+              #46d3e9;
+            background-image:
+              -webkit-linear-gradient(top, #46d3e9, #0b8092);
+            background-image: -moz-linear-gradient(to top, #46d3e9, #0b8092);
+            background-image: -o-linear-gradient(to top, #46d3e9, #0b8092);
+            background-image: linear-gradient(to bottom, #46d3e9, #0b8092);
+            -webkit-box-ordinal-group: 2;
+            -moz-order: 2;
+            -webkit-order: 2;
+            order: 2;
+          }
+
+          .section-block-demo112-products2 .promote-img img {
+            margin: 0 auto;
+            max-height: 350px;
+            width: auto;
+          }
+
+          .section-block-demo112-products2 .promote-cont {
+            padding-left: 4%;
+            padding-right: 4%;
+          }
+
+          .section-block-demo112-products2 .promote-bd {
+            max-width: 500px;
+            margin: 0 auto;
+          }
+
+          .section-block-demo112-products2 .promote-panel {
+            margin-bottom: 50px;
+          }
+
+          .section-block-demo112-products2 .promote-panel:nth-of-type(2n) .promote-cont {
+            padding-left: 4%;
+            padding-right: 4%;
+          }
+
+          .section-block-demo112-products2 .promote-panel:nth-of-type(2n) .promote-img {
+            padding: 35px 0;
+          }
+        }
+      </style>
+      <script>GlobalsoIframe.Swiper.swiperNormal({"container":"#sectionIdJJpro002 .execute-swiper-slide","effect":"slide","delay":3000,"speed":1200,"slidesPerView":"3","spaceBetween":0,"spaceBetween768":10,"slidesPerView320":2,"slidesPerView768":"2"})</script>
+    <style styleid="sectionIdJJpro002">#sectionIdJJpro002 > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap > .promote-cont > .promote-bd > .promote-carousel.promote-carousel-1 {top: 47px;}#sectionIdJJpro002 > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap > .promote-cont > .promote-bd > .promote-small-list {width: 20px;}#sectionIdJJpro002 > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap > .promote-cont > .promote-bd > .promote-carousel.promote-carousel-1 > h1 {font-size: 14px;}#sectionIdJJpro002 > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap > .promote-cont > .promote-bd > .promote-carousel.promote-carousel-1 > .execute-swiper-slide > .swiper-wrapper.sc-block-items > .swiper-slide.sc-block-item {display: inline-block;}#sectionIdJJpro002 > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap > .promote-cont > .promote-bd > .promote-carousel.promote-carousel-2 > .execute-swiper-slide > .swiper-wrapper.sc-block-items > .swiper-slide.sc-block-item {display: inline-block;}#sectionIdJJpro002 > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap > .promote-cont > .promote-bd > .promote-carousel.promote-carousel-3 > .execute-swiper-slide > .swiper-wrapper.sc-block-items > .swiper-slide.sc-block-item {display: inline-block;}#sectionIdJJpro002 > .outer-swiper-wrap > .promote-panel > .panel-bd > .panel-bd-be {background-color: rgb(245, 245, 245);}#sectionIdJJpro002 > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap > .promote-cont > .promote-hd > .hd-inner > .hd-title > .link-line-anm {color: rgb(13, 13, 13);}#sectionIdJJpro002 > .layout {padding-right: 0%;padding-left: 0%;}#sectionIdJJpro002 > .layout > .outer-swiper-wrap {padding-right: 0%;}#sectionIdJJpro002 > .layout > .outer-swiper-wrap > .promote-panel {padding-right: 0%;}#sectionIdJJpro002 > .layout > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap {padding-right: 18%;padding-left: 18%;justify-content: flex-start;align-content: flex-start;align-items: flex-start;}#sectionIdJJpro002 > .layout > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap > .promote-cont > .promote-bd {margin-top: 10%;align-content: center;}#sectionIdJJpro002 > .layout > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap > .promote-cont {display: block;}#sectionIdJJpro002 {padding-top: 0px;padding-bottom: 80px;}#sectionIdJJpro002 > .layout > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap > .promote-img > a > img {width: 100%;padding-right: 0px;padding-left: 0px;}@media screen and (max-width: 480px){#sectionIdJJpro002 > .layout > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap > .promote-cont.item-info > .promote-hd > .hd-inner > .btn.btn-more.item-more {display: none;}#sectionIdJJpro002 > .layout > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap {padding-right: 20px;padding-left: 20px;}#sectionIdJJpro002 > .layout > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap > .promote-cont > .promote-hd > .hd-inner > .hd-title {display: block;}#sectionIdJJpro002 > .layout > .outer-swiper-wrap > .promote-panel > .panel-bd > .layout.d-flex.flex-wrap > .promote-cont > .promote-hd > .hd-inner > .btn.btn-more.item-more {display: none;}}</style></section><section data-section="section" data-screen="screen-mid" class="section-about-wrap-block section-block-demo112-about1" id="sectionIdJJabout001" data-pagination="always-show" slide-button="slide-button-false" pagination-btn-color="dark" pagination-style="circle" bannerlazyload="1">
+      <div class="layout" data-unable="demo112-about1">
+        <div class="about-inner aos-init" data-aos="zoomIn" data-aos-duration="1000">
+          <div class="title-bar">
+            <h3 heading-type="19" class="title"><strong content-text="1">welcome to us</strong></h3>
+            <p class="text">Taizhou Jetgoal Industrial Co., Ltd.</p>
+          </div>
+          <div class="about-desc">
+<div>Jetgoal is pitched at middle and high-end markets, now we mainly export our products to Australia, New Zealand, America, Canada, Korea, Japan,etc.</div>
+<div>Jetgoal has a professional mold development team, structural engineers, packaging designers, 3D stylists, and mold assemblers, which can quickly respond to the needs of the market and global customers (complete mold development within 15 days).</div>
+</div>
+          <a class="btn" btn-hover-animation="btn-ani-style3" href="/about-us/" btn-hover-bg-color="theme" btn-bg-color="dark" btn-text-color="white" btn-hover-text-color="white" btn-border-color="dark" btn-arrow="plus">Learn More<i class="la"></i> <i class="btn-ani"></i></a>
+
+        </div>
+        <div class="about-slider outer-swiper-wrap">
+          <i class="about-slider-be"></i>
+          <div class="execute-swiper-slide swiper-backface-hidden">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/factory.jpg!/fwfh/750x750" alt="about" loading="lazy" itemprop="image"></div>
+              <div class="swiper-slide" itemscope="1" itemtype="http://schema.org/ImageObject"><img alt="65700aarz1" lazy-src="https://ecdn6.globalso.com/upload/p/467/image_other/2023-12/65700aa9d95af53849.jpg!/fwfh/750x750" loading="lazy" itemprop="image"></div>
+              <div class="swiper-slide" itemscope="1" itemtype="http://schema.org/ImageObject"><img alt="65700aak75" lazy-src="https://ecdn6.globalso.com/upload/p/467/image_other/2023-12/65700aa9d95af53849.jpg!/fwfh/750x750" loading="lazy" itemprop="image"></div>
+            </div>
+          </div>
+          <div class="swiper-control">
+            <div class="swiper-button swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button swiper-button-next"></div>
+          </div>
+        </div>
+      </div>
+      <style>
+        .section-block-demo112-about1 {
+          position: relative;
+          padding-bottom: 3.5rem;
+          padding-top: 3.5rem;
+        }
+
+        .section-block-demo112-about1 .layout {
+          display: -webkit-box;
+          display: -webkit-flex;
+          display: flex;
+          -webkit-box-orient: horizontal;
+          -webkit-box-direction: normal;
+          -webkit-flex-direction: row;
+          flex-direction: row;
+          -webkit-flex-wrap: wrap;
+          -moz-flex-wrap: wrap;
+          -ms-flex-wrap: wrap;
+          -o-flex-wrap: wrap;
+          flex-wrap: wrap;
+          -webkit-box-align: start;
+          -moz-align-items: start;
+          -webkit-align-items: start;
+          align-items: start;
+          padding-top: 3.5rem;
+          padding-bottom: 3.5rem;
+        }
+
+        .section-block-demo112-about1 .about-inner,
+        .section-block-demo112-about1 .about-slider {
+          -webkit-box-flex: 0 0 50%;
+          -webkit-flex: 0 0 50%;
+          -ms-flex: 0 0 50%;
+          flex: 0 0 50%;
+          max-width: 50%;
+          width: 50%;
+        }
+
+        .section-block-demo112-about1 .about-slider .about-slider-be {
+          content: '';
+          display: block;
+          width: 50%;
+          background-color: #f49819;
+          position: absolute;
+          left: 0;
+          bottom: 0;
+          top: -55px;
+        }
+
+        .section-block-demo112-about1 .about-slider {
+          margin-left: auto;
+          width: 75%;
+          position: absolute;
+          right: 0;
+          top: 7.5rem;
+          padding-left: 55px;
+        }
+
+        .section-block-demo112-about1 .about-inner {
+          padding-right: 5%;
+        }
+
+        .section-block-demo112-about1 .about-inner .about-desc {
+          margin-top: 30px;
+          font-size: 16px;
+          color: #666;
+        }
+
+        .section-block-demo112-about1 .about-inner .btn {
+          margin-top: calc(7rem + 3vw);
+          text-transform: capitalize;
+          font-size: 1.5rem;
+          position: relative;
+          overflow: hidden;
+          display: flex;
+          line-height: 1.3em;
+          padding: .8em 1.5em;
+          white-space: nowrap;
+          text-overflow: ellipsis;
+          text-align: center;
+          cursor: pointer;
+          vertical-align: middle;
+          user-select: none;
+          -webkit-transform: scale(1);
+          -ms-transform: scale(1);
+          -o-transform: scale(1);
+          transform: scale(1);
+          border-bottom: none;
+          margin-top: 5.5rem;
+          max-width: 175px;
+        }
+
+        .section-block-demo112-about1 .title-bar .text {
+          color: #000;
+          font-size: 1.14rem;
+          line-height: 1;
+          font-size: 20px;
+          padding-top: .8em;
+          font-weight: bold;
+        }
+
+        .section-block-demo112-about1 .title-bar .title {
+          padding: .7rem 0;
+          color: #000;
+          font-size: 2.57rem;
+          font-family: Playfair Display;
+          font-weight: normal;
+        }
+
+        .section-block-demo112-about1 [heading-type="19"] span.sub {
+          top: 50%;
+          font-size: 1.5em;
+          font-family: "Kaushan Script";
+          -webkit-transform: translateY(-60%);
+          transform: translateY(-60%);
+        }
+
+        @media only screen and (max-width:1680px) {
+          .section-block-demo112-about1 .about-inner {
+            padding-right: 5%;
+          }
+
+          .section-block-demo112-about1 .about-inner .about-desc {
+            padding-left: 8%;
+          }
+        }
+
+        @media only screen and (max-width:1550px) {
+          .section-block-demo112-about1 .about-inner {
+            font-size: 1.14rem;
+          }
+
+          .section-block-demo112-about1 .about-inner .about-desc {
+            margin-top: calc(2.5rem + 1vw);
+            padding-left: 0;
+          }
+
+          .section-block-demo112-about1 .about-inner .btn {
+            margin-top: calc(3rem + 1.5vw);
+          }
+        }
+
+        @media only screen and (max-width:1366px) {
+          .section-block-demo112-about1 .about-inner {
+            font-size: 1rem;
+          }
+        }
+
+        @media only screen and (max-width:1280px) {
+          .section-block-demo112-about1 .about-inner {
+            left: 3.5%;
+          }
+        }
+
+        @media only screen and (max-width:1080px) {
+          .section-block-demo112-about1 .title-bar .title {
+            font-size: 2rem;
+          }
+
+          .section-block-demo112-about1 .title-bar .text {
+            font-size: 1rem;
+          }
+
+          .section-block-demo112-about1 .about-inner .about-desc {
+            margin-top: calc(1.5rem + 1vw);
+            padding-left: 0;
+          }
+
+          .section-block-demo112-about1 .about-inner .btn {
+            margin-top: calc(1.5rem + 1.5vw);
+          }
+
+          .section-block-demo112-about1 .about-inner {
+            left: 3.5%;
+            width: 45%;
+            font-size: 13px;
+          }
+        }
+
+        @media only screen and (max-width:768px) {
+          .section-block-demo112-about1 .layout {
+            margin-right: auto;
+          }
+
+          .section-block-demo112-about1 .about-inner {
+            width: 100%;
+            -webkit-box-flex: 0 0 100%;
+            -webkit-flex: 0 0 100%;
+            -ms-flex: 0 0 100%;
+            flex: 0 0 100%;
+            max-width: 100%;
+          }
+
+          .section-block-demo112-about1 .about-slider {
+            width: 100%;
+            position: relative;
+            -webkit-box-flex: 0 0 100%;
+            -webkit-flex: 0 0 100%;
+            -ms-flex: 0 0 100%;
+            flex: 0 0 100%;
+            max-width: 100%;
+            margin-top: 50px;
+          }
+
+          .section-block-demo112-about1 .about-inner {
+            position: relative;
+            left: 0;
+            padding: 1.5rem 1rem;
+            width: 100%;
+          }
+
+          .section-block-demo112-about1 .about-inner .btn {
+            margin-top: 1.5rem;
+            font-size: 1.3rem;
+          }
+        }
+      </style>
+      <script>
+        GlobalsoIframe.Swiper.swiperNormal({
+          container: "#sectionIdJJabout001 .execute-swiper-slide",
+          effect: "slide",
+          delay: 3000,
+          speed: 1200,
+        })
+      </script>
+    <style styleid="sectionIdJJabout001">#sectionIdJJabout001 {padding-bottom: 80px;}@media screen and (max-width: 480px){#sectionIdJJabout001 > .layout > .about-slider.outer-swiper-wrap > .about-slider-be {display: none;}#sectionIdJJabout001 > .layout > .about-slider.outer-swiper-wrap {bottom: 0px;top: 0px;padding-left: 0px;}}</style></section>
+
+    
+
+    <section swipertwoway="" data-section="section" data-screen="screen-full" class="section-else-wrap-block section-block-demo59-else2" id="sectionIdl7bj981" data-pagination="always-show" slide-button="slide-button-false" pagination-btn-color="white" pagination-style="custom-5" pagination-btn-position="bottom" style="--bs-swiper-slidesperview: 100%;">
+			<div class="layout outer-swiper-wrap d-flex flex-wrap align-items-center" data-unable="demo59-else2"> 
+							<div class="item-bg"></div>
+							<div class="simple-slider swiper-backface-hidden swiper-thumbs aos-init" data-aos="bounceInLeft" data-aos-duration="1000">
+								<div class="swiper-wrapper">
+									
+									<div class="news-item swiper-slide"><div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/company-2.jpg!/fwfh/750x750" alt="company (2)69o" loading="lazy" itemprop="image"></div></div>
+									
+								<div class="news-item swiper-slide"><div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-06/hgf.png!/fwfh/750x750" alt="HGFfvt" loading="lazy" itemprop="image"></div></div>
+<div class="news-item swiper-slide"><div class="item-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-08/1111.jpg!/fwfh/750x750" alt="1111ofz" loading="lazy" itemprop="image"></div></div>
+</div>
+								<div class="swiper-control">
+									<div class="swiper-button swiper-button-prev"></div>
+									<div class="swiper-pagination"></div>
+									<div class="swiper-button swiper-button-next"></div>
+								</div>
+							</div>
+						 <div class="news-right-block aos-init" data-aos="bounceInRight" data-aos-duration="1000"> 
+							 
+								<div class="text-img" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/m/image_other/2023-10/652f53f6933fb33252.png!/fwfh/750x750" alt="oem" loading="lazy" itemprop="image"></div>
+								<div class="content-wrap"> 
+							<div class="nav-items d-flex justify-content-between flex-wrap">
+								
+								<div class="nav-item">OEM/odm<i></i>
+</div>
+								<div class="nav-item">PRODUCT<br><i></i>
+</div>
+							<div class="nav-item active">OUR TEAM<br><i></i>
+</div>
+</div>
+							<div class="mainly-slider swiper-backface-hidden">
+								<div class="swiper-wrapper">
+									
+									<div class="swiper-slide">
+										<div class="item-inner">
+											 
+												<div class="item-text">Jetgoal's sales team is enthusiastic, professional, and efficient.  Two senior sales directors have 15 years of experience in the traffic safety industry, and other salesmen have more than 8 years of experience in the traffic safety industry. </div>
+												
+												
+										 
+										</div>
+									</div>
+									
+ 
+
+								<div class="swiper-slide">
+										<div class="item-inner">
+											 
+												<div class="item-text">Jetgoal cooperate with Zhejiang Product Quality Inspection Center and send our raw materials and products to the quality inspection center for testing regularly and irregularly, including hardness, tensile strength, high and low temperature tolerance, UV testing, etc.</div>
+												
+												
+										 
+										</div>
+									</div>
+<div class="swiper-slide">
+										<div class="item-inner">
+											 
+												<div class="item-text">Jetgoal has a professional mold development team, structural engineers, packaging designers, 3D stylists, and mold assemblers, which can quickly respond to the needs of the market and global customers (complete mold development within 15 days).</div>
+												
+												
+										 
+										</div>
+									</div>
+</div>
+							</div>
+						</div>
+					</div>
+					 </div>
+					<style>
+ .section-block-demo59-else2{padding:6rem 0 1.5rem 0;}
+.section-block-demo59-else2 .item-bg{position:absolute;bottom:0;left:0;width:100%;height:80%;background-color:#f5f5f5;}
+.section-block-demo59-else2 .outer-swiper-wrap{padding-bottom:3.5rem;}
+.section-block-demo59-else2 .simple-slider{position:relative;padding:1rem 0;width:54.8%;}
+.section-block-demo59-else2 .news-right-block{z-index:9;width:45.2%;}
+.section-block-demo59-else2 .news-right-block .content-wrap{padding:5.5rem 5.5rem 5.5rem 6.2rem;width:100%;min-height:572px;background-color:#fff;box-shadow:0 17px 92px rgba(0,0,0,.16);-webkit-transform:translateX(-95px);transform:translateX(-95px);}
+.section-block-demo59-else2 .nav-items{padding:2px;border-radius:30px;box-shadow:0 17px 32px rgba(0,0,0,.16);}
+.section-block-demo59-else2 .nav-items .nav-item{width:33.3%;border-radius:30px;color:#000;text-align:center;text-transform:uppercase;font-size:1.5rem;line-height:2.6;cursor:pointer;}
+.section-block-demo59-else2 .nav-items .nav-item.active{background-color:var(--bs-theme-color);color:#fff;}
+.section-block-demo59-else2 .item-inner{position:relative;padding:6.2rem 1.3rem 0;}
+.section-block-demo59-else2 .item-inner .item-desc,.section-block-demo59-else2 .item-inner .item-text{font-size:1.285rem;}
+.section-block-demo59-else2 .item-inner .item-title{margin:1.8rem 0;padding-right:24%;font-size:1.8rem;line-height:1.73;}
+.section-block-demo59-else2 .text-img{background:#fff;}
+@media only screen and (max-width:1366px){.section-block-demo59-else2{padding:4rem 0 1rem 0;}
+.section-block-demo59-else2 .outer-swiper-wrap{padding-bottom:2rem;}
+.section-block-demo59-else2 .news-right-block .content-wrap{padding:3.5rem 3.5rem 3.5rem 4.5rem;min-height:425px;-webkit-transform:translateX(-70px);transform:translateX(-70px);}
+.section-block-demo59-else2 .item-inner{padding:4.5rem 1rem 0;}
+.section-block-demo59-else2 .item-inner .item-desc,.section-block-demo59-else2 .item-inner .item-text,.section-block-demo59-else2 .nav-items .nav-item{font-size:1.14rem;}
+.section-block-demo59-else2 .item-inner .item-title{margin:1rem 0;padding-right:20%;font-size:1.5rem;}
+}
+@media only screen and (max-width:1280px){.section-block-demo59-else2{padding:3rem 0 1rem 0;}
+.section-block-demo59-else2 .news-right-block .content-wrap{padding:3rem 3rem 3rem 4rem;min-height:375px;-webkit-transform:translateX(-50px);transform:translateX(-50px);}
+.section-block-demo59-else2 .item-inner{padding:3rem 1rem 0;}
+.section-block-demo59-else2 .item-inner .item-desc,.section-block-demo59-else2 .item-inner .item-text,.section-block-demo59-else2 .nav-items .nav-item{font-size:1.14rem;}
+.section-block-demo59-else2 .item-inner .item-title{padding-right:15%;font-size:1.285rem;}
+}
+@media only screen and (max-width:992px){.section-block-demo59-else2 .news-right-block .content-wrap{padding:2rem;min-height:300px;}
+.section-block-demo59-else2 .item-inner{padding:1.5rem 1rem 0;}
+.section-block-demo59-else2 .item-inner .item-desc,.section-block-demo59-else2 .item-inner .item-text,.section-block-demo59-else2 .nav-items .nav-item{font-size:1rem;}
+.section-block-demo59-else2 .item-inner .item-title{padding-right:10%;font-size:1.14rem;}
+}
+@media only screen and (max-width:768px){.section-block-demo59-else2 .text-img{display:none;}
+.section-block-demo59-else2 .news-right-block,.section-block-demo59-else2 .simple-slider{width:100%;}
+.section-block-demo59-else2 .news-right-block .content-wrap{margin:0 auto;padding:1.5rem;width:96%;min-height:unset;-webkit-transform:unset;transform:unset;}
+.section-block-demo59-else2 .item-inner{padding:2rem 0;}
+}
+@media only screen and (max-width:480px){.section-block-demo59-else2 .item-inner .item-desc,.section-block-demo59-else2 .item-inner .item-text,.section-block-demo59-else2 .nav-items .nav-item{font-size:12px;}
+.section-block-demo59-else2 .news-right-block .content-wrap{padding:1.5rem .6rem;}
+.section-block-demo59-else2 .item-inner .item-title{padding-right:0;font-size:1rem;}
+}
+					</style>
+					   <script>GlobalsoIframe.Swiper.swiperTwoway({"container":"#sectionIdl7bj981","effect":"slide","delay":30000000,"slidesPerView":1,"btnSlide":"1","slideBtnName":".section-block-demo59-else2 .nav-item","loop":"false","noSwiping":"true"})</script>
+				<style styleid="sectionIdl7bj981">#sectionIdl7bj981 {margin-top: -141px;}#sectionIdl7bj981 > .layout.outer-swiper-wrap.d-flex.flex-wrap.align-items-center > .news-right-block > .content-wrap > .nav-items.d-flex.justify-content-between.flex-wrap > .nav-item.active {font-family: Playfair Display;}#sectionIdl7bj981 > .layout.outer-swiper-wrap.d-flex.flex-wrap.align-items-center > .news-right-block > .content-wrap > .nav-items.d-flex.justify-content-between.flex-wrap > .nav-item {font-family: Playfair Display;font-weight: 700;}</style></section><section activeblock="1" data-section="section" data-screen="screen-mid" class="section-news-wrap-block section-block-demo112-news01" id="sectionIdJJnews001" data-pagination="always-show" slide-button="slide-button-false" pagination-btn-color="theme" pagination-style="custom-6" bannerlazyload="1">
+      <div class="layout d-flex flex-wrap justify-content-between">
+        <div class="news-items d-flex justify-content-between aos-init" blockitems="1" data-unable="demo112-news01" data-aos="fadeInRight" data-aos-duration="1000" data-module="2" data-type="all" data-totalnumber="2" blockdatadiffer="" data-num="remaining" data-desc-charlength="100" data-title-charlength="40">
+<div class="news-item" blockitem="1" aria-label="1 / 4">
+            <a href="/news/china-implements-trial-visa-waiver-policy-for-five-south-american/" class="item-inner d-flex" aria-label="China implementa política de exención...">
+              <div class="item-order">
+                <span class="time-day" blocktime-d="1">19</span>
+                <span class="time-month"><span blocktime-y="1">2025</span>.<span blocktime-m="1">05</span></span>
+              </div>
+              <div class="item-info">
+                <h3 class="item-title" blocktitle="1">China implementa política de exención...</h3>
+                <div class="item-desc" blockdesc="1">A partir del 1 de junio, China implementará una política de exención de visa...</div>
+                <div class="news-more">
+                  <span>VIEW MORE</span>
+                </div>
+              </div>
+            </a>
+          </div>
+<div class="news-item" blockitem="1" aria-label="2 / 4">
+            <a href="/news/china-implements-visa-free-policy-trial-for-five-south-american-c/" class="item-inner d-flex" aria-label="China Implements Visa-Free Policy Tri...">
+              <div class="item-order">
+                <span class="time-day" blocktime-d="1">19</span>
+                <span class="time-month"><span blocktime-y="1">2025</span>.<span blocktime-m="1">05</span></span>
+              </div>
+              <div class="item-info">
+                <h3 class="item-title" blocktitle="1">China Implements Visa-Free Policy Tri...</h3>
+                <div class="item-desc" blockdesc="1">Starting from June 1, China will implement a trial visa-free policy for five countries, including...</div>
+                <div class="news-more">
+                  <span>VIEW MORE</span>
+                </div>
+              </div>
+            </a>
+          </div>
+</div>
+        <div class="outer-swiper-wrap news-slider aos-init" data-aos="fadeInLeft" data-aos-duration="1000">
+          <div class="execute-swiper-slide swiper-backface-hidden">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="news-inner">
+                  <div class="news-img" itemscope="1" itemtype="http://schema.org/ImageObject">
+<img src="https://ecdn6.globalso.com/upload/p/1467/image_other/2024-04/661f626ea65ee70647.jpg!/fwfh/750x750" alt="news7cy" loading="lazy" itemprop="image">
+                  </div>
+                  <div class="news-title">Water Damage</div>
+                </div>
+              </div>
+
+              
+            </div>
+          </div>
+          <div class="swiper-control">
+            <div class="swiper-button swiper-button-prev swiper-button-lock"></div>
+            <div class="swiper-pagination swiper-pagination-lock"></div>
+            <div class="swiper-button swiper-button-next swiper-button-lock"></div>
+          </div>
+        </div>
+      </div>
+      <style>
+        .section-block-demo112-news01 {
+          position: relative;
+          margin-bottom: 100px;
+        }
+
+        .section-block-demo112-news01 .title-bar {
+          margin-bottom: 2rem;
+          text-align: center;
+        }
+
+        .section-block-demo112-news01 .title-bar h1 {
+          font-size: 4.7rem;
+        }
+
+        .section-block-demo112-news01 .title-bar [heading-type="24"] .text {
+          text-transform: uppercase;
+        }
+
+        .section-block-demo112-news01 .news-items,
+        .section-block-demo112-news01 .news-slider {
+          position: relative;
+          padding: 0 1rem;
+        }
+
+        .section-block-demo112-news01 .news-item+.news-item {
+          padding-top: 50px;
+        }
+
+        .section-block-demo112-news01 .news-slider {
+          width: 40%;
+        }
+
+        .section-block-demo112-news01 .news-items {
+          width: 60%;
+          -webkit-box-orient: vertical;
+          -webkit-box-direction: normal;
+          -webkit-flex-direction: column;
+          -ms-flex-direction: column;
+          flex-direction: column;
+        }
+
+        .section-block-demo112-news01 .news-item {
+          position: relative;
+        }
+
+        .section-block-demo112-news01 .news-item .item-order {
+          display: block;
+          width: 180px;
+          background-color: #f2f2f2;
+          text-align: center;
+          padding: 30px 0;
+          margin-right: 20px;
+          float: left;
+        }
+
+        .section-block-demo112-news01 .news-item .item-order .time-day {
+          display: inline-block;
+          font-size: 70px;
+          line-height: 1em;
+          border-bottom: 3px solid;
+        }
+
+        .section-block-demo112-news01 .news-item .item-order .time-month {
+          display: block;
+          font-size: 28px;
+          line-height: 1.3em;
+          padding-top: 25px;
+          padding-bottom: 5px;
+        }
+
+        .section-block-demo112-news01 .news-item .item-info {
+          position: relative;
+          -webkit-box-flex: 1;
+          -webkit-flex: 1;
+          -ms-flex: 1;
+          flex: 1;
+        }
+
+        .section-block-demo112-news01 .news-item .item-title {
+          display: -webkit-box;
+          text-overflow: ellipsis;
+          -webkit-line-clamp: 1;
+          -webkit-box-orient: vertical;
+          font-size: 1.57rem;
+          height: 2.4em;
+          line-height: 1.2em;
+          overflow: hidden;
+          margin-bottom: .5em;
+          font-weight: bold;
+        }
+
+        .section-block-demo112-news01 .news-item .item-desc {
+          color: #666;
+          font-size: 1.143rem;
+          line-height: 1.6em;
+          max-height: 4.8em;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          display: -webkit-box;
+          -webkit-line-clamp: 3;
+          -webkit-box-orient: vertical;
+        }
+
+        .section-block-demo112-news01 .news-item .news-more {
+          padding-top: 50px;
+          font-size: 18px;
+          font-weight: bold;
+          text-transform: uppercase;
+        }
+
+        .section-block-demo112-news01 .news-item .news-more span {
+          color: #f39819;
+        }
+
+        .section-block-demo112-news01[pagination-style=custom-6] .swiper-pagination .swiper-pagination-bullet {
+          margin: 2px;
+        }
+
+        .section-block-demo112-news01 .swiper-slide .news-img::after,
+        .section-block-demo112-news01 .swiper-slide .news-img::before {
+          position: absolute;
+          top: 0;
+          left: 0;
+          z-index: 3;
+          width: 100%;
+          height: 100%;
+          background-color: #000;
+          content: "";
+          opacity: 0;
+          -webkit-transition: all ease-in-out .35s;
+          transition: all ease-in-out .35s;
+          -webkit-transform: scale(0);
+          transform: scale(0);
+          pointer-events: none;
+        }
+
+        .section-block-demo112-news01 .swiper-slide:hover .news-img:after,
+        .section-block-demo112-news01 .swiper-slide:hover .news-img:before {
+          opacity: .5;
+          -webkit-transform: scale(1);
+          transform: scale(1);
+        }
+
+        .section-block-demo112-news01 .swiper-slide .news-img::before {
+          -webkit-transform-origin: left top;
+          transform-origin: left top;
+        }
+
+        .section-block-demo112-news01 .swiper-slide .news-img::after {
+          -webkit-transform-origin: right bottom;
+          transform-origin: right bottom;
+        }
+
+        .section-block-demo112-news01 .swiper-slide .news-title {
+          position: absolute;
+          top: 50%;
+          left: 10%;
+          z-index: 9;
+          padding: 1rem 0;
+          width: 80%;
+          border-top: 1px solid currentColor;
+          border-bottom: 1px solid currentColor;
+          color: #fff;
+          text-align: center;
+          text-transform: capitalize;
+          font-size: 1.285rem;
+          opacity: 0;
+          -webkit-transition: all ease-in-out .35s;
+          transition: all ease-in-out .35s;
+          -webkit-transform: translateY(-150%);
+          transform: translateY(-150%);
+        }
+
+        .section-block-demo112-news01 .swiper-slide:hover .news-title {
+          opacity: 1;
+          -webkit-transform: translateY(-50%);
+          transform: translateY(-50%);
+        }
+
+        @media only screen and (max-width:1680px) {
+          .section-block-demo112-news01 .title-bar h1 {
+            font-size: 4rem;
+          }
+
+          .section-block-demo112-news01 .title-bar [heading-type="24"] .text {
+            padding: .5rem 0;
+          }
+        }
+
+        @media only screen and (max-width:1366px) {
+          .section-block-demo112-news01 .title-bar h1 {
+            font-size: 3rem;
+          }
+
+          .section-block-demo112-news01 .title-bar [heading-type="24"] .text {
+            font-size: 1rem;
+          }
+
+          .section-block-demo112-news01 .news-item .item-order {
+            margin-right: 1rem;
+            font-size: 3.5rem;
+            line-height: 70px;
+          }
+
+          .section-block-demo112-news01 .news-item .item-title {
+            margin-bottom: .5rem;
+            font-size: 1.285rem;
+          }
+
+          .section-block-demo112-news01 .news-item .item-desc {
+            font-size: 1rem;
+          }
+        }
+
+        @media only screen and (max-width:1200px) {
+          .section-block-demo112-news01 .title-bar h1 {
+            font-size: 2.5rem;
+          }
+
+          .section-block-demo112-news01 .title-bar [heading-type="24"] .text {
+            font-size: 12px;
+          }
+
+          .section-block-demo112-news01 .news-items {
+            width: 60%;
+          }
+
+          .section-block-demo112-news01 .swiper-slide .news-title {
+            font-size: 1rem;
+          }
+        }
+
+        @media only screen and (max-width:992px) {
+          .section-block-demo112-news01 {
+            padding: 1.5rem 0 0 0;
+          }
+
+          .section-block-demo112-news01 .title-bar h1 {
+            font-size: 2rem;
+          }
+        }
+
+        @media only screen and (max-width:768px) {
+          .section-block-demo112-news01 .title-bar {
+            margin-bottom: 0;
+          }
+
+          .section-block-demo112-news01 .news-items,
+          .section-block-demo112-news01 .news-slider {
+            padding: 1rem 0;
+            width: 100%;
+          }
+
+          .section-block-demo112-news01 .news-item .item-title {
+            margin-bottom: 0;
+            font-size: 1.14rem;
+          }
+
+          .section-block-demo112-news01 .news-item .item-desc {
+            font-size: 12px;
+          }
+
+          .section-block-demo112-news01 .news-item .item-order {
+            margin-right: .7rem;
+            font-size: 2.5rem;
+            line-height: 50px;
+          }
+        }
+      </style>
+      <script>
+        GlobalsoIframe.Swiper.swiperNormal({
+          container: "#sectionIdJJnews001 .execute-swiper-slide",
+          effect: "slide",
+          delay: 3000,
+          speed: 1200,
+        })
+      </script>
+    <style styleid="sectionIdJJnews001">#sectionIdJJnews001 {margin-top: 91px;}#sectionIdJJnews001 > .layout.d-flex.flex-wrap.justify-content-between > .news-items.d-flex.justify-content-between > .news-item > .item-inner.d-flex > .item-info > .item-title {text-transform: capitalize;font-family: "Playfair Display";font-size: 20px;}#sectionIdJJnews001 > .layout.d-flex.flex-wrap.justify-content-between > .outer-swiper-wrap.news-slider > .execute-swiper-slide > .swiper-wrapper > .swiper-slide > .news-inner > .news-img > img {width: 100%;}#sectionIdJJnews001 > .layout.d-flex.flex-wrap.justify-content-between > .news-items.d-flex.justify-content-between > .news-item > .item-inner.d-flex > .item-info > .news-more > span {color: rgb(79, 79, 79);font-weight: 500;text-transform: capitalize;font-size: 16px;}#sectionIdJJnews001 > .layout.d-flex.flex-wrap.justify-content-between > .news-items.d-flex.justify-content-between > .news-item > .item-inner.d-flex > .item-info > .news-more {padding-top: 20px;}#sectionIdJJnews001 > .layout.d-flex.flex-wrap.justify-content-between > .news-items.d-flex.justify-content-between > .news-item > .item-inner.d-flex > .item-order {padding-bottom: 10px;padding-top: 10px;}#sectionIdJJnews001 > .layout.d-flex.flex-wrap.justify-content-between > .news-items.d-flex.justify-content-between > .news-item > .item-inner.d-flex > .item-order > .time-day {font-size: 40px;}</style></section><section data-section="section" data-screen="screen-small" class="section-inquiry-wrap-block section-block-demo112-inquiry1" id="sectionIdJJinqu514">
+      <div class="layout inquiry-inner" data-unable="demo112-inquiry1">
+        <div class="aos-init" data-aos="fadeInRight" data-aos-duration="600">
+          <h2 heading-type="custom" class="d-flex title justify-content-center flex-nowrap align-items-center" content-text="1" textalign="center">
+            <i></i>
+            subscribe
+            newsletter<i></i>
+          </h2>
+          <p class="inquiry-desc">We warmly welcome the further development with customers all over the world! </p>
+          <div class="inquiry-btn">
+            <span class="button-inquiry" onclick="GlobalsoIframe.popUp.inquiryBox(this)">Subscribe</span>
+          </div>
+        </div>
+      </div>
+      <style>
+        .section-block-demo112-inquiry1 {
+          position: relative;
+          background-repeat: repeat;
+          background-position: 0 0;
+          background-image: url("https://ecdn6.globalso.com/upload/p/467/image_other/2023-12/656e9877cd8d447939.jpg");
+          background-size: inherit;
+          padding-top: 50px;
+          padding-bottom: 50px;
+        }
+
+        .section-block-demo112-inquiry1 [heading-type="custom"].title {
+          font-weight: 700;
+          line-height: 1.5;
+          text-transform: uppercase;
+          margin-bottom: 25px;
+        }
+
+        .section-block-demo112-inquiry1 [heading-type="custom"].title i {
+          display: block;
+          background-color: #666;
+          height: 2px;
+          -webkit-box-flex: 1;
+          -webkit-flex: 1;
+          flex: 1;
+          margin: 0 15px
+        }
+
+        .section-block-demo112-inquiry1 [heading-type="custom"] {
+          padding: 0;
+          font-family: Playfair Display;
+          font-size: 36px;
+          text-transform: uppercase;
+          color: #000;
+        }
+
+        .section-block-demo112-inquiry1 .inquiry-inner {
+          position: relative;
+          color: #ffffff;
+          padding: 2rem;
+        }
+
+        .section-block-demo112-inquiry1 .inquiry-desc {
+          text-align: center;
+          font-size: 24px;
+          color: #666;
+          line-height: 1.3em;
+        }
+
+        .section-block-demo112-inquiry1 .inquiry-btn {
+          display: table;
+          margin: 0 auto;
+          padding: .5rem;
+          padding-top: 50px;
+        }
+
+        .section-block-demo112-inquiry1 .button-inquiry {
+          padding: 1rem 2.2rem;
+          font-size: 1.28rem;
+          border-width: 1px;
+          letter-spacing: .3px;
+          cursor: pointer;
+          display: inline-block;
+          font-size: 20px;
+          color: #fff;
+          text-transform: uppercase;
+          padding: .6em 2.5em;
+          background-image: -webkit-linear-gradient(top, #f4940f, #ffad3d 50%, #f4940f);
+          background-image: -moz-linear-gradient(to top, #f4940f, #ffad3d 50%, #f4940f);
+          background-image: -o-linear-gradient(to top, #f4940f, #ffad3d 50%, #f4940f);
+          background-image: linear-gradient(to bottom, #f4940f, #ffad3d 50%, #f4940f);
+        }
+
+        .section-block-demo112-inquiry1 .btn i.la {
+          font-size: inherit;
+        }
+
+        @media (max-width: 992px) {
+          .section-block-demo112-inquiry1 {
+            padding: 3rem 0;
+          }
+
+          .section-block-demo112-inquiry1 .title {
+            font-size: 2rem;
+          }
+        }
+
+        @media (max-width: 768px) {
+          .section-block-demo112-inquiry1 .button-inquiry {
+            font-size: 1.14rem;
+            padding: .6rem 1.5rem;
+          }
+
+          .section-block-demo112-inquiry1 .inquiry-inner {
+            padding: 1rem 0;
+          }
+        }
+
+        @media (max-width: 576px) {
+
+          .section-block-demo112-inquiry1 .title {
+            font-size: 1.5rem;
+          }
+
+          .section-block-demo112-inquiry1 .inquiry-desc {
+            font-size: 1.14rem;
+            margin: 1.5rem 0;
+          }
+        }
+      </style>
+
+      <script>
+
+      </script>
+    <style styleid="sectionIdJJinqu514">#sectionIdJJinqu514 > .layout.inquiry-inner > div > .inquiry-desc {font-size: 18px;}</style></section>
+
+  </main><footer class="section-footer-wrap-block section-block-demo29-footer" data-screen="screen-mid" style="background-image: none;">
+    <div class="layout" data-unable="demo29-footer">
+      <div class="foot-items d-flex justify-content-between flex-wrap">
+        <nav class="foot-item">
+          <h2 class="foot-title" foottitle="1">Navigation</h2>
+          <ul class="foot-nav" data-module="1" blockitems="1" data-nav-type="1">
+<li blockitem="1"><a href="/" navitem="1" target="_self">Home</a></li>
+<li blockitem="1"><a href="/about-us/" navitem="1" target="_self">About Us</a></li>
+<li blockitem="1"><a href="/products/" navitem="1" target="_self">Products</a></li>
+<li blockitem="1"><a href="/news/" navitem="1" target="_self">News</a></li>
+<li blockitem="1"><a href="/contact-us/" navitem="1" target="_self">Contact Us</a></li>
+<li blockitem="1"><a href="/download/" navitem="1" target="_self">Catalogue</a></li>
+</ul>
+        </nav>
+        <nav class="foot-item">
+          <h2 class="foot-title" foottitle="1">Contact US</h2>
+          <h3 class="contact-title">For Products Inquiry</h3>
+          <ul class="foot-contacts">
+            <li>
+              <i class="foot-ico"></i>
+              <div class="foot-val">
+                <a href="mailto:grace@jetgoal.com" aria-label="footer">Email:grace@jetgoal.com</a>
+              </div>
+            </li>
+            <li>
+              <i class="foot-ico"></i>
+              
+            </li>
+          </ul>
+          <h3 class="contact-title">For Technology or after-sales</h3>
+          <ul class="foot-contacts">
+            <li>
+              
+            </li>
+            <li>
+              <div class="foot-val">Address:Hongshan Industry Zone, Tiantai, Taizhou, Zhejiang, China</div>
+            </li>
+          </ul>
+        </nav>
+        <nav class="foot-item foot-item-company">
+          <h2 class="foot-title" foottitle="1">follow us</h2>
+          <ul class="foot-sns">
+            <li>
+<a href="/contact-us/" aria-label="footer" rel="nofollow" target="_blank" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/467/image_other/2023-12/65712b57e87e458294.png!/fwfh/750x750" alt="twitter" loading="lazy" itemprop="image"></a>
+            </li>
+            <li>
+<a href="/contact-us/" aria-label="footer" rel="nofollow" target="_blank" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/467/image_other/2023-12/65712b7b7479a67333.png!/fwfh/750x750" alt="linkin" loading="lazy" itemprop="image"></a>
+            </li>
+            <li>
+<a href="/contact-us/" aria-label="footer" rel="nofollow" target="_blank" itemscope="1" itemtype="http://schema.org/ImageObject"><img src="https://ecdn6.globalso.com/upload/p/467/image_other/2023-12/65712b9fb32af15197.png!/fwfh/750x750" alt="facebook" loading="lazy" itemprop="image"></a>
+            </li>
+            
+            
+          </ul>
+          <div class="copyright">
+            Copyright © 2024 Taizhou Jetgoal Industrial Co., Ltd.  All Rights Reserved<a href="/sitemap.xml" rel="noopener" _mstmutation="1">Sitemap, </a><a href="/top-blog/" rel="noopener" _mstmutation="1"> TOP BLOG </a><a href="/top-search/" navitem="1" target="_self" _mstmutation="1">Top Search</a>
+          <a href="/top-topic/"> Top Topic </a>
+</div>
+        </nav>
+      </div>
+      <style>
+        .section-footer-wrap-block.section-block-demo29-footer {
+          background-repeat: no-repeat;
+          background-size: cover;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer {
+          background-repeat: no-repeat;
+          background-size: cover;
+          padding: 20px 0 0 0;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer .foot-items {
+          padding-bottom: 20px;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer .foot-bar {
+          padding: 19px 0;
+          background-color: #1ab5c9;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer>.layout>.foot-items.d-flex.justify-content-between.flex-wrap>.foot-item {
+          line-height: 2;
+          font-size: 16px;
+          -webkit-box-flex: 0 0 33.33333333%;
+          -webkit-flex: 0 0 33.33333333%;
+          -ms-flex: 0 0 33.33333333%;
+          flex: 0 0 33.33333333%;
+          max-width: 33.33333333%;
+          width: 33.33333333%;
+          padding: 25px 2.5%;
+          float: left;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer>.layout>.foot-items.d-flex.justify-content-between.flex-wrap .copyright {
+          text-align: left;
+          font-size: 16px;
+          color: #fff;
+          margin-top: 0;
+          padding-top: 15px;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer>.layout>.foot-items.d-flex.justify-content-between.flex-wrap>.foot-item>.foot-title {
+          font-size: 16px;
+          font-family: Source Sans Pro;
+          position: relative;
+          margin-bottom: 1.5rem;
+          text-transform: uppercase;
+          letter-spacing: 1px;
+          font-weight: 700;
+          line-height: 1.5;
+          color: #fff;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer>.layout>.foot-items.d-flex.justify-content-between.flex-wrap>.foot-item>.contact-title {
+          font-size: 16px;
+          color: #fff;
+          font-weight: bold;
+          line-height: 2;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer>.layout>.foot-items.d-flex.justify-content-between.flex-wrap>.foot-item>.foot-nav>li>a:hover {
+          color: #fff;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer>.layout>.foot-items.d-flex.justify-content-between.flex-wrap>.foot-item>.foot-nav>li {
+          display: block;
+          position: relative;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer>.layout>.foot-items .foot-nav a i {
+          content: '';
+          display: block;
+          width: 0%;
+          height: 1px;
+          position: absolute;
+          right: 0%;
+          bottom: 0;
+          -webkit-transition: all .3s ease-in-out;
+          -o-transition: all .3s ease-in-out;
+          transition: all .3s ease-in-out;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer>.layout>.foot-items .foot-nav a:hover i {
+          width: 100%;
+          left: 0;
+          right: auto;
+          background-color: #fff;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer>.layout>.foot-items.d-flex.justify-content-between.flex-wrap>.foot-item>.foot-nav>li>a {
+          color: rgb(151, 151, 151);
+          padding: 5px 0;
+          text-transform: capitalize;
+          display: inline-block;
+          position: relative;
+          line-height: 1.5;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer>.layout>.foot-items.d-flex.justify-content-between.flex-wrap>.foot-item>.foot-contacts>li>.foot-val {
+          background-color: rgba(0, 0, 0, 0);
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer>.layout>.foot-items.d-flex.justify-content-between.flex-wrap>.foot-item>.foot-contacts>li {
+          color: rgb(151, 151, 151);
+          padding-left: 0;
+          display: block;
+          padding: 5px 0;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer>.layout>.foot-items.d-flex.justify-content-between.flex-wrap>.foot-item>.foot-contacts>li>.foot-val>a {
+          color: rgb(151, 151, 151);
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer .foot-sns li {
+          display: inline-block;
+          padding: 0 15px 15px 0;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer .foot-sns li a {
+          display: inline-block;
+          line-height: 10px;
+          border: 2px solid rgba(255, 255, 255, .8);
+          padding: 12px;
+          border-radius: 50%;
+          -moz-transition: all .3s ease;
+          -webkit-transition: all .3s ease;
+          -ms-transition: all .3s ease;
+          -o-transition: all .3s ease;
+          transition: all .3s ease;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer .foot-sns li img {
+          width: auto;
+          max-height: 18px;
+          vertical-align: middle;
+        }
+
+        .section-footer-wrap-block.section-block-demo29-footer .foot-sns li a:hover {
+          background-color: #1ab5c9;
+          border-color: #1ab5c9;
+          -webkit-transform: rotate(45deg);
+          -ms-transform: rotate(45deg);
+          -o-transform: rotate(45deg);
+          transform: rotate(45deg);
+        }
+
+        @media only screen and (max-width: 768px) {
+          .section-footer-wrap-block.section-block-demo29-footer>.layout>.foot-items.d-flex.justify-content-between.flex-wrap>.foot-item {
+            -webkit-box-flex: 0 0 100%;
+            -webkit-flex: 0 0 100%;
+            -ms-flex: 0 0 100%;
+            flex: 0 0 100%;
+            max-width: 100%;
+            width: 100%;
+          }
+        }
+      </style>
+    </div>
+    
+    <script>
+    </script>
+    
+  <style id="footer-inner-style"></style></footer><style id="footer_copyright_resource_css">
+.copyright_resource_nav{position:relative;display:inline}
+.copyright_resource_nav ul{position:absolute;left:calc(100% - 5px);bottom:-12px;background-color:#fff;border-radius:6px;width:max-content;padding:7px 0;margin:0;list-style:none;box-shadow:0 0 15px rgba(0,0,0,.1);transform:scaleX(0);opacity:0;pointer-events:none;transform-origin:left bottom;transition:all .35s ease;z-index:99}
+.copyright_resource_nav ul li{padding:5px 10px;text-align:left}
+.copyright_resource_nav:hover ul{transform:scaleX(1);opacity:1;pointer-events:auto}
+.copyright_resource_nav>span{position:relative;padding:8px 15px 8px 4px;cursor:pointer}
+.copyright_resource_nav>span::after{content:"";width:0;height:1px;position:absolute;bottom:8px;left:0;background-color:currentColor;transition:all .35s ease}
+.copyright_resource_nav:hover>span::after{width:calc(100% - 15px)}
+.copyright_resource_nav ul.copyright_resource_nav_items li a{position:relative;color:#333;font-size:.9em;white-space:nowrap;text-decoration:none;transition:all .35s ease}
+.copyright_resource_nav ul.copyright_resource_nav_items li a::after{content:"";width:0;height:1px;background-color:currentColor;position:absolute;bottom:0;left:0;transition:all .35s ease}
+.copyright_resource_nav ul.copyright_resource_nav_items li:hover a{color:var(--bs-theme-color)}
+.copyright_resource_nav ul.copyright_resource_nav_items li:hover a::after{width:100%}
+</style>
+<script id="footer_copyright_resource_js">
+document.addEventListener("DOMContentLoaded", function () {
+            if(!document.body.hasAttribute('unevents')) return;
+            var footer = document.querySelector("footer");
+            if (!footer) return;
+            var copyright = footer.querySelector(".copyright");
+            if (!copyright) return;
+            if (!copyright.querySelector("a")) return;
+            if (copyright.querySelector(".copyright_resource_nav")) {
+                copyright.querySelector(".copyright_resource_nav").remove();
+            }
+            var allLinks = copyright.querySelectorAll(
+                "a[href*='/top-blog'], a[href*='/top-search'], a[href*='/hot-products'], " +
+                "a[href*='/top-topic'], a[href*='/top-application'], a[href*='/global-service']"
+            );
+            if (allLinks.length === 0) return;
+            let lang = document.documentElement.getAttribute('lang');
+            let resourceText = "Resource";
+            if (lang === 'zh') {
+                resourceText = '资源';
+            } else if (lang === 'es') {
+                resourceText = 'Recursos';
+            } else if (lang === 'ru') {
+                resourceText = 'Ресурсы';
+            } else if (lang === 'ja') {
+                resourceText = 'リソース';
+            }
+            let html = '<div class="copyright_resource_nav"><span>' + resourceText + '<\/span><ul class="copyright_resource_nav_items">';
+            allLinks.forEach(function (item) {
+                html += '<li><a href="' + item.href + '">' + item.innerHTML + '<\/a><\/li>';
+                item.remove();
+            });
+            html += '<\/ul><\/div>';
+            var sitemapLink = copyright.querySelector("a[href*='/sitemap.xml']");
+            if (sitemapLink) {
+                sitemapLink.parentNode.insertAdjacentHTML("beforeend", html);
+            } else {
+                copyright.insertAdjacentHTML("beforeend", html);
+            }
+        });
+</script>
+<!-- ind_code_rep_foot_start -->
+ 
+<!-- ind_code_rep_foot_end -->
+
+<script src="https://ecdn6.globalso.com/public/customerVisit.min.js?glv=1793889360"></script>
+</body>
+
+<!-- Cache file was created on 2026-11-05 22:36:45 -->
+</html>

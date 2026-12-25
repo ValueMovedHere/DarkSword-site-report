@@ -1,0 +1,65 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "99re.me"
+        },
+        "page": {
+          "url": "99re.me"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "99re.me",
+        "apexDomain": "99re.me",
+        "time": "2026-12-07T13:44:12.394Z",
+        "uuid": "01a250bf-3ec5-7056-9b47-a80f3b0b7744",
+        "url": "http://99re.me/"
+      },
+      "stats": {
+        "uniqIPs": 16,
+        "uniqCountries": 9,
+        "dataLength": 6190405,
+        "encodedDataLength": 4355898,
+        "requests": 83
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "170.178.180.235",
+        "apexDomainAgeDays": 2991,
+        "mimeType": "text/html",
+        "title": "久久热视频/这里只有精品",
+        "url": "https://99re.me/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 29,
+        "ptr": "slot5.whateverwhen.com",
+        "domainAgeDays": 2991,
+        "tlsValidFrom": "2026-11-07T15:22:24.000Z",
+        "domain": "99re.me",
+        "apexDomain": "99re.me",
+        "asnname": "SHARKTECH - Sharktech, US",
+        "asn": "AS46844",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a250bf-3ec5-7056-9b47-a80f3b0b7744",
+      "_score": null,
+      "sort": [
+        1796651052394,
+        "01a250bf-3ec5-7056-9b47-a80f3b0b7744"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a250bf-3ec5-7056-9b47-a80f3b0b7744/",
+      "screenshot": "https://urlscan.io/screenshots/01a250bf-3ec5-7056-9b47-a80f3b0b7744.png"
+    }
+  ],
+  "total": 1,
+  "took": 9,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

@@ -1,0 +1,27 @@
+{
+ "collected_start_utc": "2026-12-25T16:02:44.000315Z",
+ "internetdb": {
+  "http_status": 200,
+  "body": {
+   "cpes": [
+    "cpe:/a:f5:nginx"
+   ],
+   "hostnames": [
+    "ec2-95-40-1-80.ap-east-1.compute.amazonaws.com"
+   ],
+   "ip": "95.40.1.80",
+   "ports": [
+    80
+   ],
+   "tags": [
+    "cloud"
+   ],
+   "vulns": []
+  }
+ },
+ "hackertarget_reverseip": {
+  "http_status": 200,
+  "body": "API count exceeded - Increase Quota with Membership"
+ },
+ "collected_end_utc": "2026-12-25T16:02:49.241655Z"
+}

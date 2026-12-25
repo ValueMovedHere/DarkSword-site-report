@@ -1,0 +1,4 @@
+# queried_at_utc=2026-12-25T15:52:36Z cmd=whois -h whois.cymru.com " -v 8.218.208.240" rc=0 duration_ms=793
+AS      | IP               | BGP Prefix          | CC | Registry | Allocated  | AS Name
+45102   | 8.218.208.240    | 8.218.128.0/17      | SG | apnic    | 1992-12-01 | ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN
+

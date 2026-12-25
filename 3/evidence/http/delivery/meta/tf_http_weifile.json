@@ -1,0 +1,225 @@
+{
+  "obs_id": "tf_http_weifile",
+  "phase": "delivery",
+  "timestamp_utc": "2026-12-25T16:02:29Z",
+  "request": {
+    "method": "GET",
+    "url": "http://tf.dzhkfz.cn/channel/O.E.KI/weifile/weifile.html",
+    "follow_redirects": true,
+    "user_agent_profile": "iphone_18_7",
+    "referer": null,
+    "notes": "plain HTTP endpoint behaviour test"
+  },
+  "hops": [
+    {
+      "hop": 0,
+      "timestamp_utc_start": "2026-12-25T16:02:29Z",
+      "timestamp_utc_end": "2026-12-25T16:02:29Z",
+      "request_url": "http://tf.dzhkfz.cn/channel/O.E.KI/weifile/weifile.html",
+      "method": "GET",
+      "status": 200,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers_file": "3/evidence/http/delivery/headers/tf_http_weifile.hdr",
+      "headers": {
+        "server": [
+          "ESA"
+        ],
+        "content-type": [
+          "text/html"
+        ],
+        "transfer-encoding": [
+          "chunked"
+        ],
+        "connection": [
+          "keep-alive"
+        ],
+        "set-cookie": [
+          "acw_tc=a3b54ebb17982145498724546d45795313b7335304473f5762643d84f2;path=/;HttpOnly;Max-Age=3600",
+          "cdn_sec_tc=a3b54ebb17982145498724546d45795313b7335304473f5762643d84f2;path=/;HttpOnly;Max-Age=3600"
+        ],
+        "content-encoding": [
+          "gzip"
+        ],
+        "date": [
+          "Fri, 25 Dec 2026 16:02:29 GMT"
+        ],
+        "etag": [
+          "W/\"6aec40b8-a3b\""
+        ],
+        "last-modified": [
+          "Thu, 05 Nov 2026 08:39:20 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "via": [
+          "ens-cache26.l2sg8[3,0,DP], ens-cache12.l2hk12[36,0,DP], ens-cache13.hk24[38,0,DP], ens-cache13.hk24[43,0]"
+        ],
+        "x-site-cache-status": [
+          "DYNAMIC"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "access-control-allow-methods": [
+          "*"
+        ],
+        "access-control-allow-headers": [
+          "*"
+        ],
+        "timing-allow-origin": [
+          "*"
+        ],
+        "eagleid": [
+          "a3b54ebb17982145498724546d"
+        ]
+      },
+      "http_version": "1.1",
+      "remote_ip": "163.181.78.189",
+      "remote_port": "80",
+      "ssl_verify_result": "0",
+      "wire_size_download": "1069",
+      "body_wire_or_tmp_size": 2619,
+      "body_size": 2619,
+      "body_sha256": "cbd2c4cd48e0f1ed78b598274ffcf82884886d160a6b1c8d7fecb1861ffd6182",
+      "content_type": "text/html",
+      "location": null,
+      "etag": "W/\"6aec40b8-a3b\"",
+      "last_modified": "Thu, 05 Nov 2026 08:39:20 GMT",
+      "server": "ESA",
+      "via": "ens-cache26.l2sg8[3,0,DP], ens-cache12.l2hk12[36,0,DP], ens-cache13.hk24[38,0,DP], ens-cache13.hk24[43,0]",
+      "set_cookie": [
+        "acw_tc=a3b54ebb17982145498724546d45795313b7335304473f5762643d84f2;path=/;HttpOnly;Max-Age=3600",
+        "cdn_sec_tc=a3b54ebb17982145498724546d45795313b7335304473f5762643d84f2;path=/;HttpOnly;Max-Age=3600"
+      ],
+      "curl": {
+        "curl_rc": 0,
+        "curl_stderr": "",
+        "elapsed_s": 0.476,
+        "method": "GET",
+        "sent_headers": {
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+          "Accept-Language": "en-US,en;q=0.9",
+          "Accept-Encoding": "gzip, deflate, br",
+          "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+        }
+      },
+      "body_file": "3/evidence/http/delivery/chain/tf_http_weifile.html",
+      "body_saved": true,
+      "body_name": "tf_http_weifile.html"
+    }
+  ],
+  "final": {
+    "hop": 0,
+    "timestamp_utc_start": "2026-12-25T16:02:29Z",
+    "timestamp_utc_end": "2026-12-25T16:02:29Z",
+    "request_url": "http://tf.dzhkfz.cn/channel/O.E.KI/weifile/weifile.html",
+    "method": "GET",
+    "status": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "headers_file": "3/evidence/http/delivery/headers/tf_http_weifile.hdr",
+    "headers": {
+      "server": [
+        "ESA"
+      ],
+      "content-type": [
+        "text/html"
+      ],
+      "transfer-encoding": [
+        "chunked"
+      ],
+      "connection": [
+        "keep-alive"
+      ],
+      "set-cookie": [
+        "acw_tc=a3b54ebb17982145498724546d45795313b7335304473f5762643d84f2;path=/;HttpOnly;Max-Age=3600",
+        "cdn_sec_tc=a3b54ebb17982145498724546d45795313b7335304473f5762643d84f2;path=/;HttpOnly;Max-Age=3600"
+      ],
+      "content-encoding": [
+        "gzip"
+      ],
+      "date": [
+        "Fri, 25 Dec 2026 16:02:29 GMT"
+      ],
+      "etag": [
+        "W/\"6aec40b8-a3b\""
+      ],
+      "last-modified": [
+        "Thu, 05 Nov 2026 08:39:20 GMT"
+      ],
+      "vary": [
+        "Accept-Encoding"
+      ],
+      "via": [
+        "ens-cache26.l2sg8[3,0,DP], ens-cache12.l2hk12[36,0,DP], ens-cache13.hk24[38,0,DP], ens-cache13.hk24[43,0]"
+      ],
+      "x-site-cache-status": [
+        "DYNAMIC"
+      ],
+      "strict-transport-security": [
+        "max-age=31536000"
+      ],
+      "cache-control": [
+        "no-cache"
+      ],
+      "access-control-allow-origin": [
+        "*"
+      ],
+      "access-control-allow-methods": [
+        "*"
+      ],
+      "access-control-allow-headers": [
+        "*"
+      ],
+      "timing-allow-origin": [
+        "*"
+      ],
+      "eagleid": [
+        "a3b54ebb17982145498724546d"
+      ]
+    },
+    "http_version": "1.1",
+    "remote_ip": "163.181.78.189",
+    "remote_port": "80",
+    "ssl_verify_result": "0",
+    "wire_size_download": "1069",
+    "body_wire_or_tmp_size": 2619,
+    "body_size": 2619,
+    "body_sha256": "cbd2c4cd48e0f1ed78b598274ffcf82884886d160a6b1c8d7fecb1861ffd6182",
+    "content_type": "text/html",
+    "location": null,
+    "etag": "W/\"6aec40b8-a3b\"",
+    "last_modified": "Thu, 05 Nov 2026 08:39:20 GMT",
+    "server": "ESA",
+    "via": "ens-cache26.l2sg8[3,0,DP], ens-cache12.l2hk12[36,0,DP], ens-cache13.hk24[38,0,DP], ens-cache13.hk24[43,0]",
+    "set_cookie": [
+      "acw_tc=a3b54ebb17982145498724546d45795313b7335304473f5762643d84f2;path=/;HttpOnly;Max-Age=3600",
+      "cdn_sec_tc=a3b54ebb17982145498724546d45795313b7335304473f5762643d84f2;path=/;HttpOnly;Max-Age=3600"
+    ],
+    "curl": {
+      "curl_rc": 0,
+      "curl_stderr": "",
+      "elapsed_s": 0.476,
+      "method": "GET",
+      "sent_headers": {
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Encoding": "gzip, deflate, br",
+        "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+      }
+    },
+    "body_file": "3/evidence/http/delivery/chain/tf_http_weifile.html",
+    "body_saved": true,
+    "body_name": "tf_http_weifile.html"
+  },
+  "redirect_chain": [
+    "http://tf.dzhkfz.cn/channel/O.E.KI/weifile/weifile.html"
+  ],
+  "final_url": "http://tf.dzhkfz.cn/channel/O.E.KI/weifile/weifile.html"
+}

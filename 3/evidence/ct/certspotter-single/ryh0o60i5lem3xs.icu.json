@@ -1,0 +1,42 @@
+[
+	{
+		"id": "17936968828",
+		"tbs_sha256": "16a7127edfad43eb94df70f4aa88c30facc4570d5a8e835f977759886f364b86",
+		"cert_sha256": "25bd693555996dce6b714ae0f944681bdc49a89e13fc19dcb357b2e6f3e19e7f",
+		"dns_names": [
+			"37ole7no82xtgse.icu",
+			"ryh0o60i5lem3xs.icu"
+		],
+		"pubkey_sha256": "6a1953c8b319c8ded36efc666d6dd2701c244a61bf5505dc312f15fbee03777b",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-10-23T05:21:33Z",
+		"not_after": "2027-01-21T05:21:32Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "19179085011",
+		"tbs_sha256": "fd4e08aabde2ddda795ba051602687e4fc1d31c5cf52a5034525f09fd9c06f1d",
+		"cert_sha256": "49b6e878a5629ace10e5ba1f49ed35d80c2c5c924b207d6828e88d4d9f1360cf",
+		"dns_names": [
+			"37ole7no82xtgse.icu",
+			"ryh0o60i5lem3xs.icu"
+		],
+		"pubkey_sha256": "e57d8494a4c85210ec2e10f1fecde0e6a316673bcf052b620ace7dc1305bf734",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-22T16:05:50Z",
+		"not_after": "2027-03-22T16:05:49Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

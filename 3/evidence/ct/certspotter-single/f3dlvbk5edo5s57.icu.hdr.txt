@@ -1,0 +1,12 @@
+HTTP/2 200 
+access-control-allow-origin: *
+cache-control: public, max-age=14400, must-revalidate
+content-type: application/json
+link: <https://api.certspotter.com/issuances?after=18846305139&domain=f3dlvbk5edo5s57.icu&expand=dns_names&expand=issuer&include_subdomains=false>; rel="next"; results="false"
+server: sslmatehttpd
+vary: Authorization
+x-content-type-options: nosniff
+x-ratelimit-limit: 100
+x-ratelimit-remaining: 60
+date: Fri, 25 Dec 2026 15:58:41 GMT
+

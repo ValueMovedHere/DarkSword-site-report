@@ -1,0 +1,34 @@
+=== PHASE delivery start 2026-12-25T15:50:38Z
+tf_root: 200 final=https://tf.dzhkfz.cn/ size=917 ct=text/html
+tf_weifile: 200 size=2619 sha=cbd2c4cd48e0f1ed78b598274ffcf82884886d160a6b1c8d7fecb1861ffd6182 etag=W/"6aec40b8-a3b" lastmod=Thu, 05 Nov 2026 08:39:20 GMT
+tf_frame: 200 size=3186 sha=62fd9708c4d651de502ac7aa2524d66bfe83ec081e60b6382343b38f6aeeb5d5 etag=W/"6ab63509-c72" lastmod=Fri, 25 Sep 2026 08:47:05 GMT
+tf_frame_c: 200 size=3186 sha=62fd9708c4d651de502ac7aa2524d66bfe83ec081e60b6382343b38f6aeeb5d5 etag=W/"6ab63509-c72" lastmod=Fri, 25 Sep 2026 08:47:05 GMT
+tf_rce_loader_head: 200 len=None etag=W/"6acfb5b7-3d52" lastmod=Wed, 14 Oct 2026 17:02:47 GMT
+tf_rce_loader_get: 200 size=15698 sha=ef401bdb3c1164e1b30e3e6754a05e7d2f77deee256c209803086a34ac851b49 etag=W/"6acfb5b7-3d52"
+tf_pe_worker_head: 200 len=None etag=W/"6b2ba6ab-d68db" lastmod=Wed, 23 Dec 2026 10:47:07 GMT
+tf_pe_worker_get: 200 size=878811 sha=ba3ff8722274748ab8bf6fdaa0bcb8efbe75c0b862099bd11f89c0e3b59f746a etag=W/"6b2ba6ab-d68db"
+tf_hit_bare: 200 ct=image/gif size=42 set-cookie=['acw_tc=a3b54e9b17982138498504996d6b51ef928e190edb085a76b679ec4cb1;path=/;HttpOnly;Max-Age=3600', 'cdn_sec_tc=a3b54e9b17982138498504996d6b51ef928e190edb085a76b679ec4cb1;path=/;HttpOnly;Max-Age=3600']
+tf_hit_options: 200 allow=None
+tf_log_html: 404 ct=text/html size=138 sha=301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f server=ESA
+tf_index_js: 404 ct=text/html size=138 sha=301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f server=ESA
+tf_wrong_channel: 200 ct=text/html size=2619 sha=cbd2c4cd48e0f1ed78b598274ffcf82884886d160a6b1c8d7fecb1861ffd6182 server=ESA
+tf_unknown_path: 404 ct=text/html size=138 sha=301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f server=ESA
+tf_missing_asset: 404 ct=text/html size=138 sha=301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f server=ESA
+tf_http_root: 200 hops=1 final=http://tf.dzhkfz.cn/
+ttfs_root: 200 final=https://ttfs.wtyubz.top/ size=917 ct=text/html
+ttfs_weifile: 200 size=2619 sha=cbd2c4cd48e0f1ed78b598274ffcf82884886d160a6b1c8d7fecb1861ffd6182 etag=W/"6aec40b8-a3b" lastmod=Thu, 05 Nov 2026 08:39:20 GMT
+ttfs_frame: 200 size=3186 sha=62fd9708c4d651de502ac7aa2524d66bfe83ec081e60b6382343b38f6aeeb5d5 etag=W/"6ab63509-c72" lastmod=Fri, 25 Sep 2026 08:47:05 GMT
+ttfs_frame_c: 200 size=3186 sha=62fd9708c4d651de502ac7aa2524d66bfe83ec081e60b6382343b38f6aeeb5d5 etag=W/"6ab63509-c72" lastmod=Fri, 25 Sep 2026 08:47:05 GMT
+ttfs_rce_loader_head: 200 len=5169 etag=W/"6acfb5b7-3d52" lastmod=Wed, 14 Oct 2026 17:02:47 GMT
+ttfs_rce_loader_get: 200 size=15698 sha=ef401bdb3c1164e1b30e3e6754a05e7d2f77deee256c209803086a34ac851b49 etag=W/"6acfb5b7-3d52"
+ttfs_pe_worker_head: 200 len=None etag=W/"6b2ba6ab-d68db" lastmod=Wed, 23 Dec 2026 10:47:07 GMT
+ttfs_pe_worker_get: 200 size=878811 sha=ba3ff8722274748ab8bf6fdaa0bcb8efbe75c0b862099bd11f89c0e3b59f746a etag=W/"6b2ba6ab-d68db"
+ttfs_hit_bare: 200 ct=image/gif size=42 set-cookie=['acw_tc=a3b54e9b17982138720025615dcb916797b8a80a684ee5cf9d44ff1a29;path=/;HttpOnly;Max-Age=3600', 'cdn_sec_tc=a3b54e9b17982138720025615dcb916797b8a80a684ee5cf9d44ff1a29;path=/;HttpOnly;Max-Age=3600']
+ttfs_hit_options: 200 allow=None
+ttfs_log_html: 404 ct=text/html size=138 sha=301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f server=ESA
+ttfs_index_js: 404 ct=text/html size=138 sha=301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f server=ESA
+ttfs_wrong_channel: 200 ct=text/html size=2619 sha=cbd2c4cd48e0f1ed78b598274ffcf82884886d160a6b1c8d7fecb1861ffd6182 server=ESA
+ttfs_unknown_path: 404 ct=text/html size=138 sha=301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f server=ESA
+ttfs_missing_asset: 404 ct=text/html size=138 sha=301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f server=ESA
+ttfs_http_root: 200 hops=1 final=http://ttfs.wtyubz.top/
+=== PHASE delivery done 2026-12-25T15:51:21Z

@@ -1,0 +1,2670 @@
+===== 2026-12-25T16:06:57Z | _domainkey.coinexbig.com TXT | @1.1.1.1 =====
+id 2089
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.coinexbig.com. IN TXT
+;ANSWER
+;AUTHORITY
+coinexbig.com. 1800 IN SOA hassan.ns.cloudflare.com. dns.cloudflare.com. 2422973845 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:06:58Z | _mta-sts.coinexbig.com TXT | @1.1.1.1 =====
+id 21699
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.coinexbig.com. IN TXT
+;ANSWER
+;AUTHORITY
+coinexbig.com. 1800 IN SOA hassan.ns.cloudflare.com. dns.cloudflare.com. 2422973845 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:06:59Z | mta-sts.coinexbig.com A | @1.1.1.1 =====
+id 3714
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.coinexbig.com. IN A
+;ANSWER
+;AUTHORITY
+coinexbig.com. 1800 IN SOA hassan.ns.cloudflare.com. dns.cloudflare.com. 2422973845 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:07:00Z | mail.coinexbig.com A | @1.1.1.1 =====
+id 20730
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.coinexbig.com. IN A
+;ANSWER
+;AUTHORITY
+coinexbig.com. 1800 IN SOA hassan.ns.cloudflare.com. dns.cloudflare.com. 2422973845 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:07:02Z | default._domainkey.coinexbig.com TXT | @1.1.1.1 =====
+id 13605
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.coinexbig.com. IN TXT
+;ANSWER
+;AUTHORITY
+coinexbig.com. 1800 IN SOA hassan.ns.cloudflare.com. dns.cloudflare.com. 2422973845 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:07:03Z | google._domainkey.coinexbig.com TXT | @1.1.1.1 =====
+id 17908
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.coinexbig.com. IN TXT
+;ANSWER
+;AUTHORITY
+coinexbig.com. 1800 IN SOA hassan.ns.cloudflare.com. dns.cloudflare.com. 2422973845 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:07:04Z | mail._domainkey.coinexbig.com TXT | @1.1.1.1 =====
+id 53958
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.coinexbig.com. IN TXT
+;ANSWER
+;AUTHORITY
+coinexbig.com. 1800 IN SOA hassan.ns.cloudflare.com. dns.cloudflare.com. 2422973845 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:07:05Z | selector1._domainkey.coinexbig.com TXT | @1.1.1.1 =====
+id 34731
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.coinexbig.com. IN TXT
+;ANSWER
+;AUTHORITY
+coinexbig.com. 1800 IN SOA hassan.ns.cloudflare.com. dns.cloudflare.com. 2422973845 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:07:06Z | selector2._domainkey.coinexbig.com TXT | @1.1.1.1 =====
+id 62417
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.coinexbig.com. IN TXT
+;ANSWER
+;AUTHORITY
+coinexbig.com. 1800 IN SOA hassan.ns.cloudflare.com. dns.cloudflare.com. 2422973845 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:07:07Z | k1._domainkey.coinexbig.com TXT | @1.1.1.1 =====
+id 57724
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.coinexbig.com. IN TXT
+;ANSWER
+;AUTHORITY
+coinexbig.com. 1800 IN SOA hassan.ns.cloudflare.com. dns.cloudflare.com. 2422973845 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:07:08Z | s1._domainkey.coinexbig.com TXT | @1.1.1.1 =====
+id 43032
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.coinexbig.com. IN TXT
+;ANSWER
+;AUTHORITY
+coinexbig.com. 1800 IN SOA hassan.ns.cloudflare.com. dns.cloudflare.com. 2422973845 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:07:09Z | dkim._domainkey.coinexbig.com TXT | @1.1.1.1 =====
+id 54915
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.coinexbig.com. IN TXT
+;ANSWER
+;AUTHORITY
+coinexbig.com. 1800 IN SOA hassan.ns.cloudflare.com. dns.cloudflare.com. 2422973845 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:07:10Z | _domainkey.dzhkfz.cn TXT | @1.1.1.1 =====
+id 598
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.dzhkfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+dzhkfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:11Z | _mta-sts.dzhkfz.cn TXT | @1.1.1.1 =====
+id 23824
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.dzhkfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+dzhkfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:12Z | mta-sts.dzhkfz.cn A | @1.1.1.1 =====
+id 32698
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.dzhkfz.cn. IN A
+;ANSWER
+;AUTHORITY
+dzhkfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:13Z | mail.dzhkfz.cn A | @1.1.1.1 =====
+id 65447
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.dzhkfz.cn. IN A
+;ANSWER
+;AUTHORITY
+dzhkfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:14Z | default._domainkey.dzhkfz.cn TXT | @1.1.1.1 =====
+id 51467
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.dzhkfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+dzhkfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:15Z | google._domainkey.dzhkfz.cn TXT | @1.1.1.1 =====
+id 47188
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.dzhkfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+dzhkfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:16Z | mail._domainkey.dzhkfz.cn TXT | @1.1.1.1 =====
+id 37024
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.dzhkfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+dzhkfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:17Z | selector1._domainkey.dzhkfz.cn TXT | @1.1.1.1 =====
+id 15379
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.dzhkfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+dzhkfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:18Z | selector2._domainkey.dzhkfz.cn TXT | @1.1.1.1 =====
+id 21886
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.dzhkfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+dzhkfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:19Z | k1._domainkey.dzhkfz.cn TXT | @1.1.1.1 =====
+id 35685
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.dzhkfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+dzhkfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:20Z | s1._domainkey.dzhkfz.cn TXT | @1.1.1.1 =====
+id 45863
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.dzhkfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+dzhkfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:21Z | dkim._domainkey.dzhkfz.cn TXT | @1.1.1.1 =====
+id 64951
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.dzhkfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+dzhkfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:23Z | _domainkey.hsykfz.cn TXT | @1.1.1.1 =====
+id 58731
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.hsykfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+hsykfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:24Z | _mta-sts.hsykfz.cn TXT | @1.1.1.1 =====
+id 147
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.hsykfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+hsykfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:25Z | mta-sts.hsykfz.cn A | @1.1.1.1 =====
+id 1536
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.hsykfz.cn. IN A
+;ANSWER
+;AUTHORITY
+hsykfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:26Z | mail.hsykfz.cn A | @1.1.1.1 =====
+id 9328
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.hsykfz.cn. IN A
+;ANSWER
+;AUTHORITY
+hsykfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:27Z | default._domainkey.hsykfz.cn TXT | @1.1.1.1 =====
+id 1167
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.hsykfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+hsykfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:28Z | google._domainkey.hsykfz.cn TXT | @1.1.1.1 =====
+id 38355
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.hsykfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+hsykfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:29Z | mail._domainkey.hsykfz.cn TXT | @1.1.1.1 =====
+id 17267
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.hsykfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+hsykfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:30Z | selector1._domainkey.hsykfz.cn TXT | @1.1.1.1 =====
+id 3576
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.hsykfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+hsykfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:32Z | selector2._domainkey.hsykfz.cn TXT | @1.1.1.1 =====
+id 16169
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.hsykfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+hsykfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:32Z | k1._domainkey.hsykfz.cn TXT | @1.1.1.1 =====
+id 4178
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.hsykfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+hsykfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:34Z | s1._domainkey.hsykfz.cn TXT | @1.1.1.1 =====
+id 42876
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.hsykfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+hsykfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:35Z | dkim._domainkey.hsykfz.cn TXT | @1.1.1.1 =====
+id 41954
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.hsykfz.cn. IN TXT
+;ANSWER
+;AUTHORITY
+hsykfz.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:36Z | _domainkey.shebvb.cn TXT | @1.1.1.1 =====
+id 33180
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.shebvb.cn. IN TXT
+;ANSWER
+;AUTHORITY
+shebvb.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:37Z | _mta-sts.shebvb.cn TXT | @1.1.1.1 =====
+id 55723
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.shebvb.cn. IN TXT
+;ANSWER
+;AUTHORITY
+shebvb.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:38Z | mta-sts.shebvb.cn A | @1.1.1.1 =====
+id 20271
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.shebvb.cn. IN A
+;ANSWER
+;AUTHORITY
+shebvb.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:39Z | mail.shebvb.cn A | @1.1.1.1 =====
+id 51976
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.shebvb.cn. IN A
+;ANSWER
+;AUTHORITY
+shebvb.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:40Z | default._domainkey.shebvb.cn TXT | @1.1.1.1 =====
+id 50007
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.shebvb.cn. IN TXT
+;ANSWER
+;AUTHORITY
+shebvb.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:41Z | google._domainkey.shebvb.cn TXT | @1.1.1.1 =====
+id 25522
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.shebvb.cn. IN TXT
+;ANSWER
+;AUTHORITY
+shebvb.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:42Z | mail._domainkey.shebvb.cn TXT | @1.1.1.1 =====
+id 8398
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.shebvb.cn. IN TXT
+;ANSWER
+;AUTHORITY
+shebvb.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:43Z | selector1._domainkey.shebvb.cn TXT | @1.1.1.1 =====
+id 30789
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.shebvb.cn. IN TXT
+;ANSWER
+;AUTHORITY
+shebvb.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:44Z | selector2._domainkey.shebvb.cn TXT | @1.1.1.1 =====
+id 51753
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.shebvb.cn. IN TXT
+;ANSWER
+;AUTHORITY
+shebvb.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:45Z | k1._domainkey.shebvb.cn TXT | @1.1.1.1 =====
+id 56804
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.shebvb.cn. IN TXT
+;ANSWER
+;AUTHORITY
+shebvb.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:46Z | s1._domainkey.shebvb.cn TXT | @1.1.1.1 =====
+id 48203
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.shebvb.cn. IN TXT
+;ANSWER
+;AUTHORITY
+shebvb.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:47Z | dkim._domainkey.shebvb.cn TXT | @1.1.1.1 =====
+id 33735
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.shebvb.cn. IN TXT
+;ANSWER
+;AUTHORITY
+shebvb.cn. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:48Z | _domainkey.zxcmnbd.top TXT | @1.1.1.1 =====
+id 65223
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.zxcmnbd.top. IN TXT
+;ANSWER
+;AUTHORITY
+zxcmnbd.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:49Z | _mta-sts.zxcmnbd.top TXT | @1.1.1.1 =====
+id 25727
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.zxcmnbd.top. IN TXT
+;ANSWER
+;AUTHORITY
+zxcmnbd.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:50Z | mta-sts.zxcmnbd.top A | @1.1.1.1 =====
+id 26811
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.zxcmnbd.top. IN A
+;ANSWER
+;AUTHORITY
+zxcmnbd.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:51Z | mail.zxcmnbd.top A | @1.1.1.1 =====
+id 23346
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.zxcmnbd.top. IN A
+;ANSWER
+;AUTHORITY
+zxcmnbd.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:53Z | default._domainkey.zxcmnbd.top TXT | @1.1.1.1 =====
+id 16605
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.zxcmnbd.top. IN TXT
+;ANSWER
+;AUTHORITY
+zxcmnbd.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:54Z | google._domainkey.zxcmnbd.top TXT | @1.1.1.1 =====
+id 43591
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.zxcmnbd.top. IN TXT
+;ANSWER
+;AUTHORITY
+zxcmnbd.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:55Z | mail._domainkey.zxcmnbd.top TXT | @1.1.1.1 =====
+id 44904
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.zxcmnbd.top. IN TXT
+;ANSWER
+;AUTHORITY
+zxcmnbd.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:56Z | selector1._domainkey.zxcmnbd.top TXT | @1.1.1.1 =====
+id 59366
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.zxcmnbd.top. IN TXT
+;ANSWER
+;AUTHORITY
+zxcmnbd.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:57Z | selector2._domainkey.zxcmnbd.top TXT | @1.1.1.1 =====
+id 24594
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.zxcmnbd.top. IN TXT
+;ANSWER
+;AUTHORITY
+zxcmnbd.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:58Z | k1._domainkey.zxcmnbd.top TXT | @1.1.1.1 =====
+id 58056
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.zxcmnbd.top. IN TXT
+;ANSWER
+;AUTHORITY
+zxcmnbd.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:07:59Z | s1._domainkey.zxcmnbd.top TXT | @1.1.1.1 =====
+id 43815
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.zxcmnbd.top. IN TXT
+;ANSWER
+;AUTHORITY
+zxcmnbd.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:00Z | dkim._domainkey.zxcmnbd.top TXT | @1.1.1.1 =====
+id 51494
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.zxcmnbd.top. IN TXT
+;ANSWER
+;AUTHORITY
+zxcmnbd.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:01Z | _domainkey.wewrt.top TXT | @1.1.1.1 =====
+id 17726
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.wewrt.top. IN TXT
+;ANSWER
+;AUTHORITY
+wewrt.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:02Z | _mta-sts.wewrt.top TXT | @1.1.1.1 =====
+id 21921
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.wewrt.top. IN TXT
+;ANSWER
+;AUTHORITY
+wewrt.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:03Z | mta-sts.wewrt.top A | @1.1.1.1 =====
+id 63497
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.wewrt.top. IN A
+;ANSWER
+;AUTHORITY
+wewrt.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:04Z | mail.wewrt.top A | @1.1.1.1 =====
+id 39860
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.wewrt.top. IN A
+;ANSWER
+;AUTHORITY
+wewrt.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:05Z | default._domainkey.wewrt.top TXT | @1.1.1.1 =====
+id 26302
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.wewrt.top. IN TXT
+;ANSWER
+;AUTHORITY
+wewrt.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:06Z | google._domainkey.wewrt.top TXT | @1.1.1.1 =====
+id 29803
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.wewrt.top. IN TXT
+;ANSWER
+;AUTHORITY
+wewrt.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:07Z | mail._domainkey.wewrt.top TXT | @1.1.1.1 =====
+id 27075
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.wewrt.top. IN TXT
+;ANSWER
+;AUTHORITY
+wewrt.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:08Z | selector1._domainkey.wewrt.top TXT | @1.1.1.1 =====
+id 57129
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.wewrt.top. IN TXT
+;ANSWER
+;AUTHORITY
+wewrt.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:09Z | selector2._domainkey.wewrt.top TXT | @1.1.1.1 =====
+id 8297
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.wewrt.top. IN TXT
+;ANSWER
+;AUTHORITY
+wewrt.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:10Z | k1._domainkey.wewrt.top TXT | @1.1.1.1 =====
+id 23124
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.wewrt.top. IN TXT
+;ANSWER
+;AUTHORITY
+wewrt.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:11Z | s1._domainkey.wewrt.top TXT | @1.1.1.1 =====
+id 60668
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.wewrt.top. IN TXT
+;ANSWER
+;AUTHORITY
+wewrt.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:12Z | dkim._domainkey.wewrt.top TXT | @1.1.1.1 =====
+id 63372
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.wewrt.top. IN TXT
+;ANSWER
+;AUTHORITY
+wewrt.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:13Z | _domainkey.ajhsftee.top TXT | @1.1.1.1 =====
+id 9570
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.ajhsftee.top. IN TXT
+;ANSWER
+;AUTHORITY
+ajhsftee.top. 3600 IN SOA brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:15Z | _mta-sts.ajhsftee.top TXT | @1.1.1.1 =====
+id 17365
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.ajhsftee.top. IN TXT
+;ANSWER
+;AUTHORITY
+ajhsftee.top. 3600 IN SOA brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:16Z | mta-sts.ajhsftee.top A | @1.1.1.1 =====
+id 64185
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.ajhsftee.top. IN A
+;ANSWER
+;AUTHORITY
+ajhsftee.top. 3600 IN SOA brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:22Z | mail.ajhsftee.top A | @1.1.1.1 =====
+id 55369
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.ajhsftee.top. IN A
+;ANSWER
+;AUTHORITY
+ajhsftee.top. 3600 IN SOA brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:23Z | default._domainkey.ajhsftee.top TXT | @1.1.1.1 =====
+id 59876
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.ajhsftee.top. IN TXT
+;ANSWER
+;AUTHORITY
+ajhsftee.top. 3600 IN SOA brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:24Z | google._domainkey.ajhsftee.top TXT | @1.1.1.1 =====
+id 6943
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.ajhsftee.top. IN TXT
+;ANSWER
+;AUTHORITY
+ajhsftee.top. 3600 IN SOA brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:25Z | mail._domainkey.ajhsftee.top TXT | @1.1.1.1 =====
+id 9882
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.ajhsftee.top. IN TXT
+;ANSWER
+;AUTHORITY
+ajhsftee.top. 3600 IN SOA brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:26Z | selector1._domainkey.ajhsftee.top TXT | @1.1.1.1 =====
+id 40304
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.ajhsftee.top. IN TXT
+;ANSWER
+;AUTHORITY
+ajhsftee.top. 3600 IN SOA brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:27Z | selector2._domainkey.ajhsftee.top TXT | @1.1.1.1 =====
+id 34125
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.ajhsftee.top. IN TXT
+;ANSWER
+;AUTHORITY
+ajhsftee.top. 3600 IN SOA brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:28Z | k1._domainkey.ajhsftee.top TXT | @1.1.1.1 =====
+id 29279
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.ajhsftee.top. IN TXT
+;ANSWER
+;AUTHORITY
+ajhsftee.top. 3600 IN SOA brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:30Z | s1._domainkey.ajhsftee.top TXT | @1.1.1.1 =====
+id 48616
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.ajhsftee.top. IN TXT
+;ANSWER
+;AUTHORITY
+ajhsftee.top. 3600 IN SOA brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:31Z | dkim._domainkey.ajhsftee.top TXT | @1.1.1.1 =====
+id 59318
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.ajhsftee.top. IN TXT
+;ANSWER
+;AUTHORITY
+ajhsftee.top. 3600 IN SOA brooks-range.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:32Z | _domainkey.wtyubz.top TXT | @1.1.1.1 =====
+id 60483
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.wtyubz.top. IN TXT
+;ANSWER
+;AUTHORITY
+wtyubz.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:32Z | _mta-sts.wtyubz.top TXT | @1.1.1.1 =====
+id 14345
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.wtyubz.top. IN TXT
+;ANSWER
+;AUTHORITY
+wtyubz.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:34Z | mta-sts.wtyubz.top A | @1.1.1.1 =====
+id 9836
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.wtyubz.top. IN A
+;ANSWER
+;AUTHORITY
+wtyubz.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:35Z | mail.wtyubz.top A | @1.1.1.1 =====
+id 65011
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.wtyubz.top. IN A
+;ANSWER
+;AUTHORITY
+wtyubz.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:36Z | default._domainkey.wtyubz.top TXT | @1.1.1.1 =====
+id 128
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.wtyubz.top. IN TXT
+;ANSWER
+;AUTHORITY
+wtyubz.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:37Z | google._domainkey.wtyubz.top TXT | @1.1.1.1 =====
+id 44848
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.wtyubz.top. IN TXT
+;ANSWER
+;AUTHORITY
+wtyubz.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:38Z | mail._domainkey.wtyubz.top TXT | @1.1.1.1 =====
+id 259
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.wtyubz.top. IN TXT
+;ANSWER
+;AUTHORITY
+wtyubz.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:39Z | selector1._domainkey.wtyubz.top TXT | @1.1.1.1 =====
+id 49186
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.wtyubz.top. IN TXT
+;ANSWER
+;AUTHORITY
+wtyubz.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:40Z | selector2._domainkey.wtyubz.top TXT | @1.1.1.1 =====
+id 137
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.wtyubz.top. IN TXT
+;ANSWER
+;AUTHORITY
+wtyubz.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:41Z | k1._domainkey.wtyubz.top TXT | @1.1.1.1 =====
+id 23488
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.wtyubz.top. IN TXT
+;ANSWER
+;AUTHORITY
+wtyubz.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:42Z | s1._domainkey.wtyubz.top TXT | @1.1.1.1 =====
+id 45718
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.wtyubz.top. IN TXT
+;ANSWER
+;AUTHORITY
+wtyubz.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:44Z | dkim._domainkey.wtyubz.top TXT | @1.1.1.1 =====
+id 51490
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.wtyubz.top. IN TXT
+;ANSWER
+;AUTHORITY
+wtyubz.top. 3600 IN SOA aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300
+;ADDITIONAL
+===== 2026-12-25T16:08:45Z | _domainkey.kjd-ptd.com TXT | @1.1.1.1 =====
+id 7084
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.kjd-ptd.com. IN TXT
+;ANSWER
+;AUTHORITY
+kjd-ptd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:08:47Z | _mta-sts.kjd-ptd.com TXT | @1.1.1.1 =====
+id 5463
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.kjd-ptd.com. IN TXT
+;ANSWER
+;AUTHORITY
+kjd-ptd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:08:48Z | mta-sts.kjd-ptd.com A | @1.1.1.1 =====
+id 64252
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.kjd-ptd.com. IN A
+;ANSWER
+;AUTHORITY
+kjd-ptd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:08:49Z | mail.kjd-ptd.com A | @1.1.1.1 =====
+id 62570
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.kjd-ptd.com. IN A
+;ANSWER
+;AUTHORITY
+kjd-ptd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:08:50Z | default._domainkey.kjd-ptd.com TXT | @1.1.1.1 =====
+id 14888
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.kjd-ptd.com. IN TXT
+;ANSWER
+;AUTHORITY
+kjd-ptd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:08:51Z | google._domainkey.kjd-ptd.com TXT | @1.1.1.1 =====
+id 15497
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.kjd-ptd.com. IN TXT
+;ANSWER
+;AUTHORITY
+kjd-ptd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:08:52Z | mail._domainkey.kjd-ptd.com TXT | @1.1.1.1 =====
+id 5921
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.kjd-ptd.com. IN TXT
+;ANSWER
+;AUTHORITY
+kjd-ptd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:08:53Z | selector1._domainkey.kjd-ptd.com TXT | @1.1.1.1 =====
+id 21587
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.kjd-ptd.com. IN TXT
+;ANSWER
+;AUTHORITY
+kjd-ptd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:08:54Z | selector2._domainkey.kjd-ptd.com TXT | @1.1.1.1 =====
+id 55142
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.kjd-ptd.com. IN TXT
+;ANSWER
+;AUTHORITY
+kjd-ptd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:08:55Z | k1._domainkey.kjd-ptd.com TXT | @1.1.1.1 =====
+id 19256
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.kjd-ptd.com. IN TXT
+;ANSWER
+;AUTHORITY
+kjd-ptd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:08:56Z | s1._domainkey.kjd-ptd.com TXT | @1.1.1.1 =====
+id 1579
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.kjd-ptd.com. IN TXT
+;ANSWER
+;AUTHORITY
+kjd-ptd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:08:57Z | dkim._domainkey.kjd-ptd.com TXT | @1.1.1.1 =====
+id 31806
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.kjd-ptd.com. IN TXT
+;ANSWER
+;AUTHORITY
+kjd-ptd.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:08:58Z | _domainkey.37ole7no82xtgse.icu TXT | @1.1.1.1 =====
+id 35891
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.37ole7no82xtgse.icu. IN TXT
+;ANSWER
+;AUTHORITY
+37ole7no82xtgse.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:00Z | _mta-sts.37ole7no82xtgse.icu TXT | @1.1.1.1 =====
+id 29857
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.37ole7no82xtgse.icu. IN TXT
+;ANSWER
+;AUTHORITY
+37ole7no82xtgse.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:01Z | mta-sts.37ole7no82xtgse.icu A | @1.1.1.1 =====
+id 29608
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.37ole7no82xtgse.icu. IN A
+;ANSWER
+;AUTHORITY
+37ole7no82xtgse.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:02Z | mail.37ole7no82xtgse.icu A | @1.1.1.1 =====
+id 23701
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.37ole7no82xtgse.icu. IN A
+;ANSWER
+;AUTHORITY
+37ole7no82xtgse.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:03Z | default._domainkey.37ole7no82xtgse.icu TXT | @1.1.1.1 =====
+id 1944
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.37ole7no82xtgse.icu. IN TXT
+;ANSWER
+;AUTHORITY
+37ole7no82xtgse.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:04Z | google._domainkey.37ole7no82xtgse.icu TXT | @1.1.1.1 =====
+id 7778
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.37ole7no82xtgse.icu. IN TXT
+;ANSWER
+;AUTHORITY
+37ole7no82xtgse.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:05Z | mail._domainkey.37ole7no82xtgse.icu TXT | @1.1.1.1 =====
+id 9104
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.37ole7no82xtgse.icu. IN TXT
+;ANSWER
+;AUTHORITY
+37ole7no82xtgse.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:06Z | selector1._domainkey.37ole7no82xtgse.icu TXT | @1.1.1.1 =====
+id 13561
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.37ole7no82xtgse.icu. IN TXT
+;ANSWER
+;AUTHORITY
+37ole7no82xtgse.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:07Z | selector2._domainkey.37ole7no82xtgse.icu TXT | @1.1.1.1 =====
+id 17700
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.37ole7no82xtgse.icu. IN TXT
+;ANSWER
+;AUTHORITY
+37ole7no82xtgse.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:08Z | k1._domainkey.37ole7no82xtgse.icu TXT | @1.1.1.1 =====
+id 60230
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.37ole7no82xtgse.icu. IN TXT
+;ANSWER
+;AUTHORITY
+37ole7no82xtgse.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:09Z | s1._domainkey.37ole7no82xtgse.icu TXT | @1.1.1.1 =====
+id 52393
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.37ole7no82xtgse.icu. IN TXT
+;ANSWER
+;AUTHORITY
+37ole7no82xtgse.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:10Z | dkim._domainkey.37ole7no82xtgse.icu TXT | @1.1.1.1 =====
+id 32630
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.37ole7no82xtgse.icu. IN TXT
+;ANSWER
+;AUTHORITY
+37ole7no82xtgse.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:11Z | _domainkey.ryh0o60i5lem3xs.icu TXT | @1.1.1.1 =====
+id 44388
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.ryh0o60i5lem3xs.icu. IN TXT
+;ANSWER
+;AUTHORITY
+ryh0o60i5lem3xs.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:18Z | _mta-sts.ryh0o60i5lem3xs.icu TXT | @1.1.1.1 =====
+id 32576
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.ryh0o60i5lem3xs.icu. IN TXT
+;ANSWER
+;AUTHORITY
+ryh0o60i5lem3xs.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:19Z | mta-sts.ryh0o60i5lem3xs.icu A | @1.1.1.1 =====
+id 57234
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.ryh0o60i5lem3xs.icu. IN A
+;ANSWER
+;AUTHORITY
+ryh0o60i5lem3xs.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:20Z | mail.ryh0o60i5lem3xs.icu A | @1.1.1.1 =====
+id 13683
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.ryh0o60i5lem3xs.icu. IN A
+;ANSWER
+;AUTHORITY
+ryh0o60i5lem3xs.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:21Z | default._domainkey.ryh0o60i5lem3xs.icu TXT | @1.1.1.1 =====
+id 52415
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.ryh0o60i5lem3xs.icu. IN TXT
+;ANSWER
+;AUTHORITY
+ryh0o60i5lem3xs.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:22Z | google._domainkey.ryh0o60i5lem3xs.icu TXT | @1.1.1.1 =====
+id 32266
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.ryh0o60i5lem3xs.icu. IN TXT
+;ANSWER
+;AUTHORITY
+ryh0o60i5lem3xs.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:23Z | mail._domainkey.ryh0o60i5lem3xs.icu TXT | @1.1.1.1 =====
+id 35297
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.ryh0o60i5lem3xs.icu. IN TXT
+;ANSWER
+;AUTHORITY
+ryh0o60i5lem3xs.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:24Z | selector1._domainkey.ryh0o60i5lem3xs.icu TXT | @1.1.1.1 =====
+id 47735
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.ryh0o60i5lem3xs.icu. IN TXT
+;ANSWER
+;AUTHORITY
+ryh0o60i5lem3xs.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:25Z | selector2._domainkey.ryh0o60i5lem3xs.icu TXT | @1.1.1.1 =====
+id 41609
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.ryh0o60i5lem3xs.icu. IN TXT
+;ANSWER
+;AUTHORITY
+ryh0o60i5lem3xs.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:26Z | k1._domainkey.ryh0o60i5lem3xs.icu TXT | @1.1.1.1 =====
+id 44852
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.ryh0o60i5lem3xs.icu. IN TXT
+;ANSWER
+;AUTHORITY
+ryh0o60i5lem3xs.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:27Z | s1._domainkey.ryh0o60i5lem3xs.icu TXT | @1.1.1.1 =====
+id 29718
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.ryh0o60i5lem3xs.icu. IN TXT
+;ANSWER
+;AUTHORITY
+ryh0o60i5lem3xs.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:28Z | dkim._domainkey.ryh0o60i5lem3xs.icu TXT | @1.1.1.1 =====
+id 61632
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.ryh0o60i5lem3xs.icu. IN TXT
+;ANSWER
+;AUTHORITY
+ryh0o60i5lem3xs.icu. 600 IN SOA a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:09:29Z | _domainkey.ayxpg.com TXT | @1.1.1.1 =====
+id 63828
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.ayxpg.com. IN TXT
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:30Z | _mta-sts.ayxpg.com TXT | @1.1.1.1 =====
+id 47067
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.ayxpg.com. IN TXT
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:31Z | mta-sts.ayxpg.com A | @1.1.1.1 =====
+id 59089
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.ayxpg.com. IN A
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:32Z | mail.ayxpg.com A | @1.1.1.1 =====
+id 17056
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.ayxpg.com. IN A
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1797 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:33Z | default._domainkey.ayxpg.com TXT | @1.1.1.1 =====
+id 41847
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.ayxpg.com. IN TXT
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:34Z | google._domainkey.ayxpg.com TXT | @1.1.1.1 =====
+id 19929
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.ayxpg.com. IN TXT
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:35Z | mail._domainkey.ayxpg.com TXT | @1.1.1.1 =====
+id 20474
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.ayxpg.com. IN TXT
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:36Z | selector1._domainkey.ayxpg.com TXT | @1.1.1.1 =====
+id 61443
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.ayxpg.com. IN TXT
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:38Z | selector2._domainkey.ayxpg.com TXT | @1.1.1.1 =====
+id 10081
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.ayxpg.com. IN TXT
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:39Z | k1._domainkey.ayxpg.com TXT | @1.1.1.1 =====
+id 28685
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.ayxpg.com. IN TXT
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:40Z | s1._domainkey.ayxpg.com TXT | @1.1.1.1 =====
+id 60177
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.ayxpg.com. IN TXT
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:41Z | dkim._domainkey.ayxpg.com TXT | @1.1.1.1 =====
+id 36569
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.ayxpg.com. IN TXT
+;ANSWER
+;AUTHORITY
+ayxpg.com. 1800 IN SOA derek.ns.cloudflare.com. dns.cloudflare.com. 2423674096 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:42Z | _domainkey.i9top.com TXT | @1.1.1.1 =====
+id 31696
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:43Z | _mta-sts.i9top.com TXT | @1.1.1.1 =====
+id 45131
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:44Z | mta-sts.i9top.com A | @1.1.1.1 =====
+id 7297
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.i9top.com. IN A
+;ANSWER
+mta-sts.i9top.com. 300 IN A 104.21.77.251
+mta-sts.i9top.com. 300 IN A 172.67.214.16
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:09:45Z | mail.i9top.com A | @1.1.1.1 =====
+id 55217
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.i9top.com. IN A
+;ANSWER
+mail.i9top.com. 300 IN A 172.67.214.16
+mail.i9top.com. 300 IN A 104.21.77.251
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:09:46Z | default._domainkey.i9top.com TXT | @1.1.1.1 =====
+id 38026
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:52Z | google._domainkey.i9top.com TXT | @1.1.1.1 =====
+id 44279
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:53Z | mail._domainkey.i9top.com TXT | @1.1.1.1 =====
+id 52767
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:55Z | selector1._domainkey.i9top.com TXT | @1.1.1.1 =====
+id 14464
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:56Z | selector2._domainkey.i9top.com TXT | @1.1.1.1 =====
+id 2564
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:57Z | k1._domainkey.i9top.com TXT | @1.1.1.1 =====
+id 3607
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:58Z | s1._domainkey.i9top.com TXT | @1.1.1.1 =====
+id 52826
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:09:59Z | dkim._domainkey.i9top.com TXT | @1.1.1.1 =====
+id 49541
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.i9top.com. IN TXT
+;ANSWER
+;AUTHORITY
+i9top.com. 1800 IN SOA colette.ns.cloudflare.com. dns.cloudflare.com. 2423569686 10000 2400 604800 1800
+;ADDITIONAL
+===== 2026-12-25T16:10:00Z | _domainkey.trx1.lol TXT | @1.1.1.1 =====
+id 9830
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.trx1.lol. IN TXT
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:10:01Z | _mta-sts.trx1.lol TXT | @1.1.1.1 =====
+id 38591
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.trx1.lol. IN TXT
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:10:02Z | mta-sts.trx1.lol A | @1.1.1.1 =====
+id 39580
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.trx1.lol. IN A
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:10:03Z | mail.trx1.lol A | @1.1.1.1 =====
+id 61364
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.trx1.lol. IN A
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:10:04Z | default._domainkey.trx1.lol TXT | @1.1.1.1 =====
+id 20030
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.trx1.lol. IN TXT
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:10:06Z | google._domainkey.trx1.lol TXT | @1.1.1.1 =====
+id 15766
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.trx1.lol. IN TXT
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:10:06Z | mail._domainkey.trx1.lol TXT | @1.1.1.1 =====
+id 36239
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.trx1.lol. IN TXT
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:10:08Z | selector1._domainkey.trx1.lol TXT | @1.1.1.1 =====
+id 8162
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.trx1.lol. IN TXT
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:10:09Z | selector2._domainkey.trx1.lol TXT | @1.1.1.1 =====
+id 42168
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.trx1.lol. IN TXT
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:10:10Z | k1._domainkey.trx1.lol TXT | @1.1.1.1 =====
+id 19001
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.trx1.lol. IN TXT
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:10:11Z | s1._domainkey.trx1.lol TXT | @1.1.1.1 =====
+id 28572
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.trx1.lol. IN TXT
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:10:12Z | dkim._domainkey.trx1.lol TXT | @1.1.1.1 =====
+id 33275
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.trx1.lol. IN TXT
+;ANSWER
+;AUTHORITY
+trx1.lol. 300 IN SOA ns1.dyna-ns.net. hostmaster.trx1.lol. 2026122103 16384 2048 1209600 300
+;ADDITIONAL
+===== 2026-12-25T16:10:13Z | _domainkey.unlockbrieff.com TXT | @1.1.1.1 =====
+id 53524
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.unlockbrieff.com. IN TXT
+;ANSWER
+;AUTHORITY
+unlockbrieff.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1791901609 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:14Z | _mta-sts.unlockbrieff.com TXT | @1.1.1.1 =====
+id 11762
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.unlockbrieff.com. IN TXT
+;ANSWER
+;AUTHORITY
+unlockbrieff.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1791901609 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:15Z | mta-sts.unlockbrieff.com A | @1.1.1.1 =====
+id 23822
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.unlockbrieff.com. IN A
+;ANSWER
+;AUTHORITY
+unlockbrieff.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1791901609 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:16Z | mail.unlockbrieff.com A | @1.1.1.1 =====
+id 13351
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.unlockbrieff.com. IN A
+;ANSWER
+;AUTHORITY
+unlockbrieff.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1791901609 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:17Z | default._domainkey.unlockbrieff.com TXT | @1.1.1.1 =====
+id 28332
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.unlockbrieff.com. IN TXT
+;ANSWER
+;AUTHORITY
+unlockbrieff.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1791901609 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:18Z | google._domainkey.unlockbrieff.com TXT | @1.1.1.1 =====
+id 62242
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.unlockbrieff.com. IN TXT
+;ANSWER
+;AUTHORITY
+unlockbrieff.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1791901609 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:19Z | mail._domainkey.unlockbrieff.com TXT | @1.1.1.1 =====
+id 15747
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.unlockbrieff.com. IN TXT
+;ANSWER
+;AUTHORITY
+unlockbrieff.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1791901609 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:20Z | selector1._domainkey.unlockbrieff.com TXT | @1.1.1.1 =====
+id 2987
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.unlockbrieff.com. IN TXT
+;ANSWER
+;AUTHORITY
+unlockbrieff.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1791901609 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:21Z | selector2._domainkey.unlockbrieff.com TXT | @1.1.1.1 =====
+id 59959
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.unlockbrieff.com. IN TXT
+;ANSWER
+;AUTHORITY
+unlockbrieff.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1791901609 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:22Z | k1._domainkey.unlockbrieff.com TXT | @1.1.1.1 =====
+id 60567
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.unlockbrieff.com. IN TXT
+;ANSWER
+;AUTHORITY
+unlockbrieff.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1791901609 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:23Z | s1._domainkey.unlockbrieff.com TXT | @1.1.1.1 =====
+id 33361
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.unlockbrieff.com. IN TXT
+;ANSWER
+;AUTHORITY
+unlockbrieff.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1791901609 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:24Z | dkim._domainkey.unlockbrieff.com TXT | @1.1.1.1 =====
+id 58597
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.unlockbrieff.com. IN TXT
+;ANSWER
+;AUTHORITY
+unlockbrieff.com. 600 IN SOA a.share-dns.com. master.share-dns.com. 1791901609 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:25Z | _domainkey.hsylc888.com TXT | @1.1.1.1 =====
+id 29671
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.hsylc888.com. IN TXT
+;ANSWER
+;AUTHORITY
+com. 900 IN SOA a.gtld-servers.net. nstld.verisign-grs.com. 1798215004 1800 900 604800 900
+;ADDITIONAL
+===== 2026-12-25T16:10:27Z | _mta-sts.hsylc888.com TXT | @1.1.1.1 =====
+id 20517
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.hsylc888.com. IN TXT
+;ANSWER
+;AUTHORITY
+com. 900 IN SOA a.gtld-servers.net. nstld.verisign-grs.com. 1798215004 1800 900 604800 900
+;ADDITIONAL
+===== 2026-12-25T16:10:28Z | mta-sts.hsylc888.com A | @1.1.1.1 =====
+id 10398
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.hsylc888.com. IN A
+;ANSWER
+;AUTHORITY
+com. 900 IN SOA a.gtld-servers.net. nstld.verisign-grs.com. 1798215004 1800 900 604800 900
+;ADDITIONAL
+===== 2026-12-25T16:10:29Z | mail.hsylc888.com A | @1.1.1.1 =====
+id 64901
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.hsylc888.com. IN A
+;ANSWER
+;AUTHORITY
+com. 900 IN SOA a.gtld-servers.net. nstld.verisign-grs.com. 1798215004 1800 900 604800 900
+;ADDITIONAL
+===== 2026-12-25T16:10:30Z | default._domainkey.hsylc888.com TXT | @1.1.1.1 =====
+id 33341
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.hsylc888.com. IN TXT
+;ANSWER
+;AUTHORITY
+com. 900 IN SOA a.gtld-servers.net. nstld.verisign-grs.com. 1798215004 1800 900 604800 900
+;ADDITIONAL
+===== 2026-12-25T16:10:31Z | google._domainkey.hsylc888.com TXT | @1.1.1.1 =====
+id 23327
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.hsylc888.com. IN TXT
+;ANSWER
+;AUTHORITY
+com. 900 IN SOA a.gtld-servers.net. nstld.verisign-grs.com. 1798215019 1800 900 604800 900
+;ADDITIONAL
+===== 2026-12-25T16:10:32Z | mail._domainkey.hsylc888.com TXT | @1.1.1.1 =====
+id 2613
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.hsylc888.com. IN TXT
+;ANSWER
+;AUTHORITY
+com. 900 IN SOA a.gtld-servers.net. nstld.verisign-grs.com. 1798215004 1800 900 604800 900
+;ADDITIONAL
+===== 2026-12-25T16:10:33Z | selector1._domainkey.hsylc888.com TXT | @1.1.1.1 =====
+id 60653
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.hsylc888.com. IN TXT
+;ANSWER
+;AUTHORITY
+com. 900 IN SOA a.gtld-servers.net. nstld.verisign-grs.com. 1798215004 1800 900 604800 900
+;ADDITIONAL
+===== 2026-12-25T16:10:34Z | selector2._domainkey.hsylc888.com TXT | @1.1.1.1 =====
+id 55676
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.hsylc888.com. IN TXT
+;ANSWER
+;AUTHORITY
+com. 900 IN SOA a.gtld-servers.net. nstld.verisign-grs.com. 1798215019 1800 900 604800 900
+;ADDITIONAL
+===== 2026-12-25T16:10:35Z | k1._domainkey.hsylc888.com TXT | @1.1.1.1 =====
+id 44916
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.hsylc888.com. IN TXT
+;ANSWER
+;AUTHORITY
+com. 893 IN SOA a.gtld-servers.net. nstld.verisign-grs.com. 1798215004 1800 900 604800 900
+;ADDITIONAL
+===== 2026-12-25T16:10:36Z | s1._domainkey.hsylc888.com TXT | @1.1.1.1 =====
+id 45949
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.hsylc888.com. IN TXT
+;ANSWER
+;AUTHORITY
+com. 900 IN SOA a.gtld-servers.net. nstld.verisign-grs.com. 1798215004 1800 900 604800 900
+;ADDITIONAL
+===== 2026-12-25T16:10:37Z | dkim._domainkey.hsylc888.com TXT | @1.1.1.1 =====
+id 40778
+opcode QUERY
+rcode NXDOMAIN
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.hsylc888.com. IN TXT
+;ANSWER
+;AUTHORITY
+com. 900 IN SOA a.gtld-servers.net. nstld.verisign-grs.com. 1798215019 1800 900 604800 900
+;ADDITIONAL
+===== 2026-12-25T16:10:38Z | _domainkey.sddfgth.top TXT | @1.1.1.1 =====
+id 6977
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_domainkey.sddfgth.top. IN TXT
+;ANSWER
+_domainkey.sddfgth.top. 600 IN CNAME expired.hichina.com.
+;AUTHORITY
+expired.hichina.com. 600 IN SOA ns1.alidns.com. hostmaster.hichina.com. 2026082509 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:39Z | _mta-sts.sddfgth.top TXT | @1.1.1.1 =====
+id 3064
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+_mta-sts.sddfgth.top. IN TXT
+;ANSWER
+_mta-sts.sddfgth.top. 600 IN CNAME expired.hichina.com.
+;AUTHORITY
+expired.hichina.com. 600 IN SOA ns1.alidns.com. hostmaster.hichina.com. 2026082709 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:40Z | mta-sts.sddfgth.top A | @1.1.1.1 =====
+id 42816
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mta-sts.sddfgth.top. IN A
+;ANSWER
+mta-sts.sddfgth.top. 600 IN CNAME expired.hichina.com.
+expired.hichina.com. 600 IN A 47.76.127.217
+expired.hichina.com. 600 IN A 47.91.170.222
+expired.hichina.com. 600 IN A 8.218.208.240
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:10:42Z | mail.sddfgth.top A | @1.1.1.1 =====
+id 54381
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail.sddfgth.top. IN A
+;ANSWER
+mail.sddfgth.top. 600 IN CNAME expired.hichina.com.
+expired.hichina.com. 600 IN A 47.91.170.222
+expired.hichina.com. 600 IN A 8.218.208.240
+expired.hichina.com. 600 IN A 47.76.127.217
+;AUTHORITY
+;ADDITIONAL
+===== 2026-12-25T16:10:43Z | default._domainkey.sddfgth.top TXT | @1.1.1.1 =====
+id 8551
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+default._domainkey.sddfgth.top. IN TXT
+;ANSWER
+default._domainkey.sddfgth.top. 600 IN CNAME expired.hichina.com.
+;AUTHORITY
+expired.hichina.com. 600 IN SOA ns1.alidns.com. hostmaster.hichina.com. 2026082509 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:44Z | google._domainkey.sddfgth.top TXT | @1.1.1.1 =====
+id 53527
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+google._domainkey.sddfgth.top. IN TXT
+;ANSWER
+google._domainkey.sddfgth.top. 600 IN CNAME expired.hichina.com.
+;AUTHORITY
+expired.hichina.com. 600 IN SOA ns1.alidns.com. hostmaster.hichina.com. 2026082509 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:45Z | mail._domainkey.sddfgth.top TXT | @1.1.1.1 =====
+id 5247
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+mail._domainkey.sddfgth.top. IN TXT
+;ANSWER
+mail._domainkey.sddfgth.top. 600 IN CNAME expired.hichina.com.
+;AUTHORITY
+expired.hichina.com. 600 IN SOA ns1.alidns.com. hostmaster.hichina.com. 2026082815 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:46Z | selector1._domainkey.sddfgth.top TXT | @1.1.1.1 =====
+id 30957
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector1._domainkey.sddfgth.top. IN TXT
+;ANSWER
+selector1._domainkey.sddfgth.top. 600 IN CNAME expired.hichina.com.
+;AUTHORITY
+expired.hichina.com. 600 IN SOA ns1.alidns.com. hostmaster.hichina.com. 2026082617 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:47Z | selector2._domainkey.sddfgth.top TXT | @1.1.1.1 =====
+id 55943
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+selector2._domainkey.sddfgth.top. IN TXT
+;ANSWER
+selector2._domainkey.sddfgth.top. 600 IN CNAME expired.hichina.com.
+;AUTHORITY
+expired.hichina.com. 600 IN SOA ns1.alidns.com. hostmaster.hichina.com. 2026082616 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:48Z | k1._domainkey.sddfgth.top TXT | @1.1.1.1 =====
+id 46390
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+k1._domainkey.sddfgth.top. IN TXT
+;ANSWER
+k1._domainkey.sddfgth.top. 597 IN CNAME expired.hichina.com.
+;AUTHORITY
+expired.hichina.com. 597 IN SOA ns1.alidns.com. hostmaster.hichina.com. 2026082616 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:49Z | s1._domainkey.sddfgth.top TXT | @1.1.1.1 =====
+id 40298
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+s1._domainkey.sddfgth.top. IN TXT
+;ANSWER
+s1._domainkey.sddfgth.top. 600 IN CNAME expired.hichina.com.
+;AUTHORITY
+expired.hichina.com. 600 IN SOA ns1.alidns.com. hostmaster.hichina.com. 2026082815 3600 1200 86400 600
+;ADDITIONAL
+===== 2026-12-25T16:10:50Z | dkim._domainkey.sddfgth.top TXT | @1.1.1.1 =====
+id 6787
+opcode QUERY
+rcode NOERROR
+flags QR RD RA
+edns 0
+payload 1232
+;QUESTION
+dkim._domainkey.sddfgth.top. IN TXT
+;ANSWER
+dkim._domainkey.sddfgth.top. 600 IN CNAME expired.hichina.com.
+;AUTHORITY
+expired.hichina.com. 600 IN SOA ns1.alidns.com. hostmaster.hichina.com. 2026082815 3600 1200 86400 600
+;ADDITIONAL

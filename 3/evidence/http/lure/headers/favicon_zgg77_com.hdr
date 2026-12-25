@@ -1,0 +1,12 @@
+HTTP/2 301 
+date: Fri, 25 Dec 2026 15:54:19 GMT
+content-type: text/html
+location: https://www.zgg77.com/favicon.ico
+server: cloudflare
+cache-control: max-age=14400
+cf-cache-status: EXPIRED
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5XuC41136nbppB0kM0BPabERHNHyShtd%2BdrMSii6EEDU%2FAQ7r10js9cnZwMDTu%2F9Bpiwq2KXVgnhKCzZx01y8M3MrX8IgCiTUfoS2jnODO8KvpkWwn1j%2BfCWzGA%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a6f9060dcdab8607-HKG
+alt-svc: h3=":443"; ma=86400
+

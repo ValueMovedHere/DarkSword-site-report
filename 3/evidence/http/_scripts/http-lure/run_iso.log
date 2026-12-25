@@ -1,0 +1,10 @@
+=== PHASE iso start 2026-12-25T15:53:43Z
+iso_gepvh_curl_ua_browser_hdrs: 200 size=5451 sha=a57499a32cacd505 ce=br
+iso_gepvh_iphone_ua_bare_hdrs: 200 size=5084 sha=0c3955de7a7baa28 ce=zstd
+landingua_99vv89_root_googlebot: 200 hops=1 final=https://99vv89.com/ size=89473 sha=5fe6444158f968ad
+landingua_99vv89_root_curl_default: 200 hops=1 final=https://99vv89.com/ size=89473 sha=5fe6444158f968ad
+landingua_99re_root_googlebot: 200 hops=1 final=https://99re.me/ size=89130 sha=3a71be5c2d2170cc
+landingua_99re_root_curl_default: 200 hops=1 final=https://99re.me/ size=89130 sha=3a71be5c2d2170cc
+landingua_zgg77_root_googlebot: 200 hops=2 final=https://www.zgg77.com/ size=80550 sha=085205ae8f8abb8c
+landingua_zgg77_root_curl_default: 200 hops=2 final=https://www.zgg77.com/ size=80183 sha=456a56155ad3e602
+=== PHASE iso done 2026-12-25T15:53:59Z

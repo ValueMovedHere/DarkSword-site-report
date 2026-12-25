@@ -1,0 +1,153 @@
+{
+  "host": "ttfs.wtyubz.top",
+  "timestamp_utc": "2026-12-25T15:55:12Z",
+  "timestamp_utc_end": "2026-12-25T15:55:14Z",
+  "peer_ipv4_resolved": [
+    "163.181.78.214"
+  ],
+  "resolve_error": null,
+  "openssl_rc": 0,
+  "openssl_stderr": "Connecting to 163.181.78.214\ndepth=3 C=US, O=Internet Security Research Group, CN=ISRG Root X2\nverify return:1\ndepth=2 C=US, O=ISRG, CN=Root YE\nverify return:1\ndepth=1 C=US, O=Let's Encrypt, CN=YE2\nverify return:1\ndepth=0 CN=*.wtyubz.top\nverify return:1\nDONE",
+  "openssl_cmd": "echo | timeout 25 openssl s_client -4 -connect ttfs.wtyubz.top:443 -servername ttfs.wtyubz.top -showcerts -trace",
+  "handshake_trace_file": "3/evidence/tls/lure-delivery/handshakes/ttfs.wtyubz.top_showcerts_trace.txt",
+  "pem_blocks_in_sclient_output": 4,
+  "handshake_summary": {
+    "protocol": "TLSv1.3",
+    "cipher_is": "TLS_AES_256_GCM_SHA384",
+    "cipher_line": null,
+    "verify_return_code": "0 (ok)",
+    "server_temp_key": null
+  },
+  "server_hello": {
+    "trace_lines": [
+      "    ServerHello, Length=1206",
+      "      server_version=0x303 (TLS 1.2)",
+      "      Random:",
+      "        gmt_unix_time=0xF0049C6C",
+      "        random_bytes (len=28): A48F79BF054D670134723D8A63C724DDA45D99F98FACCB620FA03CC5",
+      "      session_id (len=32): 589809F09BF4E80DCCC2885F3F91B0E35807C9239E3E566E3D1D0A90D63165D3",
+      "      cipher_suite {0x13, 0x02} TLS_AES_256_GCM_SHA384",
+      "      compression_method: No Compression (0x00)",
+      "      extensions, length = 1134",
+      "        extension_type=key_share(51), length=1124",
+      "            NamedGroup: X25519MLKEM768 (4588)",
+      "            key_exchange:  (len=1120): 435D71A1134215496DFCFCA927DF1C9255323829DE14A2A237C9D941273FE608705E9B2C78EF6EE1F6E3F6182CB67EDDFEB329345255D4EF4629B1483AF8B772A3FB8BDA28DDBE22B5CED7A3F614BB475A6C4D3EA3EE87104A34613BE9673F2166BFFFFC69809984906F950CE33A826BDD7C2B26FC43FC9A046A0519B868E1D9647DB754D34741F49E3A2F7F3F743992624D927F7A7E5985B602698CFE2DE3E57E9D7DFA4472B44020633D01FBFCE463E305C8B5D9A79119E707744AFAA27212D296E6270728977A36855BC64200A4551CF02EC4FC7D6FC1A213482657ABF1E9C1A916B5151DCF29A69BAD8D37B24FC0867085E7D6E254FA5133BA91C022F69459934CFD32ABE27F97E9B2E2A1CCE7654421578EA6178870F0B27F7CC304F6BBEAC5C69402055DA854EBB0B2FBFC346E5492DD82715E87E9BCC74F8DB24C27509D0EE6852309FDE2EE0851B4FD02C61327BFD5D947F3E4D4316B1BEF4C097B291563E41E5E68D76FB363E264E273BB47675DFC19005040DBEBCCE797BC6C1B928A6C5E93CFE65E7BEE3096857CC3BFC0E64126D525C8535DDBE4D71FCB62335A39B2DF555F4C33AFFADBDFE48248B03CD0555D238979B5646313CC9B04C1FF58E1A0448C61C319560A28708A6F1A14F784876940AAC3CC82E59CFF9150FA17E48410047E3E01B296768E3CA69D8DE49B7ABD99ABB78292166606781A1211FD8E7B82EBBA3AF2A74394D46BFC11EA104011D1FF51106869308E2413748F1D734426847CFA79A0024E6CFFF1A853393ACC934363ADE077270A5A1D0E9AD54B06C99CDE24707ADD577AFE942703C99FC356F1B8B2A0B3AF126CA7D6DD6B5D966D904CEB4186235D96E95C97BFD58A37C8E8D043692A5FE726459FD547101AA09E4740AA2780FE28552297A2EDA11B02443AFBC5C3E75A1450A28303C474B567992053EF718E1474C6CFC9DB9CA79308B8AF62D94BA742DD1A435ADF5A49ABA8505FBEE129B13EEED76E7C436F1EC075E585A16597CDBA547101303AB977819C011F0E689A4E04BBB68C2B68CF964606F755BB0906BB3E4EDE95D93A2CCC88437B093F947318DFF0FCA5CCCF5F2D98990DF3B3C86B80415BCCF7BD03180E7C6ACA4DAB7A4990D96F870BAB8C2D1DF90F7292EAF52B58A091F19064487D81422E8843725F3AEABD64A471A5ECE47CA47FFB80A7F93871C65A41851F98A024400C38454FB54FAC047EEE7E5BCCCFB3362293A4187AFE6DE992993FCC7274FAEA678F3BFFDFF1B74E183142F9FC023B07D71CE603E0561C16B349F2CA0BB10B39D9E4E27FA91F827E98C5E7D4DE17AB0CFD5BAE952245C7F227688F857202B6C6EB2F52992A3E0016DE76DB985B2DF9703EA0C4675DC1E2E94B7D5A07C6DE9A6C2199164905817F09522C0A1253CCF4C86432BCC586C7D9374FA9114BB595C480603D18402E1F1FC8616112567F16B0F29DF7C855773487DBADC1B2B8BE183697387BD58ED4A2DD9479D81486DBD5B6C610498FD851DE73ECA90E025838DF3055FDBB2BEE0D7EC36C163751545E8ED9C6272DD6621E930F9ACC49E6C93DCBD1CD3E774A",
+      "        extension_type=supported_versions(43), length=2",
+      "            TLS 1.3 (772)",
+      "",
+      "Received TLS Record"
+    ],
+    "server_version_hex": "0x303",
+    "server_version_dec": 771,
+    "cipher_hex": "1302",
+    "cipher_dec": 4866,
+    "extension_ids": [
+      51,
+      43
+    ],
+    "extension_names": [
+      "key_share",
+      "supported_versions"
+    ],
+    "grease_excluded": true,
+    "ja3s_full": "771,4866,51-43",
+    "ja3s": "907bf3ecef1c987c889946b737b43de8"
+  },
+  "certificates": [
+    {
+      "subject": "CN=*.wtyubz.top",
+      "issuer": "CN=YE2,O=Let's Encrypt,C=US",
+      "serial_hex": "55D4DFEE7A905E74F3A4A74A6C6F654867B",
+      "not_before_utc": "2026-12-17T06:55:10Z",
+      "not_after_utc": "2027-03-17T06:55:09Z",
+      "sans": [
+        "*.wtyubz.top",
+        "wtyubz.top"
+      ],
+      "sha256_fingerprint": "6F:F4:AF:46:73:20:E8:D2:CF:F3:A3:0F:DB:DB:E1:78:8A:41:EF:03:40:CC:B8:CE:F8:EB:C1:91:FE:1D:CB:AA",
+      "sha256_fingerprint_compact": "6FF4AF467320E8D2CFF3A30FDBDBE1788A41EF0340CCB8CEF8EBC191FE1DCBAA",
+      "sha1_fingerprint": "63:1A:64:6B:4B:D9:88:78:F7:E2:9F:F8:8F:D7:C5:38:80:16:01:70",
+      "signature_algorithm": "ecdsa-with-SHA384",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": true,
+      "public_key_bits": 256,
+      "basic_constraints_ca": false,
+      "basic_constraints_path_length": null,
+      "extended_key_usage": [
+        "serverAuth"
+      ],
+      "chain_index": 0
+    },
+    {
+      "subject": "CN=YE2,O=Let's Encrypt,C=US",
+      "issuer": "CN=Root YE,O=ISRG,C=US",
+      "serial_hex": "4DF3B15DD6C0784C507CD37B58E6F115",
+      "not_before_utc": "2025-09-03T00:00:00Z",
+      "not_after_utc": "2028-09-02T23:59:59Z",
+      "sans": [],
+      "sha256_fingerprint": "97:65:8D:E8:C6:8D:FA:98:AC:E1:E5:02:8A:63:D5:4A:1A:AE:91:1B:3E:21:47:10:76:C6:85:0C:D0:8C:BA:B4",
+      "sha256_fingerprint_compact": "97658DE8C68DFA98ACE1E5028A63D54A1AAE911B3E21471076C6850CD08CBAB4",
+      "sha1_fingerprint": "F8:15:8C:A8:A3:A7:C5:DB:D7:84:22:18:F5:D9:49:CE:C8:3A:CD:BA",
+      "signature_algorithm": "ecdsa-with-SHA384",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": false,
+      "public_key_bits": 384,
+      "basic_constraints_ca": true,
+      "basic_constraints_path_length": 0,
+      "extended_key_usage": [
+        "serverAuth"
+      ],
+      "chain_index": 1
+    },
+    {
+      "subject": "CN=Root YE,O=ISRG,C=US",
+      "issuer": "CN=ISRG Root X2,O=Internet Security Research Group,C=US",
+      "serial_hex": "872165FC34B6E5FBA8ADD5B3705FB53A",
+      "not_before_utc": "2026-05-13T00:00:00Z",
+      "not_after_utc": "2032-09-02T23:59:59Z",
+      "sans": [],
+      "sha256_fingerprint": "0F:C0:90:1C:CA:2B:AE:9E:9F:DB:B0:2D:50:D0:2F:10:94:F7:B3:66:72:08:69:91:B9:E8:97:62:6D:C4:85:F0",
+      "sha256_fingerprint_compact": "0FC0901CCA2BAE9E9FDBB02D50D02F1094F7B36672086991B9E897626DC485F0",
+      "sha1_fingerprint": "F3:76:20:FC:4B:1C:DD:D2:A3:D7:4B:1D:5E:8D:B4:2E:24:4C:A0:06",
+      "signature_algorithm": "ecdsa-with-SHA384",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": false,
+      "public_key_bits": 384,
+      "basic_constraints_ca": true,
+      "basic_constraints_path_length": null,
+      "extended_key_usage": [
+        "serverAuth"
+      ],
+      "chain_index": 2
+    },
+    {
+      "subject": "CN=ISRG Root X2,O=Internet Security Research Group,C=US",
+      "issuer": "CN=ISRG Root X1,O=Internet Security Research Group,C=US",
+      "serial_hex": "6C8F1DC727C7117F7BAF853AC980F9CD",
+      "not_before_utc": "2026-05-13T00:00:00Z",
+      "not_after_utc": "2032-09-02T23:59:59Z",
+      "sans": [],
+      "sha256_fingerprint": "EE:5F:7A:BD:69:81:BB:02:55:63:2C:D8:F4:92:83:45:1B:4B:18:84:4D:12:04:0B:44:EE:00:F0:7B:8F:E2:C6",
+      "sha256_fingerprint_compact": "EE5F7ABD6981BB0255632CD8F49283451B4B18844D12040B44EE00F07B8FE2C6",
+      "sha1_fingerprint": "3C:34:E3:56:C7:FC:17:F5:AC:F0:48:24:BC:58:7C:6C:62:39:51:A2",
+      "signature_algorithm": "sha256WithRSAEncryption",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": false,
+      "public_key_bits": 384,
+      "basic_constraints_ca": true,
+      "basic_constraints_path_length": null,
+      "extended_key_usage": [
+        "serverAuth",
+        "clientAuth"
+      ],
+      "chain_index": 3
+    }
+  ],
+  "leaf_pem_file": "3/evidence/tls/lure-delivery/certs/ttfs.wtyubz.top_leaf.pem",
+  "chain_pem_file": "3/evidence/tls/lure-delivery/certs/ttfs.wtyubz.top_chain.pem",
+  "cert_json_file": "3/evidence/tls/lure-delivery/certs/ttfs.wtyubz.top.json"
+}

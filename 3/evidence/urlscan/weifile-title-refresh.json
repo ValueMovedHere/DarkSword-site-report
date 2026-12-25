@@ -1,0 +1,999 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "qd.scriptcachehub.com/channel/A.M.GX/weifile/weifile.html"
+        },
+        "page": {
+          "url": "qd.scriptcachehub.com/channel/A.M.GX/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.scriptcachehub.com",
+        "apexDomain": "scriptcachehub.com",
+        "time": "2026-12-23T09:34:08.217Z",
+        "uuid": "01a2a240-23ee-76ae-b182-1f883f52fd25",
+        "url": "http://qd.scriptcachehub.com/channel/A.M.GX/weifile/weifile.html?ref=https%3A%2F%2Fwww.uaz.ru%2Fcars%2Fpatriot-mkpp%3Futm_source%3Dyandex%26utm_medium%3Dcpc%26utm_campaign%3DPatriot_dec_26%26utm_content%3Duaz!uaz!Patriot_dec_26!ya!yadir!texpic!ban!retarget!Patriot!Patriot__7xGD1%26utm_term%3D__7xGD1%26yclid%3D4652072259598155775"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 52136,
+        "encodedDataLength": 23745,
+        "requests": 3
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "186.241.66.37",
+        "apexDomainAgeDays": 25,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.scriptcachehub.com/channel/A.M.GX/weifile/weifile.html?ref=https%3A%2F%2Fwww.uaz.ru%2Fcars%2Fpatriot-mkpp%3Futm_source%3Dyandex%26utm_medium%3Dcpc%26utm_campaign%3DPatriot_dec_26%26utm_content%3Duaz!uaz!Patriot_dec_26!ya!yadir!texpic!ban!retarget!Patriot!Patriot__7xGD1%26utm_term%3D__7xGD1%26yclid%3D4652072259598155775",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 25,
+        "domainAgeDays": 25,
+        "tlsValidFrom": "2026-11-27T18:00:11.000Z",
+        "domain": "qd.scriptcachehub.com",
+        "umbrellaRank": 760613,
+        "apexDomain": "scriptcachehub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2a240-23ee-76ae-b182-1f883f52fd25",
+      "_score": null,
+      "sort": [
+        1798018448217,
+        "01a2a240-23ee-76ae-b182-1f883f52fd25"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2a240-23ee-76ae-b182-1f883f52fd25/",
+      "screenshot": "https://urlscan.io/screenshots/01a2a240-23ee-76ae-b182-1f883f52fd25.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "qd.scriptcachehub.com/channel/A.M.GX/weifile/weifile.html"
+        },
+        "page": {
+          "url": "qd.scriptcachehub.com/channel/A.M.GX/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.scriptcachehub.com",
+        "apexDomain": "scriptcachehub.com",
+        "time": "2026-12-21T15:47:53.000Z",
+        "uuid": "01a29949-80a1-73bc-935e-f876002c1cd3",
+        "url": "http://qd.scriptcachehub.com/channel/A.M.GX/weifile/weifile.html?ref=https%3A%2F%2Fgac.ru%2Fcars%3Fmain_menu"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 52136,
+        "encodedDataLength": 24114,
+        "requests": 3
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "186.241.66.37",
+        "apexDomainAgeDays": 23,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "http://qd.scriptcachehub.com/channel/A.M.GX/weifile/weifile.html?ref=https%3A%2F%2Fgac.ru%2Fcars%3Fmain_menu",
+        "domainAgeDays": 23,
+        "domain": "qd.scriptcachehub.com",
+        "umbrellaRank": 760613,
+        "apexDomain": "scriptcachehub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a29949-80a1-73bc-935e-f876002c1cd3",
+      "_score": null,
+      "sort": [
+        1797868073000,
+        "01a29949-80a1-73bc-935e-f876002c1cd3"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29949-80a1-73bc-935e-f876002c1cd3/",
+      "screenshot": "https://urlscan.io/screenshots/01a29949-80a1-73bc-935e-f876002c1cd3.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "qd.scriptcachehub.com/channel/A.M.GX/weifile/weifile.html"
+        },
+        "page": {
+          "url": "qd.scriptcachehub.com/channel/A.M.GX/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.scriptcachehub.com",
+        "apexDomain": "scriptcachehub.com",
+        "time": "2026-12-21T15:44:36.686Z",
+        "uuid": "01a29946-9722-7781-8610-d1c12af566ea",
+        "url": "http://qd.scriptcachehub.com/channel/A.M.GX/weifile/weifile.html?ref=https%3A%2F%2Fgac.ru%2Fcars%3Fmain_menu"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 52136,
+        "encodedDataLength": 23745,
+        "requests": 3
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "186.241.66.37",
+        "apexDomainAgeDays": 23,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.scriptcachehub.com/channel/A.M.GX/weifile/weifile.html?ref=https%3A%2F%2Fgac.ru%2Fcars%3Fmain_menu",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 23,
+        "domainAgeDays": 23,
+        "tlsValidFrom": "2026-11-27T18:00:11.000Z",
+        "domain": "qd.scriptcachehub.com",
+        "umbrellaRank": 760613,
+        "apexDomain": "scriptcachehub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a29946-9722-7781-8610-d1c12af566ea",
+      "_score": null,
+      "sort": [
+        1797867876686,
+        "01a29946-9722-7781-8610-d1c12af566ea"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a29946-9722-7781-8610-d1c12af566ea/",
+      "screenshot": "https://urlscan.io/screenshots/01a29946-9722-7781-8610-d1c12af566ea.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "qd.cloudfff.com/channel/R.Q.AQ/weifile/weifile.html"
+        },
+        "page": {
+          "url": "qd.cloudfff.com/channel/R.Q.AQ/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "time": "2026-12-17T12:14:55.158Z",
+        "uuid": "01a283ed-2ec3-703e-bf3f-386b1d07d185",
+        "url": "https://qd.cloudfff.com/channel/R.Q.AQ/weifile/weifile.html?ref=https%3A%2F%2Fwww.flowmeterdtr.com%2Fwater-flow-meters%2F"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 52130,
+        "encodedDataLength": 23780,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.cloudfff.com/channel/R.Q.AQ/weifile/weifile.html?ref=https%3A%2F%2Fwww.flowmeterdtr.com%2Fwater-flow-meters%2F",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-12-16T02:54:44.000Z",
+        "domain": "qd.cloudfff.com",
+        "apexDomain": "cloudfff.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a283ed-2ec3-703e-bf3f-386b1d07d185",
+      "_score": null,
+      "sort": [
+        1797509695158,
+        "01a283ed-2ec3-703e-bf3f-386b1d07d185"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a283ed-2ec3-703e-bf3f-386b1d07d185/",
+      "screenshot": "https://urlscan.io/screenshots/01a283ed-2ec3-703e-bf3f-386b1d07d185.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "qd.scriptcachehub.com/channel/z.m.li/weifile/weifile.html"
+        },
+        "page": {
+          "url": "qd.scriptcachehub.com/channel/z.m.li/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.scriptcachehub.com",
+        "apexDomain": "scriptcachehub.com",
+        "time": "2026-12-16T10:35:00.576Z",
+        "uuid": "01a27e6b-5d47-73f9-a465-b70f97b83653",
+        "url": "https://qd.scriptcachehub.com/channel/z.m.li/weifile/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 52136,
+        "encodedDataLength": 23747,
+        "requests": 3
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "186.241.66.37",
+        "apexDomainAgeDays": 18,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.scriptcachehub.com/channel/z.m.li/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 18,
+        "domainAgeDays": 18,
+        "tlsValidFrom": "2026-11-27T18:00:11.000Z",
+        "domain": "qd.scriptcachehub.com",
+        "apexDomain": "scriptcachehub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a27e6b-5d47-73f9-a465-b70f97b83653",
+      "_score": null,
+      "sort": [
+        1797417300576,
+        "01a27e6b-5d47-73f9-a465-b70f97b83653"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27e6b-5d47-73f9-a465-b70f97b83653/",
+      "screenshot": "https://urlscan.io/screenshots/01a27e6b-5d47-73f9-a465-b70f97b83653.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html"
+        },
+        "page": {
+          "url": "qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "qd.scriptcachehub.com",
+        "apexDomain": "scriptcachehub.com",
+        "time": "2026-12-15T13:54:36.192Z",
+        "uuid": "01a279fb-a632-75d6-9615-90885a10b152",
+        "url": "http://qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 52136,
+        "encodedDataLength": 23747,
+        "requests": 3
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "186.241.66.37",
+        "apexDomainAgeDays": 17,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 17,
+        "domainAgeDays": 17,
+        "tlsValidFrom": "2026-11-27T18:00:11.000Z",
+        "domain": "qd.scriptcachehub.com",
+        "apexDomain": "scriptcachehub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a279fb-a632-75d6-9615-90885a10b152",
+      "_score": null,
+      "sort": [
+        1797342876192,
+        "01a279fb-a632-75d6-9615-90885a10b152"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a279fb-a632-75d6-9615-90885a10b152/",
+      "screenshot": "https://urlscan.io/screenshots/01a279fb-a632-75d6-9615-90885a10b152.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html"
+        },
+        "page": {
+          "url": "qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "qd.scriptcachehub.com",
+        "apexDomain": "scriptcachehub.com",
+        "time": "2026-12-14T19:32:14.028Z",
+        "uuid": "01a2760a-78e7-75ed-a803-4b025eba3c4f",
+        "url": "http://qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 52136,
+        "encodedDataLength": 23747,
+        "requests": 3
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "186.241.66.37",
+        "apexDomainAgeDays": 17,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 17,
+        "domainAgeDays": 17,
+        "tlsValidFrom": "2026-11-27T18:00:11.000Z",
+        "domain": "qd.scriptcachehub.com",
+        "apexDomain": "scriptcachehub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2760a-78e7-75ed-a803-4b025eba3c4f",
+      "_score": null,
+      "sort": [
+        1797276734028,
+        "01a2760a-78e7-75ed-a803-4b025eba3c4f"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2760a-78e7-75ed-a803-4b025eba3c4f/",
+      "screenshot": "https://urlscan.io/screenshots/01a2760a-78e7-75ed-a803-4b025eba3c4f.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "lihi1.me/w1nTp"
+        },
+        "page": {
+          "url": "supleaderkim.click/channel/PBMP2E/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "lihi1.me",
+        "apexDomain": "lihi1.me",
+        "time": "2026-12-11T07:29:01.814Z",
+        "uuid": "01a26401-41a4-750b-8838-7a3a3920c8b7",
+        "url": "https://lihi1.me/w1nTp",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 2,
+        "dataLength": 107937,
+        "encodedDataLength": 45982,
+        "requests": 8
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "off-domain",
+        "ip": "182.16.54.20",
+        "apexDomainAgeDays": 8,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://supleaderkim.click/channel/PBMP2E/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 8,
+        "domainAgeDays": 8,
+        "tlsValidFrom": "2026-12-02T08:30:17.000Z",
+        "domain": "supleaderkim.click",
+        "apexDomain": "supleaderkim.click",
+        "asnname": "NETSEC-HK - Netsec Limited, HK",
+        "asn": "AS45753",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a26401-41a4-750b-8838-7a3a3920c8b7",
+      "_score": null,
+      "sort": [
+        1796974141814,
+        "01a26401-41a4-750b-8838-7a3a3920c8b7"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a26401-41a4-750b-8838-7a3a3920c8b7/",
+      "screenshot": "https://urlscan.io/screenshots/01a26401-41a4-750b-8838-7a3a3920c8b7.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "supleaderkim.click/channel/PBMP2E/weifile.html"
+        },
+        "page": {
+          "url": "supleaderkim.click/channel/PBMP2E/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "supleaderkim.click",
+        "apexDomain": "supleaderkim.click",
+        "time": "2026-12-11T07:23:07.788Z",
+        "uuid": "01a263fb-d90a-714c-af94-e36d7b6469f3",
+        "url": "https://supleaderkim.click/channel/PBMP2E/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 107937,
+        "encodedDataLength": 45982,
+        "requests": 8
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "ip": "182.16.54.20",
+        "apexDomainAgeDays": 8,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://supleaderkim.click/channel/PBMP2E/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 8,
+        "domainAgeDays": 8,
+        "tlsValidFrom": "2026-12-02T08:30:17.000Z",
+        "domain": "supleaderkim.click",
+        "apexDomain": "supleaderkim.click",
+        "asnname": "NETSEC-HK - Netsec Limited, HK",
+        "asn": "AS45753",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a263fb-d90a-714c-af94-e36d7b6469f3",
+      "_score": null,
+      "sort": [
+        1796973787788,
+        "01a263fb-d90a-714c-af94-e36d7b6469f3"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a263fb-d90a-714c-af94-e36d7b6469f3/",
+      "screenshot": "https://urlscan.io/screenshots/01a263fb-d90a-714c-af94-e36d7b6469f3.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "lihi1.me/w1nTp"
+        },
+        "page": {
+          "url": "supleaderkim.click/channel/PBMP2E/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "lihi1.me",
+        "apexDomain": "lihi1.me",
+        "time": "2026-12-11T07:21:30.647Z",
+        "uuid": "01a263fa-356a-77f7-a4d3-c763f3b7ac00",
+        "url": "https://lihi1.me/w1nTp"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 2,
+        "dataLength": 108001,
+        "encodedDataLength": 47448,
+        "requests": 10
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "off-domain",
+        "ip": "182.16.54.20",
+        "apexDomainAgeDays": 8,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://supleaderkim.click/channel/PBMP2E/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 8,
+        "domainAgeDays": 8,
+        "tlsValidFrom": "2026-12-02T08:30:17.000Z",
+        "domain": "supleaderkim.click",
+        "apexDomain": "supleaderkim.click",
+        "asnname": "NETSEC-HK - Netsec Limited, HK",
+        "asn": "AS45753",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a263fa-356a-77f7-a4d3-c763f3b7ac00",
+      "_score": null,
+      "sort": [
+        1796973690647,
+        "01a263fa-356a-77f7-a4d3-c763f3b7ac00"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a263fa-356a-77f7-a4d3-c763f3b7ac00/",
+      "screenshot": "https://urlscan.io/screenshots/01a263fa-356a-77f7-a4d3-c763f3b7ac00.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "asdf3.xyz/channel/8TZ41S/weifile.html"
+        },
+        "page": {
+          "url": "asdf3.xyz/channel/8TZ41S/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "asdf3.xyz",
+        "apexDomain": "asdf3.xyz",
+        "time": "2026-12-09T18:28:53.045Z",
+        "uuid": "01a25c10-a12b-76a9-b11a-923d09b79963",
+        "url": "https://asdf3.xyz/channel/8TZ41S/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 107365,
+        "encodedDataLength": 41349,
+        "requests": 6
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx/1.24.0 (Ubuntu)",
+        "ip": "104.238.141.119",
+        "apexDomainAgeDays": 1395,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://asdf3.xyz/channel/8TZ41S/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 4,
+        "ptr": "104.238.141.119.vultrusercontent.com",
+        "domainAgeDays": 1395,
+        "tlsValidFrom": "2026-12-05T18:15:11.000Z",
+        "domain": "asdf3.xyz",
+        "apexDomain": "asdf3.xyz",
+        "asnname": "AS-VULTR - The Constant Company, LLC, US",
+        "asn": "AS20473",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a25c10-a12b-76a9-b11a-923d09b79963",
+      "_score": null,
+      "sort": [
+        1796840933045,
+        "01a25c10-a12b-76a9-b11a-923d09b79963"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25c10-a12b-76a9-b11a-923d09b79963/",
+      "screenshot": "https://urlscan.io/screenshots/01a25c10-a12b-76a9-b11a-923d09b79963.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "auuabuub.top/channel/L.A.OJ/weifile/weifile.html"
+        },
+        "page": {
+          "url": "auuabuub.top/channel/L.A.OJ/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "auuabuub.top",
+        "apexDomain": "auuabuub.top",
+        "time": "2026-12-05T17:16:41.020Z",
+        "uuid": "01a24735-1750-72ca-8e19-da66652a888c",
+        "url": "https://auuabuub.top/channel/L.A.OJ/weifile/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 196208,
+        "encodedDataLength": 187279,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "ip": "38.76.181.136",
+        "apexDomainAgeDays": 2,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://auuabuub.top/channel/L.A.OJ/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 2,
+        "domainAgeDays": 2,
+        "tlsValidFrom": "2026-12-03T13:20:55.000Z",
+        "domain": "auuabuub.top",
+        "apexDomain": "auuabuub.top",
+        "asnname": "COGNETCLOUD-2 - cognetcloud INC, US",
+        "asn": "AS401701",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24735-1750-72ca-8e19-da66652a888c",
+      "_score": null,
+      "sort": [
+        1796491001020,
+        "01a24735-1750-72ca-8e19-da66652a888c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24735-1750-72ca-8e19-da66652a888c/",
+      "screenshot": "https://urlscan.io/screenshots/01a24735-1750-72ca-8e19-da66652a888c.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "auuabuub.top/channel/L.A.OJ/weifile/weifile.html"
+        },
+        "page": {
+          "url": "auuabuub.top/channel/L.A.OJ/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "auuabuub.top",
+        "apexDomain": "auuabuub.top",
+        "time": "2026-12-05T17:16:11.177Z",
+        "uuid": "01a24734-b12d-74df-9047-71db36b13aef",
+        "url": "https://auuabuub.top/channel/L.A.OJ/weifile/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 50777,
+        "encodedDataLength": 49651,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "ip": "38.76.181.136",
+        "apexDomainAgeDays": 2,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://auuabuub.top/channel/L.A.OJ/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 2,
+        "domainAgeDays": 2,
+        "tlsValidFrom": "2026-12-03T13:20:55.000Z",
+        "domain": "auuabuub.top",
+        "apexDomain": "auuabuub.top",
+        "asnname": "COGNETCLOUD-2 - cognetcloud INC, US",
+        "asn": "AS401701",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24734-b12d-74df-9047-71db36b13aef",
+      "_score": null,
+      "sort": [
+        1796490971177,
+        "01a24734-b12d-74df-9047-71db36b13aef"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24734-b12d-74df-9047-71db36b13aef/",
+      "screenshot": "https://urlscan.io/screenshots/01a24734-b12d-74df-9047-71db36b13aef.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html"
+        },
+        "page": {
+          "url": "qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.scriptcachehub.com",
+        "apexDomain": "scriptcachehub.com",
+        "time": "2026-12-04T13:44:55.385Z",
+        "uuid": "01a2414c-eaad-70db-9adb-4ab8c15133ec",
+        "url": "https://qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html?c=Z.M.LI&vt=9914e5e028"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 52136,
+        "encodedDataLength": 23747,
+        "requests": 3
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "186.241.66.37",
+        "apexDomainAgeDays": 6,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html?c=Z.M.LI&vt=9914e5e028",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 6,
+        "domainAgeDays": 6,
+        "tlsValidFrom": "2026-11-27T18:00:11.000Z",
+        "domain": "qd.scriptcachehub.com",
+        "apexDomain": "scriptcachehub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2414c-eaad-70db-9adb-4ab8c15133ec",
+      "_score": null,
+      "sort": [
+        1796391895385,
+        "01a2414c-eaad-70db-9adb-4ab8c15133ec"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2414c-eaad-70db-9adb-4ab8c15133ec/",
+      "screenshot": "https://urlscan.io/screenshots/01a2414c-eaad-70db-9adb-4ab8c15133ec.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html"
+        },
+        "page": {
+          "url": "qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.scriptcachehub.com",
+        "apexDomain": "scriptcachehub.com",
+        "time": "2026-12-04T08:10:39.520Z",
+        "uuid": "01a2401a-e436-74b8-a3d4-1f2a9df97250",
+        "url": "https://qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html?c=Z.M.LI&vt=9d75f9e0dd"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 52136,
+        "encodedDataLength": 23747,
+        "requests": 3
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx",
+        "ip": "186.241.66.37",
+        "apexDomainAgeDays": 6,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html?c=Z.M.LI&vt=9d75f9e0dd",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 6,
+        "domainAgeDays": 6,
+        "tlsValidFrom": "2026-11-27T18:00:11.000Z",
+        "domain": "qd.scriptcachehub.com",
+        "apexDomain": "scriptcachehub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2401a-e436-74b8-a3d4-1f2a9df97250",
+      "_score": null,
+      "sort": [
+        1796371839520,
+        "01a2401a-e436-74b8-a3d4-1f2a9df97250"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2401a-e436-74b8-a3d4-1f2a9df97250/",
+      "screenshot": "https://urlscan.io/screenshots/01a2401a-e436-74b8-a3d4-1f2a9df97250.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "qd.typescripthub.com/channel/G.W.IR/weifile/weifile.html"
+        },
+        "page": {
+          "url": "qd.typescripthub.com/channel/G.W.IR/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "qd.typescripthub.com",
+        "apexDomain": "typescripthub.com",
+        "time": "2026-12-01T14:59:43.959Z",
+        "uuid": "01a2321e-53ae-7099-b886-d9a69888a2d9",
+        "url": "http://qd.typescripthub.com/channel/G.W.IR/weifile/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 52135,
+        "encodedDataLength": 23782,
+        "requests": 3
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "https-only",
+        "ip": "103.112.97.105",
+        "apexDomainAgeDays": 1564,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://qd.typescripthub.com/channel/G.W.IR/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 15,
+        "domainAgeDays": 19,
+        "tlsValidFrom": "2026-11-16T04:37:50.000Z",
+        "domain": "qd.typescripthub.com",
+        "umbrellaRank": 798934,
+        "apexDomain": "typescripthub.com",
+        "asnname": "AROSS-AS - AROSSCLOUD INC., US",
+        "asn": "AS400619",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2321e-53ae-7099-b886-d9a69888a2d9",
+      "_score": null,
+      "sort": [
+        1796137183959,
+        "01a2321e-53ae-7099-b886-d9a69888a2d9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2321e-53ae-7099-b886-d9a69888a2d9/",
+      "screenshot": "https://urlscan.io/screenshots/01a2321e-53ae-7099-b886-d9a69888a2d9.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "abcmakemoney8.com"
+        },
+        "page": {
+          "url": "abcmakemoney8.com/channel/L.A.OJ/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "abcmakemoney8.com",
+        "apexDomain": "abcmakemoney8.com",
+        "time": "2026-11-25T23:33:43.859Z",
+        "uuid": "01a2150e-be42-769f-a6da-5ebc44569532",
+        "url": "http://abcmakemoney8.com/"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 58054,
+        "encodedDataLength": 29233,
+        "requests": 7
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "same-domain",
+        "ip": "172.67.212.243",
+        "apexDomainAgeDays": 11,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://abcmakemoney8.com/channel/L.A.OJ/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 12,
+        "domainAgeDays": 11,
+        "tlsValidFrom": "2026-11-13T08:26:15.000Z",
+        "domain": "abcmakemoney8.com",
+        "apexDomain": "abcmakemoney8.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2150e-be42-769f-a6da-5ebc44569532",
+      "_score": null,
+      "sort": [
+        1795649623859,
+        "01a2150e-be42-769f-a6da-5ebc44569532"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2150e-be42-769f-a6da-5ebc44569532/",
+      "screenshot": "https://urlscan.io/screenshots/01a2150e-be42-769f-a6da-5ebc44569532.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "abcmakemoney8.com"
+        },
+        "page": {
+          "url": "abcmakemoney8.com/channel/L.A.OJ/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "www.abcmakemoney8.com",
+        "apexDomain": "abcmakemoney8.com",
+        "time": "2026-11-25T23:33:16.545Z",
+        "uuid": "01a2150e-4725-721a-a892-043179055ad3",
+        "url": "http://www.abcmakemoney8.com/"
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 1,
+        "dataLength": 90274,
+        "encodedDataLength": 40513,
+        "requests": 9
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "same-domain",
+        "ip": "172.67.212.243",
+        "apexDomainAgeDays": 11,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://www.abcmakemoney8.com/channel/L.A.OJ/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 12,
+        "domainAgeDays": 0,
+        "tlsValidFrom": "2026-11-13T08:26:15.000Z",
+        "domain": "www.abcmakemoney8.com",
+        "apexDomain": "abcmakemoney8.com",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2150e-4725-721a-a892-043179055ad3",
+      "_score": null,
+      "sort": [
+        1795649596545,
+        "01a2150e-4725-721a-a892-043179055ad3"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2150e-4725-721a-a892-043179055ad3/",
+      "screenshot": "https://urlscan.io/screenshots/01a2150e-4725-721a-a892-043179055ad3.png"
+    }
+  ],
+  "total": 18,
+  "took": 10,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

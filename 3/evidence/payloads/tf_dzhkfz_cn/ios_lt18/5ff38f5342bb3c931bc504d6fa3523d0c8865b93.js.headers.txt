@@ -1,0 +1,23 @@
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: application/javascript
+Content-Length: 14558
+Connection: keep-alive
+Date: Fri, 25 Dec 2026 15:51:27 GMT
+ETag: "6ab6353b-38de"
+Last-Modified: Fri, 25 Sep 2026 08:47:55 GMT
+Vary: Accept-Encoding
+via: ens-cache37.l2hk11[69,0,DP], ens-cache37.l2hk11[69,69,200-0,M], ens-cache25.l2hk11[71,0], ens-cache9.hk24[72,0,DP], ens-cache9.hk24[73,73,200-0,M], ens-cache7.hk24[75,0]
+Strict-Transport-Security: max-age=31536000
+Accept-Ranges: bytes
+Ali-Swift-Global-Savetime: 1798213887
+X-Site-Cache-Status: BYPASS
+X-Swift-SaveTime: Fri, 25 Dec 2026 15:51:27 GMT
+X-Swift-CacheTime: 0
+Cache-Control: no-cache
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: *
+Access-Control-Allow-Headers: *
+Timing-Allow-Origin: *
+EagleId: a3b54e9b17982138876523533d
+

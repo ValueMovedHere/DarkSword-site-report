@@ -1,0 +1,4 @@
+# queried_at_utc=2026-12-25T15:48:57Z cmd=whois -h whois.cymru.com " -v 94.74.105.12" rc=0 duration_ms=790
+AS      | IP               | BGP Prefix          | CC | Registry | Allocated  | AS Name
+136907  | 94.74.105.12     | 94.74.96.0/20       | SG | apnic    | 2008-07-14 | HWCLOUDS-AS-AP - HUAWEI CLOUDS, HK
+

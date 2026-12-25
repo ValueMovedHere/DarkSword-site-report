@@ -1,0 +1,87 @@
+[
+	{
+		"id": "17607150821",
+		"tbs_sha256": "28f338277bb501de99c3fef796519011e0b2cb4a3ad97b2cb6e9630b8521e6a1",
+		"cert_sha256": "a7b47359da47f8ace194d44718926e9ec74f1ce9e9d91346a2477e62e2cb379c",
+		"dns_names": [
+			"3llqm27abwpzmfd.icu",
+			"admin.capssk888.com",
+			"jx9adrpc5z8094di7.net",
+			"kfsdljlows.com",
+			"mnskal.cc",
+			"user.capssk888.com",
+			"www.jx9adrpc5z8094di7.net",
+			"zydrlfynoptx9aw.icu"
+		],
+		"pubkey_sha256": "17f49ebba2ca8895029e0f65985c68cfebf1a3f2129450900ad03cea3557518d",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-10-05T20:56:11Z",
+		"not_after": "2027-01-03T20:56:10Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17852929590",
+		"tbs_sha256": "646193603d63c7cfef6509091631057b853611d96d4399a7591c0a18af9a2351",
+		"cert_sha256": "b2a44dd59930d88adcebbc14df7a62eadb88d3fc2b9cccc722539983c5825bcf",
+		"dns_names": [
+			"1whl5ukv-r46tz61y.cc",
+			"3llqm27abwpzmfd.icu",
+			"admin.capssk888.com",
+			"jx9adrpc5z8094di7.net",
+			"kfsdljlows.com",
+			"mnskal.cc",
+			"user.capssk888.com",
+			"www.1whl5ukv-r46tz61y.cc",
+			"www.jx9adrpc5z8094di7.net",
+			"zydrlfynoptx9aw.icu"
+		],
+		"pubkey_sha256": "6a2e0b81d9bbf8519d441bced81dfaea1e511c84470ea74177301e47a352522c",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-10-18T14:17:55Z",
+		"not_after": "2027-01-16T14:17:54Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18134545412",
+		"tbs_sha256": "132a25d2ab49a8f9d24413b93efb7bb24b34ab0a18b806e5cc237c2c938b1f62",
+		"cert_sha256": "85b649595faa0c0c5d84d29cb1e03532ecb3afd0563d779922d6fdf101433606",
+		"dns_names": [
+			"1whl5ukv-r46tz61y.cc",
+			"3llqm27abwpzmfd.icu",
+			"abcpskstatic.com",
+			"admin.capssk888.com",
+			"admin.kusodhqadmin.xyz",
+			"jx9adrpc5z8094di7.net",
+			"kfsdljlows.com",
+			"mnskal.cc",
+			"user.capssk888.com",
+			"user.hjslqeqagent.xyz",
+			"www.1whl5ukv-r46tz61y.cc",
+			"www.jx9adrpc5z8094di7.net",
+			"zydrlfynoptx9aw.icu"
+		],
+		"pubkey_sha256": "ee914ba1221cb721a468ff1be1bc7f885d9494b90f487e8948af6c28c5808e8d",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-11-02T19:38:49Z",
+		"not_after": "2027-01-31T19:38:48Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

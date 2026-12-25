@@ -1,0 +1,19 @@
+HTTP/2 200 
+date: Fri, 25 Dec 2026 15:50:21 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+vary: Accept-Encoding
+x-powered-by: PHP/7.4.33
+set-cookie: PHPSESSID=6m0hv399bs2lc0bocs44tj40og; path=/; domain=.99vv82.com; SameSite=Lax
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=o9V9FN9781O6lwKTx27RpltxOu7iUg4TMUssimX3u1fJRj0Fgq1ioYiDPNLcE%2FJVslRCAxC2Zl6ks6mhFYgTBn0vc2x4OujfLMMgKklkyAqe37bEtLfHBBmT5telLE%2F1AA%3D%3D"}]}
+cf-cache-status: DYNAMIC
+server-timing: cfCacheStatus;desc="DYNAMIC"
+server-timing: cfEdge;dur=33,cfOrigin;dur=315
+content-encoding: br
+cf-ray: a6f9003ebe6a855f-HKG
+alt-svc: h3=":443"; ma=86400
+

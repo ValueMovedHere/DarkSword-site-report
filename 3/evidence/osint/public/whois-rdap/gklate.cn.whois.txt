@@ -1,0 +1,11 @@
+Domain Name: gklate.cn
+ROID: 20260915s10001s76241799-cn
+Domain Status: clientTransferProhibited
+Registrant: 广州市默北网络科技有限公司
+Registrant Contact Email: 1428421@qq.com
+Sponsoring Registrar: 合肥聚名网络科技有限公司
+Name Server: ns1.onclouddns.com
+Name Server: ns2.onclouddns.com
+Registration Time: 2026-09-15 04:37:18
+Expiration Time: 2027-09-15 04:37:18
+DNSSEC: unsigned

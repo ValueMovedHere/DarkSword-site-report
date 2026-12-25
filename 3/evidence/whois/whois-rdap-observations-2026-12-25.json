@@ -1,0 +1,6306 @@
+{
+ "generated_utc": "2026-12-25T16:13:02Z",
+ "domain_count": 58,
+ "sources": [
+  "port-43 WHOIS (registry; recursive where fast, --no-recursion supplement for NameSilo/slow registrar domains)",
+  "RDAP: Verisign .com/.net, CentralNic .icu/.xyz/.lol, ZDNS .top, nic.vip, IdentityDigital .info/.me, Registry.click, GMoregistry .shop, PIR .org (not .cn; CNNIC has no RDAP)"
+ ],
+ "ns_clusters_shared": [
+  {
+   "nameservers": [
+    "aoraki.ns.atrustdns.com",
+    "caribbean.ns.atrustdns.com"
+   ],
+   "domains": [
+    "dzhkfz.cn",
+    "hsykfz.cn",
+    "shebvb.cn",
+    "wewrt.top",
+    "wtyubz.top",
+    "zxcmnbd.top"
+   ],
+   "count": 6,
+   "provider_note": "atrustdns.com (Chinese DNS provider; shared across tracked shell set)"
+  },
+  {
+   "nameservers": [
+    "chad.ns.cloudflare.com",
+    "nadia.ns.cloudflare.com"
+   ],
+   "domains": [
+    "cloudfff.com",
+    "scriptcachehub.com",
+    "typescripthub.com"
+   ],
+   "count": 3,
+   "provider_note": "Cloudflare (per-account NS pair; shared pair strongly indicates same CF account)"
+  },
+  {
+   "nameservers": [
+    "coleman.ns.cloudflare.com",
+    "yolanda.ns.cloudflare.com"
+   ],
+   "domains": [
+    "f3dlvbk5edo5s57.icu",
+    "jx9adrpc5z8094di7.net",
+    "kfsdljlows.com"
+   ],
+   "count": 3,
+   "provider_note": "Cloudflare (per-account NS pair; shared pair strongly indicates same CF account)"
+  },
+  {
+   "nameservers": [
+    "ns1.dyna-ns.net",
+    "ns2.dyna-ns.net"
+   ],
+   "domains": [
+    "asdf3.xyz",
+    "supleaderkim.click",
+    "trx1.lol"
+   ],
+   "count": 3,
+   "provider_note": "Dynadot default DNS"
+  },
+  {
+   "nameservers": [
+    "a6.share-dns.com",
+    "b6.share-dns.net"
+   ],
+   "domains": [
+    "kjd-ptd.com",
+    "trxusdtvip.vip"
+   ],
+   "count": 2,
+   "provider_note": "share-dns.com/.net (Chinese DNS provider; aN/bN pairs differ per domain; shared pair possible account/batch link)"
+  },
+  {
+   "nameservers": [
+    "a7.share-dns.com",
+    "b7.share-dns.net"
+   ],
+   "domains": [
+    "hvnxxldmzj70xcu.icu",
+    "unlockbrieff.com"
+   ],
+   "count": 2,
+   "provider_note": "share-dns.com/.net (Chinese DNS provider; aN/bN pairs differ per domain; shared pair possible account/batch link)"
+  },
+  {
+   "nameservers": [
+    "a8.share-dns.com",
+    "b8.share-dns.net"
+   ],
+   "domains": [
+    "fdgdfgdgh.info",
+    "ymxim-shd.com"
+   ],
+   "count": 2,
+   "provider_note": "share-dns.com/.net (Chinese DNS provider; aN/bN pairs differ per domain; shared pair possible account/batch link)"
+  },
+  {
+   "nameservers": [
+    "a9.share-dns.com",
+    "b9.share-dns.net"
+   ],
+   "domains": [
+    "baoz3.top",
+    "mncs01.com"
+   ],
+   "count": 2,
+   "provider_note": "share-dns.com/.net (Chinese DNS provider; aN/bN pairs differ per domain; shared pair possible account/batch link)"
+  },
+  {
+   "nameservers": [
+    "brian.ns.cloudflare.com",
+    "ursula.ns.cloudflare.com"
+   ],
+   "domains": [
+    "99jj16.com",
+    "99vv82.com"
+   ],
+   "count": 2,
+   "provider_note": "Cloudflare (per-account NS pair; shared pair strongly indicates same CF account)"
+  },
+  {
+   "nameservers": [
+    "kellen.ns.cloudflare.com",
+    "priscilla.ns.cloudflare.com"
+   ],
+   "domains": [
+    "qyl0016.com",
+    "zgg77.com"
+   ],
+   "count": 2,
+   "provider_note": "Cloudflare (per-account NS pair; shared pair strongly indicates same CF account)"
+  },
+  {
+   "nameservers": [
+    "ns1.dnsowl.com",
+    "ns2.dnsowl.com",
+    "ns3.dnsowl.com"
+   ],
+   "domains": [
+    "9ncqaz4ofzqaup7.icu",
+    "auuabuub.top"
+   ],
+   "count": 2,
+   "provider_note": "NameSilo default DNS"
+  }
+ ],
+ "registrar_clusters": [
+  {
+   "registrar": "Gname.com Pte. Ltd.",
+   "domains": [
+    "37ole7no82xtgse.icu",
+    "baoz3.top",
+    "dkj84dkfgljf74.vip",
+    "hvnxxldmzj70xcu.icu",
+    "ryh0o60i5lem3xs.icu",
+    "test6688.net",
+    "trxusdtvip.com",
+    "trxusdtvip.vip",
+    "ymxim-shd.com"
+   ]
+  },
+  {
+   "registrar": "GoDaddy.com, LLC",
+   "domains": [
+    "99jj16.com",
+    "99re.me",
+    "99vv82.com",
+    "99vv89.com",
+    "qyl0016.com",
+    "qyul30.com",
+    "zgg77.com"
+   ]
+  },
+  {
+   "registrar": "Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)",
+   "domains": [
+    "ajhsftee.top",
+    "sddfgth.top",
+    "wewrt.top",
+    "wtyubz.top",
+    "zxcmnbd.top"
+   ]
+  },
+  {
+   "registrar": "NameSilo, LLC",
+   "domains": [
+    "9ncqaz4ofzqaup7.icu",
+    "f3dlvbk5edo5s57.icu",
+    "jx9adrpc5z8094di7.net",
+    "kfsdljlows.com",
+    "sfdflkjjsklfjskdf.icu"
+   ]
+  },
+  {
+   "registrar": "Dynadot Inc",
+   "domains": [
+    "asdf3.xyz",
+    "cloudfff.com",
+    "coinexbig.com",
+    "scriptcachehub.com",
+    "trx1.lol"
+   ]
+  },
+  {
+   "registrar": "阿里云计算有限公司（万网）",
+   "domains": [
+    "dzhkfz.cn",
+    "hsykfz.cn",
+    "shebvb.cn",
+    "zqykfz.cn"
+   ]
+  },
+  {
+   "registrar": "Spaceship, Inc.",
+   "domains": [
+    "ayxpg.com",
+    "cbo38.org",
+    "seddatat.shop"
+   ]
+  },
+  {
+   "registrar": "Realtime Register B.V.",
+   "domains": [
+    "hsylc888.com",
+    "unlockbrieff.com"
+   ]
+  },
+  {
+   "registrar": "Porkbun LLC",
+   "domains": [
+    "kklinkedin.com",
+    "linkedin5.com"
+   ]
+  },
+  {
+   "registrar": "GNAME.COM PTE. LTD.",
+   "domains": [
+    "fdgdfgdgh.info",
+    "walletc.me"
+   ]
+  },
+  {
+   "registrar": "UNKNOWN",
+   "domains": [
+    "managerdata.shop",
+    "seddatao.shop"
+   ]
+  },
+  {
+   "registrar": "Gransy, s.r.o.",
+   "domains": [
+    "kjd-ptd.com"
+   ]
+  },
+  {
+   "registrar": "SevenX LLC",
+   "domains": [
+    "gepvh.com"
+   ]
+  },
+  {
+   "registrar": "GMO Internet Group, Inc. d/b/a Onamae.com",
+   "domains": [
+    "mncs01.com"
+   ]
+  },
+  {
+   "registrar": "Web Commerce Communications Limited dba WebNic.cc",
+   "domains": [
+    "typescripthub.com"
+   ]
+  },
+  {
+   "registrar": "July Name Limited",
+   "domains": [
+    "woyao1688.top"
+   ]
+  },
+  {
+   "registrar": "NameSilo,LLC",
+   "domains": [
+    "auuabuub.top"
+   ]
+  },
+  {
+   "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+   "domains": [
+    "0nfbrjhtnxogiho.icu"
+   ]
+  },
+  {
+   "registrar": "Dynadot, LLC",
+   "domains": [
+    "supleaderkim.click"
+   ]
+  },
+  {
+   "registrar": "Dominet (HK) Limited",
+   "domains": [
+    "solidgatedomain.com"
+   ]
+  },
+  {
+   "registrar": "DDD TECHNOLOGY PTE. LTD.",
+   "domains": [
+    "abcmakemoney8.com"
+   ]
+  },
+  {
+   "registrar": "合肥聚名网络科技有限公司",
+   "domains": [
+    "gklate.cn"
+   ]
+  },
+  {
+   "registrar": "Xiamen Nawang Technology Co., Ltd",
+   "domains": [
+    "i9top.com"
+   ]
+  }
+ ],
+ "creation_same_second_clusters": [
+  {
+   "timestamp": "2025-06-16T17:26:29",
+   "domains": [
+    "hsykfz.cn",
+    "shebvb.cn"
+   ]
+  },
+  {
+   "timestamp": "2025-12-24T01:17:35",
+   "domains": [
+    "sddfgth.top",
+    "wewrt.top"
+   ]
+  },
+  {
+   "timestamp": "2026-09-03T06:06:39",
+   "domains": [
+    "trxusdtvip.com",
+    "trxusdtvip.vip"
+   ]
+  },
+  {
+   "timestamp": "2026-10-23T05:48:17",
+   "domains": [
+    "37ole7no82xtgse.icu",
+    "ryh0o60i5lem3xs.icu"
+   ]
+  },
+  {
+   "timestamp": "2026-12-03T13:59:25",
+   "domains": [
+    "9ncqaz4ofzqaup7.icu",
+    "auuabuub.top"
+   ]
+  }
+ ],
+ "special_status": [
+  {
+   "domain": "sddfgth.top",
+   "status": [
+    "ok",
+    "autoRenewPeriod"
+   ],
+   "updated": "2026-12-25T02:00:11Z",
+   "nameservers": [
+    "expirens3.hichina.com",
+    "expirens4.hichina.com"
+   ],
+   "expires": "2027-12-24T01:17:35Z"
+  },
+  {
+   "domain": "hsylc888.com",
+   "status": [
+    "clientHold"
+   ],
+   "updated": "2026-11-18T14:38:22Z",
+   "nameservers": [
+    "a10.share-dns.com",
+    "b10.share-dns.net"
+   ],
+   "expires": "2027-07-29T16:07:55Z"
+  },
+  {
+   "domain": "walletc.me",
+   "status": [
+    "clientHold",
+    "clientTransferProhibited"
+   ],
+   "updated": "2026-12-15T01:22:01Z",
+   "nameservers": [
+    "hold1.gname-dns.com",
+    "hold2.gname-dns.com"
+   ],
+   "expires": "2027-05-27T13:50:44Z"
+  },
+  {
+   "domain": "0nfbrjhtnxogiho.icu",
+   "status": [
+    "serverTransferProhibited",
+    "clientHold",
+    "clientRenewProhibited",
+    "clientTransferProhibited",
+    "clientUpdateProhibited",
+    "clientDeleteProhibited"
+   ],
+   "updated": "2026-12-24T12:01:07.0Z",
+   "nameservers": [
+    "ns1.suspended-domain.com",
+    "ns2.suspended-domain.com"
+   ],
+   "expires": "2027-11-09T23:59:59.0Z"
+  }
+ ],
+ "delays_vs_2026_12_24_snapshot": [
+  {
+   "domain": "sddfgth.top",
+   "change": "registry auto-renewed at expiry: updated 2026-09-15 -> 2026-12-25T02:00:11Z; expiry 2026-12-24 -> 2027-12-24T01:17:35Z; status ok+autoRenewPeriod; registry NS taurus/murray.atrustdns -> expirens3/expirens4.hichina.com; live DNS now CNAME expired.hichina.com -> Alibaba parking IPs 47.76.127.217/47.91.170.222/8.218.208.240. Not serving campaign content.",
+   "evidence": "raw/sddfgth.top.whois.txt, raw/sddfgth.top.rdap.json, 3/evidence/dns/dns-observations-2026-12-25.json"
+  },
+  {
+   "domain": "0nfbrjhtnxogiho.icu",
+   "change": "NEW suspension after snapshot: clientHold + serverTransferProhibited + client*Prohibited, NS ns1/ns2.suspended-domain.com; updated 2026-12-24T12:01:07Z (snapshot 2026-12-24 05:45 UTC had not recorded hold); DNS NXDOMAIN 2026-12-25.",
+   "evidence": "raw/0nfbrjhtnxogiho.icu.whois-norec.txt, raw/0nfbrjhtnxogiho.icu.rdap.json"
+  },
+  {
+   "domain": "walletc.me",
+   "change": "NEW suspension observed: clientHold + clientTransferProhibited, NS hold1/hold2.gname-dns.com; updated 2026-12-15T01:22:01Z; walletc.me and claim-eth.walletc.me NXDOMAIN 2026-12-25. J.I.N2 landing claim-eth.walletc.me effectively dead.",
+   "evidence": "raw/walletc.me.whois-norec.txt, raw/walletc.me.rdap.json"
+  },
+  {
+   "domain": "ayxpg.com",
+   "change": "WHOIS updated 2026-12-25T08:42:00Z (same day as collection); Cloudflare authoritative NS but A record is direct origin 207.2.122.86 (admin.ayxpg.com same); URLScan 22-23 Dec recorded /rce_loader.js on admin.ayxpg.com. Treated as new active adjacent same-kit candidate, not attributed to O.E.KI.",
+   "evidence": "raw/ayxpg.com.whois-norec.txt, raw/ayxpg.com.rdap.json, 3/evidence/urlscan/domain-admin.ayxpg.com.json"
+  },
+  {
+   "domain": "i9top.com",
+   "change": "updated 2026-12-24T03:41:48Z; registered 2026-01-01; CF NS COLETTE/CURT; 5 subdomains vmt/qfz/hgp/brk/ndswj resolve via CF; URLScan 2026-12-25 00:54-02:30Z observed /prlmezza/ on these hosts. Candidate adjacent/compromised; not attributed.",
+   "evidence": "raw/i9top.com.rdap.json, 3/evidence/urlscan/domain-i9top.com.json"
+  },
+  {
+   "domain": "trx1.lol",
+   "change": "NEW domain created 2026-12-21T14:56:44Z (Dynadot), A 38.55.252.131; URLScan observed /assets/rce_loader.js and /assets/rce_worker_18.6.js 2026-12-25 10:11/11:50Z. Adjacent same-kit deployment; related trx3.lol/meetyou.lol in InternetDB. Not attributed to O.E.KI.",
+   "evidence": "raw/trx1.lol.whois-norec.txt, raw/trx1.lol.rdap.json, 3/evidence/urlscan/domain-trx1.lol.json"
+  },
+  {
+   "domain": "dzhkfz.cn/hsykfz.cn/shebvb.cn/wtyubz.top/kjd-ptd.com/37ole.../ryh.../kfsdljlows.com/jx9adrpc.../zqykfz.cn",
+   "change": "No registry/registrant/NS changes vs 2026-12-24 snapshot for these checked roots (same registrants, shared 477454251@qq.com for CN set, same NS/registrar/expiry).",
+   "evidence": "2/whois-2026-12-24.txt vs raw/*.whois*.txt"
+  },
+  {
+   "domain": "hsylc888.com",
+   "change": "No WHOIS change vs snapshot: clientHold, updated 2026-11-18T14:38:22Z; DNS apex/c2/www/admin NXDOMAIN on all 3 resolvers 2026-12-25.",
+   "evidence": "raw/hsylc888.com.whois-norec.txt, raw/hsylc888.com.rdap.json"
+  },
+  {
+   "domain": "woyao1688.top",
+   "change": "WHOIS updated 2026-12-19T14:07:45Z; NS huron/tyree.ns.atrustdns.com (same NS provider as tracked shell-company set, though not same NS pair); A via Alibaba ESA. Potential adjacency/tooling link; not attributed.",
+   "evidence": "raw/woyao1688.top.whois.txt, raw/woyao1688.top.rdap.json"
+  },
+  {
+   "domain": "auuabuub.top & 9ncqaz4ofzqaup7.icu",
+   "change": "Registered at the same second 2026-12-03T13:59:25Z, same registrar/NS (NameSilo/dnsowl), both resolve to 38.76.181.136; admin.auuabuub.top also on same IP. Strong same-batch link (adjacent L.A.OJ deployment).",
+   "evidence": "raw/auuabuub.top.whois.txt, raw/9ncqaz4ofzqaup7.icu.whois-norec.txt"
+  },
+  {
+   "domain": "f3dlvbk5edo5s57.icu",
+   "change": "Shares exact Cloudflare NS pair COLEMAN/YOLANDA with J.I.N2 jx9adrpc5z8094di7.net and kfsdljlows.com; registered 2026-08-29 (before J.I.N2 chain files 2026-09-11); A via Cloudflare 104.21.90.239/172.67.162.204. Revises earlier unattributed classification toward J.I.N2 account/infra.",
+   "evidence": "raw/f3dlvbk5edo5s57.icu.whois-norec.txt, raw/f3dlvbk5edo5s57.icu.rdap.json"
+  },
+  {
+   "domain": "scriptcachehub.com, cloudfff.com, typescripthub.com",
+   "change": "All three share exact Cloudflare NS pair CHAD/NADIA, linking the qd.scriptcachehub.com / qd.cloudfff.com / qd.typescripthub.com adjacent deployment cluster to one Cloudflare account; registrars differ (Dynadot, Dynadot, WebNic).",
+   "evidence": "raw/scriptcachehub.com.rdap.json, raw/cloudfff.com.rdap.json, raw/typescripthub.com.whois-norec.txt, raw/typescripthub.com.rdap.json"
+  }
+ ],
+ "domains": {
+  "37ole7no82xtgse.icu": {
+   "domain": "37ole7no82xtgse.icu",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "Gname.com Pte. Ltd.",
+    "registrar_whois_server": "whois.gname.com",
+    "registrar_iana": "1923",
+    "created": "2026-10-23T05:48:17.0Z",
+    "updated": "2026-10-28T05:49:56.0Z",
+    "expires": "2027-10-23T23:59:59.0Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "A12.SHARE-DNS.COM",
+     "B12.SHARE-DNS.NET"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "complaint@gname.com",
+    "abuse_phone": "+65.65189986",
+    "registry_domain_id": "D661789242-CNIC",
+    "whois_database_update": "2026-12-25T15:46:28.0Z",
+    "raw_length": 1820,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.centralnic.com/icu/domain/37ole7no82xtgse.icu",
+    "final_url": "https://rdap.centralnic.com/icu/domain/37ole7no82xtgse.icu",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:27Z",
+    "handle": "D661789242-CNIC",
+    "ldhName": "37ole7no82xtgse.icu",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-10-23T05:48:17.0Z",
+     "expiration": "2027-10-23T23:59:59.0Z",
+     "last update of RDAP database": "2026-12-25T15:46:29.0Z",
+     "last changed": "2026-10-28T05:49:56.0Z"
+    },
+    "nameservers": [
+     "a12.share-dns.com",
+     "b12.share-dns.net"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1923",
+      "vcard": {
+       "fn": [
+        "Gname.com Pte. Ltd."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "Abuse Contact"
+         ],
+         "org": [
+          "Gname.com Pte. Ltd."
+         ],
+         "email": [
+          "complaint@gname.com"
+         ],
+         "tel": [
+          "tel:+65.65189986"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/37ole7no82xtgse.icu.whois.txt",
+    "raw/37ole7no82xtgse.icu.rdap.json"
+   ]
+  },
+  "ryh0o60i5lem3xs.icu": {
+   "domain": "ryh0o60i5lem3xs.icu",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "Gname.com Pte. Ltd.",
+    "registrar_whois_server": "whois.gname.com",
+    "registrar_iana": "1923",
+    "created": "2026-10-23T05:48:17.0Z",
+    "updated": "2026-10-28T05:49:56.0Z",
+    "expires": "2027-10-23T23:59:59.0Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "A11.SHARE-DNS.COM",
+     "B11.SHARE-DNS.NET"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "complaint@gname.com",
+    "abuse_phone": "+65.65189986",
+    "registry_domain_id": "D661789248-CNIC",
+    "whois_database_update": "2026-12-25T15:46:29.0Z",
+    "raw_length": 1820,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.centralnic.com/icu/domain/ryh0o60i5lem3xs.icu",
+    "final_url": "https://rdap.centralnic.com/icu/domain/ryh0o60i5lem3xs.icu",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:29Z",
+    "handle": "D661789248-CNIC",
+    "ldhName": "ryh0o60i5lem3xs.icu",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-10-23T05:48:17.0Z",
+     "expiration": "2027-10-23T23:59:59.0Z",
+     "last update of RDAP database": "2026-12-25T15:46:30.0Z",
+     "last changed": "2026-10-28T05:49:56.0Z"
+    },
+    "nameservers": [
+     "a11.share-dns.com",
+     "b11.share-dns.net"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1923",
+      "vcard": {
+       "fn": [
+        "Gname.com Pte. Ltd."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "Abuse Contact"
+         ],
+         "org": [
+          "Gname.com Pte. Ltd."
+         ],
+         "email": [
+          "complaint@gname.com"
+         ],
+         "tel": [
+          "tel:+65.65189986"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/ryh0o60i5lem3xs.icu.whois.txt",
+    "raw/ryh0o60i5lem3xs.icu.rdap.json"
+   ]
+  },
+  "kjd-ptd.com": {
+   "domain": "kjd-ptd.com",
+   "group": "tracked_main",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Gransy, s.r.o.",
+    "registrar_whois_server": "whois.regtons.com",
+    "registrar_iana": "1505",
+    "created": "2026-08-20T02:34:01Z",
+    "updated": "2026-10-20T14:07:57Z",
+    "expires": "2027-08-20T02:34:01Z",
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     "A6.SHARE-DNS.COM",
+     "B6.SHARE-DNS.NET"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@regtons.com",
+    "abuse_phone": "+420.734 463 373",
+    "registry_domain_id": "3134099039_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:49:24Z",
+    "raw_length": 3009,
+    "has_error_marker": false
+   },
+   "whois_recursive_attempt": "timed out at 25s; registry-only result used",
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/kjd-ptd.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/kjd-ptd.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:30Z",
+    "handle": "3134099039_DOMAIN_COM-VRSN",
+    "ldhName": "KJD-PTD.COM",
+    "status": [
+     "active"
+    ],
+    "events": {
+     "registration": "2026-08-20T02:34:01Z",
+     "expiration": "2027-08-20T02:34:01Z",
+     "last changed": "2026-10-20T14:07:57Z",
+     "last update of RDAP database": "2026-12-25T15:46:24Z"
+    },
+    "nameservers": [
+     "A6.SHARE-DNS.COM",
+     "B6.SHARE-DNS.NET"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1505",
+      "vcard": {
+       "fn": [
+        "Gransy, s.r.o."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+420.734 463 373"
+         ],
+         "email": [
+          "abuse@regtons.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/kjd-ptd.com.whois.txt",
+    "raw/kjd-ptd.com.whois-norec.txt",
+    "raw/kjd-ptd.com.rdap.json"
+   ]
+  },
+  "dzhkfz.cn": {
+   "domain": "dzhkfz.cn",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "阿里云计算有限公司（万网）",
+    "registrar_whois_server": null,
+    "registrar_iana": null,
+    "created": "2025-07-08 05:50:07",
+    "updated": null,
+    "expires": "2027-07-08 05:50:07",
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     "aoraki.ns.atrustdns.com",
+     "caribbean.ns.atrustdns.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": "随州市东健电子商务有限公司",
+    "registrant_email": "477454251@qq.com",
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": null,
+    "abuse_phone": null,
+    "registry_domain_id": "20250708s10001s67420369-cn",
+    "whois_database_update": null,
+    "raw_length": 444,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": null,
+    "final_url": null,
+    "http_status": null,
+    "queried_at_utc": "2026-12-25T15:46:31Z",
+    "note": "no RDAP endpoint mapped (registry uses port-43 WHOIS only, e.g. .cn)"
+   },
+   "raw_files": [
+    "raw/dzhkfz.cn.whois.txt",
+    "raw/dzhkfz.cn.rdap.json"
+   ]
+  },
+  "hsykfz.cn": {
+   "domain": "hsykfz.cn",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "阿里云计算有限公司（万网）",
+    "registrar_whois_server": null,
+    "registrar_iana": null,
+    "created": "2025-06-16 17:26:29",
+    "updated": null,
+    "expires": "2027-06-16 17:26:29",
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     "aoraki.ns.atrustdns.com",
+     "caribbean.ns.atrustdns.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": "武汉市莱昌奕商贸有限公司",
+    "registrant_email": "477454251@qq.com",
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": null,
+    "abuse_phone": null,
+    "registry_domain_id": "20250616s10001s66496156-cn",
+    "whois_database_update": null,
+    "raw_length": 443,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": null,
+    "final_url": null,
+    "http_status": null,
+    "queried_at_utc": "2026-12-25T15:46:32Z",
+    "note": "no RDAP endpoint mapped (registry uses port-43 WHOIS only, e.g. .cn)"
+   },
+   "raw_files": [
+    "raw/hsykfz.cn.whois.txt",
+    "raw/hsykfz.cn.rdap.json"
+   ]
+  },
+  "shebvb.cn": {
+   "domain": "shebvb.cn",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "阿里云计算有限公司（万网）",
+    "registrar_whois_server": null,
+    "registrar_iana": null,
+    "created": "2025-06-16 17:26:29",
+    "updated": null,
+    "expires": "2027-06-16 17:26:29",
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     "aoraki.ns.atrustdns.com",
+     "caribbean.ns.atrustdns.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": "武汉市佳林弘商贸有限公司",
+    "registrant_email": "477454251@qq.com",
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": null,
+    "abuse_phone": null,
+    "registry_domain_id": "20250616s10001s66496160-cn",
+    "whois_database_update": null,
+    "raw_length": 443,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": null,
+    "final_url": null,
+    "http_status": null,
+    "queried_at_utc": "2026-12-25T15:46:33Z",
+    "note": "no RDAP endpoint mapped (registry uses port-43 WHOIS only, e.g. .cn)"
+   },
+   "raw_files": [
+    "raw/shebvb.cn.whois.txt",
+    "raw/shebvb.cn.rdap.json"
+   ]
+  },
+  "zxcmnbd.top": {
+   "domain": "zxcmnbd.top",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)",
+    "registrar_whois_server": "whois.aliyun.com/",
+    "registrar_iana": "1599",
+    "created": "2025-10-24T08:28:16Z",
+    "updated": "2026-12-13T10:20:17Z",
+    "expires": "2027-10-24T08:28:16Z",
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     "aoraki.ns.atrustdns.com",
+     "caribbean.ns.atrustdns.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "REDACTED FOR PRIVACY",
+    "registrant_org": "REDACTED FOR PRIVACY",
+    "registrant_email": "Please query the RDDS service of the Registrar of Record  identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+    "registrant_country": "CN",
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "DomainAbuse@service.aliyun.com",
+    "abuse_phone": "+86.95187",
+    "registry_domain_id": "D20251024G10001G_59715458-top",
+    "whois_database_update": "2026-12-25T15:46:31Z",
+    "raw_length": 4026,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.zdnsgtld.com/top/domain/zxcmnbd.top",
+    "final_url": "https://rdap.zdnsgtld.com/top/domain/zxcmnbd.top",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:35Z",
+    "handle": "D20251024G10001G_59715458-top",
+    "ldhName": "zxcmnbd.top",
+    "status": [
+     "active"
+    ],
+    "events": {
+     "registration": "2025-10-24T08:28:16.0Z",
+     "expiration": "2027-10-24T08:28:16.0Z",
+     "last changed": "2026-12-13T10:20:17.0Z",
+     "last update of RDAP database": "2026-12-25T15:41:05.0Z"
+    },
+    "nameservers": [
+     "aoraki.ns.atrustdns.com.",
+     "caribbean.ns.atrustdns.com."
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrant"
+      ],
+      "handle": "C20251024C_02751473-top",
+      "vcard": {
+       "fn": [
+        ""
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "hu bei sheng",
+         "",
+         ""
+        ]
+       ]
+      }
+     },
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1599",
+      "vcard": {
+       "fn": [
+        "阿里云计算有限公司"
+       ],
+       "email": [
+        "regadmin@list.alibaba-inc.com"
+       ],
+       "tel": [
+        "tel:18515850767",
+        "65985438"
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "北京",
+         "北京",
+         "100120",
+         ""
+        ]
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "阿里云"
+         ],
+         "org": [
+          "阿里云计算有限公司"
+         ],
+         "email": [
+          "DomainAbuse@service.aliyun.com"
+         ],
+         "tel": [
+          "tel:95187",
+          "95187"
+         ],
+         "adr": [
+          [
+           "",
+           "",
+           "",
+           "北京",
+           "北京",
+           "100120",
+           ""
+          ]
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/zxcmnbd.top.whois.txt",
+    "raw/zxcmnbd.top.rdap.json"
+   ]
+  },
+  "wewrt.top": {
+   "domain": "wewrt.top",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)",
+    "registrar_whois_server": "whois.aliyun.com/",
+    "registrar_iana": "1599",
+    "created": "2025-12-24T01:17:35Z",
+    "updated": "2026-12-13T10:14:13Z",
+    "expires": "2027-12-24T01:17:35Z",
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     "aoraki.ns.atrustdns.com",
+     "caribbean.ns.atrustdns.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "REDACTED FOR PRIVACY",
+    "registrant_org": "REDACTED FOR PRIVACY",
+    "registrant_email": "Please query the RDDS service of the Registrar of Record  identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+    "registrant_country": "CN",
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "DomainAbuse@service.aliyun.com",
+    "abuse_phone": "+86.95187",
+    "registry_domain_id": "D20251224G10001G_64279725-top",
+    "whois_database_update": "2026-12-25T15:46:31Z",
+    "raw_length": 4019,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.zdnsgtld.com/top/domain/wewrt.top",
+    "final_url": "https://rdap.zdnsgtld.com/top/domain/wewrt.top",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:36Z",
+    "handle": "D20251224G10001G_64279725-top",
+    "ldhName": "wewrt.top",
+    "status": [
+     "active"
+    ],
+    "events": {
+     "registration": "2025-12-24T01:17:35.0Z",
+     "expiration": "2027-12-24T01:17:35.0Z",
+     "last changed": "2026-12-13T10:14:13.0Z",
+     "last update of RDAP database": "2026-12-25T15:45:53.0Z"
+    },
+    "nameservers": [
+     "aoraki.ns.atrustdns.com.",
+     "caribbean.ns.atrustdns.com."
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrant"
+      ],
+      "handle": "C20251229C_03799142-top",
+      "vcard": {
+       "fn": [
+        ""
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "hu bei sheng",
+         "",
+         ""
+        ]
+       ]
+      }
+     },
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1599",
+      "vcard": {
+       "fn": [
+        "阿里云计算有限公司"
+       ],
+       "email": [
+        "regadmin@list.alibaba-inc.com"
+       ],
+       "tel": [
+        "tel:18515850767",
+        "65985438"
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "北京",
+         "北京",
+         "100120",
+         ""
+        ]
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "阿里云"
+         ],
+         "org": [
+          "阿里云计算有限公司"
+         ],
+         "email": [
+          "DomainAbuse@service.aliyun.com"
+         ],
+         "tel": [
+          "tel:95187",
+          "95187"
+         ],
+         "adr": [
+          [
+           "",
+           "",
+           "",
+           "北京",
+           "北京",
+           "100120",
+           ""
+          ]
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/wewrt.top.whois.txt",
+    "raw/wewrt.top.rdap.json"
+   ]
+  },
+  "ajhsftee.top": {
+   "domain": "ajhsftee.top",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)",
+    "registrar_whois_server": "whois.aliyun.com/",
+    "registrar_iana": "1599",
+    "created": "2025-12-18T04:38:44Z",
+    "updated": "2026-09-15T04:48:23Z",
+    "expires": "2027-12-18T04:38:44Z",
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     "brooks-range.ns.atrustdns.com",
+     "nasser.ns.atrustdns.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "REDACTED FOR PRIVACY",
+    "registrant_org": "REDACTED FOR PRIVACY",
+    "registrant_email": "Please query the RDDS service of the Registrar of Record  identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+    "registrant_country": "CN",
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "DomainAbuse@service.aliyun.com",
+    "abuse_phone": "+86.95187",
+    "registry_domain_id": "D20251218G10001G_63861987-top",
+    "whois_database_update": "2026-12-25T15:46:31Z",
+    "raw_length": 4032,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.zdnsgtld.com/top/domain/ajhsftee.top",
+    "final_url": "https://rdap.zdnsgtld.com/top/domain/ajhsftee.top",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:39Z",
+    "handle": "D20251218G10001G_63861987-top",
+    "ldhName": "ajhsftee.top",
+    "status": [
+     "active"
+    ],
+    "events": {
+     "registration": "2025-12-18T04:38:44.0Z",
+     "expiration": "2027-12-18T04:38:44.0Z",
+     "last changed": "2026-09-15T04:48:23.0Z",
+     "last update of RDAP database": "2026-12-25T15:41:05.0Z"
+    },
+    "nameservers": [
+     "brooks-range.ns.atrustdns.com.",
+     "nasser.ns.atrustdns.com."
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrant"
+      ],
+      "handle": "C20251223C_03736609-top",
+      "vcard": {
+       "fn": [
+        ""
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "hu bei sheng",
+         "",
+         ""
+        ]
+       ]
+      }
+     },
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1599",
+      "vcard": {
+       "fn": [
+        "阿里云计算有限公司"
+       ],
+       "email": [
+        "regadmin@list.alibaba-inc.com"
+       ],
+       "tel": [
+        "tel:18515850767",
+        "65985438"
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "北京",
+         "北京",
+         "100120",
+         ""
+        ]
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "阿里云"
+         ],
+         "org": [
+          "阿里云计算有限公司"
+         ],
+         "email": [
+          "DomainAbuse@service.aliyun.com"
+         ],
+         "tel": [
+          "tel:95187",
+          "95187"
+         ],
+         "adr": [
+          [
+           "",
+           "",
+           "",
+           "北京",
+           "北京",
+           "100120",
+           ""
+          ]
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/ajhsftee.top.whois.txt",
+    "raw/ajhsftee.top.rdap.json"
+   ]
+  },
+  "sddfgth.top": {
+   "domain": "sddfgth.top",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)",
+    "registrar_whois_server": "whois.aliyun.com/",
+    "registrar_iana": "1599",
+    "created": "2025-12-24T01:17:35Z",
+    "updated": "2026-12-25T02:00:11Z",
+    "expires": "2027-12-24T01:17:35Z",
+    "status": [
+     "ok",
+     "autoRenewPeriod"
+    ],
+    "nameservers": [
+     "expirens3.hichina.com",
+     "expirens4.hichina.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "REDACTED FOR PRIVACY",
+    "registrant_org": "REDACTED FOR PRIVACY",
+    "registrant_email": "Please query the RDDS service of the Registrar of Record  identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+    "registrant_country": "CN",
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "DomainAbuse@service.aliyun.com",
+    "abuse_phone": "+86.95187",
+    "registry_domain_id": "D20251224G10001G_64279735-top",
+    "whois_database_update": "2026-12-25T15:46:31Z",
+    "raw_length": 4088,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.zdnsgtld.com/top/domain/sddfgth.top",
+    "final_url": "https://rdap.zdnsgtld.com/top/domain/sddfgth.top",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:40Z",
+    "handle": "D20251224G10001G_64279735-top",
+    "ldhName": "sddfgth.top",
+    "status": [
+     "active",
+     "auto renew period"
+    ],
+    "events": {
+     "registration": "2025-12-24T01:17:35.0Z",
+     "expiration": "2027-12-24T01:17:35.0Z",
+     "last changed": "2026-12-25T02:00:11.0Z",
+     "last update of RDAP database": "2026-12-25T15:41:05.0Z"
+    },
+    "nameservers": [
+     "expirens3.hichina.com.",
+     "expirens4.hichina.com."
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrant"
+      ],
+      "handle": "C20260915C_09467323-top",
+      "vcard": {
+       "fn": [
+        ""
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "hu bei sheng",
+         "",
+         ""
+        ]
+       ]
+      }
+     },
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1599",
+      "vcard": {
+       "fn": [
+        "阿里云计算有限公司"
+       ],
+       "email": [
+        "regadmin@list.alibaba-inc.com"
+       ],
+       "tel": [
+        "tel:18515850767",
+        "65985438"
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "北京",
+         "北京",
+         "100120",
+         ""
+        ]
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "阿里云"
+         ],
+         "org": [
+          "阿里云计算有限公司"
+         ],
+         "email": [
+          "DomainAbuse@service.aliyun.com"
+         ],
+         "tel": [
+          "tel:95187",
+          "95187"
+         ],
+         "adr": [
+          [
+           "",
+           "",
+           "",
+           "北京",
+           "北京",
+           "100120",
+           ""
+          ]
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/sddfgth.top.whois.txt",
+    "raw/sddfgth.top.rdap.json"
+   ]
+  },
+  "wtyubz.top": {
+   "domain": "wtyubz.top",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "Alibaba Cloud Computing Ltd. d/b/a HiChina (www.net.cn)",
+    "registrar_whois_server": "whois.aliyun.com/",
+    "registrar_iana": "1599",
+    "created": "2026-08-04T05:35:34Z",
+    "updated": "2026-12-17T07:46:19Z",
+    "expires": "2027-08-04T05:35:34Z",
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     "aoraki.ns.atrustdns.com",
+     "caribbean.ns.atrustdns.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "REDACTED FOR PRIVACY",
+    "registrant_org": "REDACTED FOR PRIVACY",
+    "registrant_email": "Please query the RDDS service of the Registrar of Record  identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+    "registrant_country": "CN",
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "DomainAbuse@service.aliyun.com",
+    "abuse_phone": "+86.95187",
+    "registry_domain_id": "D20260804G10001G_82256303-top",
+    "whois_database_update": "2026-12-25T15:46:31Z",
+    "raw_length": 4022,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.zdnsgtld.com/top/domain/wtyubz.top",
+    "final_url": "https://rdap.zdnsgtld.com/top/domain/wtyubz.top",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:41Z",
+    "handle": "D20260804G10001G_82256303-top",
+    "ldhName": "wtyubz.top",
+    "status": [
+     "active"
+    ],
+    "events": {
+     "registration": "2026-08-04T05:35:34.0Z",
+     "expiration": "2027-08-04T05:35:34.0Z",
+     "last changed": "2026-12-17T07:46:19.0Z",
+     "last update of RDAP database": "2026-12-25T15:41:05.0Z"
+    },
+    "nameservers": [
+     "aoraki.ns.atrustdns.com.",
+     "caribbean.ns.atrustdns.com."
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrant"
+      ],
+      "handle": "C20260804C_07824860-top",
+      "vcard": {
+       "fn": [
+        ""
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "tian jin shi",
+         "",
+         ""
+        ]
+       ]
+      }
+     },
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1599",
+      "vcard": {
+       "fn": [
+        "阿里云计算有限公司"
+       ],
+       "email": [
+        "regadmin@list.alibaba-inc.com"
+       ],
+       "tel": [
+        "tel:18515850767",
+        "65985438"
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "北京",
+         "北京",
+         "100120",
+         ""
+        ]
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "阿里云"
+         ],
+         "org": [
+          "阿里云计算有限公司"
+         ],
+         "email": [
+          "DomainAbuse@service.aliyun.com"
+         ],
+         "tel": [
+          "tel:95187",
+          "95187"
+         ],
+         "adr": [
+          [
+           "",
+           "",
+           "",
+           "北京",
+           "北京",
+           "100120",
+           ""
+          ]
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/wtyubz.top.whois.txt",
+    "raw/wtyubz.top.rdap.json"
+   ]
+  },
+  "hsylc888.com": {
+   "domain": "hsylc888.com",
+   "group": "tracked_main",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Realtime Register B.V.",
+    "registrar_whois_server": "whois.yoursrs.com",
+    "registrar_iana": "839",
+    "created": "2026-07-29T16:07:55Z",
+    "updated": "2026-11-18T14:38:22Z",
+    "expires": "2027-07-29T16:07:55Z",
+    "status": [
+     "clientHold"
+    ],
+    "nameservers": [
+     "A10.SHARE-DNS.COM",
+     "B10.SHARE-DNS.NET"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "rtr-security-threats@realtimeregister.com",
+    "abuse_phone": "+31.384530759",
+    "registry_domain_id": "3126584710_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:49:24Z",
+    "raw_length": 3072,
+    "has_error_marker": false
+   },
+   "whois_recursive_attempt": "timed out at 25s; registry-only result used",
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/hsylc888.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/hsylc888.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:42Z",
+    "handle": "3126584710_DOMAIN_COM-VRSN",
+    "ldhName": "HSYLC888.COM",
+    "status": [
+     "client hold"
+    ],
+    "events": {
+     "registration": "2026-07-29T16:07:55Z",
+     "expiration": "2027-07-29T16:07:55Z",
+     "last changed": "2026-11-18T14:38:22Z",
+     "last update of RDAP database": "2026-12-25T15:46:24Z"
+    },
+    "nameservers": [
+     "A10.SHARE-DNS.COM",
+     "B10.SHARE-DNS.NET"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "839",
+      "vcard": {
+       "fn": [
+        "Realtime Register B.V."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+31.384530759"
+         ],
+         "email": [
+          "rtr-security-threats@realtimeregister.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/hsylc888.com.whois.txt",
+    "raw/hsylc888.com.whois-norec.txt",
+    "raw/hsylc888.com.rdap.json"
+   ]
+  },
+  "baoz3.top": {
+   "domain": "baoz3.top",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "Gname.com Pte. Ltd.",
+    "registrar_whois_server": "www.gname.com",
+    "registrar_iana": "1923",
+    "created": "2026-09-11T07:56:52Z",
+    "updated": "2026-09-11T07:57:04Z",
+    "expires": "2027-09-11T07:56:52Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "a9.share-dns.com",
+     "b9.share-dns.net"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "REDACTED FOR PRIVACY",
+    "registrant_org": "REDACTED FOR PRIVACY",
+    "registrant_email": "Please query the RDDS service of the Registrar of Record  identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+    "registrant_country": "HK",
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "complaint@gname.com",
+    "abuse_phone": "+65.6531989391",
+    "registry_domain_id": "D20260911G10001G_85386152-top",
+    "whois_database_update": "2026-12-25T15:46:31Z",
+    "raw_length": 4000,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.zdnsgtld.com/top/domain/baoz3.top",
+    "final_url": "https://rdap.zdnsgtld.com/top/domain/baoz3.top",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:44Z",
+    "handle": "D20260911G10001G_85386152-top",
+    "ldhName": "baoz3.top",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-09-11T07:56:52.0Z",
+     "expiration": "2027-09-11T07:56:52.0Z",
+     "last changed": "2026-09-11T07:57:04.0Z",
+     "last update of RDAP database": "2026-12-25T15:41:05.0Z"
+    },
+    "nameservers": [
+     "a9.share-dns.com.",
+     "b9.share-dns.net."
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrant"
+      ],
+      "handle": "C20250219C_96300721-top",
+      "vcard": {
+       "fn": [
+        ""
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "Hong Kong",
+         "",
+         ""
+        ]
+       ]
+      }
+     },
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1923",
+      "vcard": {
+       "fn": [
+        "Gname.com Pte. Ltd."
+       ],
+       "email": [
+        "icann@gname.com"
+       ],
+       "tel": [
+        "tel:6531989391",
+        "6531989391"
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "Bianco",
+         "N/A",
+         "999002",
+         ""
+        ]
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "Malidy"
+         ],
+         "org": [
+          "Gname.com Pte. Ltd."
+         ],
+         "email": [
+          "complaint@gname.com"
+         ],
+         "tel": [
+          "tel:6531989391",
+          "6531989391"
+         ],
+         "adr": [
+          [
+           "",
+           "",
+           "",
+           "Bianco",
+           "N/A",
+           "999002",
+           ""
+          ]
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/baoz3.top.whois.txt",
+    "raw/baoz3.top.rdap.json"
+   ]
+  },
+  "dkj84dkfgljf74.vip": {
+   "domain": "dkj84dkfgljf74.vip",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "Gname.com Pte. Ltd.",
+    "registrar_whois_server": "whois.gathernames.com",
+    "registrar_iana": "1923",
+    "created": "2026-08-01T19:15:18Z",
+    "updated": "2026-09-30T19:15:22Z",
+    "expires": "2027-08-01T19:15:18Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "lennon.dnspod.net",
+     "radius.dnspod.net"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "REDACTED FOR PRIVACY",
+    "registrant_org": "none",
+    "registrant_email": "Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+    "registrant_country": "CN",
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "complaint@gname.com",
+    "abuse_phone": null,
+    "registry_domain_id": "REDACTED FOR PRIVACY",
+    "whois_database_update": "2026-12-25T15:47:34Z",
+    "raw_length": 3494,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.nic.vip/domain/dkj84dkfgljf74.vip",
+    "final_url": "https://rdap.nic.vip/domain/dkj84dkfgljf74.vip",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:45Z",
+    "handle": null,
+    "ldhName": "dkj84dkfgljf74.vip",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-08-01T19:15:18Z",
+     "expiration": "2027-08-01T19:15:18Z",
+     "last changed": "2026-09-30T19:15:22Z",
+     "last update of RDAP database": "2026-12-25T15:46:46Z"
+    },
+    "nameservers": [
+     "lennon.dnspod.net",
+     "radius.dnspod.net"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrant"
+      ],
+      "handle": null,
+      "vcard": {
+       "fn": [
+        ""
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "Xinjiang",
+         "",
+         ""
+        ]
+       ]
+      }
+     },
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1923",
+      "vcard": {
+       "fn": [
+        "Gname.com Pte. Ltd."
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         [
+          "21 Woodlands Clos, E#04-32 Primz Bizhub",
+          "",
+          ""
+         ],
+         "Singapore",
+         "Singapore",
+         "737854",
+         ""
+        ]
+       ],
+       "tel": [
+        "tel:+65.31581391"
+       ],
+       "email": [
+        "icann@gname.com"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          "Gname.com Pte. Ltd."
+         ],
+         "tel": [
+          ""
+         ],
+         "email": [
+          "complaint@gname.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/dkj84dkfgljf74.vip.whois.txt",
+    "raw/dkj84dkfgljf74.vip.rdap.json"
+   ]
+  },
+  "gepvh.com": {
+   "domain": "gepvh.com",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "SevenX LLC",
+    "registrar_whois_server": "https://www.rayname.com/whois",
+    "registrar_iana": "4570",
+    "created": "2026-09-07T13:30:48Z",
+    "updated": "2026-09-07T14:10:55Z",
+    "expires": "2027-09-07T13:30:48Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "FATIMA.NS.CLOUDFLARE.COM",
+     "ROCCO.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@rayname.com",
+    "abuse_phone": "+1.3072924416",
+    "registry_domain_id": "3140049556_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:47:24Z",
+    "raw_length": 3143,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/gepvh.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/gepvh.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:47Z",
+    "handle": "3140049556_DOMAIN_COM-VRSN",
+    "ldhName": "GEPVH.COM",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-09-07T13:30:48Z",
+     "expiration": "2027-09-07T13:30:48Z",
+     "last changed": "2026-09-07T14:10:55Z",
+     "last update of RDAP database": "2026-12-25T15:46:39Z"
+    },
+    "nameservers": [
+     "FATIMA.NS.CLOUDFLARE.COM",
+     "ROCCO.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "4570",
+      "vcard": {
+       "fn": [
+        "SevenX LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+1.3072924416"
+         ],
+         "email": [
+          "abuse@rayname.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/gepvh.com.whois.txt",
+    "raw/gepvh.com.rdap.json"
+   ]
+  },
+  "99vv89.com": {
+   "domain": "99vv89.com",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "GoDaddy.com, LLC",
+    "registrar_whois_server": "whois.godaddy.com",
+    "registrar_iana": "146",
+    "created": "2023-09-19T12:33:13Z",
+    "updated": "2026-08-28T11:26:21Z",
+    "expires": "2027-09-19T12:33:13Z",
+    "status": [
+     "clientDeleteProhibited",
+     "clientRenewProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited",
+     "clientRenewProhibited",
+     "clientDeleteProhibited"
+    ],
+    "nameservers": [
+     "NS67.DOMAINCONTROL.COM",
+     "NS68.DOMAINCONTROL.COM",
+     "NS67.DOMAINCONTROL.COM",
+     "NS68.DOMAINCONTROL.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "Registration Private",
+    "registrant_org": "Domains By Proxy, LLC",
+    "registrant_email": "https://www.godaddy.com/whois/results.aspx?domain=99vv89.com&action=contactDomainOwner",
+    "registrant_country": "US",
+    "admin_email": null,
+    "tech_email": "https://www.godaddy.com/whois/results.aspx?domain=99vv89.com&action=contactDomainOwner",
+    "abuse_email": "abuse@godaddy.com",
+    "abuse_phone": "480-624-2505",
+    "registry_domain_id": "2815130213_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:47:24Z",
+    "raw_length": 6701,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/99vv89.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/99vv89.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:48Z",
+    "handle": "2815130213_DOMAIN_COM-VRSN",
+    "ldhName": "99VV89.COM",
+    "status": [
+     "client delete prohibited",
+     "client renew prohibited",
+     "client transfer prohibited",
+     "client update prohibited"
+    ],
+    "events": {
+     "registration": "2023-09-19T12:33:13Z",
+     "expiration": "2027-09-19T12:33:13Z",
+     "last changed": "2026-08-28T11:26:21Z",
+     "last update of RDAP database": "2026-12-25T15:46:39Z"
+    },
+    "nameservers": [
+     "NS67.DOMAINCONTROL.COM",
+     "NS68.DOMAINCONTROL.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "146",
+      "vcard": {
+       "fn": [
+        "GoDaddy.com, LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:480-624-2505"
+         ],
+         "email": [
+          "abuse@godaddy.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/99vv89.com.whois.txt",
+    "raw/99vv89.com.rdap.json"
+   ]
+  },
+  "99vv82.com": {
+   "domain": "99vv82.com",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "GoDaddy.com, LLC",
+    "registrar_whois_server": "whois.godaddy.com",
+    "registrar_iana": "146",
+    "created": "2023-09-19T12:33:09Z",
+    "updated": "2026-08-28T11:26:22Z",
+    "expires": "2027-09-19T12:33:09Z",
+    "status": [
+     "clientDeleteProhibited",
+     "clientRenewProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited",
+     "clientRenewProhibited",
+     "clientDeleteProhibited"
+    ],
+    "nameservers": [
+     "BRIAN.NS.CLOUDFLARE.COM",
+     "URSULA.NS.CLOUDFLARE.COM",
+     "BRIAN.NS.CLOUDFLARE.COM",
+     "URSULA.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "Registration Private",
+    "registrant_org": "Domains By Proxy, LLC",
+    "registrant_email": "https://www.godaddy.com/whois/results.aspx?domain=99vv82.com&action=contactDomainOwner",
+    "registrant_country": "US",
+    "admin_email": null,
+    "tech_email": "https://www.godaddy.com/whois/results.aspx?domain=99vv82.com&action=contactDomainOwner",
+    "abuse_email": "abuse@godaddy.com",
+    "abuse_phone": "480-624-2505",
+    "registry_domain_id": "2815130158_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:47:24Z",
+    "raw_length": 6707,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/99vv82.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/99vv82.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:49Z",
+    "handle": "2815130158_DOMAIN_COM-VRSN",
+    "ldhName": "99VV82.COM",
+    "status": [
+     "client delete prohibited",
+     "client renew prohibited",
+     "client transfer prohibited",
+     "client update prohibited"
+    ],
+    "events": {
+     "registration": "2023-09-19T12:33:09Z",
+     "expiration": "2027-09-19T12:33:09Z",
+     "last changed": "2026-08-28T11:26:22Z",
+     "last update of RDAP database": "2026-12-25T15:46:39Z"
+    },
+    "nameservers": [
+     "BRIAN.NS.CLOUDFLARE.COM",
+     "URSULA.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "146",
+      "vcard": {
+       "fn": [
+        "GoDaddy.com, LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:480-624-2505"
+         ],
+         "email": [
+          "abuse@godaddy.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/99vv82.com.whois.txt",
+    "raw/99vv82.com.rdap.json"
+   ]
+  },
+  "qyul30.com": {
+   "domain": "qyul30.com",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "GoDaddy.com, LLC",
+    "registrar_whois_server": "whois.godaddy.com",
+    "registrar_iana": "146",
+    "created": "2026-04-19T11:49:31Z",
+    "updated": "2026-09-13T13:26:13Z",
+    "expires": "2027-04-19T11:49:31Z",
+    "status": [
+     "clientDeleteProhibited",
+     "clientRenewProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited",
+     "clientRenewProhibited",
+     "clientDeleteProhibited"
+    ],
+    "nameservers": [
+     "MELINA.NS.CLOUDFLARE.COM",
+     "QUENTIN.NS.CLOUDFLARE.COM",
+     "MELINA.NS.CLOUDFLARE.COM",
+     "QUENTIN.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "Registration Private",
+    "registrant_org": "Domains By Proxy, LLC",
+    "registrant_email": "https://www.godaddy.com/whois/results.aspx?domain=qyul30.com&action=contactDomainOwner",
+    "registrant_country": "US",
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@godaddy.com",
+    "abuse_phone": "480-624-2505",
+    "registry_domain_id": "3089697869_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:47:24Z",
+    "raw_length": 6267,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/qyul30.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/qyul30.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:52Z",
+    "handle": "3089697869_DOMAIN_COM-VRSN",
+    "ldhName": "QYUL30.COM",
+    "status": [
+     "client delete prohibited",
+     "client renew prohibited",
+     "client transfer prohibited",
+     "client update prohibited"
+    ],
+    "events": {
+     "registration": "2026-04-19T11:49:31Z",
+     "expiration": "2027-04-19T11:49:31Z",
+     "last changed": "2026-09-13T13:26:13Z",
+     "last update of RDAP database": "2026-12-25T15:46:39Z"
+    },
+    "nameservers": [
+     "MELINA.NS.CLOUDFLARE.COM",
+     "QUENTIN.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "146",
+      "vcard": {
+       "fn": [
+        "GoDaddy.com, LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:480-624-2505"
+         ],
+         "email": [
+          "abuse@godaddy.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/qyul30.com.whois.txt",
+    "raw/qyul30.com.rdap.json"
+   ]
+  },
+  "99jj16.com": {
+   "domain": "99jj16.com",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "GoDaddy.com, LLC",
+    "registrar_whois_server": "whois.godaddy.com",
+    "registrar_iana": "146",
+    "created": "2025-11-20T15:35:49Z",
+    "updated": "2026-10-24T11:12:25Z",
+    "expires": "2027-11-20T15:35:49Z",
+    "status": [
+     "clientDeleteProhibited",
+     "clientRenewProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited",
+     "clientRenewProhibited",
+     "clientDeleteProhibited"
+    ],
+    "nameservers": [
+     "BRIAN.NS.CLOUDFLARE.COM",
+     "URSULA.NS.CLOUDFLARE.COM",
+     "BRIAN.NS.CLOUDFLARE.COM",
+     "URSULA.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "Registration Private",
+    "registrant_org": "Domains By Proxy, LLC",
+    "registrant_email": "https://www.godaddy.com/whois/results.aspx?domain=99jj16.com&action=contactDomainOwner",
+    "registrant_country": "US",
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@godaddy.com",
+    "abuse_phone": "480-624-2505",
+    "registry_domain_id": "3040376685_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:47:39Z",
+    "raw_length": 6263,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/99jj16.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/99jj16.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:53Z",
+    "handle": "3040376685_DOMAIN_COM-VRSN",
+    "ldhName": "99JJ16.COM",
+    "status": [
+     "client delete prohibited",
+     "client renew prohibited",
+     "client transfer prohibited",
+     "client update prohibited"
+    ],
+    "events": {
+     "registration": "2025-11-20T15:35:49Z",
+     "expiration": "2027-11-20T15:35:49Z",
+     "last changed": "2026-10-24T11:12:25Z",
+     "last update of RDAP database": "2026-12-25T15:46:39Z"
+    },
+    "nameservers": [
+     "BRIAN.NS.CLOUDFLARE.COM",
+     "URSULA.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "146",
+      "vcard": {
+       "fn": [
+        "GoDaddy.com, LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:480-624-2505"
+         ],
+         "email": [
+          "abuse@godaddy.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/99jj16.com.whois.txt",
+    "raw/99jj16.com.rdap.json"
+   ]
+  },
+  "qyl0016.com": {
+   "domain": "qyl0016.com",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "GoDaddy.com, LLC",
+    "registrar_whois_server": "whois.godaddy.com",
+    "registrar_iana": "146",
+    "created": "2024-12-10T09:35:49Z",
+    "updated": "2026-12-04T20:52:12Z",
+    "expires": "2027-12-10T09:35:49Z",
+    "status": [
+     "clientDeleteProhibited",
+     "clientRenewProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited",
+     "clientRenewProhibited",
+     "clientDeleteProhibited"
+    ],
+    "nameservers": [
+     "KELLEN.NS.CLOUDFLARE.COM",
+     "PRISCILLA.NS.CLOUDFLARE.COM",
+     "KELLEN.NS.CLOUDFLARE.COM",
+     "PRISCILLA.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "Registration Private",
+    "registrant_org": "Domains By Proxy, LLC",
+    "registrant_email": "https://www.godaddy.com/whois/results.aspx?domain=qyl0016.com&action=contactDomainOwner",
+    "registrant_country": "US",
+    "admin_email": null,
+    "tech_email": "https://www.godaddy.com/whois/results.aspx?domain=qyl0016.com&action=contactDomainOwner",
+    "abuse_email": "abuse@godaddy.com",
+    "abuse_phone": "480-624-2505",
+    "registry_domain_id": "2941080719_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:47:39Z",
+    "raw_length": 6721,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/qyl0016.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/qyl0016.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:55Z",
+    "handle": "2941080719_DOMAIN_COM-VRSN",
+    "ldhName": "QYL0016.COM",
+    "status": [
+     "client delete prohibited",
+     "client renew prohibited",
+     "client transfer prohibited",
+     "client update prohibited"
+    ],
+    "events": {
+     "registration": "2024-12-10T09:35:49Z",
+     "expiration": "2027-12-10T09:35:49Z",
+     "last changed": "2026-12-04T20:52:12Z",
+     "last update of RDAP database": "2026-12-25T15:46:39Z"
+    },
+    "nameservers": [
+     "KELLEN.NS.CLOUDFLARE.COM",
+     "PRISCILLA.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "146",
+      "vcard": {
+       "fn": [
+        "GoDaddy.com, LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:480-624-2505"
+         ],
+         "email": [
+          "abuse@godaddy.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/qyl0016.com.whois.txt",
+    "raw/qyl0016.com.rdap.json"
+   ]
+  },
+  "99re.me": {
+   "domain": "99re.me",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "GoDaddy.com, LLC",
+    "registrar_whois_server": "whois.godaddy.com",
+    "registrar_iana": "146",
+    "created": "2021-09-02T20:51:23Z",
+    "updated": "2026-08-16T13:16:47Z",
+    "expires": "2027-09-02T20:51:23Z",
+    "status": [
+     "clientDeleteProhibited",
+     "clientRenewProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited",
+     "clientRenewProhibited",
+     "clientDeleteProhibited"
+    ],
+    "nameservers": [
+     "ns13.domaincontrol.com",
+     "ns14.domaincontrol.com",
+     "NS13.DOMAINCONTROL.COM",
+     "NS14.DOMAINCONTROL.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "REDACTED",
+    "registrant_org": "Domains By Proxy, LLC",
+    "registrant_email": "REDACTED",
+    "registrant_country": "US",
+    "admin_email": "REDACTED",
+    "tech_email": "REDACTED",
+    "abuse_email": "abuse@godaddy.com",
+    "abuse_phone": "+1.4806242505",
+    "registry_domain_id": "REDACTED",
+    "whois_database_update": "2026-12-25T15:47:50Z",
+    "raw_length": 8319,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.identitydigital.services/rdap/domain/99re.me",
+    "final_url": "https://rdap.identitydigital.services/rdap/domain/99re.me",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:56Z",
+    "handle": null,
+    "ldhName": "99re.me",
+    "status": [
+     "client delete prohibited",
+     "client renew prohibited",
+     "client transfer prohibited",
+     "client update prohibited"
+    ],
+    "events": {
+     "expiration": "2027-09-02T20:51:23.912Z",
+     "registration": "2021-09-02T20:51:23.912Z",
+     "last changed": "2026-08-16T13:16:47.76Z",
+     "last update of RDAP database": "2026-12-25T15:46:57.131Z"
+    },
+    "nameservers": [
+     "ns13.domaincontrol.com",
+     "ns14.domaincontrol.com"
+    ],
+    "secureDNS": {
+     "delegationSigned": false,
+     "maxSigLife": 1
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrant"
+      ],
+      "handle": null,
+      "vcard": {
+       "fn": [
+        ""
+       ],
+       "org": [
+        "Domains By Proxy, LLC"
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "Arizona",
+         "",
+         ""
+        ]
+       ]
+      }
+     },
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "146",
+      "vcard": {
+       "fn": [
+        "GoDaddy.com, LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+1.4806242505"
+         ],
+         "email": [
+          "abuse@godaddy.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/99re.me.whois.txt",
+    "raw/99re.me.rdap.json"
+   ]
+  },
+  "zgg77.com": {
+   "domain": "zgg77.com",
+   "group": "tracked_main",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "GoDaddy.com, LLC",
+    "registrar_whois_server": "whois.godaddy.com",
+    "registrar_iana": "146",
+    "created": "2023-03-29T07:16:20Z",
+    "updated": "2026-03-24T16:07:06Z",
+    "expires": "2027-03-29T07:16:20Z",
+    "status": [
+     "clientDeleteProhibited",
+     "clientRenewProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited"
+    ],
+    "nameservers": [
+     "KELLEN.NS.CLOUDFLARE.COM",
+     "PRISCILLA.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@godaddy.com",
+    "abuse_phone": "480-624-2505",
+    "registry_domain_id": "2768821809_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:47:39Z",
+    "raw_length": 3416,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/zgg77.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/zgg77.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:57Z",
+    "handle": "2768821809_DOMAIN_COM-VRSN",
+    "ldhName": "ZGG77.COM",
+    "status": [
+     "client delete prohibited",
+     "client renew prohibited",
+     "client transfer prohibited",
+     "client update prohibited"
+    ],
+    "events": {
+     "registration": "2023-03-29T07:16:20Z",
+     "expiration": "2027-03-29T07:16:20Z",
+     "last changed": "2026-03-24T16:07:06Z",
+     "last update of RDAP database": "2026-12-25T15:46:39Z"
+    },
+    "nameservers": [
+     "KELLEN.NS.CLOUDFLARE.COM",
+     "PRISCILLA.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "146",
+      "vcard": {
+       "fn": [
+        "GoDaddy.com, LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:480-624-2505"
+         ],
+         "email": [
+          "abuse@godaddy.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/zgg77.com.whois.txt",
+    "raw/zgg77.com.rdap.json"
+   ]
+  },
+  "jx9adrpc5z8094di7.net": {
+   "domain": "jx9adrpc5z8094di7.net",
+   "group": "jin2",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "NameSilo, LLC",
+    "registrar_whois_server": "whois.namesilo.com",
+    "registrar_iana": "1479",
+    "created": "2026-08-09T19:57:53Z",
+    "updated": "2026-08-09T20:01:33Z",
+    "expires": "2027-08-09T19:57:53Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "COLEMAN.NS.CLOUDFLARE.COM",
+     "YOLANDA.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@namesilo.com",
+    "abuse_phone": "+1.4805240066",
+    "registry_domain_id": "3130534612_DOMAIN_NET-VRSN",
+    "whois_database_update": "2026-12-25T15:49:24Z",
+    "raw_length": 3104,
+    "has_error_marker": false
+   },
+   "whois_recursive_attempt": "timed out at 25s; registry-only result used",
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/net/v1/domain/jx9adrpc5z8094di7.net",
+    "final_url": "https://rdap.verisign.com/net/v1/domain/jx9adrpc5z8094di7.net",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:58Z",
+    "handle": "3130534612_DOMAIN_NET-VRSN",
+    "ldhName": "JX9ADRPC5Z8094DI7.NET",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-08-09T19:57:53Z",
+     "expiration": "2027-08-09T19:57:53Z",
+     "last changed": "2026-08-09T20:01:33Z",
+     "last update of RDAP database": "2026-12-25T15:46:54Z"
+    },
+    "nameservers": [
+     "COLEMAN.NS.CLOUDFLARE.COM",
+     "YOLANDA.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1479",
+      "vcard": {
+       "fn": [
+        "NameSilo, LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+1.4805240066"
+         ],
+         "email": [
+          "abuse@namesilo.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/jx9adrpc5z8094di7.net.whois.txt",
+    "raw/jx9adrpc5z8094di7.net.whois-norec.txt",
+    "raw/jx9adrpc5z8094di7.net.rdap.json"
+   ]
+  },
+  "kfsdljlows.com": {
+   "domain": "kfsdljlows.com",
+   "group": "jin2",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "NameSilo, LLC",
+    "registrar_whois_server": "whois.namesilo.com",
+    "registrar_iana": "1479",
+    "created": "2026-09-11T19:00:54Z",
+    "updated": "2026-09-11T19:02:26Z",
+    "expires": "2027-09-11T19:00:54Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "COLEMAN.NS.CLOUDFLARE.COM",
+     "YOLANDA.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@namesilo.com",
+    "abuse_phone": "+1.4805240066",
+    "registry_domain_id": "3141678455_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:49:24Z",
+    "raw_length": 3083,
+    "has_error_marker": false
+   },
+   "whois_recursive_attempt": "timed out at 25s; registry-only result used",
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/kfsdljlows.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/kfsdljlows.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:46:59Z",
+    "handle": "3141678455_DOMAIN_COM-VRSN",
+    "ldhName": "KFSDLJLOWS.COM",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-09-11T19:00:54Z",
+     "expiration": "2027-09-11T19:00:54Z",
+     "last changed": "2026-09-11T19:02:26Z",
+     "last update of RDAP database": "2026-12-25T15:46:54Z"
+    },
+    "nameservers": [
+     "COLEMAN.NS.CLOUDFLARE.COM",
+     "YOLANDA.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1479",
+      "vcard": {
+       "fn": [
+        "NameSilo, LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+1.4805240066"
+         ],
+         "email": [
+          "abuse@namesilo.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/kfsdljlows.com.whois.txt",
+    "raw/kfsdljlows.com.whois-norec.txt",
+    "raw/kfsdljlows.com.rdap.json"
+   ]
+  },
+  "unlockbrieff.com": {
+   "domain": "unlockbrieff.com",
+   "group": "jin2",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Realtime Register B.V.",
+    "registrar_whois_server": "whois.yoursrs.com",
+    "registrar_iana": "839",
+    "created": "2026-10-13T14:25:08Z",
+    "updated": "2026-12-12T14:25:57Z",
+    "expires": "2027-10-13T14:25:08Z",
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     "A7.SHARE-DNS.COM",
+     "B7.SHARE-DNS.NET"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "rtr-security-threats@realtimeregister.com",
+    "abuse_phone": "+31.384530759",
+    "registry_domain_id": "3153366525_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:49:24Z",
+    "raw_length": 3065,
+    "has_error_marker": false
+   },
+   "whois_recursive_attempt": "timed out at 25s; registry-only result used",
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/unlockbrieff.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/unlockbrieff.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:01Z",
+    "handle": "3153366525_DOMAIN_COM-VRSN",
+    "ldhName": "UNLOCKBRIEFF.COM",
+    "status": [
+     "active"
+    ],
+    "events": {
+     "registration": "2026-10-13T14:25:08Z",
+     "expiration": "2027-10-13T14:25:08Z",
+     "last changed": "2026-12-12T14:25:57Z",
+     "last update of RDAP database": "2026-12-25T15:46:54Z"
+    },
+    "nameservers": [
+     "A7.SHARE-DNS.COM",
+     "B7.SHARE-DNS.NET"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "839",
+      "vcard": {
+       "fn": [
+        "Realtime Register B.V."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+31.384530759"
+         ],
+         "email": [
+          "rtr-security-threats@realtimeregister.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/unlockbrieff.com.whois.txt",
+    "raw/unlockbrieff.com.whois-norec.txt",
+    "raw/unlockbrieff.com.rdap.json"
+   ]
+  },
+  "coinexbig.com": {
+   "domain": "coinexbig.com",
+   "group": "jin2",
+   "whois_source": "whois.txt",
+   "whois": {
+    "registrar": "Dynadot Inc",
+    "registrar_whois_server": "whois.dynadot.com",
+    "registrar_iana": "472",
+    "created": "2026-12-17T06:11:11Z",
+    "updated": "2026-12-17T06:18:27Z",
+    "expires": "2027-12-17T06:11:11Z",
+    "status": [
+     "clientTransferProhibited",
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "HASSAN.NS.CLOUDFLARE.COM",
+     "STEVIE.NS.CLOUDFLARE.COM",
+     "hassan.ns.cloudflare.com",
+     "stevie.ns.cloudflare.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "REDACTED FOR PRIVACY",
+    "registrant_org": "Super Privacy Service LTD c/o Dynadot",
+    "registrant_email": "https://www.dynadot.com/domain/contact-request?domain=coinexbig.com",
+    "registrant_country": "US",
+    "admin_email": "https://www.dynadot.com/domain/contact-request?domain=coinexbig.com",
+    "tech_email": "https://www.dynadot.com/domain/contact-request?domain=coinexbig.com",
+    "abuse_email": "abuse@dynadot.com",
+    "abuse_phone": "+16502620100",
+    "registry_domain_id": "3183025483_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:48:54Z",
+    "raw_length": 4925,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/coinexbig.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/coinexbig.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:02Z",
+    "handle": "3183025483_DOMAIN_COM-VRSN",
+    "ldhName": "COINEXBIG.COM",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-12-17T06:11:11Z",
+     "expiration": "2027-12-17T06:11:11Z",
+     "last changed": "2026-12-17T06:18:27Z",
+     "last update of RDAP database": "2026-12-25T15:46:54Z"
+    },
+    "nameservers": [
+     "HASSAN.NS.CLOUDFLARE.COM",
+     "STEVIE.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "472",
+      "vcard": {
+       "fn": [
+        "Dynadot Inc"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+16502620100"
+         ],
+         "email": [
+          "abuse@dynadot.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/coinexbig.com.whois.txt",
+    "raw/coinexbig.com.rdap.json"
+   ]
+  },
+  "kklinkedin.com": {
+   "domain": "kklinkedin.com",
+   "group": "jin2",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Porkbun LLC",
+    "registrar_whois_server": "whois.porkbun.com",
+    "registrar_iana": "1861",
+    "created": "2026-08-18T12:48:43Z",
+    "updated": "2026-08-18T13:27:10Z",
+    "expires": "2027-08-18T12:48:43Z",
+    "status": [
+     "clientDeleteProhibited",
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "RICARDO.NS.CLOUDFLARE.COM",
+     "THEA.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@porkbun.com",
+    "abuse_phone": "+1.8557675286",
+    "registry_domain_id": "3133461043_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:49:24Z",
+    "raw_length": 3154,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/kklinkedin.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/kklinkedin.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:04Z",
+    "handle": "3133461043_DOMAIN_COM-VRSN",
+    "ldhName": "KKLINKEDIN.COM",
+    "status": [
+     "client delete prohibited",
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-08-18T12:48:43Z",
+     "expiration": "2027-08-18T12:48:43Z",
+     "last changed": "2026-08-18T13:27:10Z",
+     "last update of RDAP database": "2026-12-25T15:46:54Z"
+    },
+    "nameservers": [
+     "RICARDO.NS.CLOUDFLARE.COM",
+     "THEA.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1861",
+      "vcard": {
+       "fn": [
+        "Porkbun LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+1.8557675286"
+         ],
+         "email": [
+          "abuse@porkbun.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/kklinkedin.com.whois-norec.txt",
+    "raw/kklinkedin.com.rdap.json"
+   ]
+  },
+  "linkedin5.com": {
+   "domain": "linkedin5.com",
+   "group": "jin2",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Porkbun LLC",
+    "registrar_whois_server": "whois.porkbun.com",
+    "registrar_iana": "1861",
+    "created": "2026-06-26T16:14:46Z",
+    "updated": "2026-06-26T16:49:43Z",
+    "expires": "2027-06-26T16:14:46Z",
+    "status": [
+     "clientDeleteProhibited",
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "KURT.NS.CLOUDFLARE.COM",
+     "LIGIA.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@porkbun.com",
+    "abuse_phone": "+1.8557675286",
+    "registry_domain_id": "3115016435_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:49:24Z",
+    "raw_length": 3149,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/linkedin5.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/linkedin5.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:06Z",
+    "handle": "3115016435_DOMAIN_COM-VRSN",
+    "ldhName": "LINKEDIN5.COM",
+    "status": [
+     "client delete prohibited",
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-06-26T16:14:46Z",
+     "expiration": "2027-06-26T16:14:46Z",
+     "last changed": "2026-06-26T16:49:43Z",
+     "last update of RDAP database": "2026-12-25T15:46:54Z"
+    },
+    "nameservers": [
+     "KURT.NS.CLOUDFLARE.COM",
+     "LIGIA.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1861",
+      "vcard": {
+       "fn": [
+        "Porkbun LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+1.8557675286"
+         ],
+         "email": [
+          "abuse@porkbun.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/linkedin5.com.whois-norec.txt",
+    "raw/linkedin5.com.rdap.json"
+   ]
+  },
+  "test6688.net": {
+   "domain": "test6688.net",
+   "group": "jin2",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Gname.com Pte. Ltd.",
+    "registrar_whois_server": "whois.gname.com",
+    "registrar_iana": "1923",
+    "created": "2026-12-15T07:26:56Z",
+    "updated": "2026-12-15T07:26:56Z",
+    "expires": "2027-12-15T07:26:56Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "A4.SHARE-DNS.COM",
+     "B4.SHARE-DNS.NET"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "complaint@gname.com",
+    "abuse_phone": "+65.65189986",
+    "registry_domain_id": "3182114050_DOMAIN_NET-VRSN",
+    "whois_database_update": "2026-12-25T15:49:24Z",
+    "raw_length": 3059,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/net/v1/domain/test6688.net",
+    "final_url": "https://rdap.verisign.com/net/v1/domain/test6688.net",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:07Z",
+    "handle": "3182114050_DOMAIN_NET-VRSN",
+    "ldhName": "TEST6688.NET",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-12-15T07:26:56Z",
+     "expiration": "2027-12-15T07:26:56Z",
+     "last changed": "2026-12-15T07:26:56Z",
+     "last update of RDAP database": "2026-12-25T15:46:54Z"
+    },
+    "nameservers": [
+     "A4.SHARE-DNS.COM",
+     "B4.SHARE-DNS.NET"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1923",
+      "vcard": {
+       "fn": [
+        "Gname.com Pte. Ltd."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+65.65189986"
+         ],
+         "email": [
+          "complaint@gname.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/test6688.net.whois-norec.txt",
+    "raw/test6688.net.rdap.json"
+   ]
+  },
+  "mncs01.com": {
+   "domain": "mncs01.com",
+   "group": "jin2",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "GMO Internet Group, Inc. d/b/a Onamae.com",
+    "registrar_whois_server": null,
+    "registrar_iana": "49",
+    "created": "2026-10-03T05:59:59Z",
+    "updated": "2026-10-03T06:36:58Z",
+    "expires": "2027-10-03T05:59:59Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "A9.SHARE-DNS.COM",
+     "B9.SHARE-DNS.NET"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@internet.gmo",
+    "abuse_phone": "+81.337709199",
+    "registry_domain_id": "3149033397_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:49:24Z",
+    "raw_length": 3058,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/mncs01.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/mncs01.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:09Z",
+    "handle": "3149033397_DOMAIN_COM-VRSN",
+    "ldhName": "MNCS01.COM",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-10-03T05:59:59Z",
+     "expiration": "2027-10-03T05:59:59Z",
+     "last changed": "2026-10-03T06:36:58Z",
+     "last update of RDAP database": "2026-12-25T15:46:54Z"
+    },
+    "nameservers": [
+     "A9.SHARE-DNS.COM",
+     "B9.SHARE-DNS.NET"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "49",
+      "vcard": {
+       "fn": [
+        "GMO Internet Group, Inc. d/b/a Onamae.com"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+81.337709199"
+         ],
+         "email": [
+          "abuse@internet.gmo"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/mncs01.com.whois-norec.txt",
+    "raw/mncs01.com.rdap.json"
+   ]
+  },
+  "sfdflkjjsklfjskdf.icu": {
+   "domain": "sfdflkjjsklfjskdf.icu",
+   "group": "jin2",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "NameSilo, LLC",
+    "registrar_whois_server": "whois.namesilo.com",
+    "registrar_iana": "1479",
+    "created": "2026-09-13T11:19:19.0Z",
+    "updated": "2026-10-02T07:50:43.0Z",
+    "expires": "2027-09-13T23:59:59.0Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "CLAYTON.NS.CLOUDFLARE.COM",
+     "PAT.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@namesilo.com",
+    "abuse_phone": "+1.4805240066",
+    "registry_domain_id": "D641779428-CNIC",
+    "whois_database_update": "2026-12-25T15:49:44.0Z",
+    "raw_length": 1853,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.centralnic.com/icu/domain/sfdflkjjsklfjskdf.icu",
+    "final_url": "https://rdap.centralnic.com/icu/domain/sfdflkjjsklfjskdf.icu",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:11Z",
+    "handle": "D641779428-CNIC",
+    "ldhName": "sfdflkjjsklfjskdf.icu",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-09-13T11:19:19.0Z",
+     "expiration": "2027-09-13T23:59:59.0Z",
+     "last update of RDAP database": "2026-12-25T15:47:12.0Z",
+     "last changed": "2026-10-02T07:50:43.0Z"
+    },
+    "nameservers": [
+     "clayton.ns.cloudflare.com",
+     "pat.ns.cloudflare.com"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1479",
+      "vcard": {
+       "fn": [
+        "NameSilo, LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "Abuse Contact"
+         ],
+         "org": [
+          "NameSilo, LLC"
+         ],
+         "email": [
+          "abuse@namesilo.com"
+         ],
+         "tel": [
+          "tel:+1.4805240066"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/sfdflkjjsklfjskdf.icu.whois-norec.txt",
+    "raw/sfdflkjjsklfjskdf.icu.rdap.json"
+   ]
+  },
+  "walletc.me": {
+   "domain": "walletc.me",
+   "group": "jin2",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "GNAME.COM PTE. LTD.",
+    "registrar_whois_server": "whois.gname.com",
+    "registrar_iana": "1923",
+    "created": "2026-05-27T13:50:44Z",
+    "updated": "2026-12-15T01:22:01Z",
+    "expires": "2027-05-27T13:50:44Z",
+    "status": [
+     "clientHold",
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "hold1.gname-dns.com",
+     "hold2.gname-dns.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "REDACTED",
+    "registrant_org": null,
+    "registrant_email": "REDACTED",
+    "registrant_country": "MY",
+    "admin_email": "REDACTED",
+    "tech_email": "REDACTED",
+    "abuse_email": "complaint@gname.com",
+    "abuse_phone": "+65.83038318",
+    "registry_domain_id": "REDACTED",
+    "whois_database_update": "2026-12-25T15:49:45Z",
+    "raw_length": 4713,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.identitydigital.services/rdap/domain/walletc.me",
+    "final_url": "https://rdap.identitydigital.services/rdap/domain/walletc.me",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:12Z",
+    "handle": null,
+    "ldhName": "walletc.me",
+    "status": [
+     "client hold",
+     "client transfer prohibited"
+    ],
+    "events": {
+     "expiration": "2027-05-27T13:50:44.66Z",
+     "registration": "2026-05-27T13:50:44.66Z",
+     "last changed": "2026-12-15T01:22:01.865Z",
+     "last update of RDAP database": "2026-12-25T15:47:13.495Z"
+    },
+    "nameservers": [
+     "hold1.gname-dns.com",
+     "hold2.gname-dns.com"
+    ],
+    "secureDNS": {
+     "delegationSigned": false,
+     "maxSigLife": 1
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrant"
+      ],
+      "handle": null,
+      "vcard": {
+       "fn": [
+        ""
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "Wilayah Persekutuan",
+         "",
+         ""
+        ]
+       ]
+      }
+     },
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1923",
+      "vcard": {
+       "fn": [
+        "GNAME.COM PTE. LTD."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+65.83038318"
+         ],
+         "email": [
+          "complaint@gname.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/walletc.me.whois-norec.txt",
+    "raw/walletc.me.rdap.json"
+   ]
+  },
+  "scriptcachehub.com": {
+   "domain": "scriptcachehub.com",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Dynadot Inc",
+    "registrar_whois_server": "whois.dynadot.com",
+    "registrar_iana": "472",
+    "created": "2026-11-27T15:48:35Z",
+    "updated": "2026-11-27T15:50:45Z",
+    "expires": "2027-11-27T15:48:35Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "CHAD.NS.CLOUDFLARE.COM",
+     "NADIA.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@dynadot.com",
+    "abuse_phone": "+16502620100",
+    "registry_domain_id": "3174321474_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:49:39Z",
+    "raw_length": 3083,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/scriptcachehub.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/scriptcachehub.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:14Z",
+    "handle": "3174321474_DOMAIN_COM-VRSN",
+    "ldhName": "SCRIPTCACHEHUB.COM",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-11-27T15:48:35Z",
+     "expiration": "2027-11-27T15:48:35Z",
+     "last changed": "2026-11-27T15:50:45Z",
+     "last update of RDAP database": "2026-12-25T15:46:54Z"
+    },
+    "nameservers": [
+     "CHAD.NS.CLOUDFLARE.COM",
+     "NADIA.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "472",
+      "vcard": {
+       "fn": [
+        "Dynadot Inc"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+16502620100"
+         ],
+         "email": [
+          "abuse@dynadot.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/scriptcachehub.com.whois-norec.txt",
+    "raw/scriptcachehub.com.rdap.json"
+   ]
+  },
+  "cloudfff.com": {
+   "domain": "cloudfff.com",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Dynadot Inc",
+    "registrar_whois_server": "whois.dynadot.com",
+    "registrar_iana": "472",
+    "created": "2026-12-16T03:42:08Z",
+    "updated": "2026-12-16T03:43:33Z",
+    "expires": "2027-12-16T03:42:08Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "CHAD.NS.CLOUDFLARE.COM",
+     "NADIA.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@dynadot.com",
+    "abuse_phone": "+16502620100",
+    "registry_domain_id": "3182554744_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:49:39Z",
+    "raw_length": 3065,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/cloudfff.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/cloudfff.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:15Z",
+    "handle": "3182554744_DOMAIN_COM-VRSN",
+    "ldhName": "CLOUDFFF.COM",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-12-16T03:42:08Z",
+     "expiration": "2027-12-16T03:42:08Z",
+     "last changed": "2026-12-16T03:43:33Z",
+     "last update of RDAP database": "2026-12-25T15:47:09Z"
+    },
+    "nameservers": [
+     "CHAD.NS.CLOUDFLARE.COM",
+     "NADIA.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "472",
+      "vcard": {
+       "fn": [
+        "Dynadot Inc"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+16502620100"
+         ],
+         "email": [
+          "abuse@dynadot.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/cloudfff.com.whois-norec.txt",
+    "raw/cloudfff.com.rdap.json"
+   ]
+  },
+  "typescripthub.com": {
+   "domain": "typescripthub.com",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Web Commerce Communications Limited dba WebNic.cc",
+    "registrar_whois_server": "whois.webnic.cc",
+    "registrar_iana": "460",
+    "created": "2026-10-19T14:21:58Z",
+    "updated": "2026-11-12T09:41:22Z",
+    "expires": "2027-10-19T14:21:58Z",
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     "CHAD.NS.CLOUDFLARE.COM",
+     "NADIA.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "compliance_abuse@webnic.cc",
+    "abuse_phone": "+60.189836788",
+    "registry_domain_id": "3155933858_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:49:39Z",
+    "raw_length": 3080,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/typescripthub.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/typescripthub.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:16Z",
+    "handle": "3155933858_DOMAIN_COM-VRSN",
+    "ldhName": "TYPESCRIPTHUB.COM",
+    "status": [
+     "active"
+    ],
+    "events": {
+     "registration": "2026-10-19T14:21:58Z",
+     "expiration": "2027-10-19T14:21:58Z",
+     "last changed": "2026-11-12T09:41:22Z",
+     "last update of RDAP database": "2026-12-25T15:47:09Z"
+    },
+    "nameservers": [
+     "CHAD.NS.CLOUDFLARE.COM",
+     "NADIA.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "460",
+      "vcard": {
+       "fn": [
+        "Web Commerce Communications Limited dba WebNic.cc"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+60.189836788"
+         ],
+         "email": [
+          "compliance_abuse@webnic.cc"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/typescripthub.com.whois-norec.txt",
+    "raw/typescripthub.com.rdap.json"
+   ]
+  },
+  "woyao1688.top": {
+   "domain": "woyao1688.top",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "July Name Limited",
+    "registrar_whois_server": "whois.julyname.com",
+    "registrar_iana": "3855",
+    "created": "2026-10-29T03:12:16Z",
+    "updated": "2026-12-19T14:07:45Z",
+    "expires": "2027-10-29T03:12:16Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "tyree.ns.atrustdns.com",
+     "huron.ns.atrustdns.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "REDACTED FOR PRIVACY",
+    "registrant_org": "REDACTED FOR PRIVACY",
+    "registrant_email": "Please query the RDDS service of the Registrar of Record  identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+    "registrant_country": "CN",
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@julyname.com",
+    "abuse_phone": "+852.85259386627",
+    "registry_domain_id": "D20261029G10001G_89501037-top",
+    "whois_database_update": "2026-12-25T15:46:31Z",
+    "raw_length": 4044,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.zdnsgtld.com/top/domain/woyao1688.top",
+    "final_url": "https://rdap.zdnsgtld.com/top/domain/woyao1688.top",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:17Z",
+    "handle": "D20261029G10001G_89501037-top",
+    "ldhName": "woyao1688.top",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-10-29T03:12:16.0Z",
+     "expiration": "2027-10-29T03:12:16.0Z",
+     "last changed": "2026-12-19T14:07:45.0Z",
+     "last update of RDAP database": "2026-12-25T15:46:31.0Z"
+    },
+    "nameservers": [
+     "tyree.ns.atrustdns.com.",
+     "huron.ns.atrustdns.com."
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrant"
+      ],
+      "handle": "C20261029C_10651100-top",
+      "vcard": {
+       "fn": [
+        ""
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "guang xi",
+         "",
+         ""
+        ]
+       ]
+      }
+     },
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "3855",
+      "vcard": {
+       "fn": [
+        "July Name Limited"
+       ],
+       "email": [
+        "service@julyname.com"
+       ],
+       "tel": [
+        "tel:85259386627",
+        "055168994689"
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "合肥市",
+         "安徽省",
+         "230000",
+         ""
+        ]
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "邹伟伟"
+         ],
+         "org": [
+          "July Name Limited"
+         ],
+         "email": [
+          "abuse@julyname.com"
+         ],
+         "tel": [
+          "tel:85259386627",
+          "85259386627"
+         ],
+         "adr": [
+          [
+           "",
+           "",
+           "",
+           "合肥市",
+           "安徽省",
+           "230000",
+           ""
+          ]
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/woyao1688.top.whois-norec.txt",
+    "raw/woyao1688.top.rdap.json"
+   ]
+  },
+  "auuabuub.top": {
+   "domain": "auuabuub.top",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "NameSilo,LLC",
+    "registrar_whois_server": "whois.namesilo.com",
+    "registrar_iana": "1479",
+    "created": "2026-12-03T13:59:25Z",
+    "updated": "2026-12-03T13:59:29Z",
+    "expires": "2027-12-03T13:59:25Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "ns1.dnsowl.com",
+     "ns2.dnsowl.com",
+     "ns3.dnsowl.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@namesilo.com",
+    "abuse_phone": "+1.4805240066",
+    "registry_domain_id": "D20261203G10001G_92645935-top",
+    "whois_database_update": "2026-12-25T15:45:53Z",
+    "raw_length": 3660,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.zdnsgtld.com/top/domain/auuabuub.top",
+    "final_url": "https://rdap.zdnsgtld.com/top/domain/auuabuub.top",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:19Z",
+    "handle": "D20261203G10001G_92645935-top",
+    "ldhName": "auuabuub.top",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-12-03T13:59:25.0Z",
+     "expiration": "2027-12-03T13:59:25.0Z",
+     "last changed": "2026-12-03T13:59:29.0Z",
+     "last update of RDAP database": "2026-12-25T15:46:31.0Z"
+    },
+    "nameservers": [
+     "ns1.dnsowl.com.",
+     "ns2.dnsowl.com.",
+     "ns3.dnsowl.com."
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1479",
+      "vcard": {
+       "fn": [
+        "NameSilo,LLC"
+       ],
+       "email": [
+        "registries@namesilo.com"
+       ],
+       "tel": [
+        "tel:6024928198",
+        "6024928198"
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "Phoenix",
+         "AZ",
+         "85014",
+         ""
+        ]
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "NameSilo"
+         ],
+         "org": [
+          "NameSilo,LLC"
+         ],
+         "email": [
+          "abuse@namesilo.com"
+         ],
+         "tel": [
+          "tel:4805240066",
+          "6024837712"
+         ],
+         "adr": [
+          [
+           "",
+           "",
+           "",
+           "Phoenix",
+           "AZ",
+           "85014",
+           ""
+          ]
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/auuabuub.top.whois-norec.txt",
+    "raw/auuabuub.top.rdap.json"
+   ]
+  },
+  "9ncqaz4ofzqaup7.icu": {
+   "domain": "9ncqaz4ofzqaup7.icu",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "NameSilo, LLC",
+    "registrar_whois_server": "whois.namesilo.com",
+    "registrar_iana": "1479",
+    "created": "2026-12-03T13:59:25.0Z",
+    "updated": "2026-12-03T13:59:29.0Z",
+    "expires": "2027-12-03T23:59:59.0Z",
+    "status": [
+     "serverTransferProhibited",
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "NS1.DNSOWL.COM",
+     "NS2.DNSOWL.COM",
+     "NS3.DNSOWL.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@namesilo.com",
+    "abuse_phone": "+1.4805240066",
+    "registry_domain_id": "D671393586-CNIC",
+    "whois_database_update": "2026-12-25T15:49:52.0Z",
+    "raw_length": 1943,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.centralnic.com/icu/domain/9ncqaz4ofzqaup7.icu",
+    "final_url": "https://rdap.centralnic.com/icu/domain/9ncqaz4ofzqaup7.icu",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:20Z",
+    "handle": "D671393586-CNIC",
+    "ldhName": "9ncqaz4ofzqaup7.icu",
+    "status": [
+     "server transfer prohibited",
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-12-03T13:59:25.0Z",
+     "expiration": "2027-12-03T23:59:59.0Z",
+     "last update of RDAP database": "2026-12-25T15:47:21.0Z",
+     "last changed": "2026-12-03T13:59:29.0Z"
+    },
+    "nameservers": [
+     "ns1.dnsowl.com",
+     "ns2.dnsowl.com",
+     "ns3.dnsowl.com"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1479",
+      "vcard": {
+       "fn": [
+        "NameSilo, LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "Abuse Contact"
+         ],
+         "org": [
+          "NameSilo, LLC"
+         ],
+         "email": [
+          "abuse@namesilo.com"
+         ],
+         "tel": [
+          "tel:+1.4805240066"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/9ncqaz4ofzqaup7.icu.whois-norec.txt",
+    "raw/9ncqaz4ofzqaup7.icu.rdap.json"
+   ]
+  },
+  "f3dlvbk5edo5s57.icu": {
+   "domain": "f3dlvbk5edo5s57.icu",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "NameSilo, LLC",
+    "registrar_whois_server": "whois.namesilo.com",
+    "registrar_iana": "1479",
+    "created": "2026-08-29T19:58:34.0Z",
+    "updated": "2026-09-03T20:02:14.0Z",
+    "expires": "2027-08-29T23:59:59.0Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "COLEMAN.NS.CLOUDFLARE.COM",
+     "YOLANDA.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@namesilo.com",
+    "abuse_phone": "+1.4805240066",
+    "registry_domain_id": "D635854926-CNIC",
+    "whois_database_update": "2026-12-25T15:49:54.0Z",
+    "raw_length": 1850,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.centralnic.com/icu/domain/f3dlvbk5edo5s57.icu",
+    "final_url": "https://rdap.centralnic.com/icu/domain/f3dlvbk5edo5s57.icu",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:21Z",
+    "handle": "D635854926-CNIC",
+    "ldhName": "f3dlvbk5edo5s57.icu",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-08-29T19:58:34.0Z",
+     "expiration": "2027-08-29T23:59:59.0Z",
+     "last update of RDAP database": "2026-12-25T15:47:22.0Z",
+     "last changed": "2026-09-03T20:02:14.0Z"
+    },
+    "nameservers": [
+     "coleman.ns.cloudflare.com",
+     "yolanda.ns.cloudflare.com"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1479",
+      "vcard": {
+       "fn": [
+        "NameSilo, LLC"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "Abuse Contact"
+         ],
+         "org": [
+          "NameSilo, LLC"
+         ],
+         "email": [
+          "abuse@namesilo.com"
+         ],
+         "tel": [
+          "tel:+1.4805240066"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/f3dlvbk5edo5s57.icu.whois-norec.txt",
+    "raw/f3dlvbk5edo5s57.icu.rdap.json"
+   ]
+  },
+  "0nfbrjhtnxogiho.icu": {
+   "domain": "0nfbrjhtnxogiho.icu",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com",
+    "registrar_whois_server": "whois.PublicDomainRegistry.com",
+    "registrar_iana": "303",
+    "created": "2026-11-09T21:42:29.0Z",
+    "updated": "2026-12-24T12:01:07.0Z",
+    "expires": "2027-11-09T23:59:59.0Z",
+    "status": [
+     "serverTransferProhibited",
+     "clientHold",
+     "clientRenewProhibited",
+     "clientTransferProhibited",
+     "clientUpdateProhibited",
+     "clientDeleteProhibited"
+    ],
+    "nameservers": [
+     "NS1.SUSPENDED-DOMAIN.COM",
+     "NS2.SUSPENDED-DOMAIN.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@publicdomainregistry.com",
+    "abuse_phone": "+1.2013775952",
+    "registry_domain_id": "D665827896-CNIC",
+    "whois_database_update": "2026-12-25T15:49:55.0Z",
+    "raw_length": 2298,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.centralnic.com/icu/domain/0nfbrjhtnxogiho.icu",
+    "final_url": "https://rdap.centralnic.com/icu/domain/0nfbrjhtnxogiho.icu",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:22Z",
+    "handle": "D665827896-CNIC",
+    "ldhName": "0nfbrjhtnxogiho.icu",
+    "status": [
+     "server transfer prohibited",
+     "client hold",
+     "client renew prohibited",
+     "client transfer prohibited",
+     "client update prohibited",
+     "client delete prohibited"
+    ],
+    "events": {
+     "registration": "2026-11-09T21:42:29.0Z",
+     "expiration": "2027-11-09T23:59:59.0Z",
+     "last update of RDAP database": "2026-12-25T15:47:24.0Z",
+     "last changed": "2026-12-24T12:01:07.0Z"
+    },
+    "nameservers": [
+     "ns1.suspended-domain.com",
+     "ns2.suspended-domain.com"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "303",
+      "vcard": {
+       "fn": [
+        "PDR Ltd. d/b/a PublicDomainRegistry.com"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "Abuse Contact"
+         ],
+         "org": [
+          "PDR Ltd. d/b/a PublicDomainRegistry.com"
+         ],
+         "email": [
+          "abuse@publicdomainregistry.com"
+         ],
+         "tel": [
+          "tel:+1.2013775952"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/0nfbrjhtnxogiho.icu.whois-norec.txt",
+    "raw/0nfbrjhtnxogiho.icu.rdap.json"
+   ]
+  },
+  "supleaderkim.click": {
+   "domain": "supleaderkim.click",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": null,
+    "registrar_whois_server": null,
+    "registrar_iana": null,
+    "created": null,
+    "updated": null,
+    "expires": null,
+    "status": [],
+    "nameservers": [],
+    "dnssec": null,
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": null,
+    "abuse_phone": null,
+    "registry_domain_id": null,
+    "whois_database_update": "2026-12-25T15:49:56.548Z",
+    "raw_length": 1827,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.registry.click/rdap/domain/supleaderkim.click",
+    "final_url": "https://rdap.registry.click/rdap/domain/supleaderkim.click",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:24Z",
+    "handle": "DO_9f07b6e5662d7f252b1f990ad8c9dcfa-INAMING",
+    "ldhName": "supleaderkim.click",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-12-02T07:58:05.828Z",
+     "expiration": "2027-12-02T07:58:05.828Z",
+     "last changed": "2026-12-07T07:58:17.492Z",
+     "last update of RDAP database": "2026-12-25T15:47:25.319Z"
+    },
+    "nameservers": [
+     "ns1.dyna-ns.net",
+     "ns2.dyna-ns.net"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "472",
+      "vcard": {
+       "fn": [
+        "Dynadot, LLC"
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "PO Box 345",
+         "San Mateo",
+         "CA",
+         "94401",
+         ""
+        ]
+       ],
+       "tel": [
+        "tel:+1.6502620100",
+        "tel:+1.4158692893"
+       ],
+       "email": [
+        "info@dynadot.com"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "CO_2ab7c79c66cf26badda1a8689e7d93d9-INAMING",
+        "vcard": {
+         "fn": [
+          "Peter Do"
+         ],
+         "adr": [
+          [
+           "",
+           "",
+           [
+            "",
+            "",
+            ""
+           ],
+           "San Mateo",
+           "",
+           "",
+           ""
+          ]
+         ],
+         "tel": [
+          "tel:"
+         ],
+         "email": [
+          "abuse@dynadot.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/supleaderkim.click.whois-norec.txt",
+    "raw/supleaderkim.click.rdap.json"
+   ]
+  },
+  "asdf3.xyz": {
+   "domain": "asdf3.xyz",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Dynadot Inc",
+    "registrar_whois_server": "whois.dynadot.com",
+    "registrar_iana": "472",
+    "created": "2026-11-11T22:36:41.0Z",
+    "updated": "2026-11-16T22:38:21.0Z",
+    "expires": "2027-11-11T23:59:59.0Z",
+    "status": [
+     "serverTransferProhibited",
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "NS1.DYNA-NS.NET",
+     "NS2.DYNA-NS.NET"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@dynadot.com",
+    "abuse_phone": "+1.6502620100",
+    "registry_domain_id": "D666442926-CNIC",
+    "whois_database_update": "2026-12-25T15:49:57.0Z",
+    "raw_length": 1881,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.centralnic.com/xyz/domain/asdf3.xyz",
+    "final_url": "https://rdap.centralnic.com/xyz/domain/asdf3.xyz",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:25Z",
+    "handle": "D666442926-CNIC",
+    "ldhName": "asdf3.xyz",
+    "status": [
+     "server transfer prohibited",
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-11-11T22:36:41.0Z",
+     "expiration": "2027-11-11T23:59:59.0Z",
+     "last update of RDAP database": "2026-12-25T15:47:26.0Z",
+     "last changed": "2026-11-16T22:38:21.0Z"
+    },
+    "nameservers": [
+     "ns1.dyna-ns.net",
+     "ns2.dyna-ns.net"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "472",
+      "vcard": {
+       "fn": [
+        "Dynadot Inc"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "Abuse Contact"
+         ],
+         "org": [
+          "Dynadot Inc"
+         ],
+         "email": [
+          "abuse@dynadot.com"
+         ],
+         "tel": [
+          "tel:+1.6502620100"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/asdf3.xyz.whois-norec.txt",
+    "raw/asdf3.xyz.rdap.json"
+   ]
+  },
+  "trxusdtvip.com": {
+   "domain": "trxusdtvip.com",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Gname.com Pte. Ltd.",
+    "registrar_whois_server": "whois.gname.com",
+    "registrar_iana": "1923",
+    "created": "2026-09-03T06:06:39Z",
+    "updated": "2026-09-03T06:06:39Z",
+    "expires": "2027-09-03T06:06:39Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "A5.SHARE-DNS.COM",
+     "B5.SHARE-DNS.NET"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "complaint@gname.com",
+    "abuse_phone": "+65.65189986",
+    "registry_domain_id": "3138732720_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:49:39Z",
+    "raw_length": 3065,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/trxusdtvip.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/trxusdtvip.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:27Z",
+    "handle": "3138732720_DOMAIN_COM-VRSN",
+    "ldhName": "TRXUSDTVIP.COM",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-09-03T06:06:39Z",
+     "expiration": "2027-09-03T06:06:39Z",
+     "last changed": "2026-09-03T06:06:39Z",
+     "last update of RDAP database": "2026-12-25T15:47:09Z"
+    },
+    "nameservers": [
+     "A5.SHARE-DNS.COM",
+     "B5.SHARE-DNS.NET"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1923",
+      "vcard": {
+       "fn": [
+        "Gname.com Pte. Ltd."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+65.65189986"
+         ],
+         "email": [
+          "complaint@gname.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/trxusdtvip.com.whois-norec.txt",
+    "raw/trxusdtvip.com.rdap.json"
+   ]
+  },
+  "seddatao.shop": {
+   "domain": "seddatao.shop",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": null,
+    "registrar_whois_server": null,
+    "registrar_iana": null,
+    "created": null,
+    "updated": null,
+    "expires": null,
+    "status": [],
+    "nameservers": [],
+    "dnssec": null,
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": null,
+    "abuse_phone": null,
+    "registry_domain_id": null,
+    "whois_database_update": null,
+    "raw_length": 236,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.gmoregistry.net/rdap/domain/seddatao.shop",
+    "final_url": "https://rdap.gmoregistry.net/rdap/domain/seddatao.shop",
+    "http_status": 403,
+    "queried_at_utc": "2026-12-25T15:47:28Z",
+    "error": "HTTP 403"
+   },
+   "raw_files": [
+    "raw/seddatao.shop.whois-norec.txt",
+    "raw/seddatao.shop.rdap.json"
+   ]
+  },
+  "solidgatedomain.com": {
+   "domain": "solidgatedomain.com",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Dominet (HK) Limited",
+    "registrar_whois_server": "grs-whois.aliyun.com",
+    "registrar_iana": "3775",
+    "created": "2026-10-23T14:58:28Z",
+    "updated": "2026-12-23T18:51:11Z",
+    "expires": "2027-10-23T14:58:28Z",
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     "NS1.EZYDOMAIN.COM",
+     "NS2.EZYDOMAIN.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "domainabuse@service.aliyun.com",
+    "abuse_phone": "+86.95187",
+    "registry_domain_id": "3157785618_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:49:54Z",
+    "raw_length": 3059,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/solidgatedomain.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/solidgatedomain.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:29Z",
+    "handle": "3157785618_DOMAIN_COM-VRSN",
+    "ldhName": "SOLIDGATEDOMAIN.COM",
+    "status": [
+     "active"
+    ],
+    "events": {
+     "registration": "2026-10-23T14:58:28Z",
+     "expiration": "2027-10-23T14:58:28Z",
+     "last changed": "2026-12-23T18:51:11Z",
+     "last update of RDAP database": "2026-12-25T15:47:24Z"
+    },
+    "nameservers": [
+     "NS1.EZYDOMAIN.COM",
+     "NS2.EZYDOMAIN.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "3775",
+      "vcard": {
+       "fn": [
+        "Dominet (HK) Limited"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+86.95187"
+         ],
+         "email": [
+          "domainabuse@service.aliyun.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/solidgatedomain.com.whois-norec.txt",
+    "raw/solidgatedomain.com.rdap.json"
+   ]
+  },
+  "abcmakemoney8.com": {
+   "domain": "abcmakemoney8.com",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "DDD TECHNOLOGY PTE. LTD.",
+    "registrar_whois_server": "whois.ddd.com",
+    "registrar_iana": "3247",
+    "created": "2026-11-13T07:09:03Z",
+    "updated": "2026-11-13T09:22:04Z",
+    "expires": "2027-11-13T07:09:03Z",
+    "status": [
+     "clientDeleteProhibited",
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "ACHIEL.NS.CLOUDFLARE.COM",
+     "MELINA.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@ddd.com",
+    "abuse_phone": "+65.97263465",
+    "registry_domain_id": "3167498558_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:49:54Z",
+    "raw_length": 3168,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/abcmakemoney8.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/abcmakemoney8.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:30Z",
+    "handle": "3167498558_DOMAIN_COM-VRSN",
+    "ldhName": "ABCMAKEMONEY8.COM",
+    "status": [
+     "client delete prohibited",
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-11-13T07:09:03Z",
+     "expiration": "2027-11-13T07:09:03Z",
+     "last changed": "2026-11-13T09:22:04Z",
+     "last update of RDAP database": "2026-12-25T15:47:24Z"
+    },
+    "nameservers": [
+     "ACHIEL.NS.CLOUDFLARE.COM",
+     "MELINA.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "3247",
+      "vcard": {
+       "fn": [
+        "DDD TECHNOLOGY PTE. LTD."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+65.97263465"
+         ],
+         "email": [
+          "abuse@ddd.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/abcmakemoney8.com.whois-norec.txt",
+    "raw/abcmakemoney8.com.rdap.json"
+   ]
+  },
+  "cbo38.org": {
+   "domain": "cbo38.org",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Spaceship, Inc.",
+    "registrar_whois_server": "https://rdap.spaceship.com",
+    "registrar_iana": "3862",
+    "created": "2026-12-02T09:53:33Z",
+    "updated": "2026-12-07T09:53:50Z",
+    "expires": "2027-12-02T09:53:33Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "phoenix.ns.cloudflare.com",
+     "stan.ns.cloudflare.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@spaceship.com",
+    "abuse_phone": "+1.9854014545",
+    "registry_domain_id": "REDACTED",
+    "whois_database_update": "2026-12-25T15:50:17Z",
+    "raw_length": 2292,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.publicinterestregistry.org/rdap/domain/cbo38.org",
+    "final_url": "https://rdap.publicinterestregistry.org/rdap/domain/cbo38.org",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:32Z",
+    "handle": null,
+    "ldhName": "cbo38.org",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "expiration": "2027-12-02T09:53:33.842Z",
+     "registration": "2026-12-02T09:53:33.842Z",
+     "last changed": "2026-12-07T09:53:50.797Z",
+     "last update of RDAP database": "2026-12-25T15:47:34.124Z"
+    },
+    "nameservers": [
+     "phoenix.ns.cloudflare.com",
+     "stan.ns.cloudflare.com"
+    ],
+    "secureDNS": {
+     "delegationSigned": false,
+     "maxSigLife": 1
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "3862",
+      "vcard": {
+       "fn": [
+        "Spaceship, Inc."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+1.9854014545"
+         ],
+         "email": [
+          "abuse@spaceship.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/cbo38.org.whois-norec.txt",
+    "raw/cbo38.org.rdap.json"
+   ]
+  },
+  "ayxpg.com": {
+   "domain": "ayxpg.com",
+   "group": "adjacent",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Spaceship, Inc.",
+    "registrar_whois_server": "whois.spaceship.com",
+    "registrar_iana": "3862",
+    "created": "2026-10-30T14:56:25Z",
+    "updated": "2026-12-25T08:42:00Z",
+    "expires": "2027-10-30T14:56:25Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "DEREK.NS.CLOUDFLARE.COM",
+     "DESTINY.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@spaceship.com",
+    "abuse_phone": "+1.9854014545",
+    "registry_domain_id": "3161112414_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:50:09Z",
+    "raw_length": 3071,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/ayxpg.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/ayxpg.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:47:34Z",
+    "handle": "3161112414_DOMAIN_COM-VRSN",
+    "ldhName": "AYXPG.COM",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-10-30T14:56:25Z",
+     "expiration": "2027-10-30T14:56:25Z",
+     "last changed": "2026-12-25T08:42:00Z",
+     "last update of RDAP database": "2026-12-25T15:47:24Z"
+    },
+    "nameservers": [
+     "DEREK.NS.CLOUDFLARE.COM",
+     "DESTINY.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "3862",
+      "vcard": {
+       "fn": [
+        "Spaceship, Inc."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+1.9854014545"
+         ],
+         "email": [
+          "abuse@spaceship.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/ayxpg.com.whois-norec.txt",
+    "raw/ayxpg.com.rdap.json"
+   ]
+  },
+  "zqykfz.cn": {
+   "domain": "zqykfz.cn",
+   "group": "context",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "阿里云计算有限公司（万网）",
+    "registrar_whois_server": null,
+    "registrar_iana": null,
+    "created": "2025-06-05 19:15:57",
+    "updated": null,
+    "expires": "2028-06-05 19:15:57",
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     "dns25.hichina.com",
+     "dns26.hichina.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": "湖北省鹿卧屿网络科技有限公司",
+    "registrant_email": "477454251@qq.com",
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": null,
+    "abuse_phone": null,
+    "registry_domain_id": "20250605s10001s66310397-cn",
+    "whois_database_update": null,
+    "raw_length": 445,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": null,
+    "final_url": null,
+    "http_status": null,
+    "queried_at_utc": "2026-12-25T15:47:38Z",
+    "note": "no RDAP endpoint mapped (registry uses port-43 WHOIS only, e.g. .cn)"
+   },
+   "raw_files": [
+    "raw/zqykfz.cn.whois-norec.txt",
+    "raw/zqykfz.cn.rdap.json"
+   ]
+  },
+  "gklate.cn": {
+   "domain": "gklate.cn",
+   "group": "context",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "合肥聚名网络科技有限公司",
+    "registrar_whois_server": null,
+    "registrar_iana": null,
+    "created": "2026-09-15 04:37:18",
+    "updated": null,
+    "expires": "2027-09-15 04:37:18",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "ns1.onclouddns.com",
+     "ns2.onclouddns.com"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": "广州市默北网络科技有限公司",
+    "registrant_email": "1428421@qq.com",
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": null,
+    "abuse_phone": null,
+    "registry_domain_id": "20260915s10001s76241799-cn",
+    "whois_database_update": null,
+    "raw_length": 465,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": null,
+    "final_url": null,
+    "http_status": null,
+    "queried_at_utc": "2026-12-25T15:47:40Z",
+    "note": "no RDAP endpoint mapped (registry uses port-43 WHOIS only, e.g. .cn)"
+   },
+   "raw_files": [
+    "raw/gklate.cn.whois-norec.txt",
+    "raw/gklate.cn.rdap.json"
+   ]
+  },
+  "i9top.com": {
+   "domain": "i9top.com",
+   "group": "candidate_new",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Xiamen Nawang Technology Co., Ltd",
+    "registrar_whois_server": "whois.nawang.cn",
+    "registrar_iana": "1655",
+    "created": "2026-01-01T05:16:02Z",
+    "updated": "2026-12-24T03:41:48Z",
+    "expires": "2027-01-01T05:16:02Z",
+    "status": [
+     "ok"
+    ],
+    "nameservers": [
+     "COLETTE.NS.CLOUDFLARE.COM",
+     "CURT.NS.CLOUDFLARE.COM"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@nawang.cn",
+    "abuse_phone": "+86.5922060000",
+    "registry_domain_id": "3053229412_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:54:09Z",
+    "raw_length": 3034,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/i9top.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/i9top.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:54:21Z",
+    "handle": "3053229412_DOMAIN_COM-VRSN",
+    "ldhName": "I9TOP.COM",
+    "status": [
+     "active"
+    ],
+    "events": {
+     "registration": "2026-01-01T05:16:02Z",
+     "expiration": "2027-01-01T05:16:02Z",
+     "last changed": "2026-12-24T03:41:48Z",
+     "last update of RDAP database": "2026-12-25T15:54:09Z"
+    },
+    "nameservers": [
+     "COLETTE.NS.CLOUDFLARE.COM",
+     "CURT.NS.CLOUDFLARE.COM"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1655",
+      "vcard": {
+       "fn": [
+        "Xiamen Nawang Technology Co., Ltd"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+86.5922060000"
+         ],
+         "email": [
+          "abuse@nawang.cn"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/i9top.com.whois-norec.txt",
+    "raw/i9top.com.rdap.json"
+   ]
+  },
+  "trx1.lol": {
+   "domain": "trx1.lol",
+   "group": "candidate_new",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Dynadot Inc",
+    "registrar_whois_server": "whois.dynadot.com",
+    "registrar_iana": "472",
+    "created": "2026-12-21T14:56:44.0Z",
+    "updated": "2026-12-21T14:57:21.0Z",
+    "expires": "2027-12-21T23:59:59.0Z",
+    "status": [
+     "serverTransferProhibited",
+     "clientTransferProhibited",
+     "addPeriod"
+    ],
+    "nameservers": [
+     "NS1.DYNA-NS.NET",
+     "NS2.DYNA-NS.NET"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "abuse@dynadot.com",
+    "abuse_phone": "+1.6502620100",
+    "registry_domain_id": "D691031040-CNIC",
+    "whois_database_update": "2026-12-25T15:54:24.0Z",
+    "raw_length": 1935,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.centralnic.com/lol/domain/trx1.lol",
+    "final_url": "https://rdap.centralnic.com/lol/domain/trx1.lol",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:54:24Z",
+    "handle": "D691031040-CNIC",
+    "ldhName": "trx1.lol",
+    "status": [
+     "server transfer prohibited",
+     "client transfer prohibited",
+     "add period"
+    ],
+    "events": {
+     "registration": "2026-12-21T14:56:44.0Z",
+     "expiration": "2027-12-21T23:59:59.0Z",
+     "last update of RDAP database": "2026-12-25T15:54:25.0Z",
+     "last changed": "2026-12-21T14:57:21.0Z"
+    },
+    "nameservers": [
+     "ns1.dyna-ns.net",
+     "ns2.dyna-ns.net"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "472",
+      "vcard": {
+       "fn": [
+        "Dynadot Inc"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "Abuse Contact"
+         ],
+         "org": [
+          "Dynadot Inc"
+         ],
+         "email": [
+          "abuse@dynadot.com"
+         ],
+         "tel": [
+          "tel:+1.6502620100"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/trx1.lol.whois-norec.txt",
+    "raw/trx1.lol.rdap.json"
+   ]
+  },
+  "trxusdtvip.vip": {
+   "domain": "trxusdtvip.vip",
+   "group": "candidate_new",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Gname.com Pte. Ltd.",
+    "registrar_whois_server": "whois.gathernames.com",
+    "registrar_iana": "1923",
+    "created": "2026-09-03T06:06:39Z",
+    "updated": "2026-11-02T06:06:40Z",
+    "expires": "2027-09-03T06:06:39Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "a6.share-dns.com",
+     "b6.share-dns.net"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": "REDACTED FOR PRIVACY",
+    "registrant_org": "none",
+    "registrant_email": "Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.",
+    "registrant_country": "TW",
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "complaint@gname.com",
+    "abuse_phone": null,
+    "registry_domain_id": "REDACTED FOR PRIVACY",
+    "whois_database_update": "2026-12-25T15:54:26Z",
+    "raw_length": 3494,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.nic.vip/domain/trxusdtvip.vip",
+    "final_url": "https://rdap.nic.vip/domain/trxusdtvip.vip",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:54:27Z",
+    "handle": null,
+    "ldhName": "trxusdtvip.vip",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-09-03T06:06:39Z",
+     "expiration": "2027-09-03T06:06:39Z",
+     "last changed": "2026-11-02T06:06:40Z",
+     "last update of RDAP database": "2026-12-25T15:54:28Z"
+    },
+    "nameservers": [
+     "a6.share-dns.com",
+     "b6.share-dns.net"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrant"
+      ],
+      "handle": null,
+      "vcard": {
+       "fn": [
+        ""
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         "",
+         "",
+         "tai wan",
+         "",
+         ""
+        ]
+       ]
+      }
+     },
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1923",
+      "vcard": {
+       "fn": [
+        "Gname.com Pte. Ltd."
+       ],
+       "adr": [
+        [
+         "",
+         "",
+         [
+          "21 Woodlands Clos, E#04-32 Primz Bizhub",
+          "",
+          ""
+         ],
+         "Singapore",
+         "Singapore",
+         "737854",
+         ""
+        ]
+       ],
+       "tel": [
+        "tel:+65.31581391"
+       ],
+       "email": [
+        "icann@gname.com"
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          "Gname.com Pte. Ltd."
+         ],
+         "tel": [
+          ""
+         ],
+         "email": [
+          "complaint@gname.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/trxusdtvip.vip.whois-norec.txt",
+    "raw/trxusdtvip.vip.rdap.json"
+   ]
+  },
+  "seddatat.shop": {
+   "domain": "seddatat.shop",
+   "group": "candidate_new",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": null,
+    "registrar_whois_server": null,
+    "registrar_iana": null,
+    "created": null,
+    "updated": null,
+    "expires": null,
+    "status": [],
+    "nameservers": [],
+    "dnssec": null,
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": null,
+    "abuse_phone": null,
+    "registry_domain_id": null,
+    "whois_database_update": null,
+    "raw_length": 236,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.gmoregistry.net/rdap/domain/seddatat.shop",
+    "final_url": "https://rdap.gmoregistry.net/rdap/domain/seddatat.shop",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T16:07:44Z",
+    "handle": "DO19329515-GMO",
+    "ldhName": "seddatat.shop",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-10-28T15:12:23.0Z",
+     "expiration": "2027-10-28T23:59:59.0Z",
+     "last changed": "2026-12-10T10:00:15.0Z",
+     "last update of RDAP database": "2026-12-25T16:07:42.0Z"
+    },
+    "nameservers": [
+     "launch2.spaceship.net",
+     "launch1.spaceship.net"
+    ],
+    "secureDNS": {
+     "delegationSigned": true,
+     "dsData": [
+      {
+       "keyTag": 8644,
+       "algorithm": 13,
+       "digest": "51eaf9be5125272374b77765b06cd3932e08bd396e56b60e134798253e82ff8e",
+       "digestType": 2
+      }
+     ]
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "3862",
+      "vcard": {
+       "fn": [
+        "Spaceship, Inc."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "email": [
+          "abuse@spaceship.com"
+         ],
+         "tel": [
+          "tel:+1.6613102107"
+         ],
+         "fn": [
+          "Spaceship, Inc."
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/seddatat.shop.whois-norec.txt",
+    "raw/seddatat.shop.rdap.json"
+   ]
+  },
+  "managerdata.shop": {
+   "domain": "managerdata.shop",
+   "group": "candidate_new",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": null,
+    "registrar_whois_server": null,
+    "registrar_iana": null,
+    "created": null,
+    "updated": null,
+    "expires": null,
+    "status": [],
+    "nameservers": [],
+    "dnssec": null,
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": null,
+    "abuse_phone": null,
+    "registry_domain_id": null,
+    "whois_database_update": null,
+    "raw_length": 245,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.gmoregistry.net/rdap/domain/managerdata.shop",
+    "final_url": "https://rdap.gmoregistry.net/rdap/domain/managerdata.shop",
+    "http_status": 403,
+    "queried_at_utc": "2026-12-25T15:54:59Z",
+    "error": "HTTP 403"
+   },
+   "raw_files": [
+    "raw/managerdata.shop.whois-norec.txt",
+    "raw/managerdata.shop.rdap.json"
+   ]
+  },
+  "fdgdfgdgh.info": {
+   "domain": "fdgdfgdgh.info",
+   "group": "candidate_new",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": null,
+    "registrar_whois_server": null,
+    "registrar_iana": null,
+    "created": null,
+    "updated": null,
+    "expires": null,
+    "status": [],
+    "nameservers": [],
+    "dnssec": null,
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": null,
+    "abuse_phone": null,
+    "registry_domain_id": null,
+    "whois_database_update": null,
+    "raw_length": 148,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.identitydigital.services/rdap/domain/fdgdfgdgh.info",
+    "final_url": "https://rdap.identitydigital.services/rdap/domain/fdgdfgdgh.info",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:55:02Z",
+    "handle": null,
+    "ldhName": "fdgdfgdgh.info",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "expiration": "2027-09-03T06:22:25.047Z",
+     "registration": "2026-09-03T06:22:25.047Z",
+     "last changed": "2026-09-08T06:22:59.479Z",
+     "last update of RDAP database": "2026-12-25T15:55:02.997Z"
+    },
+    "nameservers": [
+     "a8.share-dns.com",
+     "b8.share-dns.net"
+    ],
+    "secureDNS": {
+     "delegationSigned": false,
+     "maxSigLife": 1
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1923",
+      "vcard": {
+       "fn": [
+        "GNAME.COM PTE. LTD."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+65.83038318"
+         ],
+         "email": [
+          "complaint@gname.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/fdgdfgdgh.info.whois-norec.txt",
+    "raw/fdgdfgdgh.info.rdap.json"
+   ]
+  },
+  "hvnxxldmzj70xcu.icu": {
+   "domain": "hvnxxldmzj70xcu.icu",
+   "group": "candidate_new",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Gname.com Pte. Ltd.",
+    "registrar_whois_server": "whois.gname.com",
+    "registrar_iana": "1923",
+    "created": "2026-09-04T08:27:36.0Z",
+    "updated": "2026-09-09T08:32:13.0Z",
+    "expires": "2027-09-04T23:59:59.0Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "A7.SHARE-DNS.COM",
+     "B7.SHARE-DNS.NET"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "complaint@gname.com",
+    "abuse_phone": "+65.65189986",
+    "registry_domain_id": "D637454400-CNIC",
+    "whois_database_update": "2026-12-25T15:55:04.0Z",
+    "raw_length": 1834,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.centralnic.com/icu/domain/hvnxxldmzj70xcu.icu",
+    "final_url": "https://rdap.centralnic.com/icu/domain/hvnxxldmzj70xcu.icu",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:55:04Z",
+    "handle": "D637454400-CNIC",
+    "ldhName": "hvnxxldmzj70xcu.icu",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-09-04T08:27:36.0Z",
+     "expiration": "2027-09-04T23:59:59.0Z",
+     "last update of RDAP database": "2026-12-25T15:55:05.0Z",
+     "last changed": "2026-09-09T08:32:13.0Z"
+    },
+    "nameservers": [
+     "a7.share-dns.com",
+     "b7.share-dns.net"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1923",
+      "vcard": {
+       "fn": [
+        "Gname.com Pte. Ltd."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": "not applicable",
+        "vcard": {
+         "fn": [
+          "Abuse Contact"
+         ],
+         "org": [
+          "Gname.com Pte. Ltd."
+         ],
+         "email": [
+          "complaint@gname.com"
+         ],
+         "tel": [
+          "tel:+65.65189986"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/hvnxxldmzj70xcu.icu.whois-norec.txt",
+    "raw/hvnxxldmzj70xcu.icu.rdap.json"
+   ]
+  },
+  "ymxim-shd.com": {
+   "domain": "ymxim-shd.com",
+   "group": "candidate_new",
+   "whois_source": "whois-norec.txt",
+   "whois": {
+    "registrar": "Gname.com Pte. Ltd.",
+    "registrar_whois_server": "whois.gname.com",
+    "registrar_iana": "1923",
+    "created": "2026-06-27T03:41:49Z",
+    "updated": "2026-06-27T03:41:49Z",
+    "expires": "2027-06-27T03:41:49Z",
+    "status": [
+     "clientTransferProhibited"
+    ],
+    "nameservers": [
+     "A8.SHARE-DNS.COM",
+     "B8.SHARE-DNS.NET"
+    ],
+    "dnssec": "unsigned",
+    "registrant_name": null,
+    "registrant_org": null,
+    "registrant_email": null,
+    "registrant_country": null,
+    "admin_email": null,
+    "tech_email": null,
+    "abuse_email": "complaint@gname.com",
+    "abuse_phone": "+65.65189986",
+    "registry_domain_id": "3115606564_DOMAIN_COM-VRSN",
+    "whois_database_update": "2026-12-25T15:54:54Z",
+    "raw_length": 3063,
+    "has_error_marker": false
+   },
+   "rdap": {
+    "source_url": "https://rdap.verisign.com/com/v1/domain/ymxim-shd.com",
+    "final_url": "https://rdap.verisign.com/com/v1/domain/ymxim-shd.com",
+    "http_status": 200,
+    "queried_at_utc": "2026-12-25T15:55:07Z",
+    "handle": "3115606564_DOMAIN_COM-VRSN",
+    "ldhName": "YMXIM-SHD.COM",
+    "status": [
+     "client transfer prohibited"
+    ],
+    "events": {
+     "registration": "2026-06-27T03:41:49Z",
+     "expiration": "2027-06-27T03:41:49Z",
+     "last changed": "2026-06-27T03:41:49Z",
+     "last update of RDAP database": "2026-12-25T15:54:54Z"
+    },
+    "nameservers": [
+     "A8.SHARE-DNS.COM",
+     "B8.SHARE-DNS.NET"
+    ],
+    "secureDNS": {
+     "delegationSigned": false
+    },
+    "entities": [
+     {
+      "roles": [
+       "registrar"
+      ],
+      "handle": "1923",
+      "vcard": {
+       "fn": [
+        "Gname.com Pte. Ltd."
+       ]
+      },
+      "sub_entities": [
+       {
+        "roles": [
+         "abuse"
+        ],
+        "handle": null,
+        "vcard": {
+         "fn": [
+          ""
+         ],
+         "tel": [
+          "tel:+65.65189986"
+         ],
+         "email": [
+          "complaint@gname.com"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "rdap_terms": true
+   },
+   "raw_files": [
+    "raw/ymxim-shd.com.whois-norec.txt",
+    "raw/ymxim-shd.com.rdap.json"
+   ]
+  }
+ }
+}

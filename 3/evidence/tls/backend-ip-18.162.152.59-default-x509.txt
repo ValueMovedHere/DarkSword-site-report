@@ -1,0 +1,106 @@
+subject=CN=jianxiangxianmanage.com
+issuer=C=US, O=Let's Encrypt, CN=YR2
+serial=06D7788A04B741765F3F63B3F2C00B6979D1
+notBefore=Dec 18 17:44:03 2026 GMT
+notAfter=Mar 18 17:44:02 2027 GMT
+sha256 Fingerprint=22:87:A8:9E:7A:B1:E3:F4:92:0F:4D:11:8D:70:40:60:F8:3A:1C:19:B2:38:E6:0C:B0:17:F9:5E:C2:44:41:77
+X509v3 Subject Alternative Name: 
+    DNS:jianxiangxianmanage.com, DNS:www.jianxiangxianmanage.com
+
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            06:d7:78:8a:04:b7:41:76:5f:3f:63:b3:f2:c0:0b:69:79:d1
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=US, O=Let's Encrypt, CN=YR2
+        Validity
+            Not Before: Dec 18 17:44:03 2026 GMT
+            Not After : Mar 18 17:44:02 2027 GMT
+        Subject: CN=jianxiangxianmanage.com
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:9f:db:ab:03:e7:4d:04:a2:ef:12:61:93:b9:ee:
+                    42:ac:72:29:bd:df:ca:e6:67:3f:b3:7a:f2:62:d2:
+                    c0:11:1a:74:c8:d4:e4:c9:f3:29:c7:ef:48:b3:79:
+                    f4:c3:01:5e:ca:ba:b8:e1:a1:84:a8:0a:91:ef:65:
+                    45:fe:23:f7:bf:d5:71:61:4a:47:fb:d8:1c:23:47:
+                    62:73:e6:3f:cc:bf:cd:5e:ae:62:54:72:2f:a4:8a:
+                    ad:ce:2a:d9:47:28:cd:27:2f:a2:42:a9:c1:a0:f1:
+                    6a:89:3c:fc:0f:79:81:74:d2:8a:ee:6f:ea:8f:35:
+                    aa:ae:d0:ff:1a:00:f9:eb:6e:06:56:78:fb:d5:97:
+                    2b:e2:2e:fc:a2:35:8c:63:17:0b:ea:75:30:20:71:
+                    30:62:99:22:02:fd:26:ab:97:26:72:80:07:b2:e3:
+                    be:f7:05:02:d1:98:64:bd:35:3d:fb:b4:c7:bc:26:
+                    8b:cc:7f:32:1c:bf:1a:93:4e:55:5f:4b:1b:b1:91:
+                    c5:a8:1c:c5:6c:32:72:fd:74:4c:eb:89:00:ce:77:
+                    9d:77:6b:87:44:61:8c:01:b0:59:90:32:e5:8f:97:
+                    50:04:b9:fd:ff:04:3b:6e:71:cb:4b:13:df:27:fe:
+                    fe:3a:df:2e:5d:12:05:2c:30:83:8b:a5:42:a9:1e:
+                    7c:b1
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                BA:FA:F6:04:80:A6:75:DA:7C:47:70:3F:E7:51:95:2A:2F:47:41:79
+            X509v3 Authority Key Identifier: 
+                40:15:2D:26:79:ED:32:20:9E:DF:9A:72:1D:D6:32:1F:81:0C:81:0C
+            Authority Information Access: 
+                CA Issuers - URI:http://yr2.i.lencr.org/
+            X509v3 Subject Alternative Name: 
+                DNS:jianxiangxianmanage.com, DNS:www.jianxiangxianmanage.com
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://yr2.c.lencr.org/82.crl
+
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 00:1A:5D:1A:1C:2D:93:75:B6:48:55:78:F8:2F:71:A1:
+                                AE:6E:EF:39:7D:29:7C:8A:E3:15:7B:CA:DE:E1:A0:1E
+                    Timestamp : Dec 18 18:42:34.049 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:21:00:C6:13:B4:74:20:4C:86:66:2F:13:BB:
+                                FD:00:F1:2A:5B:0E:EA:DA:BF:C7:3A:FB:EC:4E:A5:34:
+                                6F:1F:C5:B4:F4:02:20:41:8F:3B:D1:C7:FC:FB:AE:96:
+                                C8:69:83:F5:49:4C:37:61:B5:CD:4B:85:A8:9E:B4:16:
+                                7C:58:2F:2F:9D:D9:4B
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 59:6E:6C:33:86:94:B2:59:72:A2:56:C8:A0:E8:DD:90:
+                                4A:76:E8:08:3D:DA:87:3B:01:08:38:28:14:3C:EE:59
+                    Timestamp : Dec 18 18:42:36.192 2026 GMT
+                    Extensions: 00:00:05:00:48:2A:F8:9A
+                    Signature : ecdsa-with-SHA256
+                                30:44:02:20:1D:BF:EA:BD:C2:B6:CE:89:BD:20:74:82:
+                                E0:08:CD:81:6C:56:90:C7:ED:25:BA:F2:78:47:C7:0C:
+                                52:39:39:DE:02:20:40:59:C4:7C:DA:6F:94:E1:DA:58:
+                                B8:F5:17:FC:70:96:5C:ED:7A:48:42:E7:49:F5:56:68:
+                                A2:8D:0D:59:B0:D5
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        21:ff:b7:69:ee:b2:6c:e4:3e:0b:c6:f3:36:6a:08:47:ee:17:
+        06:27:1c:f3:d1:cd:be:79:cc:00:ec:51:48:9e:2d:14:36:84:
+        68:5e:a6:3f:9d:4a:30:72:84:dd:06:c8:61:b2:80:e1:9d:a0:
+        b4:ef:21:73:10:b8:1d:1f:5d:48:87:85:fb:51:6f:d2:7d:7a:
+        6c:8f:fb:7d:f2:82:7e:49:55:55:1b:a8:88:c0:0a:38:6d:1a:
+        bb:7f:54:60:2f:21:6d:20:23:20:5f:b8:4f:26:ec:86:71:e1:
+        78:78:58:c6:10:99:79:36:53:54:a9:41:ac:9f:81:1e:6b:8b:
+        15:e1:ed:75:ee:9e:a9:d7:21:78:34:42:0d:af:02:d7:53:86:
+        0d:bc:af:3c:3c:14:a5:29:c7:ef:5f:0d:77:84:92:3c:c1:0d:
+        77:6c:8b:12:d5:d4:2d:d7:3f:a3:48:c3:73:86:70:cb:77:ce:
+        3d:e2:d7:ce:c0:56:e9:95:09:4e:b7:4b:fe:5a:d9:ee:7b:ee:
+        1f:42:d2:80:65:76:a3:7c:c9:2c:7e:8b:92:67:8d:10:2e:32:
+        43:cd:87:d7:8e:dd:ba:ca:01:28:e6:cf:e9:12:8a:68:99:d9:
+        21:3b:f1:90:93:c2:26:4a:5d:0c:cb:e8:94:40:aa:6d:87:2f:
+        ef:61:61:dd

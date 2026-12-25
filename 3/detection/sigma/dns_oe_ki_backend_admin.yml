@@ -1,0 +1,91 @@
+title: O.E.KI / DarkSword - C2 admin, backend and beian DNS queries
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000020
+status: experimental
+description: "Detects DNS queries for the asfdgf operator console and hsykfz/shebvb admin/back/file-sh-a backend hostnames."
+author: DarkSword site report - lead recon synthesis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/dns-whois.md
+  - 3/evidence/derived/lead-notes.md
+logsource:
+  category: dns
+detection:
+  selection_admin:
+    query|endswith:
+      - '.kjd-ptd.com'
+  selection_backend:
+    query|endswith:
+      - '.hsykfz.cn'
+      - '.shebvb.cn'
+  selection_backend_roles:
+    query|contains:
+      - 'admin-main.'
+      - 'back-main.'
+      - 'admin-sh-a.'
+      - 'back-sh-a.'
+      - 'file-sh-a.'
+  condition: selection_admin or (selection_backend and selection_backend_roles)
+fields:
+  - query
+  - answer
+falsepositives:
+  - Authorized testing/CT monitoring.
+  - Generic corporate domains could collide with short suffixes; tune to exact host list for production.
+level: high
+tags:
+  - attack.t1583.001
+  - attack.t1583.003
+---
+title: O.E.KI / DarkSword - beian.ajhsftee / sqcdn / sgx host resolution
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000021
+status: experimental
+description: "Detects DNS queries for newly resolved/rare shell support hosts: beian.ajhsftee.top (95.40.1.80), sqcdn.wewrt.top, sgx.hsykfz.cn."
+author: DarkSword site report - lead recon synthesis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/dns-whois.md
+  - 3/evidence/derived/http-c2-backend.md
+logsource:
+  category: dns
+detection:
+  selection_hosts:
+    query|endswith:
+      - 'beian.ajhsftee.top'
+      - 'sqcdn.wewrt.top'
+      - 'sgx.hsykfz.cn'
+  condition: selection_hosts
+fields:
+  - query
+  - answer
+falsepositives:
+  - Authorized monitoring/CT/abuse investigation.
+level: medium
+tags:
+  - attack.t1583.001
+  - attack.t1583.003
+---
+title: O.E.KI / DarkSword - C2/backend certificate or host telemetry (95.40.1.80)
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000022
+status: experimental
+description: "Detects direct-IP DNS/connection telemetry to 95.40.1.80 or names in the shared C2/backend JARM cluster; DNS query log source variant for IP PTR/any queries."
+author: DarkSword site report - lead recon synthesis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/http-c2-backend.md
+logsource:
+  category: dns
+detection:
+  selection_ip:
+    query|contains:
+      - '95.40.1.80'
+      - 'beian.ajhsftee.top'
+  condition: selection_ip
+fields:
+  - query
+  - answer
+falsepositives:
+  - Reverse-DNS/PTR lookups or benign traffic to the IP if reassigned; correlate with destination and time.
+level: medium
+tags:
+  - attack.t1583.003
+  - attack.t1608.003

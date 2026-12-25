@@ -1,0 +1,12 @@
+# queried_at_utc=2026-12-25T15:46:56Z domain=hsykfz.cn cmd=whois hsykfz.cn rc=0 duration_ms=458
+Domain Name: hsykfz.cn
+ROID: 20250616s10001s66496156-cn
+Domain Status: ok
+Registrant: 武汉市莱昌奕商贸有限公司
+Registrant Contact Email: 477454251@qq.com
+Sponsoring Registrar: 阿里云计算有限公司（万网）
+Name Server: aoraki.ns.atrustdns.com
+Name Server: caribbean.ns.atrustdns.com
+Registration Time: 2025-06-16 17:26:29
+Expiration Time: 2027-06-16 17:26:29
+DNSSEC: unsigned

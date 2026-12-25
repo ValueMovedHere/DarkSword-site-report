@@ -1,0 +1,106 @@
+subject=CN=asfdgf.kjd-ptd.com
+issuer=C=US, O=Let's Encrypt, CN=YR2
+serial=05D0748F2C7E76324DE72B820FDA9C3D83D5
+notBefore=Oct 31 10:38:27 2026 GMT
+notAfter=Jan 29 10:38:26 2027 GMT
+sha256 Fingerprint=64:EC:6A:D0:7B:D5:3A:17:1A:B7:53:0D:9B:97:5B:AB:88:FD:ED:76:F7:80:58:BA:C7:99:40:BD:88:BA:0F:3C
+X509v3 Subject Alternative Name: 
+    DNS:asfdgf.kjd-ptd.com
+
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            05:d0:74:8f:2c:7e:76:32:4d:e7:2b:82:0f:da:9c:3d:83:d5
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=US, O=Let's Encrypt, CN=YR2
+        Validity
+            Not Before: Oct 31 10:38:27 2026 GMT
+            Not After : Jan 29 10:38:26 2027 GMT
+        Subject: CN=asfdgf.kjd-ptd.com
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:a3:53:70:94:96:49:f4:27:51:f8:5c:6e:ca:d1:
+                    94:92:0c:7a:11:c7:60:a0:ae:73:6d:da:10:fb:6d:
+                    ac:ac:03:4f:97:f9:2a:e9:64:bd:a3:31:6f:ef:f1:
+                    18:6d:46:7f:c0:a5:14:75:38:06:93:40:e3:52:ba:
+                    56:c2:fe:bd:ec:bd:d6:b4:91:e3:fd:e3:5a:e7:4a:
+                    88:d1:9b:2a:ab:46:5f:59:40:01:52:29:8d:82:9b:
+                    90:66:d7:a9:ce:3a:23:9f:ea:36:c8:49:2e:1e:a5:
+                    47:89:89:b1:cb:7f:a1:5c:3e:dd:36:13:f6:df:0f:
+                    1b:52:63:95:2f:55:86:83:1b:55:2d:90:d7:aa:fc:
+                    a9:a3:bc:11:f8:c5:6b:1d:dd:d8:e9:77:1d:99:d2:
+                    48:55:2f:27:2b:e6:62:2a:49:99:4e:91:1e:0a:9d:
+                    06:df:f4:f9:2f:e3:d8:47:c5:b5:c4:5c:52:68:ec:
+                    db:31:65:4d:c6:3f:61:f7:4f:f9:aa:e0:4a:5a:d2:
+                    63:90:74:10:1c:f5:d7:ef:aa:7b:74:20:ff:3b:f0:
+                    77:85:83:af:f3:53:a5:39:06:c1:e7:27:fd:21:f4:
+                    d9:b0:63:f3:a8:04:e5:28:48:c8:75:9f:ae:ba:21:
+                    1b:a3:ce:83:58:d1:66:ae:41:4a:65:d3:43:c7:c3:
+                    81:13
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Key Usage: critical
+                Digital Signature, Key Encipherment
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication
+            X509v3 Basic Constraints: critical
+                CA:FALSE
+            X509v3 Subject Key Identifier: 
+                AB:5D:B2:07:96:84:EC:3C:99:E8:2D:A1:2C:9D:1C:F0:B8:E9:0D:05
+            X509v3 Authority Key Identifier: 
+                40:15:2D:26:79:ED:32:20:9E:DF:9A:72:1D:D6:32:1F:81:0C:81:0C
+            Authority Information Access: 
+                CA Issuers - URI:http://yr2.i.lencr.org/
+            X509v3 Subject Alternative Name: 
+                DNS:asfdgf.kjd-ptd.com
+            X509v3 Certificate Policies: 
+                Policy: 2.23.140.1.2.1
+            X509v3 CRL Distribution Points: 
+                Full Name:
+                  URI:http://yr2.c.lencr.org/86.crl
+
+            CT Precertificate SCTs: 
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 4C:63:DC:98:E5:9C:1D:AB:88:F6:1E:8A:3D:DE:AE:8F:
+                                AB:44:A3:37:7B:5F:9B:94:C3:FB:A1:9C:FC:C1:BE:26
+                    Timestamp : Oct 31 11:36:57.792 2026 GMT
+                    Extensions: none
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:20:3C:F7:5A:4A:9B:6F:AC:FB:34:51:F7:0F:
+                                53:B5:CC:D8:EB:81:7D:5F:D3:57:BF:8A:EE:87:C1:82:
+                                91:19:78:A6:02:21:00:EB:61:4B:DF:89:D2:B2:49:E6:
+                                B6:26:28:0A:D0:5D:B1:84:48:68:5C:C4:73:6A:CD:DC:
+                                F8:DD:F5:16:26:9D:C6
+                Signed Certificate Timestamp:
+                    Version   : v1 (0x0)
+                    Log ID    : 1A:8B:9D:6B:8D:D7:91:D1:CD:05:49:ED:B6:03:55:D6:
+                                06:B6:4F:AD:30:DB:71:FE:78:8F:0F:C7:C8:FB:C4:B1
+                    Timestamp : Oct 31 11:36:59.740 2026 GMT
+                    Extensions: 00:00:05:00:10:8E:4E:51
+                    Signature : ecdsa-with-SHA256
+                                30:45:02:21:00:81:D3:BB:2A:A8:2D:0B:13:EF:E6:A7:
+                                5D:08:B4:89:8C:13:90:99:BD:29:A3:2F:B3:F9:1C:67:
+                                82:2B:44:AC:CB:02:20:35:68:5D:5E:A5:04:62:41:6E:
+                                68:E8:75:26:E8:4B:F6:6A:6D:2D:94:57:42:17:94:C1:
+                                97:03:E9:48:87:C5:1F
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        d1:36:67:3c:3a:6d:3d:1d:f9:cf:39:74:32:ad:66:43:0d:f7:
+        af:5c:8f:06:60:e0:24:1b:17:81:c7:f4:30:36:59:2a:52:c7:
+        df:d7:f4:b6:aa:58:98:fc:e1:1b:54:29:32:81:4a:bf:6d:98:
+        89:31:54:22:3f:f1:08:41:d4:9f:c1:e5:dd:0b:2f:7b:90:5e:
+        41:5d:79:9b:db:f3:80:28:77:d8:da:3b:29:ba:be:88:26:d1:
+        cd:d0:95:15:f8:ec:25:4b:a7:d9:f7:f2:6a:81:de:a5:b8:81:
+        77:97:a7:d2:3d:a2:28:75:60:6f:49:ed:56:5b:93:d2:1b:66:
+        0b:f3:37:73:01:8a:98:ec:0c:24:3c:96:8f:a6:16:4f:86:02:
+        0d:f3:53:b1:6a:d8:a0:bb:f6:fc:af:ab:b9:84:55:a7:6c:6e:
+        c6:c6:80:fb:4b:27:5b:a0:06:51:b8:5b:ba:ab:32:0a:c4:25:
+        78:98:8b:08:5c:3f:79:55:2e:7e:59:35:50:59:fb:34:41:d9:
+        95:e0:a4:24:51:dc:75:50:64:e9:37:c6:82:c9:bd:c0:83:53:
+        04:94:3a:e8:94:e5:09:d1:f5:82:66:5c:7c:98:40:65:75:87:
+        60:02:25:93:dc:4b:18:7c:18:2c:a4:50:9e:d9:fd:0d:ff:11:
+        11:bc:0b:c2

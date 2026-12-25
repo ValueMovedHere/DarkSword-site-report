@@ -1,0 +1,18 @@
+{
+ "collected_utc": "2026-12-25T15:56:18.432669+00:00",
+ "source": "https://api.hackertarget.com/reverseiplookup/?q=<ip>",
+ "results": {
+  "156.225.81.133": {
+   "http_status": 200,
+   "text": "No DNS A records found"
+  },
+  "64.32.9.195": {
+   "http_status": 200,
+   "text": "99kk11.com\n99re.net\n99vv89.com\nwww.99re.net\nwww.99vv89.com"
+  },
+  "170.178.180.235": {
+   "http_status": 200,
+   "text": "0d1ao5.com\n99b82.com\n99re.me\nwww.0d1ao5.com\nwww.99b82.com\nwww.99re.me"
+  }
+ }
+}

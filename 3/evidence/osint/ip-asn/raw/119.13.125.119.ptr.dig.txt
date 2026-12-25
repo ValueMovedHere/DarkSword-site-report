@@ -1,0 +1,11 @@
+# queried_at_utc=2026-12-25T15:47:25Z cmd=dig @1.1.1.1 -x 119.13.125.119
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 18564
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; ANSWER SECTION:
+119.125.13.119.in-addr.arpa. 300 IN	PTR	ecs-119-13-125-119.compute.hwclouds-dns.com.
+
+

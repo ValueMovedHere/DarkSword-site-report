@@ -1,0 +1,2828 @@
+{
+ "collected_utc": "2026-12-25T15:42:28.363631Z",
+ "names": {
+  "37ole7no82xtgse.icu": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "37ole7no82xtgse.icu.",
+       "type": 1,
+       "TTL": 600,
+       "data": "3.0.239.81"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "37ole7no82xtgse.icu",
+       "type": 1,
+       "TTL": 514,
+       "data": "3.0.239.81"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "37ole7no82xtgse.icu.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "37ole7no82xtgse.icu",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "37ole7no82xtgse.icu.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "37ole7no82xtgse.icu",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446659 3600 1200 86400 600"
+      }
+     ]
+    }
+   }
+  },
+  "ryh0o60i5lem3xs.icu": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "ryh0o60i5lem3xs.icu.",
+       "type": 1,
+       "TTL": 600,
+       "data": "3.0.239.81"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "ryh0o60i5lem3xs.icu",
+       "type": 1,
+       "TTL": 600,
+       "data": "3.0.239.81"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "ryh0o60i5lem3xs.icu.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "ryh0o60i5lem3xs.icu",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "ryh0o60i5lem3xs.icu.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "ryh0o60i5lem3xs.icu",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446669 3600 1200 86400 600"
+      }
+     ]
+    }
+   }
+  },
+  "asfdgf.kjd-ptd.com": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "asfdgf.kjd-ptd.com.",
+       "type": 1,
+       "TTL": 600,
+       "data": "3.0.239.81"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "asfdgf.kjd-ptd.com",
+       "type": 1,
+       "TTL": 600,
+       "data": "3.0.239.81"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    }
+   }
+  },
+  "kjd-ptd.com": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-NS": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 2,
+       "TTL": 21600,
+       "data": "b.share-dns.net."
+      },
+      {
+       "name": "kjd-ptd.com.",
+       "type": 2,
+       "TTL": 21600,
+       "data": "a.share-dns.com."
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-NS": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 2,
+       "TTL": 86400,
+       "data": "a.share-dns.com."
+      },
+      {
+       "name": "kjd-ptd.com",
+       "type": 2,
+       "TTL": 86400,
+       "data": "b.share-dns.net."
+      }
+     ],
+     "Authority": []
+    }
+   }
+  },
+  "back-sh-d.kjd-ptd.com": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    }
+   }
+  },
+  "file-sh-d.kjd-ptd.com": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    }
+   }
+  },
+  "merww-sh-d.kjd-ptd.com": {
+   "group": "c2",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "kjd-ptd.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "a.share-dns.com. master.share-dns.com. 1793446512 3600 1200 86400 600"
+      }
+     ]
+    }
+   }
+  },
+  "admin-main.hsykfz.cn": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "admin-main.hsykfz.cn.",
+       "type": 1,
+       "TTL": 60,
+       "data": "119.13.90.233"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "admin-main.hsykfz.cn",
+       "type": 1,
+       "TTL": 60,
+       "data": "119.13.90.233"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    }
+   }
+  },
+  "back-main.hsykfz.cn": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 2,
+     "Answer": [],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "back-main.hsykfz.cn",
+       "type": 1,
+       "TTL": 60,
+       "data": "119.13.90.233"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    }
+   }
+  },
+  "admin-sh-a.hsykfz.cn": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "admin-sh-a.hsykfz.cn.",
+       "type": 1,
+       "TTL": 60,
+       "data": "94.74.105.12"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "admin-sh-a.hsykfz.cn",
+       "type": 1,
+       "TTL": 60,
+       "data": "94.74.105.12"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    }
+   }
+  },
+  "back-sh-a.hsykfz.cn": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "back-sh-a.hsykfz.cn.",
+       "type": 1,
+       "TTL": 60,
+       "data": "94.74.105.12"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "back-sh-a.hsykfz.cn",
+       "type": 1,
+       "TTL": 60,
+       "data": "94.74.105.12"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    }
+   }
+  },
+  "file-sh-a.hsykfz.cn": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "file-sh-a.hsykfz.cn.",
+       "type": 1,
+       "TTL": 60,
+       "data": "94.74.105.12"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "file-sh-a.hsykfz.cn",
+       "type": 1,
+       "TTL": 60,
+       "data": "94.74.105.12"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    }
+   }
+  },
+  "sgx.hsykfz.cn": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "sgx.hsykfz.cn.",
+       "type": 1,
+       "TTL": 60,
+       "data": "18.162.152.59"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "sgx.hsykfz.cn",
+       "type": 1,
+       "TTL": 60,
+       "data": "18.162.152.59"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    }
+   }
+  },
+  "admin-main.shebvb.cn": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "admin-main.shebvb.cn.",
+       "type": 1,
+       "TTL": 60,
+       "data": "119.13.125.119"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "admin-main.shebvb.cn",
+       "type": 1,
+       "TTL": 60,
+       "data": "119.13.125.119"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    }
+   }
+  },
+  "back-main.shebvb.cn": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "back-main.shebvb.cn.",
+       "type": 1,
+       "TTL": 60,
+       "data": "119.13.125.119"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "back-main.shebvb.cn",
+       "type": 1,
+       "TTL": 60,
+       "data": "119.13.125.119"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    }
+   }
+  },
+  "admin-sh-a.shebvb.cn": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "admin-sh-a.shebvb.cn.",
+       "type": 1,
+       "TTL": 60,
+       "data": "94.74.125.84"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "admin-sh-a.shebvb.cn",
+       "type": 1,
+       "TTL": 60,
+       "data": "94.74.125.84"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    }
+   }
+  },
+  "back-sh-a.shebvb.cn": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "back-sh-a.shebvb.cn.",
+       "type": 1,
+       "TTL": 60,
+       "data": "94.74.125.84"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "back-sh-a.shebvb.cn",
+       "type": 1,
+       "TTL": 60,
+       "data": "94.74.125.84"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    }
+   }
+  },
+  "file-sh-a.shebvb.cn": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "file-sh-a.shebvb.cn.",
+       "type": 1,
+       "TTL": 60,
+       "data": "94.74.125.84"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "file-sh-a.shebvb.cn",
+       "type": 1,
+       "TTL": 60,
+       "data": "94.74.125.84"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    }
+   }
+  },
+  "sqcdn.wewrt.top": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "sqcdn.wewrt.top.",
+       "type": 1,
+       "TTL": 180,
+       "data": "43.109.129.225"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "sqcdn.wewrt.top",
+       "type": 1,
+       "TTL": 60,
+       "data": "163.181.78.164"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "wewrt.top.",
+       "type": 6,
+       "TTL": 180,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "wewrt.top",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "wewrt.top.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "wewrt.top",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    }
+   }
+  },
+  "hsykfz.cn": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 1,
+       "TTL": 180,
+       "data": "43.109.129.210"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "hsykfz.cn",
+       "type": 1,
+       "TTL": 60,
+       "data": "163.181.78.172"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 180,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "hsykfz.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-NS": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "hsykfz.cn.",
+       "type": 2,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com."
+      },
+      {
+       "name": "hsykfz.cn.",
+       "type": 2,
+       "TTL": 3600,
+       "data": "caribbean.ns.atrustdns.com."
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-NS": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "hsykfz.cn",
+       "type": 2,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com."
+      },
+      {
+       "name": "hsykfz.cn",
+       "type": 2,
+       "TTL": 3600,
+       "data": "caribbean.ns.atrustdns.com."
+      }
+     ],
+     "Authority": []
+    }
+   }
+  },
+  "shebvb.cn": {
+   "group": "backend",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "shebvb.cn.",
+       "type": 1,
+       "TTL": 180,
+       "data": "43.109.129.219"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "shebvb.cn",
+       "type": 1,
+       "TTL": 60,
+       "data": "163.181.78.197"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn.",
+       "type": 6,
+       "TTL": 180,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn.",
+       "type": 6,
+       "TTL": 1800,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "shebvb.cn",
+       "type": 6,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com. hostmaster.atrustdns.com. 1 10000 2400 604800 300"
+      }
+     ]
+    },
+    "google-NS": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "shebvb.cn.",
+       "type": 2,
+       "TTL": 3600,
+       "data": "caribbean.ns.atrustdns.com."
+      },
+      {
+       "name": "shebvb.cn.",
+       "type": 2,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com."
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-NS": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "shebvb.cn",
+       "type": 2,
+       "TTL": 3600,
+       "data": "aoraki.ns.atrustdns.com."
+      },
+      {
+       "name": "shebvb.cn",
+       "type": 2,
+       "TTL": 3600,
+       "data": "caribbean.ns.atrustdns.com."
+      }
+     ],
+     "Authority": []
+    }
+   }
+  },
+  "hsylc888.com": {
+   "group": "legacy",
+   "queries": {
+    "google-A": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com.",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213519 1800 900 604800 900"
+      }
+     ]
+    },
+    "cloudflare-A": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213519 1800 900 604800 900"
+      }
+     ]
+    },
+    "google-AAAA": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com.",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213519 1800 900 604800 900"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213504 1800 900 604800 900"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com.",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213519 1800 900 604800 900"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213519 1800 900 604800 900"
+      }
+     ]
+    },
+    "google-NS": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com.",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213519 1800 900 604800 900"
+      }
+     ]
+    },
+    "cloudflare-NS": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213519 1800 900 604800 900"
+      }
+     ]
+    }
+   }
+  },
+  "c2.hsylc888.com": {
+   "group": "legacy",
+   "queries": {
+    "google-A": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com.",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213519 1800 900 604800 900"
+      }
+     ]
+    },
+    "cloudflare-A": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213534 1800 900 604800 900"
+      }
+     ]
+    },
+    "google-AAAA": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com.",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213519 1800 900 604800 900"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213519 1800 900 604800 900"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com.",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213534 1800 900 604800 900"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213534 1800 900 604800 900"
+      }
+     ]
+    }
+   }
+  },
+  "admin.hsylc888.com": {
+   "group": "legacy",
+   "queries": {
+    "google-A": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com.",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213534 1800 900 604800 900"
+      }
+     ]
+    },
+    "cloudflare-A": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213519 1800 900 604800 900"
+      }
+     ]
+    },
+    "google-AAAA": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com.",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213534 1800 900 604800 900"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213534 1800 900 604800 900"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com.",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213534 1800 900 604800 900"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213534 1800 900 604800 900"
+      }
+     ]
+    }
+   }
+  },
+  "www.hsylc888.com": {
+   "group": "legacy",
+   "queries": {
+    "google-A": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com.",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213534 1800 900 604800 900"
+      }
+     ]
+    },
+    "cloudflare-A": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213534 1800 900 604800 900"
+      }
+     ]
+    },
+    "google-AAAA": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com.",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213534 1800 900 604800 900"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213549 1800 900 604800 900"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com.",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213534 1800 900 604800 900"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 3,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "com",
+       "type": 6,
+       "TTL": 900,
+       "data": "a.gtld-servers.net. nstld.verisign-grs.com. 1798213549 1800 900 604800 900"
+      }
+     ]
+    }
+   }
+  },
+  "sddfgth.top": {
+   "group": "legacy",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "sddfgth.top.",
+       "type": 5,
+       "TTL": 600,
+       "data": "expired.hichina.com."
+      },
+      {
+       "name": "expired.hichina.com.",
+       "type": 1,
+       "TTL": 600,
+       "data": "47.76.127.217"
+      },
+      {
+       "name": "expired.hichina.com.",
+       "type": 1,
+       "TTL": 600,
+       "data": "8.218.208.240"
+      },
+      {
+       "name": "expired.hichina.com.",
+       "type": 1,
+       "TTL": 600,
+       "data": "47.91.170.222"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "sddfgth.top",
+       "type": 5,
+       "TTL": 600,
+       "data": "expired.hichina.com."
+      },
+      {
+       "name": "expired.hichina.com",
+       "type": 1,
+       "TTL": 600,
+       "data": "47.91.170.222"
+      },
+      {
+       "name": "expired.hichina.com",
+       "type": 1,
+       "TTL": 600,
+       "data": "8.218.208.240"
+      },
+      {
+       "name": "expired.hichina.com",
+       "type": 1,
+       "TTL": 600,
+       "data": "47.76.127.217"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "sddfgth.top.",
+       "type": 5,
+       "TTL": 600,
+       "data": "expired.hichina.com."
+      }
+     ],
+     "Authority": [
+      {
+       "name": "expired.hichina.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "ns1.alidns.com. hostmaster.hichina.com. 2026082616 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "sddfgth.top",
+       "type": 5,
+       "TTL": 600,
+       "data": "expired.hichina.com."
+      }
+     ],
+     "Authority": [
+      {
+       "name": "expired.hichina.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "ns1.alidns.com. hostmaster.hichina.com. 2026082616 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "sddfgth.top.",
+       "type": 5,
+       "TTL": 597,
+       "data": "expired.hichina.com."
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "sddfgth.top",
+       "type": 5,
+       "TTL": 600,
+       "data": "expired.hichina.com."
+      }
+     ],
+     "Authority": []
+    },
+    "google-NS": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "sddfgth.top.",
+       "type": 2,
+       "TTL": 21600,
+       "data": "dns25.hichina.com."
+      },
+      {
+       "name": "sddfgth.top.",
+       "type": 2,
+       "TTL": 21600,
+       "data": "dns26.hichina.com."
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-NS": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "sddfgth.top",
+       "type": 2,
+       "TTL": 86400,
+       "data": "dns25.hichina.com."
+      },
+      {
+       "name": "sddfgth.top",
+       "type": 2,
+       "TTL": 86400,
+       "data": "dns26.hichina.com."
+      }
+     ],
+     "Authority": []
+    }
+   }
+  },
+  "xzt.sddfgth.top": {
+   "group": "legacy",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "xzt.sddfgth.top.",
+       "type": 5,
+       "TTL": 600,
+       "data": "expired.hichina.com."
+      },
+      {
+       "name": "expired.hichina.com.",
+       "type": 1,
+       "TTL": 600,
+       "data": "47.76.127.217"
+      },
+      {
+       "name": "expired.hichina.com.",
+       "type": 1,
+       "TTL": 600,
+       "data": "8.218.208.240"
+      },
+      {
+       "name": "expired.hichina.com.",
+       "type": 1,
+       "TTL": 600,
+       "data": "47.91.170.222"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "xzt.sddfgth.top",
+       "type": 5,
+       "TTL": 600,
+       "data": "expired.hichina.com."
+      },
+      {
+       "name": "expired.hichina.com",
+       "type": 1,
+       "TTL": 600,
+       "data": "8.218.208.240"
+      },
+      {
+       "name": "expired.hichina.com",
+       "type": 1,
+       "TTL": 600,
+       "data": "47.76.127.217"
+      },
+      {
+       "name": "expired.hichina.com",
+       "type": 1,
+       "TTL": 600,
+       "data": "47.91.170.222"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "xzt.sddfgth.top.",
+       "type": 5,
+       "TTL": 600,
+       "data": "expired.hichina.com."
+      }
+     ],
+     "Authority": [
+      {
+       "name": "expired.hichina.com.",
+       "type": 6,
+       "TTL": 600,
+       "data": "ns1.alidns.com. hostmaster.hichina.com. 2026082616 3600 1200 86400 600"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "xzt.sddfgth.top",
+       "type": 5,
+       "TTL": 600,
+       "data": "expired.hichina.com."
+      }
+     ],
+     "Authority": [
+      {
+       "name": "expired.hichina.com",
+       "type": 6,
+       "TTL": 600,
+       "data": "ns1.alidns.com. hostmaster.hichina.com. 2026082617 3600 1200 86400 600"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "xzt.sddfgth.top.",
+       "type": 5,
+       "TTL": 600,
+       "data": "expired.hichina.com."
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "xzt.sddfgth.top",
+       "type": 5,
+       "TTL": 600,
+       "data": "expired.hichina.com."
+      }
+     ],
+     "Authority": []
+    }
+   }
+  },
+  "baoz3.top": {
+   "group": "legacy",
+   "queries": {
+    "google-A": {
+     "Status": 3,
+     "Answer": [
+      {
+       "name": "baoz3.top.",
+       "type": 5,
+       "TTL": 600,
+       "data": "usdt-1063893959.ap-southeast-1.elb.amazonaws.com."
+      }
+     ],
+     "Authority": [
+      {
+       "name": "ap-southeast-1.elb.amazonaws.com.",
+       "type": 6,
+       "TTL": 60,
+       "data": "ns-1125.awsdns-12.org. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 60"
+      }
+     ]
+    },
+    "cloudflare-A": {
+     "Status": 3,
+     "Answer": [
+      {
+       "name": "baoz3.top",
+       "type": 5,
+       "TTL": 600,
+       "data": "usdt-1063893959.ap-southeast-1.elb.amazonaws.com."
+      }
+     ],
+     "Authority": [
+      {
+       "name": "ap-southeast-1.elb.amazonaws.com",
+       "type": 6,
+       "TTL": 60,
+       "data": "ns-1125.awsdns-12.org. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 60"
+      }
+     ]
+    },
+    "google-AAAA": {
+     "Status": 3,
+     "Answer": [
+      {
+       "name": "baoz3.top.",
+       "type": 5,
+       "TTL": 600,
+       "data": "usdt-1063893959.ap-southeast-1.elb.amazonaws.com."
+      }
+     ],
+     "Authority": [
+      {
+       "name": "ap-southeast-1.elb.amazonaws.com.",
+       "type": 6,
+       "TTL": 60,
+       "data": "ns-1125.awsdns-12.org. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 60"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 3,
+     "Answer": [
+      {
+       "name": "baoz3.top",
+       "type": 5,
+       "TTL": 600,
+       "data": "usdt-1063893959.ap-southeast-1.elb.amazonaws.com."
+      }
+     ],
+     "Authority": [
+      {
+       "name": "ap-southeast-1.elb.amazonaws.com",
+       "type": 6,
+       "TTL": 60,
+       "data": "ns-1125.awsdns-12.org. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 60"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "baoz3.top.",
+       "type": 5,
+       "TTL": 600,
+       "data": "usdt-1063893959.ap-southeast-1.elb.amazonaws.com."
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "baoz3.top",
+       "type": 5,
+       "TTL": 600,
+       "data": "usdt-1063893959.ap-southeast-1.elb.amazonaws.com."
+      }
+     ],
+     "Authority": []
+    },
+    "google-NS": {
+     "Status": 3,
+     "Answer": [
+      {
+       "name": "baoz3.top.",
+       "type": 5,
+       "TTL": 595,
+       "data": "usdt-1063893959.ap-southeast-1.elb.amazonaws.com."
+      }
+     ],
+     "Authority": [
+      {
+       "name": "ap-southeast-1.elb.amazonaws.com.",
+       "type": 6,
+       "TTL": 60,
+       "data": "ns-1125.awsdns-12.org. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 60"
+      }
+     ]
+    },
+    "cloudflare-NS": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "baoz3.top",
+       "type": 2,
+       "TTL": 86400,
+       "data": "a.share-dns.com."
+      },
+      {
+       "name": "baoz3.top",
+       "type": 2,
+       "TTL": 86400,
+       "data": "b.share-dns.net."
+      }
+     ],
+     "Authority": []
+    }
+   }
+  },
+  "dkj84dkfgljf74.vip": {
+   "group": "legacy",
+   "queries": {
+    "google-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "dkj84dkfgljf74.vip.",
+       "type": 1,
+       "TTL": 600,
+       "data": "156.225.81.133"
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-A": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "dkj84dkfgljf74.vip",
+       "type": 1,
+       "TTL": 600,
+       "data": "156.225.81.133"
+      }
+     ],
+     "Authority": []
+    },
+    "google-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "dkj84dkfgljf74.vip.",
+       "type": 6,
+       "TTL": 180,
+       "data": "lennon.dnspod.net. freednsadmin.dnspod.com. 1789726569 3600 180 1209600 180"
+      }
+     ]
+    },
+    "cloudflare-AAAA": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "dkj84dkfgljf74.vip",
+       "type": 6,
+       "TTL": 180,
+       "data": "lennon.dnspod.net. freednsadmin.dnspod.com. 1789726569 3600 180 1209600 180"
+      }
+     ]
+    },
+    "google-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "dkj84dkfgljf74.vip.",
+       "type": 6,
+       "TTL": 180,
+       "data": "lennon.dnspod.net. freednsadmin.dnspod.com. 1789726569 3600 180 1209600 180"
+      }
+     ]
+    },
+    "cloudflare-CNAME": {
+     "Status": 0,
+     "Answer": [],
+     "Authority": [
+      {
+       "name": "dkj84dkfgljf74.vip",
+       "type": 6,
+       "TTL": 180,
+       "data": "lennon.dnspod.net. freednsadmin.dnspod.com. 1789726569 3600 180 1209600 180"
+      }
+     ]
+    },
+    "google-NS": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "dkj84dkfgljf74.vip.",
+       "type": 2,
+       "TTL": 21600,
+       "data": "radius.dnspod.net."
+      },
+      {
+       "name": "dkj84dkfgljf74.vip.",
+       "type": 2,
+       "TTL": 21600,
+       "data": "lennon.dnspod.net."
+      }
+     ],
+     "Authority": []
+    },
+    "cloudflare-NS": {
+     "Status": 0,
+     "Answer": [
+      {
+       "name": "dkj84dkfgljf74.vip",
+       "type": 2,
+       "TTL": 86400,
+       "data": "radius.dnspod.net."
+      },
+      {
+       "name": "dkj84dkfgljf74.vip",
+       "type": 2,
+       "TTL": 86400,
+       "data": "lennon.dnspod.net."
+      }
+     ],
+     "Authority": []
+    }
+   }
+  }
+ },
+ "ips": {
+  "3.0.239.81": {
+   "google-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "81.239.0.3.in-addr.arpa.",
+      "type": 12,
+      "TTL": 300,
+      "data": "ec2-3-0-239-81.ap-southeast-1.compute.amazonaws.com."
+     }
+    ]
+   },
+   "cloudflare-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "81.239.0.3.in-addr.arpa",
+      "type": 12,
+      "TTL": 300,
+      "data": "ec2-3-0-239-81.ap-southeast-1.compute.amazonaws.com."
+     }
+    ]
+   }
+  },
+  "54.254.139.54": {
+   "google-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "54.139.254.54.in-addr.arpa.",
+      "type": 12,
+      "TTL": 159,
+      "data": "ec2-54-254-139-54.ap-southeast-1.compute.amazonaws.com."
+     }
+    ]
+   },
+   "cloudflare-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "54.139.254.54.in-addr.arpa",
+      "type": 12,
+      "TTL": 300,
+      "data": "ec2-54-254-139-54.ap-southeast-1.compute.amazonaws.com."
+     }
+    ]
+   }
+  },
+  "119.13.90.233": {
+   "google-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "233.90.13.119.in-addr.arpa.",
+      "type": 12,
+      "TTL": 300,
+      "data": "ecs-119-13-90-233.compute.hwclouds-dns.com."
+     }
+    ]
+   },
+   "cloudflare-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "233.90.13.119.in-addr.arpa",
+      "type": 12,
+      "TTL": 300,
+      "data": "ecs-119-13-90-233.compute.hwclouds-dns.com."
+     }
+    ]
+   }
+  },
+  "94.74.105.12": {
+   "google-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "12.105.74.94.in-addr.arpa.",
+      "type": 12,
+      "TTL": 300,
+      "data": "ecs-94-74-105-12.compute.hwclouds-dns.com."
+     }
+    ]
+   },
+   "cloudflare-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "12.105.74.94.in-addr.arpa",
+      "type": 12,
+      "TTL": 300,
+      "data": "ecs-94-74-105-12.compute.hwclouds-dns.com."
+     }
+    ]
+   }
+  },
+  "119.13.125.119": {
+   "google-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "119.125.13.119.in-addr.arpa.",
+      "type": 12,
+      "TTL": 300,
+      "data": "ecs-119-13-125-119.compute.hwclouds-dns.com."
+     }
+    ]
+   },
+   "cloudflare-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "119.125.13.119.in-addr.arpa",
+      "type": 12,
+      "TTL": 300,
+      "data": "ecs-119-13-125-119.compute.hwclouds-dns.com."
+     }
+    ]
+   }
+  },
+  "94.74.125.84": {
+   "google-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "84.125.74.94.in-addr.arpa.",
+      "type": 12,
+      "TTL": 300,
+      "data": "ecs-94-74-125-84.compute.hwclouds-dns.com."
+     }
+    ]
+   },
+   "cloudflare-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "84.125.74.94.in-addr.arpa",
+      "type": 12,
+      "TTL": 300,
+      "data": "ecs-94-74-125-84.compute.hwclouds-dns.com."
+     }
+    ]
+   }
+  },
+  "18.162.152.59": {
+   "google-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "59.152.162.18.in-addr.arpa.",
+      "type": 12,
+      "TTL": 300,
+      "data": "ec2-18-162-152-59.ap-east-1.compute.amazonaws.com."
+     }
+    ]
+   },
+   "cloudflare-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "59.152.162.18.in-addr.arpa",
+      "type": 12,
+      "TTL": 300,
+      "data": "ec2-18-162-152-59.ap-east-1.compute.amazonaws.com."
+     }
+    ]
+   }
+  },
+  "156.225.81.133": {
+   "google-PTR": {
+    "Status": 3,
+    "Answer": []
+   },
+   "cloudflare-PTR": {
+    "Status": 3,
+    "Answer": []
+   }
+  },
+  "64.32.9.195": {
+   "google-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "195.9.32.64.in-addr.arpa.",
+      "type": 12,
+      "TTL": 21600,
+      "data": "customer.sharktech.net."
+     }
+    ]
+   },
+   "cloudflare-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "195.9.32.64.in-addr.arpa",
+      "type": 12,
+      "TTL": 28800,
+      "data": "customer.sharktech.net."
+     }
+    ]
+   }
+  },
+  "170.178.180.235": {
+   "google-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "235.180.178.170.in-addr.arpa.",
+      "type": 12,
+      "TTL": 21600,
+      "data": "slot5.whateverwhen.com."
+     }
+    ]
+   },
+   "cloudflare-PTR": {
+    "Status": 0,
+    "Answer": [
+     {
+      "name": "235.180.178.170.in-addr.arpa",
+      "type": 12,
+      "TTL": 28800,
+      "data": "slot5.whateverwhen.com."
+     }
+    ]
+   }
+  }
+ }
+}

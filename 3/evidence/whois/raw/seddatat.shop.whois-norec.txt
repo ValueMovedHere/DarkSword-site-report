@@ -1,0 +1,4 @@
+# queried_at_utc=2026-12-25T15:54:28Z domain=seddatat.shop cmd=whois --no-recursion seddatat.shop rc=ERR duration_ms=15016
+
+--- STDERR ---
+TimeoutExpired: Command '['whois', '--no-recursion', 'seddatat.shop']' timed out after 15 seconds

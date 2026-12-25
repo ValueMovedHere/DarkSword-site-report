@@ -1,0 +1,1 @@
+{"cpes":["cpe:/a:f5:nginx"],"hostnames":["ecs-119-13-90-233.compute.hwclouds-dns.com"],"ip":"119.13.90.233","ports":[80,443,33060],"tags":[],"vulns":[]}

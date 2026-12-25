@@ -1,0 +1,62 @@
+[
+	{
+		"id": "18277574429",
+		"tbs_sha256": "d25125a623959013378963f9fcb68a568b3c2a679ffa3b16071f46f98241e577",
+		"cert_sha256": "9c5b35de3d67bff54c5423d36cd44d9cb0c7cf6d61139d2c4090e877372132be",
+		"dns_names": [
+			"*.0nfbrjhtnxogiho.icu",
+			"0nfbrjhtnxogiho.icu"
+		],
+		"pubkey_sha256": "ca3250eef46343731a4515f2554f0822b081ba36cd4ef5f5c5ae4301ec0164f3",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-11-09T20:48:06Z",
+		"not_after": "2027-02-07T20:48:05Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18277602166",
+		"tbs_sha256": "2b72aafa50f2fc8cb49f2f179e810e570706c09d60b545e3086a1e7070bffb3c",
+		"cert_sha256": "a027a17d13f96f68d8cee28f8e003c663dbfde3ee8c1fa6f7ebab9d646134906",
+		"dns_names": [
+			"*.0nfbrjhtnxogiho.icu",
+			"0nfbrjhtnxogiho.icu"
+		],
+		"pubkey_sha256": "e7ee17f3615fec09ddbc11c3f3f28545e064ccd36857a630619df34f9f820698",
+		"issuer": {
+			"friendly_name": "SSL.com",
+			"pubkey_sha256": "1959e38fb7d3fc16bee5e20e834e2c6667bf0e9e6b9806b86bd40a6d66c716d0",
+			"name": "C=US, O=SSL Corporation, CN=Cloudflare TLS Issuing ECC CA 4"
+		},
+		"not_before": "2026-11-09T21:37:48Z",
+		"not_after": "2027-02-07T21:44:32Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18314435779",
+		"tbs_sha256": "da2e2b5312584b1bc23da74cb4e99fa3135523f0e94451598a8412628e8f655c",
+		"cert_sha256": "57553881a5b1c749d7ac367be085bada45c77cfae02b525f7db34b15f70fa2bd",
+		"dns_names": [
+			"0nfbrjhtnxogiho.icu",
+			"pdacas4zxgh8um5.icu"
+		],
+		"pubkey_sha256": "dfb2ba6c1b6c2c82bb2bd20b3983bd56deff4dcc12043aab494b2be82a562bc6",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-11-11T15:42:54Z",
+		"not_after": "2027-02-09T15:42:53Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

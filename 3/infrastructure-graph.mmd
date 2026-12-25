@@ -1,0 +1,180 @@
+flowchart LR
+  subgraph threat["Threat actor / campaign"]
+    threat_actor__55ba6b15_ad16_5e29_acb4_c963c9c2e04e("O.E.KI actor<br/>(tracking label, unattributed)")
+    campaign__83e0a96a_e983_5da5_bcd9_2cd833932314("O.E.KI campaign<br/>(49646-video chain)")
+    intrusion_set__54da6b32_e9fd_5d64_b856_0cf7ed94a3d4("O.E.KI operation cluster<br/>(intrusion set)")
+  end
+  subgraph cluster["Clusters"]
+    infrastructure__63569b30_044d_53da_9cb4_f173b579cac4("O.E.KI Campaign Infrastructure<br/>(cluster)")
+    infrastructure__70941e47_6011_59d3_a684_e8010adbcf26("Lure & Injection Cluster")
+    infrastructure__68146357_c1bd_5ecd_b6cf_ff7442ff856a("Delivery Cluster<br/>(channel O.E.KI)")
+    infrastructure__27c3f441_2d0a_53ca_bf81_f1147a211a2a("C2 Cluster<br/>(DarkSword + admin)")
+    infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a("Shell & Backend Cluster")
+  end
+  subgraph lure["Lure & injection layer"]
+    infrastructure__5ae7b26c_fc47_5b28_bc6b_d66f1263d821("gepvh.com<br/>(49646 lure / Telegram)")
+    infrastructure__316d927e_27c7_5758_beac_3fa57284d57a("99vv89.com<br/>(injected adult site)")
+    infrastructure__d11a2841_265c_50df_89cb_1cab5d2546f2("99vv82.com<br/>(injected adult site)")
+    infrastructure__94527713_8bd7_5401_9944_4ae6999f45a5("qyul30.com<br/>(injected adult site)")
+    infrastructure__d9abea63_b73e_5575_a748_ef3324a86e19("99jj16.com<br/>(injected adult site)")
+    infrastructure__defa0998_0ffa_56f3_a09f_df3ce86a126a("qyl0016.com<br/>(injected adult site)")
+    infrastructure__8521fb8b_1e9d_5f0a_8c4a_e0bd442f299a("99re.me<br/>(injected adult site)")
+    infrastructure__f3566506_16d4_504f_914a_c76d16c57b4c("zgg77.com<br/>(injected adult site)")
+  end
+  subgraph delivery["Redirect & delivery layer"]
+    infrastructure__748dd589_83e9_5df0_9315_23262a878d66("tf.dzhkfz.cn<br/>(O.E.KI delivery)")
+    infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5("ttfs.wtyubz.top<br/>(O.E.KI delivery, default)")
+    infrastructure__0fd16be9_6e5a_50e8_a65c_072750b3ee8b("dzhkfz.cn<br/>(shell / delivery parent)")
+    infrastructure__ee510d2b_54ef_53c8_88e0_d7de959a6d4d("wtyubz.top<br/>(reactivated shell)")
+  end
+  subgraph c2["C2 & operator console"]
+    infrastructure__be0c0c38_706c_559c_99f8_b71bba4eca2a("37ole7no82xtgse.icu<br/>+ ryh0o60i5lem3xs.icu")
+    infrastructure__176cd9d8_8121_5056_b351_71b03db49fb5("3.0.239.81<br/>(AWS SG C2 IP)")
+    infrastructure__335686b6_2900_5271_b8fa_ff56fddf84a4("kjd-ptd.com<br/>(probable C2 mgmt)")
+    infrastructure__16621eaf_4584_588a_bec2_70a1b0652aca("asfdgf.kjd-ptd.com<br/>(/adm operator console)")
+    infrastructure__013294d2_e18f_54f2_a6b8_a31086e9bb5a("54.254.139.54<br/>(historical C2 IP)")
+  end
+  subgraph backend["Shell-company & backend layer"]
+    infrastructure__fb6a7092_7467_5800_8f9f_6a9bf91bfd5f("hsykfz.cn<br/>(shell / backends)")
+    infrastructure__ae49510a_dcfe_5238_a6fd_cd92ca2b015a("shebvb.cn<br/>(shell / backends)")
+    infrastructure__d02b15fe_a873_5bb0_ab05_feac88ac879e("zxcmnbd.top<br/>(shell)")
+    infrastructure__eff7ee82_5276_5b0d_afa5_feb66ae2c660("wewrt.top<br/>(shell / sqcdn)")
+    infrastructure__24841f19_dd5f_5956_a971_9040935ff11d("ajhsftee.top<br/>(shell)")
+    infrastructure__91b9c521_7072_5022_b81a_6f160b0501ac("sddfgth.top<br/>(expired/parked)")
+    infrastructure__2e7df80d_105a_5931_81a6_76edae5a627e("119.13.90.233<br/>(hsykfz admin-main/back-main)")
+    infrastructure__07937538_66b4_55b5_9a47_31e087d28df4("94.74.105.12<br/>(hsykfz -sh-a / MinIO)")
+    infrastructure__28b59382_8d9a_5794_896a_301dbe6e7078("119.13.125.119<br/>(shebvb admin-main/back-main)")
+    infrastructure__02c7bfa8_6f13_595e_8dc2_a065772ee57c("94.74.125.84<br/>(shebvb -sh-a / MinIO)")
+    infrastructure__69dab6a3_3b51_5585_8402_42e8404546df("18.162.152.59 / sgx<br/>(shared AWS host)")
+    infrastructure__b08fd6b7_7bb0_5d4a_98ad_c940c54caf2d("95.40.1.80<br/>(beian.ajhsftee.top)")
+    infrastructure__9ce09e0f_3524_5bb9_850b_28d91379f5fd("sqcdn.wewrt.top<br/>(CDN edge/default)")
+  end
+  subgraph malware["Malware"]
+    malware__0706d986_b772_551f_ab3e_13b85d09664b("DarkSword iOS18 chain<br/>(weifile/next-chain)")
+    malware__45b09f84_2990_503f_8f5b_e5724c95c170("pe_worker.js C2 agent<br/>(1.0.56)")
+    malware__50b07f03_9277_5b49_a6fc_74c615bfc780("iOS<18 Coruna-style<br/>package (index+13 modules)")
+  end
+  subgraph indicator["Atomic indicators (selected)"]
+    indicator__ab44b4c6_b2f2_53d4_a299_8823901d8199("IND: C2 domain 37ole7no82xtgse.icu<br/>[blocklist]")
+    indicator__5b81bbce_9303_5fc2_a878_2bd7aac00a52("IND: C2 operator admin host asfdgf.kjd-ptd.com<br/>[blocklist]")
+    indicator__47f61b0a_be4c_5c77_bea0_05d063f1c341("IND: C2 IP 3.0.239.81<br/>[blocklist]")
+    indicator__3f5a3ad4_55c6_59db_9236_968b34d72bcc("IND: C2 leaf certificate SHA-256 (shared SAN)<br/>[watchlist]")
+    indicator__c69d9fb6_d64a_5ebe_a447_7211604eca1e("IND: Purpose-built lure domain gepvh.com (0/49646-v<br/>[blocklist]")
+    indicator__9549268b_3897_5355_8e3c_34128e87b45a("IND: O.E.KI weifile URL on ttfs<br/>[blocklist]")
+    indicator__5efef333_bb6f_5340_ac46_7e869bc54e3c("IND: pe_worker.js current SHA-256<br/>[blocklist]")
+    indicator__f8e5c753_2953_518c_8cfc_cae07a5a0730("IND: weifile.html current SHA-256<br/>[blocklist]")
+    indicator__8cdaa8e6_8787_5679_8305_a461c9a7e7fc("IND: Shared WHOIS registrant email 477454251@qq.com<br/>[watchlist]")
+    indicator__9190217b_fe56_5299_a782_3ab1887ad983("IND: Backend IP 94.74.105.12<br/>[blocklist]")
+    indicator__bb58dab3_233b_51b9_82af_de3793cc2715("IND: sddfgth.top (expired/autoRenew/parked; watchli<br/>[watchlist]")
+    indicator__6e8c2f38_5f44_51f1_97e6_7e253259ea38("IND: 99re.me (injected landing; watchlist, repo say<br/>[watchlist]")
+  end
+  infrastructure__63569b30_044d_53da_9cb4_f173b579cac4 ---|consists-of (92)| infrastructure__70941e47_6011_59d3_a684_e8010adbcf26
+  infrastructure__63569b30_044d_53da_9cb4_f173b579cac4 ---|consists-of (92)| infrastructure__68146357_c1bd_5ecd_b6cf_ff7442ff856a
+  infrastructure__63569b30_044d_53da_9cb4_f173b579cac4 ---|consists-of (92)| infrastructure__27c3f441_2d0a_53ca_bf81_f1147a211a2a
+  infrastructure__63569b30_044d_53da_9cb4_f173b579cac4 ---|consists-of (92)| infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a
+  infrastructure__70941e47_6011_59d3_a684_e8010adbcf26 ---|consists-of (92)| infrastructure__5ae7b26c_fc47_5b28_bc6b_d66f1263d821
+  infrastructure__70941e47_6011_59d3_a684_e8010adbcf26 ---|consists-of (92)| infrastructure__316d927e_27c7_5758_beac_3fa57284d57a
+  infrastructure__70941e47_6011_59d3_a684_e8010adbcf26 ---|consists-of (92)| infrastructure__d11a2841_265c_50df_89cb_1cab5d2546f2
+  infrastructure__70941e47_6011_59d3_a684_e8010adbcf26 ---|consists-of (92)| infrastructure__94527713_8bd7_5401_9944_4ae6999f45a5
+  infrastructure__70941e47_6011_59d3_a684_e8010adbcf26 ---|consists-of (92)| infrastructure__d9abea63_b73e_5575_a748_ef3324a86e19
+  infrastructure__70941e47_6011_59d3_a684_e8010adbcf26 ---|consists-of (92)| infrastructure__defa0998_0ffa_56f3_a09f_df3ce86a126a
+  infrastructure__70941e47_6011_59d3_a684_e8010adbcf26 ---|consists-of (92)| infrastructure__8521fb8b_1e9d_5f0a_8c4a_e0bd442f299a
+  infrastructure__70941e47_6011_59d3_a684_e8010adbcf26 ---|consists-of (92)| infrastructure__f3566506_16d4_504f_914a_c76d16c57b4c
+  infrastructure__68146357_c1bd_5ecd_b6cf_ff7442ff856a ---|consists-of (92)| infrastructure__748dd589_83e9_5df0_9315_23262a878d66
+  infrastructure__68146357_c1bd_5ecd_b6cf_ff7442ff856a ---|consists-of (92)| infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5
+  infrastructure__68146357_c1bd_5ecd_b6cf_ff7442ff856a ---|consists-of (92)| infrastructure__0fd16be9_6e5a_50e8_a65c_072750b3ee8b
+  infrastructure__68146357_c1bd_5ecd_b6cf_ff7442ff856a ---|consists-of (92)| infrastructure__ee510d2b_54ef_53c8_88e0_d7de959a6d4d
+  infrastructure__27c3f441_2d0a_53ca_bf81_f1147a211a2a ---|consists-of (92)| infrastructure__be0c0c38_706c_559c_99f8_b71bba4eca2a
+  infrastructure__27c3f441_2d0a_53ca_bf81_f1147a211a2a ---|consists-of (92)| infrastructure__176cd9d8_8121_5056_b351_71b03db49fb5
+  infrastructure__27c3f441_2d0a_53ca_bf81_f1147a211a2a ---|consists-of (92)| infrastructure__335686b6_2900_5271_b8fa_ff56fddf84a4
+  infrastructure__27c3f441_2d0a_53ca_bf81_f1147a211a2a ---|consists-of (92)| infrastructure__16621eaf_4584_588a_bec2_70a1b0652aca
+  infrastructure__27c3f441_2d0a_53ca_bf81_f1147a211a2a ---|consists-of (92)| infrastructure__013294d2_e18f_54f2_a6b8_a31086e9bb5a
+  infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a ---|consists-of (92)| infrastructure__fb6a7092_7467_5800_8f9f_6a9bf91bfd5f
+  infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a ---|consists-of (92)| infrastructure__ae49510a_dcfe_5238_a6fd_cd92ca2b015a
+  infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a ---|consists-of (92)| infrastructure__d02b15fe_a873_5bb0_ab05_feac88ac879e
+  infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a ---|consists-of (92)| infrastructure__eff7ee82_5276_5b0d_afa5_feb66ae2c660
+  infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a ---|consists-of (92)| infrastructure__24841f19_dd5f_5956_a971_9040935ff11d
+  infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a ---|consists-of (92)| infrastructure__91b9c521_7072_5022_b81a_6f160b0501ac
+  infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a ---|consists-of (92)| infrastructure__2e7df80d_105a_5931_81a6_76edae5a627e
+  infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a ---|consists-of (92)| infrastructure__07937538_66b4_55b5_9a47_31e087d28df4
+  infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a ---|consists-of (92)| infrastructure__28b59382_8d9a_5794_896a_301dbe6e7078
+  infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a ---|consists-of (92)| infrastructure__02c7bfa8_6f13_595e_8dc2_a065772ee57c
+  infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a ---|consists-of (92)| infrastructure__69dab6a3_3b51_5585_8402_42e8404546df
+  infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a ---|consists-of (92)| infrastructure__b08fd6b7_7bb0_5d4a_98ad_c940c54caf2d
+  infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a ---|consists-of (92)| infrastructure__9ce09e0f_3524_5bb9_850b_28d91379f5fd
+  infrastructure__5ae7b26c_fc47_5b28_bc6b_d66f1263d821 -.->|communicates-with (100)| infrastructure__748dd589_83e9_5df0_9315_23262a878d66
+  infrastructure__316d927e_27c7_5758_beac_3fa57284d57a -.->|communicates-with (100)| infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5
+  infrastructure__d11a2841_265c_50df_89cb_1cab5d2546f2 -.->|communicates-with (100)| infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5
+  infrastructure__94527713_8bd7_5401_9944_4ae6999f45a5 -.->|communicates-with (100)| infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5
+  infrastructure__d9abea63_b73e_5575_a748_ef3324a86e19 -.->|communicates-with (100)| infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5
+  infrastructure__defa0998_0ffa_56f3_a09f_df3ce86a126a -.->|communicates-with (100)| infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5
+  infrastructure__8521fb8b_1e9d_5f0a_8c4a_e0bd442f299a -.->|communicates-with (100)| infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5
+  infrastructure__f3566506_16d4_504f_914a_c76d16c57b4c -.->|communicates-with (100)| infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5
+  malware__45b09f84_2990_503f_8f5b_e5724c95c170 -.->|communicates-with (92)| infrastructure__be0c0c38_706c_559c_99f8_b71bba4eca2a
+  malware__45b09f84_2990_503f_8f5b_e5724c95c170 -.->|communicates-with (92)| infrastructure__176cd9d8_8121_5056_b351_71b03db49fb5
+  malware__50b07f03_9277_5b49_a6fc_74c615bfc780 -.->|communicates-with (83)| infrastructure__748dd589_83e9_5df0_9315_23262a878d66
+  malware__50b07f03_9277_5b49_a6fc_74c615bfc780 -.->|communicates-with (83)| infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5
+  infrastructure__16621eaf_4584_588a_bec2_70a1b0652aca -->|controls (75)| infrastructure__be0c0c38_706c_559c_99f8_b71bba4eca2a
+  infrastructure__16621eaf_4584_588a_bec2_70a1b0652aca -->|controls (75)| infrastructure__176cd9d8_8121_5056_b351_71b03db49fb5
+  infrastructure__16621eaf_4584_588a_bec2_70a1b0652aca -->|controls (75)| infrastructure__335686b6_2900_5271_b8fa_ff56fddf84a4
+  infrastructure__335686b6_2900_5271_b8fa_ff56fddf84a4 -->|controls (83)| infrastructure__16621eaf_4584_588a_bec2_70a1b0652aca
+  infrastructure__fb6a7092_7467_5800_8f9f_6a9bf91bfd5f -->|controls (83)| infrastructure__2e7df80d_105a_5931_81a6_76edae5a627e
+  infrastructure__fb6a7092_7467_5800_8f9f_6a9bf91bfd5f -->|controls (83)| infrastructure__07937538_66b4_55b5_9a47_31e087d28df4
+  infrastructure__ae49510a_dcfe_5238_a6fd_cd92ca2b015a -->|controls (83)| infrastructure__28b59382_8d9a_5794_896a_301dbe6e7078
+  infrastructure__ae49510a_dcfe_5238_a6fd_cd92ca2b015a -->|controls (83)| infrastructure__02c7bfa8_6f13_595e_8dc2_a065772ee57c
+  infrastructure__eff7ee82_5276_5b0d_afa5_feb66ae2c660 -->|controls (83)| infrastructure__9ce09e0f_3524_5bb9_850b_28d91379f5fd
+  infrastructure__24841f19_dd5f_5956_a971_9040935ff11d -->|controls (83)| infrastructure__b08fd6b7_7bb0_5d4a_98ad_c940c54caf2d
+  infrastructure__0fd16be9_6e5a_50e8_a65c_072750b3ee8b -->|controls (83)| infrastructure__748dd589_83e9_5df0_9315_23262a878d66
+  infrastructure__ee510d2b_54ef_53c8_88e0_d7de959a6d4d -->|controls (83)| infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5
+  campaign__83e0a96a_e983_5da5_bcd9_2cd833932314 -->|uses (92)| infrastructure__63569b30_044d_53da_9cb4_f173b579cac4
+  campaign__83e0a96a_e983_5da5_bcd9_2cd833932314 -->|uses (92)| infrastructure__70941e47_6011_59d3_a684_e8010adbcf26
+  campaign__83e0a96a_e983_5da5_bcd9_2cd833932314 -->|uses (92)| infrastructure__68146357_c1bd_5ecd_b6cf_ff7442ff856a
+  campaign__83e0a96a_e983_5da5_bcd9_2cd833932314 -->|uses (92)| infrastructure__27c3f441_2d0a_53ca_bf81_f1147a211a2a
+  campaign__83e0a96a_e983_5da5_bcd9_2cd833932314 -->|uses (92)| infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a
+  campaign__83e0a96a_e983_5da5_bcd9_2cd833932314 -->|uses (92)| malware__0706d986_b772_551f_ab3e_13b85d09664b
+  campaign__83e0a96a_e983_5da5_bcd9_2cd833932314 -->|uses (92)| malware__45b09f84_2990_503f_8f5b_e5724c95c170
+  campaign__83e0a96a_e983_5da5_bcd9_2cd833932314 -->|uses (92)| malware__50b07f03_9277_5b49_a6fc_74c615bfc780
+  intrusion_set__54da6b32_e9fd_5d64_b856_0cf7ed94a3d4 -->|uses (83)| infrastructure__63569b30_044d_53da_9cb4_f173b579cac4
+  threat_actor__55ba6b15_ad16_5e29_acb4_c963c9c2e04e -->|uses (83)| infrastructure__63569b30_044d_53da_9cb4_f173b579cac4
+  intrusion_set__54da6b32_e9fd_5d64_b856_0cf7ed94a3d4 -->|uses (83)| infrastructure__70941e47_6011_59d3_a684_e8010adbcf26
+  threat_actor__55ba6b15_ad16_5e29_acb4_c963c9c2e04e -->|uses (83)| infrastructure__70941e47_6011_59d3_a684_e8010adbcf26
+  intrusion_set__54da6b32_e9fd_5d64_b856_0cf7ed94a3d4 -->|uses (83)| infrastructure__68146357_c1bd_5ecd_b6cf_ff7442ff856a
+  threat_actor__55ba6b15_ad16_5e29_acb4_c963c9c2e04e -->|uses (83)| infrastructure__68146357_c1bd_5ecd_b6cf_ff7442ff856a
+  intrusion_set__54da6b32_e9fd_5d64_b856_0cf7ed94a3d4 -->|uses (83)| infrastructure__27c3f441_2d0a_53ca_bf81_f1147a211a2a
+  threat_actor__55ba6b15_ad16_5e29_acb4_c963c9c2e04e -->|uses (83)| infrastructure__27c3f441_2d0a_53ca_bf81_f1147a211a2a
+  intrusion_set__54da6b32_e9fd_5d64_b856_0cf7ed94a3d4 -->|uses (83)| infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a
+  threat_actor__55ba6b15_ad16_5e29_acb4_c963c9c2e04e -->|uses (83)| infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a
+  intrusion_set__54da6b32_e9fd_5d64_b856_0cf7ed94a3d4 -->|uses (83)| malware__0706d986_b772_551f_ab3e_13b85d09664b
+  threat_actor__55ba6b15_ad16_5e29_acb4_c963c9c2e04e -->|uses (83)| malware__0706d986_b772_551f_ab3e_13b85d09664b
+  intrusion_set__54da6b32_e9fd_5d64_b856_0cf7ed94a3d4 -->|uses (83)| malware__45b09f84_2990_503f_8f5b_e5724c95c170
+  threat_actor__55ba6b15_ad16_5e29_acb4_c963c9c2e04e -->|uses (83)| malware__45b09f84_2990_503f_8f5b_e5724c95c170
+  intrusion_set__54da6b32_e9fd_5d64_b856_0cf7ed94a3d4 -->|uses (83)| malware__50b07f03_9277_5b49_a6fc_74c615bfc780
+  threat_actor__55ba6b15_ad16_5e29_acb4_c963c9c2e04e -->|uses (83)| malware__50b07f03_9277_5b49_a6fc_74c615bfc780
+  campaign__83e0a96a_e983_5da5_bcd9_2cd833932314 -.->|attributed-to (83)| intrusion_set__54da6b32_e9fd_5d64_b856_0cf7ed94a3d4
+  campaign__83e0a96a_e983_5da5_bcd9_2cd833932314 -.->|attributed-to (83)| threat_actor__55ba6b15_ad16_5e29_acb4_c963c9c2e04e
+  intrusion_set__54da6b32_e9fd_5d64_b856_0cf7ed94a3d4 -.->|attributed-to (83)| threat_actor__55ba6b15_ad16_5e29_acb4_c963c9c2e04e
+  infrastructure__68146357_c1bd_5ecd_b6cf_ff7442ff856a -->|delivers (100)| malware__0706d986_b772_551f_ab3e_13b85d09664b
+  infrastructure__68146357_c1bd_5ecd_b6cf_ff7442ff856a -->|delivers (100)| malware__45b09f84_2990_503f_8f5b_e5724c95c170
+  infrastructure__68146357_c1bd_5ecd_b6cf_ff7442ff856a -->|delivers (100)| malware__50b07f03_9277_5b49_a6fc_74c615bfc780
+  infrastructure__748dd589_83e9_5df0_9315_23262a878d66 -->|delivers (100)| malware__0706d986_b772_551f_ab3e_13b85d09664b
+  infrastructure__748dd589_83e9_5df0_9315_23262a878d66 -->|delivers (100)| malware__45b09f84_2990_503f_8f5b_e5724c95c170
+  infrastructure__748dd589_83e9_5df0_9315_23262a878d66 -->|delivers (100)| malware__50b07f03_9277_5b49_a6fc_74c615bfc780
+  infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5 -->|delivers (100)| malware__0706d986_b772_551f_ab3e_13b85d09664b
+  infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5 -->|delivers (100)| malware__45b09f84_2990_503f_8f5b_e5724c95c170
+  infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5 -->|delivers (100)| malware__50b07f03_9277_5b49_a6fc_74c615bfc780
+  infrastructure__5ae7b26c_fc47_5b28_bc6b_d66f1263d821 -->|delivers (92)| malware__0706d986_b772_551f_ab3e_13b85d09664b
+  infrastructure__5ae7b26c_fc47_5b28_bc6b_d66f1263d821 -->|delivers (92)| malware__50b07f03_9277_5b49_a6fc_74c615bfc780
+  infrastructure__70941e47_6011_59d3_a684_e8010adbcf26 -->|delivers (92)| malware__0706d986_b772_551f_ab3e_13b85d09664b
+  infrastructure__70941e47_6011_59d3_a684_e8010adbcf26 -->|delivers (92)| malware__50b07f03_9277_5b49_a6fc_74c615bfc780
+  indicator__ab44b4c6_b2f2_53d4_a299_8823901d8199 ==>|indicates (100)| infrastructure__be0c0c38_706c_559c_99f8_b71bba4eca2a
+  indicator__5b81bbce_9303_5fc2_a878_2bd7aac00a52 ==>|indicates (100)| infrastructure__16621eaf_4584_588a_bec2_70a1b0652aca
+  indicator__c69d9fb6_d64a_5ebe_a447_7211604eca1e ==>|indicates (92)| infrastructure__5ae7b26c_fc47_5b28_bc6b_d66f1263d821
+  indicator__9549268b_3897_5355_8e3c_34128e87b45a ==>|indicates (100)| infrastructure__ecf72826_f1c6_5d9e_9a15_60c36494b8c5
+  indicator__47f61b0a_be4c_5c77_bea0_05d063f1c341 ==>|indicates (92)| infrastructure__176cd9d8_8121_5056_b351_71b03db49fb5
+  indicator__9190217b_fe56_5299_a782_3ab1887ad983 ==>|indicates (92)| infrastructure__07937538_66b4_55b5_9a47_31e087d28df4
+  indicator__6e8c2f38_5f44_51f1_97e6_7e253259ea38 ==>|indicates (83)| infrastructure__8521fb8b_1e9d_5f0a_8c4a_e0bd442f299a
+  indicator__bb58dab3_233b_51b9_82af_de3793cc2715 ==>|indicates (92)| infrastructure__91b9c521_7072_5022_b81a_6f160b0501ac
+  indicator__3f5a3ad4_55c6_59db_9236_968b34d72bcc ==>|indicates (100)| infrastructure__be0c0c38_706c_559c_99f8_b71bba4eca2a
+  indicator__8cdaa8e6_8787_5679_8305_a461c9a7e7fc ==>|indicates (75)| infrastructure__a90a4e6e_3337_51c2_9791_72fba7fe703a
+  indicator__5efef333_bb6f_5340_ac46_7e869bc54e3c ==>|indicates (100)| malware__45b09f84_2990_503f_8f5b_e5724c95c170
+  indicator__f8e5c753_2953_518c_8cfc_cae07a5a0730 ==>|indicates (100)| malware__0706d986_b772_551f_ab3e_13b85d09664b

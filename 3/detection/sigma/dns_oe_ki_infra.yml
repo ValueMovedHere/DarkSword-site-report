@@ -1,0 +1,128 @@
+title: O.E.KI / DarkSword - C2 domain DNS query
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000021
+status: experimental
+description: "Detects DNS resolution of O.E.KI C2 domains and the C2-IP hostname asfdgf.kjd-ptd.com."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+  - 3/evidence/payloads/_analysis/tls/summary-2026-12-25.txt
+logsource:
+  category: dns
+detection:
+  selection_c2:
+    query|contains:
+      - '37ole7no82xtgse.icu'
+      - 'ryh0o60i5lem3xs.icu'
+      - 'asfdgf.kjd-ptd.com'
+  condition: selection_c2
+fields:
+  - query
+  - answer
+  - src_ip
+falsepositives:
+  - Threat-intel lookups, sandbox detonation, and incident-response replay. These domains are dedicated C2 at collection time.
+  - DoH/DoT clients may bypass DNS log collection; pair with TLS SNI rules in suricata/oe_ki_dns_tls.rules.
+level: critical
+tags:
+  - attack.t1583.001
+  - attack.t1071.001
+---
+title: O.E.KI / DarkSword - delivery host DNS query
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000022
+status: experimental
+description: "Detects DNS resolution of the current O.E.KI delivery hosts tf.dzhkfz.cn and ttfs.wtyubz.top."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+logsource:
+  category: dns
+detection:
+  selection_delivery:
+    query|contains:
+      - 'tf.dzhkfz.cn'
+      - 'ttfs.wtyubz.top'
+  condition: selection_delivery
+fields:
+  - query
+  - answer
+  - src_ip
+falsepositives:
+  - Security research or incident-response replay. Both hosts are fronted by Alibaba Cloud ESA; exact delivery hostnames are dedicated to channel O.E.KI at collection time.
+level: high
+tags:
+  - attack.t1583.001
+  - attack.t1608.001
+  - attack.t1189
+---
+title: O.E.KI - shell/backend domain DNS query
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000023
+status: experimental
+description: "Detects DNS resolution for shell-company, backend, and probable C2-management domains linked to the O.E.KI operation."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+  - 2/ANALYSIS.md
+logsource:
+  category: dns
+detection:
+  selection_shell:
+    query|contains:
+      - 'dzhkfz.cn'
+      - 'wtyubz.top'
+      - 'hsykfz.cn'
+      - 'shebvb.cn'
+      - 'zxcmnbd.top'
+      - 'wewrt.top'
+      - 'ajhsftee.top'
+      - 'sddfgth.top'
+      - 'kjd-ptd.com'
+  condition: selection_shell
+fields:
+  - query
+  - answer
+  - src_ip
+falsepositives:
+  - Historical or shared shell-company domains; sddfgth.top lapsed on 2026-12-24 and hsylc888.com is suspended. Some domains may host unrelated or shared services. Treat as hunting/block-list candidates with change control, not automatic high-severity alerts.
+  - Related subdomains may be used by other tenants or by security researchers; validate against current IOC status in 3/evidence/dns.
+level: medium
+tags:
+  - attack.t1583.001
+  - attack.t1584.001
+  - attack.t1583.004
+---
+title: O.E.KI - landing-site DNS query (retro-hunt only)
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000024
+status: experimental
+description: "Detects DNS resolution of recorded O.E.KI injector/landing sites; these are compromised or purpose-registered entertainment sites, not C2."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+  - 2/ANALYSIS.md
+logsource:
+  category: dns
+detection:
+  selection_landings:
+    query|contains:
+      - 'gepvh.com'
+      - '99vv89.com'
+      - '99vv82.com'
+      - 'qyul30.com'
+      - '99jj16.com'
+      - 'qyl0016.com'
+      - '99re.me'
+      - 'zgg77.com'
+  condition: selection_landings
+fields:
+  - query
+  - answer
+  - src_ip
+falsepositives:
+  - High: legitimate visitors to compromised adult/entertainment sites will trigger this. Do not block or auto-remediate landing sites without confirming injection; use for victim-identification retro-hunting only.
+level: low
+tags:
+  - attack.t1608.004
+  - attack.t1189

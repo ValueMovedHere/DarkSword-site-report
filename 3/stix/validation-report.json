@@ -1,0 +1,58 @@
+{
+ "validated_utc": "2026-12-25T16:30:00.000Z",
+ "results": [
+  {
+   "file": "3/stix/oeki-infrastructure-bundle-2026-12-25.json",
+   "ok": true,
+   "errors": [],
+   "warnings": [],
+   "objects": 1246,
+   "type_counts": {
+    "marking-definition": 5,
+    "extension-definition": 2,
+    "identity": 1,
+    "attack-pattern": 43,
+    "infrastructure": 35,
+    "domain-name": 45,
+    "ipv4-addr": 24,
+    "ipv6-addr": 3,
+    "autonomous-system": 6,
+    "url": 41,
+    "x509-certificate": 47,
+    "file": 32,
+    "email-addr": 1,
+    "user-account": 1,
+    "malware": 3,
+    "threat-actor": 1,
+    "intrusion-set": 1,
+    "campaign": 1,
+    "indicator": 56,
+    "relationship": 897,
+    "report": 1
+   },
+   "indicator_categories": {
+    "blocklist": 39,
+    "watchlist": 17
+   }
+  },
+  {
+   "file": "3/stix/oeki-unattributed-candidates-bundle-2026-12-25.json",
+   "ok": true,
+   "errors": [],
+   "warnings": [],
+   "objects": 131,
+   "type_counts": {
+    "marking-definition": 5,
+    "extension-definition": 1,
+    "identity": 1,
+    "infrastructure": 21,
+    "domain-name": 47,
+    "relationship": 51,
+    "ipv4-addr": 4,
+    "report": 1
+   },
+   "indicator_categories": {}
+  }
+ ],
+ "all_ok": true
+}

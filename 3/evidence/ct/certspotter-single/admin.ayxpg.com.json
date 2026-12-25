@@ -1,0 +1,40 @@
+[
+	{
+		"id": "18578020281",
+		"tbs_sha256": "9635fb12a9272754c0578303ee2672e1668de1deb4295b737111f2051ded90ef",
+		"cert_sha256": "4bef00b301bb83a2d811c8611580213f330e119347171093cd7cc3fb5bd8a8d3",
+		"dns_names": [
+			"admin.ayxpg.com"
+		],
+		"pubkey_sha256": "089e76dd8a23d424610fa096834dcac3c33b26a65a2ebc3485ae5049abba2914",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-11-23T16:15:30Z",
+		"not_after": "2027-02-21T16:15:29Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18578042547",
+		"tbs_sha256": "67e3049f046ef9e75f57543797f8a1c675e042d5dc3968a73bd96f72b4d22f5d",
+		"cert_sha256": "16cd6cddfb80bfb55a08468780b61746cc3e4664c83c1ceab1c64f7edc04120f",
+		"dns_names": [
+			"admin.ayxpg.com"
+		],
+		"pubkey_sha256": "e09174045b3105c4727d4043e1e74b0a5e24692addb76470db21265a056754e0",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-11-23T16:16:56Z",
+		"not_after": "2027-02-21T16:16:55Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

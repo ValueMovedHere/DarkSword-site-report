@@ -1,0 +1,336 @@
+<!DOCTYPE html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fdf8ed"><title>DarkSword router&#39;s iOS 26 route, C10, is switched off | Ohey</title><meta name="description" content="A DarkSword and Coruna router on 154.222.16[.]220 sends iOS 26 to a chain it calls C10. Its config has C10 off, and its iOS 26 plugin carries a Chrome CVE."><meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="https://ohey.ca/research/darksword-router-ios-26-c10/"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/assets/ohey-signal-192.png"><link rel="icon" type="image/svg+xml" sizes="any" href="/assets/ohey-signal.svg"><link rel="alternate" type="application/rss+xml" title="Ohey research" href="/research/rss.xml"><link rel="alternate" type="application/rss+xml" title="Ohey web threats" href="/threats/rss.xml"><link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin><meta property="og:type" content="article"><meta property="article:published_time" content="2026-11-05"><meta property="article:modified_time" content="2026-11-17"><meta property="og:site_name" content="Ohey"><meta property="og:locale" content="en_CA"><meta property="og:title" content="DarkSword router's iOS 26 route, C10, is switched off | Ohey"><meta property="og:description" content="A DarkSword and Coruna router on 154.222.16[.]220 sends iOS 26 to a chain it calls C10. Its config has C10 off, and its iOS 26 plugin carries a Chrome CVE."><meta property="og:url" content="https://ohey.ca/research/darksword-router-ios-26-c10/"><meta property="og:image" content="https://ohey.ca/research/darksword-router-ios-26-c10/social.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A paper phone on a rail cart rolls toward a junction whose tracks end at three purple doors, while a fourth track ends at an empty doorway outline beside an amber lever set to off."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="DarkSword router's iOS 26 route, C10, is switched off | Ohey"><meta name="twitter:description" content="A DarkSword and Coruna router on 154.222.16[.]220 sends iOS 26 to a chain it calls C10. Its config has C10 off, and its iOS 26 plugin carries a Chrome CVE."><meta name="twitter:image" content="https://ohey.ca/research/darksword-router-ios-26-c10/social.jpg"><meta name="twitter:image:alt" content="A paper phone on a rail cart rolls toward a junction whose tracks end at three purple doors, while a fourth track ends at an empty doorway outline beside an amber lever set to off."><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ohey.ca/#organization","name":"Ohey","url":"https://ohey.ca/","description":"Evidence-backed web threat intelligence feeds, firewall blocklists, exact-name DNS RPZ, live honeypot telemetry, API and analyst portal.","logo":{"@type":"ImageObject","url":"https://ohey.ca/assets/ohey-signal-192.png","width":192,"height":192},"email":"hey@ohey.ca","founder":{"@type":"Person","@id":"https://ohey.ca/research/authors/kirk/#person","name":"Matt Kirkland","url":"https://ohey.ca/research/authors/kirk/"},"contactPoint":[{"@type":"ContactPoint","contactType":"Customer support","email":"hey@ohey.ca"},{"@type":"ContactPoint","contactType":"Privacy inquiries","email":"privacy@rogueinc.org"}],"parentOrganization":{"@type":"Organization","name":"Rogue Infosec Inc.","url":"https://www.rogueinc.org/","address":{"@type":"PostalAddress","streetAddress":"2967 Dundas St. W. #1644","addressLocality":"Toronto","addressRegion":"ON","postalCode":"M6P 1Z2","addressCountry":"CA"}}},{"@type":"WebSite","@id":"https://ohey.ca/#website","name":"Ohey","url":"https://ohey.ca/","inLanguage":"en-CA","publisher":{"@id":"https://ohey.ca/#organization"},"about":{"@id":"https://ohey.ca/#organization"}},{"@type":"WebPage","@id":"https://ohey.ca/research/darksword-router-ios-26-c10/#webpage","url":"https://ohey.ca/research/darksword-router-ios-26-c10/","name":"DarkSword router's iOS 26 route, C10, is switched off | Ohey","description":"A DarkSword and Coruna router on 154.222.16[.]220 sends iOS 26 to a chain it calls C10. Its config has C10 off, and its iOS 26 plugin carries a Chrome CVE.","inLanguage":"en-CA","isPartOf":{"@id":"https://ohey.ca/#website"},"publisher":{"@id":"https://ohey.ca/#organization"},"breadcrumb":{"@id":"https://ohey.ca/research/darksword-router-ios-26-c10/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://ohey.ca/research/darksword-router-ios-26-c10/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ohey.ca/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://ohey.ca/research/"},{"@type":"ListItem","position":3,"name":"DarkSword router's iOS 26 route, C10, is switched off","item":"https://ohey.ca/research/darksword-router-ios-26-c10/"}]}]}</script><!-- A file in <head>, so the page first paints in the chosen theme; the /docs/ CSP allows no inline script. --><script src="/assets/theme.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","@id":"https://ohey.ca/research/darksword-router-ios-26-c10/#article","headline":"DarkSword router's iOS 26 route, C10, is switched off","description":"A DarkSword and Coruna router on 154.222.16[.]220 sends iOS 26 to a chain it calls C10. Its config has C10 off, and its iOS 26 plugin carries a Chrome CVE.","inLanguage":"en-CA","articleSection":"iOS exploit kits","datePublished":"2026-11-05","dateModified":"2026-11-17","author":{"@type":"Person","@id":"https://ohey.ca/research/authors/kirk/#person","name":"Matt Kirkland","url":"https://ohey.ca/research/authors/kirk/"},"publisher":{"@id":"https://ohey.ca/#organization"},"mainEntityOfPage":{"@id":"https://ohey.ca/research/darksword-router-ios-26-c10/#webpage"},"image":[{"@type":"ImageObject","url":"https://ohey.ca/research/darksword-router-ios-26-c10/hero.webp","width":1536,"height":1024},{"@type":"ImageObject","url":"https://ohey.ca/research/darksword-router-ios-26-c10/social.jpg","width":1200,"height":630}]}</script><style>@font-face{font-family:DM Sans;font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/dm-sans-latin-ext.woff2)format("woff2");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:DM Sans;font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/dm-sans-latin.woff2)format("woff2");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style><link rel="stylesheet" href="/_astro/Layout.jcPVp7mc.css"><link rel="stylesheet" href="/_astro/research.eaAPALJp.css"></head><body><header class="site-header wrap" id="top"><a class="skip-link" href="#main">Skip to content</a> <a class="logo" href="/"><span class="logo-word">ohey.</span> <span class="logo-sub">Threat Intelligence</span><span class="visually-hidden"> home</span></a> <nav aria-label="Main navigation"><details class="nav-dropdown" data-nav-dropdown><summary>Products<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8l5 5 5-5"></path></svg></summary><div class="nav-panel"><a class="nav-panel-overview" href="/products/"><span class="nav-item-title">All products</span><span class="nav-item-desc">Feeds, captured evidence, honeypots and the analyst portal</span></a><a href="/products/blocklists/"><span class="nav-item-title">Blocklists and RPZ</span><span class="nav-item-desc">Hourly firewall blocklists, honeypot exploit IPs and exact-name DNS RPZ</span></a><a href="/products/threat-intelligence/"><span class="nav-item-title">Threat intelligence and API</span><span class="nav-item-desc">Captured scripts, host profiles, verified feed, STIX/TAXII, CVEs and MCP</span></a><a href="/products/scanner/"><span class="nav-item-title">Analyst portal</span><span class="nav-item-desc">Infection walkthroughs, exact-span code viewer, investigations and trackers</span></a><a href="/products/honeypots/"><span class="nav-item-title">Honeypot telemetry</span><span class="nav-item-desc">Live regional exploit sensors, CVE mapping and noise-filtered blocklist IPs</span></a><a class="nav-panel-foot" href="/docs/">API and MCP documentation</a></div></details> <details class="nav-dropdown" data-nav-dropdown><summary class="nav-active">Research<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8l5 5 5-5"></path></svg></summary><div class="nav-panel"><a href="/research/"><span class="nav-item-title">Articles and reports</span><span class="nav-item-desc">Campaign investigations and monthly web threat reports</span></a><a href="/threats/"><span class="nav-item-title">Web threats</span><span class="nav-item-desc">Tracked attack techniques and malware kits</span></a><a href="/threats/clickfix/commands/"><span class="nav-item-title">ClickFix command tracker</span><span class="nav-item-desc">Decoded lure commands from active sites</span></a><a href="/threats/etherhiding/contracts/"><span class="nav-item-title">EtherHiding contract tracker</span><span class="nav-item-desc">Smart contracts and DNS TXT payload pointers</span></a></div></details> <a href="/pricing/">Pricing</a> <a href="/contact/">Contact</a></nav> <div class="header-actions"><a class="header-portal" href="/portal/">Portal</a> <a class="header-cta" href="/trial/?plan=ti">Evaluate Ohey</a> <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to the dark theme"><svg class="theme-moon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 11.5A7 7 0 0 1 8.5 3.5a7 7 0 1 0 8 8z"></path></svg><svg class="theme-sun" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.5"></circle><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.3 4.3l1.5 1.5M14.2 14.2l1.5 1.5M4.3 15.7l1.5-1.5M14.2 5.8l1.5-1.5"></path></svg></button> <details class="menu" data-nav-dropdown><summary>Menu</summary><nav aria-label="Menu"><a class="menu-cta" href="/trial/?plan=ti">Evaluate Ohey</a> <span class="menu-group">Products</span><a href="/products/">All products</a> <a href="/products/blocklists/">Blocklists and RPZ</a> <a href="/products/threat-intelligence/">Threat intelligence and API</a> <a href="/products/scanner/">Analyst portal</a> <a href="/products/honeypots/">Honeypot telemetry</a> <span class="menu-group">Research</span><a href="/research/">Articles and reports</a> <a href="/threats/">Web threats</a> <a href="/threats/clickfix/commands/">ClickFix command tracker</a> <a href="/threats/etherhiding/contracts/">EtherHiding contract tracker</a> <span class="menu-group">More</span><a href="/pricing/">Pricing</a> <a href="/portal/">Portal sign-in</a> <a href="/docs/">API docs</a> <a href="/about/">About Ohey</a> <a href="/contact/">Contact</a></nav></details></div></header><main id="main"><article class="rs-page"><div class="rs-hero rs-hero-art wrap"><div><nav class="rs-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/research/">Research</a><span aria-hidden="true">/</span><a href="/threats/ios-exploits/">iOS exploit kits</a></nav><h1>DarkSword router&#39;s iOS 26 route, C10, is switched off</h1><p class="rs-summary">An iPhone exploit server we captured on 4 and 5 November 2026 picks Coruna or DarkSword by iOS version. It keeps a third route, C10, for iOS 26. A config file has C10 switched off, nothing is deployed at its path, and its only iOS 26 plugin is filed under a Google Chrome CVE.</p><p class="rs-byline">By <a href="/research/authors/kirk/">Kirk</a>. Published <time datetime="2026-11-05">5 November 2026</time>, updated <time datetime="2026-11-17">17 November 2026</time>.</p></div><img src="/research/darksword-router-ios-26-c10/hero.webp" srcset="/research/darksword-router-ios-26-c10/hero-768.webp 768w, /research/darksword-router-ios-26-c10/hero.webp 1536w" sizes="(max-width: 1000px) calc(100vw - 40px), 615px" alt="A paper phone on a rail cart rolls toward a junction whose tracks end at three purple doors, while a fourth track ends at an empty doorway outline beside an amber lever set to off." width="1536" height="1024" fetchpriority="high"></div><div class="wrap"><table class="rs-table rs-facts"><tbody><tr><th scope="row">Server</th><td>154.222.16[.]220</td></tr><tr><th scope="row">Router</th><td>/client/chain/ios_chain_routing.js</td></tr><tr><th scope="row">SHA-256</th><td>7cb1f1eb8a181b4c25e1c6308498361c604edc91466522848cc29f954fa10429</td></tr><tr><th scope="row">Captured</th><td>4 November 2026 at 16:05:33 UTC, files read again on 5 November</td></tr><tr><th scope="row">C10 switch</th><td>/profiles/c10_deploy.json, enabled: false</td></tr></tbody></table></div><div class="rs-article-layout wrap"><div class="rs-guide-main"><details class="rs-toc-mobile"><summary>On this page</summary><nav aria-label="On this page"><ul><li><a href="#key-takeaways">Key takeaways</a></li><li><a href="#background">Background</a></li><li><a href="#infrastructure">Infrastructure</a></li><li><a href="#technical-analysis">Technical analysis</a></li><li><a href="#impact">Impact</a></li><li><a href="#indicators-of-compromise-iocs">Indicators of compromise (IOCs)</a></li></ul></nav></details><div class="rs-body"><blockquote>
+<p>Update (17 November 2026): C10 is the iOS 26 route of a DarkSword fork that calls itself GhostWave, with a second route, B9, for iOS 18.4 to 18.7. <a href="/threats/ios-exploits/ghostwave/">GhostWave</a> has its own page.</p>
+</blockquote>
+<blockquote>
+<p>Update (16 November 2026, 22:30 UTC): A router from the same kit now sends iOS 26 to <code>C10/b.html</code> again. It reached major sites through compromised script vendors, including Optimizely, Kissmetrics, StorifyMe and minute-ly. An iOS 26.3 visit reached it: <code>C10/b.html</code> loads <code>rce_worker_26.x.js</code>, which its header calls a "GhostWave 26.x lab fork", and the chain's own log reads <code>usable_grade=DEAD weaponized=false</code>. See <a href="/threats/ios-exploits/darksword/#script-vendors-carried-the-router-to-major-sites">Script vendors carried the router to major sites</a>.</p>
+</blockquote>
+<blockquote>
+<p>Update (6 November 2026, 16:00 UTC): C10 was staged on two Cloudflare Pages sites in August and September 2026 with generated iOS 26 offsets, and was gone by November. The same router runs on 72 sites and names its builder on Telegram. See <a href="#c10-was-staged-on-cloudflare-pages">C10 was staged on Cloudflare Pages</a> and <a href="#the-router-names-its-builder">The router names its builder</a>.</p>
+</blockquote>
+<blockquote>
+<p>Update (6 November 2026, 10:30 UTC): Two Chinese source-code markets sell the kit as "Caishen iOS C2 V2", with Coruna, DarkSword and C10 listed as its three chains. See <a href="#the-kit-is-for-sale">The kit is for sale</a>.</p>
+</blockquote>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>An iPhone exploit server at 154.222.16[.]220 routes visitors by iOS version. iOS 13 to 17 gets Coruna, iOS 18 gets DarkSword, and anything newer goes to a route called C10.</li>
+<li>C10 is controlled by one JSON file, <code>/profiles/c10_deploy.json</code>. On 5 November 2026 it read <code>"enabled": false</code>, and the server had no files at the C10 path. In August and September a full C10 tree sat on two Cloudflare Pages sites, built on offsets with placeholder hashes.</li>
+<li>The server lists one exploit plugin for iOS 26, filed as CVE-2026-10001. That CVE is a Google Chrome bug, and the plugin's gadget addresses are <code>0xFFFFFFF007123456</code> and <code>0xFFFFFFF007234568</code>.</li>
+<li>Visitors land on a fake Cloudflare check branded for OKX. When DarkSword fails on a phone, the loader falls back to Coruna, and both kits report to the same server.</li>
+<li>The kit is sold on Chinese source-code markets as "Caishen iOS C2 V2". Its landing-page router ran on 72 sites from 4 October to 5 November 2026, on domains that copy WhatsApp, Coupang, Hepsiburada and Mizuho Bank, and names its builder as Telegram <code>@caishenge</code>.</li>
+</ul>
+<p>Acknowledgements: Aidan Holland of Censys documented the <code>gooll</code> chain on <code>hdios[.]cn</code> and an unfinished iOS 26 chain in the <a href="https://censys.com/blog/darksword-coruna-open-directory-finding-report/">DarkSword/Coruna Open Directory Finding Report</a> on 7 October 2026.</p>
+<p>This server has a route for iOS 26, and the route is switched off. We captured its landing page on 4 November 2026. On 5 November we requested its config, router and chain files by path.</p>
+<h2 id="background">Background</h2>
+<p><a href="/threats/ios-exploits/coruna/">Coruna</a> and <a href="/threats/ios-exploits/darksword/">DarkSword</a> are iPhone exploit kits disclosed in March 2026. Coruna covers iOS 13 to 17.2.1. DarkSword, <a href="https://thehackernews.com/2026/03/darksword-ios-exploit-kit-uses-6-flaws.html">described by Google, iVerify and Lookout</a>, covers iOS 18.4 to 18.7.</p>
+<p>DarkSword's code <a href="https://appleinsider.com/articles/26/03/23/you-are-out-of-time-to-update-severe-ios-hack-code-leaks-to-everyone">leaked days after disclosure</a>. Other operators have served it since.</p>
+<p>Apple named the release after iOS 18 "iOS 26". There was no iOS 19 to 25, so a route for "iOS 19 and later" is a route for iOS 26.</p>
+<p>In October, Censys found an operator's working files in an open directory. They included a <code>gooll/</code> chain on <code>hdios[.]cn</code> and an iOS 26 chain whose later stages were one-byte placeholders. The server in this article has the same <code>client/</code>, <code>profiles/</code> and <code>gooll/</code> folders.</p>
+<h2 id="infrastructure">Infrastructure</h2>
+<p>The IP was reported publicly as a ClickFix host at 15:30:13 UTC on 4 November 2026. We captured it 35 minutes later. It shows a fake Cloudflare check, which explains the ClickFix label, but the page copies no command. It loads an iOS router.</p>
+<table>
+<thead>
+<tr>
+<th scope="col">Time (UTC)</th>
+<th scope="col">Event</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Time (UTC)">2026-08-22</td>
+<td data-label="Event">A C10 tree for iOS 26 is served from fk-94e.pages[.]dev</td>
+</tr>
+<tr>
+<td data-label="Time (UTC)">2026-09-12</td>
+<td data-label="Event">A newer C10 tree is served from zdjz.pages[.]dev</td>
+</tr>
+<tr>
+<td data-label="Time (UTC)">2026-10-04</td>
+<td data-label="Event">First public scan of the Caishen router, on <a href="http://www.caik%5B.%5Dmy">www.caik[.]my</a></td>
+</tr>
+<tr>
+<td data-label="Time (UTC)">2026-10-07</td>
+<td data-label="Event">Censys publishes its report on the operator's open directory [Censys]</td>
+</tr>
+<tr>
+<td data-label="Time (UTC)">2026-10-22</td>
+<td data-label="Event">First router build that sends iOS 19 and later to C10</td>
+</tr>
+<tr>
+<td data-label="Time (UTC)">2026-10-31 15:36:12</td>
+<td data-label="Event">Last update to the server's iOS 18.7 allowlist, per its <code>updated_at</code> field</td>
+</tr>
+<tr>
+<td data-label="Time (UTC)">2026-11-04 15:30:13</td>
+<td data-label="Event">154.222.16[.]220 reported publicly as a ClickFix host</td>
+</tr>
+<tr>
+<td data-label="Time (UTC)">2026-11-04 16:05:33</td>
+<td data-label="Event">Our capture of the landing page and the router</td>
+</tr>
+<tr>
+<td data-label="Time (UTC)">2026-11-04</td>
+<td data-label="Event">jumahub[.]com lists the kit for 388 USDT</td>
+</tr>
+<tr>
+<td data-label="Time (UTC)">2026-11-05</td>
+<td data-label="Event"><code>/profiles/c10_deploy.json</code> reads <code>"enabled": false</code>; lab page and plugin list read</td>
+</tr>
+<tr>
+<td data-label="Time (UTC)">2026-11-06</td>
+<td data-label="Event"><code>/C10/b.html</code> returns 404 on both Pages sites and on five router hosts</td>
+</tr>
+</tbody>
+</table>
+<p>The server answers any path it does not have with its landing page. That page is 18,187 bytes, SHA-256 <code>24bf40a618f164223b7e8d32b3f7fc4f9110b4c304189306790d39355f0901f3</code>. The server returns it for <code>/favicon.ico</code>, <code>/C10/</code> and <code>/C10/b.html</code>.</p>
+<h2 id="technical-analysis">Technical analysis</h2>
+<h3 id="stage-1-a-fake-cloudflare-check-branded-for-okx">Stage 1: A fake Cloudflare check branded for OKX</h3>
+<p>The landing page copies Cloudflare's "Security verification in progress" screen, down to a Ray ID. Its settings file, <code>/src/recaptcha.config.js</code>, sets <code>siteDomain</code> to <code>OKX</code> and <code>redirectUrl</code> to <code>https://web3.okx.com/</code>.</p>
+<p>The page wants an iPhone in Safari. A desktop visitor gets a QR code to scan with a phone. A phone in another browser is told to open the page in Safari.</p>
+<figure><img src="/research/darksword-router-ios-26-c10/fake-cloudflare-check-okx.webp" width="1096" height="1077" alt="A dark page headed Security verification in progress with a box reading This site isn't available on desktop. Please scan the QR code or copy the link, then open it in a mobile browser such as Safari, a blacked-out QR code and a Copy link button. The footer shows Ray ID 9ef3586bd81aa40 and Performance and security by Cloudflare." loading="lazy"><figcaption>Figure 1: The landing page as a desktop browser sees it, with the QR code blacked out. Source: 154.222.16[.]220, captured 5 November 2026.</figcaption></figure>
+<p>When a chain reports back, the page switches to "Verification complete". It tells the visitor to keep Safari open with the screen on for about two minutes. The script holds back the OKX redirect so the visitor stays on the page.</p>
+<h3 id="stage-2-the-router-picks-a-chain-by-ios-version">Stage 2: The router picks a chain by iOS version</h3>
+<p>The landing page loads <code>/client/chain/ios_chain_routing.js</code> and <code>/client/lp-router.js</code>. A comment at the top of the routing module says the operator's panel, API and landing page all share it.</p>
+<p>The router reads the iOS version from the browser. It fetches two JSON files from <code>/profiles/</code>. Then it opens the chosen chain in a hidden frame, 1 pixel wide at 0.01 opacity.</p>
+<figure><svg viewBox="0 0 420 380" width="420" height="380" role="img" aria-labelledby="route-title" xmlns="http://www.w3.org/2000/svg" style="max-width:100%;height:auto;background:#fdf8ed;font-family:system-ui,sans-serif"><title id="route-title">Where the router sends each iOS version</title><g font-size="15"><text x="16" y="30" font-weight="600" fill="#2a1f3d">iOS 13.0 to 17.x</text><rect x="16" y="38" width="388" height="34" rx="6" fill="#6934b4"/><text x="28" y="60" fill="#ffffff">Coruna, via gooll and group.html</text><text x="16" y="102" font-weight="600" fill="#2a1f3d">iOS 18.0 to 18.4</text><rect x="16" y="110" width="388" height="34" rx="6" fill="#6934b4"/><text x="28" y="132" fill="#ffffff">DarkSword lab page, lab_rce.html</text><text x="16" y="174" font-weight="600" fill="#2a1f3d">iOS 18.5 to 18.6.2</text><rect x="16" y="182" width="388" height="34" rx="6" fill="#6934b4"/><text x="28" y="204" fill="#ffffff">DarkSword, /gooll/gooll.html</text><text x="16" y="246" font-weight="600" fill="#2a1f3d">iOS 18.6.3 to 18.7.x</text><rect x="16" y="254" width="388" height="34" rx="6" fill="#6934b4"/><text x="28" y="276" fill="#ffffff">DarkSword lab page, lab_187.html</text><text x="16" y="318" font-weight="600" fill="#2a1f3d">iOS 19 and later (iOS 26)</text><rect x="16" y="326" width="388" height="34" rx="6" fill="#fdf8ed" stroke="#c98a1b" stroke-width="2" stroke-dasharray="6 5"/><text x="28" y="348" fill="#2a1f3d">C10, /C10/b.html: switched off</text></g></svg><figcaption>Figure 2: The routing module's coverage table, drawn as a chart. Source: /client/chain/ios_chain_routing.js on 154.222.16[.]220, captured 4 November 2026.</figcaption></figure>
+<p>The landing page turns on an automatic lab mode. That sends iOS 18.6.3 and later to the lab page with no lab flag in the link. For iOS 18.7, the router moves the whole tab there. A comment in <code>lp-router.js</code> says Safari throttles the hidden frame and the stages never start.</p>
+<p>The server also keeps an iOS 18.7 allowlist, <code>/profiles/ios_187_gray_gate.json</code>. It holds one device: build <code>22H311</code>, iOS 18.7.5, with a serial number.</p>
+<p>The lab page starts the DarkSword stages with <code>rce_loader.js</code>. If the first stage fails, the loader logs a fallback to Coruna. The same page carries a token for posting Coruna results, so both kits report to one panel.</p>
+<h3 id="stage-3-the-c10-route-is-a-switch-in-a-json-file">Stage 3: The C10 route is a switch in a JSON file</h3>
+<p>Every visitor on iOS 19 or later goes through this function:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#F97583">function</span><span style="color:#B392F0"> c10DeployActive</span><span style="color:#E1E4E8">(</span><span style="color:#FFAB70">c10Deploy</span><span style="color:#E1E4E8">, </span><span style="color:#FFAB70">ios</span><span style="color:#E1E4E8">, </span><span style="color:#FFAB70">ctx</span><span style="color:#E1E4E8">) {</span></span>
+<span class="line"><span style="color:#F97583">  if</span><span style="color:#E1E4E8"> (</span><span style="color:#F97583">!</span><span style="color:#E1E4E8">ios </span><span style="color:#F97583">||</span><span style="color:#F97583"> typeof</span><span style="color:#E1E4E8"> ios.major </span><span style="color:#F97583">!==</span><span style="color:#9ECBFF"> 'number'</span><span style="color:#E1E4E8">) </span><span style="color:#F97583">return</span><span style="color:#79B8FF"> false</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#F97583">  const</span><span style="color:#79B8FF"> lab</span><span style="color:#F97583"> =</span><span style="color:#F97583"> !!</span><span style="color:#E1E4E8">(ctx </span><span style="color:#F97583">&amp;&amp;</span><span style="color:#E1E4E8"> ctx.lab);</span></span>
+<span class="line"><span style="color:#F97583">  const</span><span style="color:#79B8FF"> force</span><span style="color:#F97583"> =</span><span style="color:#F97583"> !!</span><span style="color:#E1E4E8">(ctx </span><span style="color:#F97583">&amp;&amp;</span><span style="color:#E1E4E8"> ctx.forceC10);</span></span>
+<span class="line"><span style="color:#F97583">  const</span><span style="color:#79B8FF"> min</span><span style="color:#F97583"> =</span><span style="color:#E1E4E8"> c10Deploy </span><span style="color:#F97583">?</span><span style="color:#B392F0"> Number</span><span style="color:#E1E4E8">(c10Deploy.min_ios_major) </span><span style="color:#F97583">||</span><span style="color:#79B8FF"> 19</span><span style="color:#F97583"> :</span><span style="color:#79B8FF"> 19</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#F97583">  if</span><span style="color:#E1E4E8"> (ios.major </span><span style="color:#F97583">&lt;</span><span style="color:#E1E4E8"> min) </span><span style="color:#F97583">return</span><span style="color:#79B8FF"> false</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#F97583">  if</span><span style="color:#E1E4E8"> (c10Deploy </span><span style="color:#F97583">&amp;&amp;</span><span style="color:#E1E4E8"> c10Deploy.enabled) {</span></span>
+<span class="line"><span style="color:#F97583">    if</span><span style="color:#E1E4E8"> (c10Deploy.lab_requires_flag </span><span style="color:#F97583">&amp;&amp;</span><span style="color:#F97583"> !</span><span style="color:#E1E4E8">lab) </span><span style="color:#F97583">return</span><span style="color:#79B8FF"> false</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#F97583">    return</span><span style="color:#79B8FF"> true</span><span style="color:#E1E4E8">;</span></span>
+<span class="line"><span style="color:#E1E4E8">  }</span></span>
+<span class="line"><span style="color:#F97583">  return</span><span style="color:#E1E4E8"> lab </span><span style="color:#F97583">&amp;&amp;</span><span style="color:#E1E4E8"> force;</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<p>C10 opens in two cases: the config sets <code>enabled</code>, or the link carries the test flags <code>?lab=1&amp;c10=1</code>. On 5 November the config read <code>"enabled": false</code>, <code>"min_ios_major": 19</code> and <code>"c10_path": "/C10/b.html"</code>.</p>
+<p>The config's notes are in Chinese. They say that once enabled, iOS 19 and later goes to <code>/C10/b.html</code>, apart from the iOS 18.7 DarkSword line. The C10 secret is kept on the server.</p>
+<p>With C10 off, the router logs a status for the panel: "not supported (C10 not mounted in production)". A banner script holds the text for the same case: "iOS 19+ is outside the 13 to 18.7 coverage promise; while C10 is off, visit only."</p>
+<p>The C10 path has nothing behind it. <code>/C10/b.html</code> returns the landing page. Its scripts load from under <code>/C10/</code>, and every one returns 404, as does <code>/C10/root.js</code>, the file the config notes name.</p>
+<h3 id="c10-was-staged-on-cloudflare-pages">C10 was staged on Cloudflare Pages</h3>
+<p>The C10 files did exist, on two Cloudflare Pages sites. Public scans show <code>fk-94e.pages[.]dev/C10/b.html</code> on 22 August and 9 September 2026, and <code>zdjz.pages[.]dev/C10/b.html</code> on 12 September. Each loaded <code>/C10/root.js</code> and dozens of scripts from <code>/C10/client/</code> and <code>/C10/chains/</code>.</p>
+<p>A version router, <code>ios26_version_router.js</code>, covers iOS 26.0 to 26.3. Its stages are named for CVE-2025-43529 and CVE-2025-14174, fixed in December 2025, and CVE-2026-20700, fixed in February 2026. Apple said <a href="https://thehackernews.com/2026/02/apple-fixes-exploited-zero-day.html">all three were used in the same attacks</a>. For iOS 26.2 and 26.3 it lists Coruna as the browser stage.</p>
+<p>The chain needs memory offsets for each iOS build, and its offset profiles are generated. The 26.5 and 26.6.1 profiles give the cache hash as 64 zeros and the file size as 0. One 26.0 profile gives the hash as <code>a1b2c3d4e5f6a7b8</code>, and another says its symbols are "NOT from a real dyld_shared_cache".</p>
+<p>The comment at the top of <code>root.js</code> calls the code "competitor JS" moved under <code>/C10/</code>. It sends logs to <code>mkl3[.]xyz/api/log</code> and names <code>k68k[.]xyz</code> as its C2. Both domains were registered through NameSilo, on 18 and 20 June 2026.</p>
+<p>On 6 November both Pages sites returned 404 for <code>/C10/b.html</code>.</p>
+<h3 id="the-ios-26-plugin-carries-a-chrome-cve">The iOS 26 plugin carries a Chrome CVE</h3>
+<p>The DarkSword lab page loads <code>/api/plugins/list</code>. It lists four exploit plugins, each with an iOS range, a priority and a reliability score:</p>
+<table>
+<thead>
+<tr>
+<th scope="col">Plugin ID</th>
+<th scope="col">iOS range in the list</th>
+<th scope="col">What the CVE record says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Plugin ID">CVE-2025-24243</td>
+<td data-label="iOS range in the list">17.0 to 18.4.1</td>
+<td data-label="What the CVE record says">Apple, fixed in iOS 18.4</td>
+</tr>
+<tr>
+<td data-label="Plugin ID">CVE-2025-31203</td>
+<td data-label="iOS range in the list">18.0 to 18.5</td>
+<td data-label="What the CVE record says">Apple, fixed in iOS 18.4</td>
+</tr>
+<tr>
+<td data-label="Plugin ID">CVE-2025-31250</td>
+<td data-label="iOS range in the list">18.4 to 18.7.2</td>
+<td data-label="What the CVE record says">Apple macOS only, fixed in macOS Sequoia 15.5</td>
+</tr>
+<tr>
+<td data-label="Plugin ID">CVE-2026-10001</td>
+<td data-label="iOS range in the list">26.0 to 26.3</td>
+<td data-label="What the CVE record says">Google Chrome, fixed in 148.0.7778.216</td>
+</tr>
+</tbody>
+</table>
+<p>The list calls CVE-2025-31250 a bug in how iOS parses HEVC video. Its CVE record is a macOS privacy fix, with no iOS release listed.</p>
+<p>CVE-2026-10001 is the only plugin for iOS 26. The list gives it the top priority, 9, and a reliability of 0.75. Its CVE record is a use-after-free in Google Chrome, published on 28 May 2026.</p>
+<figure><img src="/research/darksword-router-ios-26-c10/cve-2026-10001-record.webp" width="622" height="945" alt="The CVE record page for CVE-2026-10001, marked Published, from CNA Chrome. The description reads Use after free in PerformanceManager in Google Chrome prior to 148.0.7778.216 allowed a remote attacker who had compromised the renderer process to potentially perform a sandbox escape via a crafted HTML page. Vendor Google, product Chrome." loading="lazy"><figcaption>Figure 3: The CVE record for the number the server's iOS 26 plugin uses. Source: cve.org, captured 5 November 2026.</figcaption></figure>
+<p>The plugin file, <code>/plugins/CVE-2026-10001/exploit.js</code>, calls itself a dyld4 hijack "specific to iOS 26". Its default gadget addresses end in counting digits:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#B392F0">    pivot_gadget</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0xFFFFFFF007123456</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#B392F0">    jop_dispatch</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0xFFFFFFF007234568</span><span style="color:#E1E4E8">,</span></span></code></pre>
+<p>The plugin needs a memory read and write from an earlier stage. The server's browser stages stop at iOS 18.</p>
+<h3 id="the-kit-is-for-sale">The kit is for sale</h3>
+<p>Two Chinese source-code markets sell the kit under the name "Caishen iOS C2 V2". Caishen is the Chinese god of wealth.</p>
+<p>The listing on <code>022zxyy[.]com</code> names three chains, Coruna, DarkSword and C10, covering iOS 13 to 19. It describes a Python FastAPI backend, a Vben Admin panel and collection of TRX, ETH and BTC wallet balances. Its page counted 5 sales when we read it on 6 November.</p>
+<p>The listing on <code>jumahub[.]com</code>, posted on 4 November, sells an iOS exploit panel with a landing page for iOS 13 to 18.7. It costs 388 USDT and carries the same Caishen iOS C2 V2 tag.</p>
+<p>Two details match this server. C10 is the name its router gives the iOS 26 route. Its banner text promises coverage of iOS 13 to 18.7, the range jumahub sells. The seller lists C10 as a working chain, and on this server it was switched off with nothing behind it.</p>
+<h3 id="the-router-names-its-builder">The router names its builder</h3>
+<p>The same kit has a lighter router, <code>lp-router.js</code>. Its first public scan was on <code>www.caik[.]my</code> on 4 October 2026. The comment at its top lists the routes: iOS 13 to 17 to Coruna, iOS 18 to "DarkSword PE", iOS 19 and later "not loaded". The last line, translated, reads "Setup, custom development, site maintenance: Telegram @caishenge".</p>
+<p>Public scans from 4 October to 5 November show 72 sites loading 17 builds of this router from about 17 hosts. Some builds keep <code>@caishenge</code>. Others carry <code>@qqdata_ops</code>, <code>@rmb132</code>, an empty handle or the words "iOS V2 management system". Their domains copy WhatsApp, the shopping sites Coupang and Hepsiburada, and Mizuho Bank.</p>
+<p>Builds from 22 October on add a C10 line: "iOS 19+ -&gt; C10 (caik /C10/b.html)". On 6 November that path returned 404 on the five router hosts we checked.</p>
+<p>The OKX-branded settings file from this server, <code>/src/recaptcha.config.js</code>, is byte-identical on about 100 hosts scanned since 17 October. Seven of them share 203.91.72[.]250 and serve the same <code>gooll.html</code>.</p>
+<h2 id="impact">Impact</h2>
+<p>Exposure: every visitor on iOS 13 to 18.7 who reaches the landing page is routed to Coruna or DarkSword stages. A visitor on iOS 26 gets the fake check, and the router logs the visit and loads no chain.</p>
+<p>The OKX lure ran on about 100 hosts and the router on 72 sites between 4 October and 6 November 2026.</p>
+<p>The router fetches <code>/profiles/c10_deploy.json</code> fresh on every visit. A change to that file applies from the next page load.</p>
+<h2 id="indicators-of-compromise-iocs">Indicators of compromise (IOCs)</h2>
+<h3 id="network-indicators">Network indicators</h3>
+<table>
+<thead>
+<tr>
+<th scope="col">Indicator</th>
+<th scope="col">Context</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Indicator"><code>154.222.16[.]220</code></td>
+<td data-label="Context">Landing page, router, chain stages and logging</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>hxxps://154.222.16[.]220/profiles/c10_deploy.json</code></td>
+<td data-label="Context">C10 switch</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>hxxps://154.222.16[.]220/profiles/ios_187_gray_gate.json</code></td>
+<td data-label="Context">iOS 18.7 allowlist</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>hxxps://154.222.16[.]220/gooll/gooll.html</code></td>
+<td data-label="Context">DarkSword production page</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>hxxps://154.222.16[.]220/gooll/lab_187.html</code></td>
+<td data-label="Context">DarkSword lab page for iOS 18.6.3 to 18.7</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>hxxps://154.222.16[.]220/api/plugins/list</code></td>
+<td data-label="Context">Plugin list</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>hxxps://154.222.16[.]220/logs?id=-1&amp;text=lp-router</code></td>
+<td data-label="Context">Router logging</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>203.91.72[.]250</code></td>
+<td data-label="Context">Seven gooll landing domains</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>hxxps://www.caik[.]my/js/lp-router.js</code></td>
+<td data-label="Context">Caishen router, Telegram <code>@caishenge</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>hxxps://fk-94e.pages[.]dev/C10/b.html</code></td>
+<td data-label="Context">C10 tree, August and September 2026</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>hxxps://zdjz.pages[.]dev/C10/b.html</code></td>
+<td data-label="Context">C10 tree, September 2026</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>mkl3[.]xyz</code></td>
+<td data-label="Context">C10 logging, <code>/api/log</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>k68k[.]xyz</code></td>
+<td data-label="Context">C10 C2</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>hxxps://www.022zxyy[.]com/39455.html</code></td>
+<td data-label="Context">Sale listing for the kit, Caishen iOS C2 V2</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>hxxps://www.jumahub[.]com/944.html</code></td>
+<td data-label="Context">Sale listing for the kit, 388 USDT</td>
+</tr>
+</tbody>
+</table>
+<h3 id="file-hashes-sha-256">File hashes (SHA-256)</h3>
+<table>
+<thead>
+<tr>
+<th scope="col">SHA-256</th>
+<th scope="col">File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="SHA-256"><code>24bf40a618f164223b7e8d32b3f7fc4f9110b4c304189306790d39355f0901f3</code></td>
+<td data-label="File">Landing page, also served at <code>/C10/b.html</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>7cb1f1eb8a181b4c25e1c6308498361c604edc91466522848cc29f954fa10429</code></td>
+<td data-label="File"><code>/client/chain/ios_chain_routing.js</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>3c4e1d343a98b45e2dc405760b6582178d6c646a67e3ae1bf582e29638a21ff0</code></td>
+<td data-label="File"><code>/client/lp-router.js</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>fda9ab968518d9e1cb50af5582a94dc0bb444320c0c302260d957a22dbf89756</code></td>
+<td data-label="File"><code>/client/chain_status_banner.js</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>0f7db28dd72dca3a2964d30ff7b4f28cd97016fb6a738c8a7c58bbe5896a9cfb</code></td>
+<td data-label="File"><code>/src/recaptcha.config.js</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>1d3734079bc317dbf56f5c8eba3e532f85ea7d55f4c53da4b3db979ded62d961</code></td>
+<td data-label="File"><code>/src/recaptcha.js</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>cb6671cfb92db0a321a23667b4250b5774283ac042a3e42a3d768315b4778d11</code></td>
+<td data-label="File"><code>/profiles/c10_deploy.json</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>0d7aea9d04dbc98f8bbb3f3c9c754f1fecff2b78be276b5a790b0c7bdbe2230f</code></td>
+<td data-label="File"><code>/profiles/ios_187_gray_gate.json</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>349a2aa3510e01bcfe9662d6df4a61673b0b94008dd620ec88717bfe4d9d0bbf</code></td>
+<td data-label="File"><code>/api/plugins/list</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>9259130c2ecbcf754bc7dd1ba8dedf0f74c612396032f89df43b562fd44e1856</code></td>
+<td data-label="File"><code>/plugins/CVE-2026-10001/exploit.js</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>64ef647cdf099c39b0482a2cbe5137674068d623a8906e25666db93e059d2401</code></td>
+<td data-label="File"><code>/plugins/CVE-2025-31250/exploit.js</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>83a06c02d0d09a672d027a0067e1c59c995b27ac56539f662ed451a78d8720ef</code></td>
+<td data-label="File"><code>/gooll/gooll.html</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>cc6538afe5dd755854fe9f853241b6c0fcffcc9e183468261f42b24666b4d7de</code></td>
+<td data-label="File"><code>/gooll/lab_187.html</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>db7ec0a17ca52d28ceed5351902e39e48bf3a0ae335c7a1803b51960d7287559</code></td>
+<td data-label="File"><code>/gooll/rce_loader.js</code></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>9d3a355c1e21bcc9fc62811ef70916e0d15247542e45bbf5fd5f125950e34b34</code></td>
+<td data-label="File">Caishen <code>lp-router.js</code> on <a href="http://www.caik%5B.%5Dmy">www.caik[.]my</a></td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>07238b2b19c197694b911fe35ae7142ea773e20c75138fb7a52fd51f710b509e</code></td>
+<td data-label="File">Caishen <code>lp-router.js</code> build with the C10 route</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>3fc1292afde911fd4acf94cc178eee57a3f14828768de94bf725e4cc3f5f244c</code></td>
+<td data-label="File"><code>/C10/root.js</code> on zdjz.pages[.]dev</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>4926fe16bd8463565e023adcc87cd65b43ce0b8d223e7ad4f9e8d42f86b36b35</code></td>
+<td data-label="File"><code>/C10/root.js</code> on fk-94e.pages[.]dev</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>b8a5fbf22d70e17f8bfd3dff50b3858962f83851656cfe7ee2c19505e5dd9e87</code></td>
+<td data-label="File"><code>/C10/client/ios26_version_router.js</code></td>
+</tr>
+</tbody>
+</table>
+</div></div><aside class="rs-toc"><nav aria-label="On this page"><p class="rs-toc-title">On this page</p><ul><li><a href="#key-takeaways">Key takeaways</a></li><li><a href="#background">Background</a></li><li><a href="#infrastructure">Infrastructure</a></li><li><a href="#technical-analysis">Technical analysis</a></li><li><a href="#impact">Impact</a></li><li><a href="#indicators-of-compromise-iocs">Indicators of compromise (IOCs)</a></li></ul></nav><div class="rs-toc-cta"><p class="rs-toc-cta-title">Live feed</p><p>Track iOS exploit kits hourly in the blocklists, API, portal and MCP.</p><a class="plain-link" href="/trial/?plan=ti">Evaluate Ohey</a></div></aside></div><section class="rs-author wrap" aria-labelledby="rs-author-heading"><img src="/research/authors/kirk.webp" alt="Matt Kirkland" width="400" height="400" loading="lazy"><div><h2 id="rs-author-heading">About the author</h2><p><a href="/research/authors/kirk/">Matt Kirkland (Kirk)</a> is the founder of Ohey and researches malware, compromised websites and the infrastructure behind them.</p></div></section></article><section class="end-note-section end-note-lavender"><div class="end-note wrap"><div><h2>Track iOS exploit kits <em>live.</em></h2></div><div class="end-action-group"><p>Run the live feed, API and analyst portal against your own traffic. You get the same data a customer gets, with a setup link sent once we check your request, usually the same business day.</p><div class="end-note-actions"><a class="end-action" href="/trial/?plan=ti">Evaluate Ohey</a><a class="end-action end-action-outline" href="/pricing/">See plans and pricing</a></div></div></div></section><section class="rs-more wrap" aria-labelledby="rs-more-heading"><h2 id="rs-more-heading">More reading</h2><div class="rs-more-grid"><a class="rs-more-card" href="/research/top-100k-web-threats-december-2026/"><img src="/research/top-100k-web-threats-december-2026/hero-768.webp" alt="" width="768" height="512" loading="lazy"><span class="rs-meta">Research, 13 December 2026</span><strong>We scanned the top 100k websites and found a telecom breach</strong></a><a class="rs-more-card" href="/research/globalso-zmli-ios-exploit-breach/"><img src="/research/globalso-zmli-ios-exploit-breach/hero-768.webp" alt="" width="768" height="512" loading="lazy"><span class="rs-meta">Research, 11 December 2026</span><strong>Globalso breach drives 5,918-host iOS exploit campaign</strong></a><a class="rs-more-card" href="/research/ios-manager-rec-adm-coruna-darksword-consoles/"><img src="/research/ios-manager-rec-adm-coruna-darksword-consoles/hero-768.webp" alt="" width="768" height="512" loading="lazy"><span class="rs-meta">Research, 2 December 2026</span><strong>IOS-Manager and REC ADM: consoles draining hacked iPhones</strong></a><a class="rs-more-card" href="/threats/ios-exploits/coruna/"><span class="rs-more-panel" aria-hidden="true"><span class="logo">ohey.</span><span>Coruna</span></span><span class="rs-meta">Kit page</span><strong>Coruna: iOS 13 to 17 exploit kit in hidden frames</strong></a><a class="rs-more-card" href="/threats/ios-exploits/darksword/"><span class="rs-more-panel" aria-hidden="true"><span class="logo">ohey.</span><span>DarkSword</span></span><span class="rs-meta">Kit page</span><strong>DarkSword: the iOS 18 exploit kit and its routers</strong></a><a class="rs-more-card" href="/threats/ios-exploits/ghostwave/"><span class="rs-more-panel" aria-hidden="true"><span class="logo">ohey.</span><span>GhostWave</span></span><span class="rs-meta">Kit page</span><strong>GhostWave: the DarkSword fork for iOS 18.7 and iOS 26</strong></a><a class="rs-more-card" href="/threats/ios-exploits/"><span class="rs-more-panel" aria-hidden="true"><span class="logo">ohey.</span><span>iOS exploit kits</span></span><span class="rs-meta">Threat page</span><strong>iOS exploit kits: hidden frames, Coruna and DarkSword</strong></a></div></section><dialog class="rs-lightbox" aria-label="Enlarged figure"><form method="dialog"><button>Close</button></form></dialog></main><footer class="site-footer wrap"><div class="footer-grid"><div class="footer-brand"><a class="logo" href="/"><span class="logo-word">ohey.</span> <span class="logo-sub">Threat Intelligence</span><span class="visually-hidden"> home</span></a><p class="footer-tagline">Evidence-backed web threat feeds, honeypot telemetry and analyst tools.</p><a class="back-to-top" href="#top">Back to top</a></div><nav class="footer-col" aria-label="Products"><span class="footer-heading">Products</span><a href="/products/">All products</a> <a href="/products/blocklists/">Blocklists and RPZ</a> <a href="/products/threat-intelligence/">Threat intelligence and API</a> <a href="/products/scanner/">Analyst portal</a> <a href="/products/honeypots/">Honeypot telemetry</a> <a href="/pricing/">Pricing</a></nav><nav class="footer-col" aria-label="Research"><span class="footer-heading">Research</span><a href="/research/">Articles and reports</a> <a href="/threats/">Web threats</a> <a href="/threats/clickfix/commands/">ClickFix command tracker</a> <a href="/threats/etherhiding/contracts/">EtherHiding contract tracker</a> <a class="rss-link rss-link-labeled" href="/research/rss.xml" title="Research RSS feed"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#f78422"></rect><circle cx="6.5" cy="17.5" r="2.2" fill="#fff"></circle><path d="M4.3 10.4a9.3 9.3 0 0 1 9.3 9.3M4.3 5.2a14.5 14.5 0 0 1 14.5 14.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"></path></svg><span>Research RSS</span></a> <a class="rss-link rss-link-labeled" href="/threats/rss.xml" title="Web threats RSS feed"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#f78422"></rect><circle cx="6.5" cy="17.5" r="2.2" fill="#fff"></circle><path d="M4.3 10.4a9.3 9.3 0 0 1 9.3 9.3M4.3 5.2a14.5 14.5 0 0 1 14.5 14.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"></path></svg><span>Web threats RSS</span></a></nav><nav class="footer-col" aria-label="Developers and company"><span class="footer-heading">Access and company</span><a href="/docs/">API docs</a> <a href="/portal/">Portal</a> <a href="/trial/?plan=ti">Evaluate Ohey</a> <a href="/about/">About Ohey</a> <a href="/contact/">Contact</a> <a href="/privacy/">Privacy policy</a> <a href="/terms/">Terms of service</a></nav></div></footer><!-- A file, not inline: the /docs/ CSP allows only same-origin scripts. --><script src="/assets/menu.js" defer></script><!-- Cloudflare Web Analytics: cookieless page views and Core Web Vitals. --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;fe116b46fd8047a2bbcdaac076c4d42e&quot;}"></script></body></html><script type="module" src="/scripts/research-lightbox.js"></script>

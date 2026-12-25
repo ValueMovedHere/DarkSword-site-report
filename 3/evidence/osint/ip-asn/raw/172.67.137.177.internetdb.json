@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T16:06:59Z url=https://internetdb.shodan.io/172.67.137.177 http_status=200
+{"cpes":["cpe:/a:cloudflare:cloudflare","cpe:/a:litespeedtech:litespeed_web_server"],"hostnames":["www.jeffreyahnmd.com","bosku.jeffreyahnmd.com","jeffreyahnmd.com"],"ip":"172.67.137.177","ports":[80,443,2052,2053,2082,2083,2086,2087,2095,2096,8080,8443,8880],"tags":["http3","cdn","pqc"],"vulns":[]}

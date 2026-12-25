@@ -1,0 +1,553 @@
+{
+ "generated_utc": "2026-12-25T16:15:00.000Z",
+ "definitions": {
+  "node_population": "30 attributed node-level Infrastructure objects in main STIX bundle (5 clusters excluded).",
+  "first_seen": "earliest campaign-relevant evidence: purpose-built domain/cert/host first appearance, or first repository observation for pre-existing shell/landing hosts (baseline collection 2026-10-29/30; refresh 2026-12-24 for newly observed landings). Domain registration dates for pre-existing adult/gambling domains are NOT used as campaign first_seen (they are recorded as domain SCO x_first_seen).",
+  "last_seen": "last confirmed observation (2026-12-25 active recon for active nodes; retirement/expiry for retired nodes).",
+  "lifetime_days": "(last_seen - first_seen)/86400; active nodes are right-censored at 2026-12-25T16:15Z; pre-existing domains are left-censored at first repo observation.",
+  "churn_rate": "additions:retirements among modeled node-level infrastructure in the window baseline repo (2026-11-06) -> active recon (2026-12-25).",
+  "cross_batch_fingerprint_reuse_rate": "share of added nodes (churn_role=added) that reuse >=1 stable fingerprint from an earlier batch; supplemented by per-fingerprint reuse counts."
+ },
+ "node_count": 30,
+ "active_count": 28,
+ "retired_count": 2,
+ "added_count": 9,
+ "reused_count": 19,
+ "median_node_lifetime_days_active": 57.68,
+ "mean_node_lifetime_days_active": 116.72,
+ "min_lifetime_days_active": 1.44,
+ "max_lifetime_days_active": 535.68,
+ "median_node_lifetime_days_retired_sddfgth": 365.0,
+ "churn": {
+  "window": "2026-11-06 baseline -> 2026-12-25 active recon",
+  "additions": 9,
+  "added_nodes": [
+   "be-shebvb-sha",
+   "be-shebvb-main",
+   "be-sqcdn",
+   "del-ttfs",
+   "be-sgx",
+   "be-hsykfz-sha",
+   "be-hsykfz-main",
+   "c2-admin",
+   "c2-kjd"
+  ],
+  "retirements_in_window": 1,
+  "retired_in_window": [
+   "shell-sddfgth"
+  ],
+  "pre_baseline_retired": [
+   "c2-54"
+  ],
+  "additions_to_retirements_ratio_in_window": "9:1 = 9.00",
+  "additions_to_retirements_ratio_including_prebaseline": "9:2 = 4.50"
+ },
+ "cross_batch_fingerprint_reuse": {
+  "added_nodes_reusing_ge1_stable_fingerprint": "9/9 = 100%",
+  "per_fingerprint": [
+   {
+    "fingerprint": "shared delivery payload (weifile/frame/rce_loader/rce_module/workers/sbx0/sbx1/pe_worker/index/min.js)",
+    "reuse": "2/2 delivery hosts byte-identical (100%); ttfs added, tf retained"
+   },
+   {
+    "fingerprint": "shared C2 certificate SAN pair (37ole + ryh0)",
+    "reuse": "2/2 C2 domains on one cert (100%); renewed 2026-12-22 with same SAN pattern"
+   },
+   {
+    "fingerprint": "atrustdns NS provider",
+    "reuse": "7/7 shell domains (100%); exact aoraki/caribbean pair 6/7, ajhsftee uses brooks-range/nasser (same provider)"
+   },
+   {
+    "fingerprint": "beian company-intro template + address CT-1613",
+    "reuse": "7/7 live shell beian hosts (100%); same template/address, different company/ICP"
+   },
+   {
+    "fingerprint": "Let's Encrypt DV automation (~90-day; YR/YE intermediates)",
+    "reuse": "C2, delivery, shell, backend and beian certs all LE; landings mixed GTS/LE; 100% of actor-owned web tier uses LE DV"
+   },
+   {
+    "fingerprint": "JARM 3fd3fd0003fd3fd00042d42d0000002059a3b916699461c5923779b77cf06b + JA3S 15af977c...",
+    "reuse": "20/20 hosts in C2 + dedicated backend + 95.40.1.80 group (100%); not used outside group"
+   },
+   {
+    "fingerprint": "GVA 9808-byte login UI / TSDD SPA assets (index-3fd1219c.js/vue-85c3a2bb.js/style-db754563.css) / MinIO console / MySQL",
+    "reuse": "2/2 paired backend clusters (hsykfz, shebvb) = 100%"
+   },
+   {
+    "fingerprint": "hidden iframe snippet/placement (style A) + channel O.E.KI",
+    "reuse": "7/7 non-gepvh landings style A (100%); gepvh style B (1/1); all 8 include iframe"
+   },
+   {
+    "fingerprint": "adult-network favicon/template/cnzz/51.la IDs",
+    "reuse": "久久热 4/4 (99vv89,99vv82,99jj16,99re); 青娱乐 2/2 (qyul30,qyl0016); YJizz 1/1 (zgg77); NOT O.E.KI attribution bridges — separate adult network; excluded from actor attribution"
+   },
+   {
+    "fingerprint": "gepvh template analytics (51.la KnfWIDz6..., Baidu 33ef..., new Baidu 335d...)",
+    "reuse": "gepvh-only; no shared favicon/analytics with the 7 adult/gambling pages"
+   }
+  ]
+ },
+ "migration_pattern": {
+  "classification": "rolling replacement with parallel redundancy, not bulk replacement",
+  "evidence": [
+   "Delivery front: ttfs.wtyubz.top added 2026-12-17; 7/8 landings switched to ttfs while tf.dzhkfz.cn remains live for gepvh.com; both serve byte-identical chain/C2 files from a common origin.",
+   "C2: IP 3.0.239.81 retained; both C2 domains retained; shared cert proactively renewed 2026-12-22 before old expiry 2027-01-21; new hostname asfdgf.kjd-ptd.com (admin) added on same IP; kjd-ptd.com certs prepared 2026-10-19/31.",
+   "Backends: old dzhkfz back-*/ymx-* hosts retired (NXDOMAIN); new hsykfz backend hosts 2026-11-16 and shebvb backend hosts 2026-12-17; same atrustdns/WHOIS/beian/naming/LE patterns, same Huawei Cloud ASN, same GVA/TSDD/MinIO service stack.",
+   "Shell domains: retained and renewed in coordinated waves (2026-11-14/15/16, 2026-12-05/06/13/17); wtyubz.top reactivated; sddfgth.top lapsed/autoRenew/parked; ajhsftee beian now on 95.40.1.80.",
+   "Payload: exploit chain unchanged except pe_worker minor imToken coverage patch 2026-12-23; C2 agent 1.0.56/C2 endpoints unchanged.",
+   "ASN/hosting retained: AWS ap-southeast-1 for C2; Alibaba Cloud ESA for delivery; Huawei Cloud HK for backends; atrustdns/share-dns DNS; LE DV CA; GoDaddy/Cloudflare for adult landings."
+  ],
+  "trigger_reasons_inferred": [
+   {
+    "event": "ttfs.wtyubz.top delivery replacement",
+    "reason": "proactive_rotation / redundancy (inference)",
+    "basis": "new wildcard+beian certs 2026-12-17; wtyubz reactivated; 7/8 landings switched; tf retained; no evidence of takedown or expiry"
+   },
+   {
+    "event": "C2 certificate renewal 2026-12-22",
+    "reason": "proactive_rotation before expiry (inference)",
+    "basis": "old cert valid to 2027-01-21; renewal 30 days before expiry; same SAN pair/IP"
+   },
+   {
+    "event": "sddfgth.top expiry 2026-12-24 01:17:35Z",
+    "reason": "unknown (expiry/lapse; registrar autoRenewPeriod + parking)",
+    "basis": "WHOIS updated 2026-12-25T02:00:11Z; no operator reactivation evidence"
+   },
+   {
+    "event": "old dzhkfz back-*/ymx-* hosts no longer resolve",
+    "reason": "proactive_rotation (inference)",
+    "basis": "new hsykfz/shebvb backends stand up Nov/Dec; old cert names not renewed; role naming moved"
+   },
+   {
+    "event": "pe_worker update 2026-12-23",
+    "reason": "capability tuning (imToken data coverage)",
+    "basis": "exactly one WAR_SANDBOX_SPECS record changed; C2/endpoint/version unchanged"
+   }
+  ],
+  "asn_provider_retained": true,
+  "bulk_vs_rolling": "rolling/parallel"
+ },
+ "adult_network_caveat": "The 7 non-gepvh landing nodes have older registration dates (2021-2026) and belong to adult-video/gambling template families; their campaign first_seen is set to first repository observation (2026-10-29/30 or 2026-12-24), not domain creation. Domain creation dates are retained as domain SCO x_first_seen. Ownership/compromise of the adult sites is unresolved; inclusion is solely by direct O.E.KI iframe overlap.",
+ "per_node": [
+  {
+   "key": "zgg77",
+   "name": "zgg77.com / www.zgg77.com forum-style injection page (YJizz template)",
+   "cluster": "cluster-lure",
+   "types": "phishing",
+   "first_seen": "2026-12-24T05:45:00Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 1.44,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "be-shebvb-sha",
+   "name": "94.74.125.84 shebvb admin-sh-a/back-sh-a/file-sh-a backend host",
+   "cluster": "cluster-shell",
+   "types": "hosting-malware,exfiltration",
+   "first_seen": "2026-12-17T21:21:51Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "added",
+   "lifetime_days": 7.79,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "be-shebvb-main",
+   "name": "119.13.125.119 shebvb admin-main/back-main backend host",
+   "cluster": "cluster-shell",
+   "types": "hosting-malware",
+   "first_seen": "2026-12-17T20:56:23Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "added",
+   "lifetime_days": 7.8,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "be-sqcdn",
+   "name": "sqcdn.wewrt.top CDN/edge subdomain",
+   "cluster": "cluster-shell",
+   "types": "proxy,staging",
+   "first_seen": "2026-12-17T08:11:36Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "added",
+   "lifetime_days": 8.34,
+   "retired_reason": "",
+   "admiralty": "B2",
+   "confidence": 83
+  },
+  {
+   "key": "del-ttfs",
+   "name": "ttfs.wtyubz.top O.E.KI delivery host (reactivated wtyubz shell)",
+   "cluster": "cluster-delivery",
+   "types": "staging,phishing",
+   "first_seen": "2026-12-17T06:55:10Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "added",
+   "lifetime_days": 8.39,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "be-ajhsftee-95",
+   "name": "95.40.1.80 AWS ap-east-1 host for beian.ajhsftee.top",
+   "cluster": "cluster-shell",
+   "types": "staging",
+   "first_seen": "2026-12-06T23:29:48Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 18.7,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "be-sgx",
+   "name": "18.162.152.59 / sgx.hsykfz.cn shared AWS ap-east-1 host",
+   "cluster": "cluster-shell",
+   "types": "hosting-malware",
+   "first_seen": "2026-11-20T05:49:46Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "added",
+   "lifetime_days": 35.43,
+   "retired_reason": "",
+   "admiralty": "B2",
+   "confidence": 83
+  },
+  {
+   "key": "be-hsykfz-sha",
+   "name": "94.74.105.12 hsykfz admin-sh-a/back-sh-a/file-sh-a backend host",
+   "cluster": "cluster-shell",
+   "types": "hosting-malware,exfiltration",
+   "first_seen": "2026-11-16T07:09:14Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "added",
+   "lifetime_days": 39.38,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "be-hsykfz-main",
+   "name": "119.13.90.233 hsykfz admin-main/back-main backend host",
+   "cluster": "cluster-shell",
+   "types": "hosting-malware",
+   "first_seen": "2026-11-16T05:18:14Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "added",
+   "lifetime_days": 39.46,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "c2-admin",
+   "name": "asfdgf.kjd-ptd.com operator admin console (/adm)",
+   "cluster": "cluster-c2",
+   "types": "command-and-control",
+   "first_seen": "2026-10-31T10:38:27Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "added",
+   "lifetime_days": 55.23,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "del-tf",
+   "name": "tf.dzhkfz.cn O.E.KI delivery host",
+   "cluster": "cluster-delivery",
+   "types": "staging,phishing",
+   "first_seen": "2026-10-29T01:58:40Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 57.59,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "c2-54",
+   "name": "54.254.139.54 historical C2 IP (retired)",
+   "cluster": "cluster-c2",
+   "types": "command-and-control",
+   "first_seen": "2026-10-29T00:00:00Z",
+   "last_seen": "2026-12-25T15:55:58Z",
+   "status": "retired",
+   "churn_role": "retired",
+   "lifetime_days": 57.66,
+   "retired_reason": "proactive_rotation",
+   "admiralty": "A2",
+   "confidence": 92
+  },
+  {
+   "key": "99vv89",
+   "name": "99vv89.com adult-video/gambling injection page (久久热 template)",
+   "cluster": "cluster-lure",
+   "types": "phishing",
+   "first_seen": "2026-10-29T00:00:00Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 57.68,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "99vv82",
+   "name": "www.99vv82.com adult-video/gambling injection page (久久热 template)",
+   "cluster": "cluster-lure",
+   "types": "phishing",
+   "first_seen": "2026-10-29T00:00:00Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 57.68,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "qyul30",
+   "name": "qyul30.com adult-video/gambling injection page (青娱乐 template)",
+   "cluster": "cluster-lure",
+   "types": "phishing",
+   "first_seen": "2026-10-29T00:00:00Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 57.68,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "99jj16",
+   "name": "99jj16.com adult-video/gambling injection page (久久热 template)",
+   "cluster": "cluster-lure",
+   "types": "phishing",
+   "first_seen": "2026-10-29T00:00:00Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 57.68,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "qyl0016",
+   "name": "qyl0016.com adult-video/gambling injection page (青娱乐 template)",
+   "cluster": "cluster-lure",
+   "types": "phishing",
+   "first_seen": "2026-10-29T00:00:00Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 57.68,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "99re",
+   "name": "99re.me adult-video/gambling injection page (久久热 template)",
+   "cluster": "cluster-lure",
+   "types": "phishing",
+   "first_seen": "2026-10-29T00:00:00Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 57.68,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "c2-ip",
+   "name": "3.0.239.81 AWS Singapore C2 IP (dedicated EC2)",
+   "cluster": "cluster-c2",
+   "types": "command-and-control",
+   "first_seen": "2026-10-29T00:00:00Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 57.68,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "c2-domains",
+   "name": "O.E.KI C2 domains 37ole7no82xtgse.icu + ryh0o60i5lem3xs.icu",
+   "cluster": "cluster-c2",
+   "types": "command-and-control",
+   "first_seen": "2026-10-23T05:48:17Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 63.44,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "gepvh",
+   "name": "gepvh.com adult-video / Telegram lure (0/49646-video.html anchor)",
+   "cluster": "cluster-lure",
+   "types": "phishing",
+   "first_seen": "2026-09-07T13:30:48Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 109.11,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "c2-kjd",
+   "name": "kjd-ptd.com probable C2 management / shell domain",
+   "cluster": "cluster-c2",
+   "types": "command-and-control,staging",
+   "first_seen": "2026-08-20T02:34:01Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "added",
+   "lifetime_days": 127.57,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "shell-wtyubz",
+   "name": "wtyubz.top reactivated shell-company / delivery parent domain",
+   "cluster": "cluster-delivery",
+   "types": "staging,hosting-malware",
+   "first_seen": "2026-08-04T05:35:34Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 143.44,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "shell-hsykfz",
+   "name": "hsykfz.cn shell-company / backend cluster",
+   "cluster": "cluster-shell",
+   "types": "hosting-malware,staging",
+   "first_seen": "2026-05-20T09:53:42Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 219.26,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "shell-shebvb",
+   "name": "shebvb.cn shell-company / backend cluster",
+   "cluster": "cluster-shell",
+   "types": "hosting-malware,staging",
+   "first_seen": "2026-05-20T10:00:54Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 219.26,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "shell-sddfgth",
+   "name": "sddfgth.top lapsed/parked shell-company domain",
+   "cluster": "cluster-shell",
+   "types": "staging",
+   "first_seen": "2025-12-24T01:17:35Z",
+   "last_seen": "2026-12-24T01:17:35Z",
+   "status": "retired",
+   "churn_role": "retired",
+   "lifetime_days": 365.0,
+   "retired_reason": "unknown",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "shell-wewrt",
+   "name": "wewrt.top shell-company domain / sqcdn",
+   "cluster": "cluster-shell",
+   "types": "staging,hosting-malware",
+   "first_seen": "2025-12-24T00:00:00Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 366.68,
+   "retired_reason": "",
+   "admiralty": "A2",
+   "confidence": 92
+  },
+  {
+   "key": "shell-ajhsftee",
+   "name": "ajhsftee.top shell-company domain / beian on 95.40.1.80",
+   "cluster": "cluster-shell",
+   "types": "staging,hosting-malware",
+   "first_seen": "2025-12-18T00:00:00Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 372.68,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  },
+  {
+   "key": "shell-zxcmnbd",
+   "name": "zxcmnbd.top shell-company domain",
+   "cluster": "cluster-shell",
+   "types": "staging,hosting-malware",
+   "first_seen": "2025-10-24T00:00:00Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 427.68,
+   "retired_reason": "",
+   "admiralty": "A2",
+   "confidence": 92
+  },
+  {
+   "key": "shell-dzhkfz",
+   "name": "dzhkfz.cn shell-company / delivery parent domain",
+   "cluster": "cluster-delivery",
+   "types": "staging,hosting-malware",
+   "first_seen": "2025-07-08T00:00:00Z",
+   "last_seen": "2026-12-25T16:15:00Z",
+   "status": "active",
+   "churn_role": "reused",
+   "lifetime_days": 535.68,
+   "retired_reason": "",
+   "admiralty": "A1",
+   "confidence": 100
+  }
+ ]
+}

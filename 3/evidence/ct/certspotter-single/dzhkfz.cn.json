@@ -1,0 +1,42 @@
+[
+	{
+		"id": "18381605428",
+		"tbs_sha256": "7d81bac36fb746ef6412c394bff30f44699e5f97188d658bb639aba36c30648f",
+		"cert_sha256": "d084ed73587c6634082d0a5a8217a7af91da939dd4aabfb8ae8693d3cb51b636",
+		"dns_names": [
+			"*.dzhkfz.cn",
+			"dzhkfz.cn"
+		],
+		"pubkey_sha256": "407af240b9163b53f4a4b0df51636862f8dd055bd5dee976907ba8ef3ed2351c",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-11-14T19:48:42Z",
+		"not_after": "2027-02-12T19:48:41Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18991794118",
+		"tbs_sha256": "0db45dac24e8718a6ba8da5e8416abd28cd07492fe48939ee475d25f57263bc5",
+		"cert_sha256": "1bf1650e5e286980b7bf92a275cd020d1794f1d4040c80534cb377e5b74002c3",
+		"dns_names": [
+			"*.dzhkfz.cn",
+			"dzhkfz.cn"
+		],
+		"pubkey_sha256": "cb4f91ed8323129c30153f12b4774659b16270f488574c02769025c5499bb265",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-12-13T09:34:40Z",
+		"not_after": "2027-03-13T09:34:39Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

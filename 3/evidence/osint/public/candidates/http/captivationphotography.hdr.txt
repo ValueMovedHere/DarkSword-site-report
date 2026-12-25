@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+Date: Fri, 25 Dec 2026 15:55:20 GMT
+Server: nginx/1.31.8
+Content-Type: text/html; charset=UTF-8
+Link: <https://captivationphotography.com/wp-json/>; rel="https://api.w.org/", <https://captivationphotography.com/wp-json/wp/v2/pages/770>; rel="alternate"; title="JSON"; type="application/json", <https://captivationphotography.com/>; rel=shortlink
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+Vary: Accept-Encoding
+host-header: c2hhcmVkLmJsdWVob3N0LmNvbQ==
+X-Endurance-Cache-Level: 2
+X-nginx-cache: WordPress
+X-Server-Cache: true
+X-Proxy-Cache: MISS
+Set-Cookie: PHPSESSID=96e6c51b1848388b8f42d64acdaaa87f; path=/
+Set-Cookie: my_session_cookie=96e6c51b1848388b8f42d64acdaaa87f; path=/
+Transfer-Encoding: chunked
+

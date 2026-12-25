@@ -1,0 +1,201 @@
+{
+  "obs_id": "tf_unknown_path",
+  "phase": "delivery",
+  "timestamp_utc": "2026-12-25T15:50:56Z",
+  "request": {
+    "method": "GET",
+    "url": "https://tf.dzhkfz.cn/unknown-path-20261225-lurecheck",
+    "follow_redirects": false,
+    "user_agent_profile": "iphone_18_7",
+    "referer": null,
+    "notes": "unknown path error-page fingerprint"
+  },
+  "hops": [
+    {
+      "hop": 0,
+      "timestamp_utc_start": "2026-12-25T15:50:56Z",
+      "timestamp_utc_end": "2026-12-25T15:50:57Z",
+      "request_url": "https://tf.dzhkfz.cn/unknown-path-20261225-lurecheck",
+      "method": "GET",
+      "status": 404,
+      "status_line": "HTTP/1.1 404 Not Found",
+      "headers_file": "3/evidence/http/delivery/headers/tf_unknown_path.hdr",
+      "headers": {
+        "server": [
+          "ESA"
+        ],
+        "content-type": [
+          "text/html"
+        ],
+        "content-length": [
+          "138"
+        ],
+        "connection": [
+          "keep-alive"
+        ],
+        "set-cookie": [
+          "acw_tc=a3b54ee017982138569532457de87db32ed1c30c05fe6b57aea5e8e714;path=/;HttpOnly;Max-Age=3600",
+          "cdn_sec_tc=a3b54ee017982138569532457de87db32ed1c30c05fe6b57aea5e8e714;path=/;HttpOnly;Max-Age=3600"
+        ],
+        "date": [
+          "Fri, 25 Dec 2026 15:50:56 GMT"
+        ],
+        "etag": [
+          "\"6ab6337e-8a\""
+        ],
+        "via": [
+          "ens-cache15.l2sg8[3,0,DP], ens-cache7.l2hk7[34,0,DP], ens-cache15.hk24[37,0,DP], ens-cache15.hk24[37,0]"
+        ],
+        "x-site-cache-status": [
+          "DYNAMIC"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "access-control-allow-methods": [
+          "*"
+        ],
+        "access-control-allow-headers": [
+          "*"
+        ],
+        "timing-allow-origin": [
+          "*"
+        ],
+        "eagleid": [
+          "a3b54ee017982138569532457d"
+        ]
+      },
+      "http_version": "1.1",
+      "remote_ip": "163.181.78.193",
+      "remote_port": "443",
+      "ssl_verify_result": "0",
+      "wire_size_download": "138",
+      "body_wire_or_tmp_size": 138,
+      "body_size": 138,
+      "body_sha256": "301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f",
+      "content_type": "text/html",
+      "location": null,
+      "etag": "\"6ab6337e-8a\"",
+      "last_modified": null,
+      "server": "ESA",
+      "via": "ens-cache15.l2sg8[3,0,DP], ens-cache7.l2hk7[34,0,DP], ens-cache15.hk24[37,0,DP], ens-cache15.hk24[37,0]",
+      "set_cookie": [
+        "acw_tc=a3b54ee017982138569532457de87db32ed1c30c05fe6b57aea5e8e714;path=/;HttpOnly;Max-Age=3600",
+        "cdn_sec_tc=a3b54ee017982138569532457de87db32ed1c30c05fe6b57aea5e8e714;path=/;HttpOnly;Max-Age=3600"
+      ],
+      "curl": {
+        "curl_rc": 0,
+        "curl_stderr": "",
+        "elapsed_s": 1.031,
+        "method": "GET",
+        "sent_headers": {
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+          "Accept-Language": "en-US,en;q=0.9",
+          "Accept-Encoding": "gzip, deflate, br",
+          "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+        }
+      },
+      "body_file": "3/evidence/http/delivery/errors/tf_unknown_path.html",
+      "body_saved": true,
+      "body_name": "tf_unknown_path.html"
+    }
+  ],
+  "final": {
+    "hop": 0,
+    "timestamp_utc_start": "2026-12-25T15:50:56Z",
+    "timestamp_utc_end": "2026-12-25T15:50:57Z",
+    "request_url": "https://tf.dzhkfz.cn/unknown-path-20261225-lurecheck",
+    "method": "GET",
+    "status": 404,
+    "status_line": "HTTP/1.1 404 Not Found",
+    "headers_file": "3/evidence/http/delivery/headers/tf_unknown_path.hdr",
+    "headers": {
+      "server": [
+        "ESA"
+      ],
+      "content-type": [
+        "text/html"
+      ],
+      "content-length": [
+        "138"
+      ],
+      "connection": [
+        "keep-alive"
+      ],
+      "set-cookie": [
+        "acw_tc=a3b54ee017982138569532457de87db32ed1c30c05fe6b57aea5e8e714;path=/;HttpOnly;Max-Age=3600",
+        "cdn_sec_tc=a3b54ee017982138569532457de87db32ed1c30c05fe6b57aea5e8e714;path=/;HttpOnly;Max-Age=3600"
+      ],
+      "date": [
+        "Fri, 25 Dec 2026 15:50:56 GMT"
+      ],
+      "etag": [
+        "\"6ab6337e-8a\""
+      ],
+      "via": [
+        "ens-cache15.l2sg8[3,0,DP], ens-cache7.l2hk7[34,0,DP], ens-cache15.hk24[37,0,DP], ens-cache15.hk24[37,0]"
+      ],
+      "x-site-cache-status": [
+        "DYNAMIC"
+      ],
+      "cache-control": [
+        "no-cache"
+      ],
+      "access-control-allow-origin": [
+        "*"
+      ],
+      "access-control-allow-methods": [
+        "*"
+      ],
+      "access-control-allow-headers": [
+        "*"
+      ],
+      "timing-allow-origin": [
+        "*"
+      ],
+      "eagleid": [
+        "a3b54ee017982138569532457d"
+      ]
+    },
+    "http_version": "1.1",
+    "remote_ip": "163.181.78.193",
+    "remote_port": "443",
+    "ssl_verify_result": "0",
+    "wire_size_download": "138",
+    "body_wire_or_tmp_size": 138,
+    "body_size": 138,
+    "body_sha256": "301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f",
+    "content_type": "text/html",
+    "location": null,
+    "etag": "\"6ab6337e-8a\"",
+    "last_modified": null,
+    "server": "ESA",
+    "via": "ens-cache15.l2sg8[3,0,DP], ens-cache7.l2hk7[34,0,DP], ens-cache15.hk24[37,0,DP], ens-cache15.hk24[37,0]",
+    "set_cookie": [
+      "acw_tc=a3b54ee017982138569532457de87db32ed1c30c05fe6b57aea5e8e714;path=/;HttpOnly;Max-Age=3600",
+      "cdn_sec_tc=a3b54ee017982138569532457de87db32ed1c30c05fe6b57aea5e8e714;path=/;HttpOnly;Max-Age=3600"
+    ],
+    "curl": {
+      "curl_rc": 0,
+      "curl_stderr": "",
+      "elapsed_s": 1.031,
+      "method": "GET",
+      "sent_headers": {
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Encoding": "gzip, deflate, br",
+        "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1"
+      }
+    },
+    "body_file": "3/evidence/http/delivery/errors/tf_unknown_path.html",
+    "body_saved": true,
+    "body_name": "tf_unknown_path.html"
+  },
+  "redirect_chain": [
+    "https://tf.dzhkfz.cn/unknown-path-20261225-lurecheck"
+  ],
+  "final_url": "https://tf.dzhkfz.cn/unknown-path-20261225-lurecheck"
+}

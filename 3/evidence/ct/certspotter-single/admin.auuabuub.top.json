@@ -1,0 +1,21 @@
+[
+	{
+		"id": "18790315191",
+		"tbs_sha256": "8e081a2b8299eafada452101c2fb1b16b1415ef9773138c91989d42b7691a0c8",
+		"cert_sha256": "46c8a43ebe43288282c226d5b69e79a0d991d9b78e1f596aef1aed2d2d8389bc",
+		"dns_names": [
+			"admin.auuabuub.top"
+		],
+		"pubkey_sha256": "3fd76e3dd9fe628404c38bed9e2f1cdf0573584be8c9a2800b6a956d27ea3b00",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-12-03T13:19:33Z",
+		"not_after": "2027-03-03T13:19:32Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "sub-marin.com"
+        },
+        "page": {
+          "url": "sub-marin.com"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "sub-marin.com",
+        "apexDomain": "sub-marin.com",
+        "time": "2026-12-25T13:37:21.282Z",
+        "uuid": "01a2ad6b-7d73-7718-beda-3b810740f03d",
+        "url": "http://sub-marin.com/"
+      },
+      "stats": {
+        "uniqIPs": 11,
+        "uniqCountries": 4,
+        "dataLength": 8778403,
+        "encodedDataLength": 7266872,
+        "requests": 113
+      },
+      "page": {
+        "country": "TR",
+        "server": "Microsoft-IIS/10.0",
+        "redirected": "https-only",
+        "ip": "77.223.148.106",
+        "apexDomainAgeDays": 2220,
+        "language": "tr",
+        "mimeType": "text/html",
+        "title": "Sub Marin",
+        "url": "https://sub-marin.com/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 5,
+        "domainAgeDays": 2220,
+        "tlsValidFrom": "2026-12-19T14:37:58.000Z",
+        "domain": "sub-marin.com",
+        "apexDomain": "sub-marin.com",
+        "asnname": "NETDIREKT-AS NETDIREKT BILISIM DANISMANLIK ILETISIM HIZMETLERI SANAYI VE TICARET AS, TR",
+        "asn": "AS43391",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a2ad6b-7d73-7718-beda-3b810740f03d",
+      "_score": null,
+      "sort": [
+        1798205841282,
+        "01a2ad6b-7d73-7718-beda-3b810740f03d"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a2ad6b-7d73-7718-beda-3b810740f03d/",
+      "screenshot": "https://urlscan.io/screenshots/01a2ad6b-7d73-7718-beda-3b810740f03d.png"
+    }
+  ],
+  "total": 1,
+  "took": 13,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

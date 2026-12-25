@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T16:04:36Z url=https://internetdb.shodan.io/130.94.6.173 http_status=200
+{"cpes":[],"hostnames":[],"ip":"130.94.6.173","ports":[443],"tags":[],"vulns":[]}

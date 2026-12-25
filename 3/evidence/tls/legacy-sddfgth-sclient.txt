@@ -1,0 +1,3 @@
+# started_utc=2026-12-25T16:01:32.968209Z alias=legacy-sddfgth sni=sddfgth.top connect=sddfgth.top rc=timeout
+
+--- STDERR ---

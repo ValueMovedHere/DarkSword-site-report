@@ -1,0 +1,40 @@
+[
+	{
+		"id": "18328966890",
+		"tbs_sha256": "50e4cf9f5ffed40c25220388ba4a56041052b7def42e98b9b1622a5c9db39d8c",
+		"cert_sha256": "a87ddaa398e8c0faacb6728f8f71d61ca8d815604e5e8695b219b787398d696c",
+		"dns_names": [
+			"adm.typescripthub.com"
+		],
+		"pubkey_sha256": "cc87aa29af909b8b5b455635b3124b333f2853263d4f6bc3b65a316fdd18f30b",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-11-12T08:49:58Z",
+		"not_after": "2027-02-10T08:49:57Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18411287021",
+		"tbs_sha256": "0d4662d6fda87ccbc565249ecc061a37b5a1226791848a13497dd16a285834b1",
+		"cert_sha256": "78280e00138895e4e31f84c66b0f487f431318b17846032055cacd973003fade",
+		"dns_names": [
+			"adm.typescripthub.com"
+		],
+		"pubkey_sha256": "ba561c63b01c7bdd8c5eed921c22fe1e552b19d0c0b27fbe968a9591b3bc07f8",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-11-16T04:38:15Z",
+		"not_after": "2027-02-14T04:38:14Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

@@ -1,0 +1,4 @@
+# queried_at_utc=2026-12-25T15:48:23Z cmd=whois -h whois.cymru.com " -v 20.13.41.108" rc=0 duration_ms=769
+AS      | IP               | BGP Prefix          | CC | Registry | Allocated  | AS Name
+8075    | 20.13.41.108     | 20.0.0.0/11         | US | arin     | 2017-10-18 | MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US
+

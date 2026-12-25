@@ -1,0 +1,64 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "b.cbo38.org"
+        },
+        "page": {
+          "url": "cbo38.org/channel/U.G.PX/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "b.cbo38.org",
+        "apexDomain": "cbo38.org",
+        "time": "2026-12-09T06:54:09.416Z",
+        "uuid": "01a25994-995b-7232-9906-c7380f4c26d9",
+        "url": "https://b.cbo38.org/"
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 1,
+        "dataLength": 132966,
+        "encodedDataLength": 43236,
+        "requests": 10
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "sub-domain",
+        "ip": "104.21.70.162",
+        "apexDomainAgeDays": 6,
+        "language": "zh",
+        "mimeType": "text/html",
+        "title": "加载中",
+        "url": "https://cbo38.org/channel/U.G.PX/weifile/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 6,
+        "domainAgeDays": 6,
+        "tlsValidFrom": "2026-12-02T09:18:11.000Z",
+        "domain": "cbo38.org",
+        "apexDomain": "cbo38.org",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a25994-995b-7232-9906-c7380f4c26d9",
+      "_score": null,
+      "sort": [
+        1796799249416,
+        "01a25994-995b-7232-9906-c7380f4c26d9"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25994-995b-7232-9906-c7380f4c26d9/",
+      "screenshot": "https://urlscan.io/screenshots/01a25994-995b-7232-9906-c7380f4c26d9.png"
+    }
+  ],
+  "total": 1,
+  "took": 619,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

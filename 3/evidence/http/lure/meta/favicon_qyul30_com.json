@@ -1,0 +1,69 @@
+{
+  "obs_id": "favicon_qyul30_com",
+  "timestamp_utc": "2026-12-25T15:54:11Z",
+  "timestamp_utc_end": "2026-12-25T15:54:12Z",
+  "url": "https://qyul30.com/favicon.ico",
+  "status": 200,
+  "headers": {
+    "date": [
+      "Fri, 25 Dec 2026 15:54:12 GMT"
+    ],
+    "content-type": [
+      "image/x-icon"
+    ],
+    "server": [
+      "cloudflare"
+    ],
+    "last-modified": [
+      "Thu, 19 Jul 2018 14:48:00 GMT"
+    ],
+    "expires": [
+      "Fri, 27 Nov 2026 00:29:27 GMT"
+    ],
+    "cache-control": [
+      "public, max-age=31536000"
+    ],
+    "pragma": [
+      "public"
+    ],
+    "vary": [
+      "Accept-Encoding"
+    ],
+    "nel": [
+      "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+    ],
+    "age": [
+      "5066682"
+    ],
+    "cf-cache-status": [
+      "HIT"
+    ],
+    "report-to": [
+      "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AS8hGJ%2BxTMFEUDCmHfpCOjpz3nlwNpHdFK8hhVehVQ8QKVlKwhpSj%2FLkN6nqS2kVqLpSiuaz2TrW4ke54aTYcndkNPn1VU21u1VoggjEpC3t3EtR%2FLbjKnmKUrUSX\"}]}"
+    ],
+    "content-encoding": [
+      "zstd"
+    ],
+    "cf-ray": [
+      "a6f905e28f2c714d-HKG"
+    ],
+    "alt-svc": [
+      "h3=\":443\"; ma=86400"
+    ]
+  },
+  "headers_file": "3/evidence/http/lure/headers/favicon_qyul30_com.hdr",
+  "body_file": "3/evidence/http/lure/favicon/favicon_qyul30_com.ico",
+  "content_type": "image/x-icon",
+  "size": 16958,
+  "hashes": {
+    "sha256": "2784a306b0a6fce09731ea11a44628df2ee5740fcc1efbd619736d5cb7e5ced5",
+    "md5": "12fa58736e4072ba50fa4ae0b4f3b1fe",
+    "size": 16958,
+    "mmh3_shodan": 948962059,
+    "mmh3_shodan_unsigned": 948962059,
+    "b64_len": 22910
+  },
+  "curl_rc": 0,
+  "curl_stderr": "",
+  "notes": "default /favicon.ico"
+}

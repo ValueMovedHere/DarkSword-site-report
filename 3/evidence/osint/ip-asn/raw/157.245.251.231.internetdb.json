@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T16:04:38Z url=https://internetdb.shodan.io/157.245.251.231 http_status=200
+{"cpes":["cpe:/a:f5:nginx:1.24.0","cpe:/a:openbsd:openssh:9.6p1","cpe:/o:canonical:ubuntu_linux","cpe:/o:linux:linux_kernel"],"hostnames":["sfdflkjjsklfjskdf.icu","www.sfdflkjjsklfjskdf.icu"],"ip":"157.245.251.231","ports":[22,80,443],"tags":["pqc","eol-product","cloud"],"vulns":["CVE-2023-44487","CVE-2025-23419"]}

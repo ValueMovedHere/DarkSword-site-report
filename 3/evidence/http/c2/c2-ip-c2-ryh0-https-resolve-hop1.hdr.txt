@@ -1,0 +1,23 @@
+HTTP/1.1 200 OK
+Bdpagetype: 1
+Bdqid: 0xf3a3c28f00895793
+Connection: keep-alive
+Content-Encoding: gzip
+Content-Type: text/html; charset=utf-8
+Date: Fri, 25 Dec 2026 15:51:22 GMT
+P3p: CP=" OTI DSP COR IVA OUR IND COM "
+P3p: CP=" OTI DSP COR IVA OUR IND COM "
+Server: BWS/1.1
+Set-Cookie: BAIDUID=EAC5B9E1A40E4A8C388582A163B65E20:FG=1; expires=Thu, 31-Dec-37 23:55:55 GMT; max-age=2147483647; path=/; domain=.baidu.com
+Set-Cookie: BIDUPSID=EAC5B9E1A40E4A8C388582A163B65E20; expires=Thu, 31-Dec-37 23:55:55 GMT; max-age=2147483647; path=/; domain=.baidu.com
+Set-Cookie: PSTM=1798213882; expires=Thu, 31-Dec-37 23:55:55 GMT; max-age=2147483647; path=/; domain=.baidu.com
+Set-Cookie: BAIDUID=EAC5B9E1A40E4A8CF7C485BEDE76CEFC:FG=1; max-age=31536000; expires=Sat, 25-Dec-27 15:51:22 GMT; domain=.baidu.com; path=/; version=1; comment=bd
+Set-Cookie: BDSVRTM=3; path=/
+Set-Cookie: BD_HOME=1; path=/
+Strict-Transport-Security: max-age=172800
+Tr_id: super_0xf3a3c28f00895793
+Traceid: 1798213882053164237817556089691865438099
+X-Ua-Compatible: IE=Edge,chrome=1
+X-Xss-Protection: 1;mode=block
+Transfer-Encoding: chunked
+

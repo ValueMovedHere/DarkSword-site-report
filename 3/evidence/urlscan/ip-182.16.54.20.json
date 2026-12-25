@@ -1,0 +1,176 @@
+{
+  "results": [
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "lihi1.me/w1nTp"
+        },
+        "page": {
+          "url": "supleaderkim.click/channel/PBMP2E/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "lihi1.me",
+        "apexDomain": "lihi1.me",
+        "time": "2026-12-11T07:29:01.814Z",
+        "uuid": "01a26401-41a4-750b-8838-7a3a3920c8b7",
+        "url": "https://lihi1.me/w1nTp",
+        "tags": [
+          "hybridanalysis"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 2,
+        "dataLength": 107937,
+        "encodedDataLength": 45982,
+        "requests": 8
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "off-domain",
+        "ip": "182.16.54.20",
+        "apexDomainAgeDays": 8,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://supleaderkim.click/channel/PBMP2E/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 8,
+        "domainAgeDays": 8,
+        "tlsValidFrom": "2026-12-02T08:30:17.000Z",
+        "domain": "supleaderkim.click",
+        "apexDomain": "supleaderkim.click",
+        "asnname": "NETSEC-HK - Netsec Limited, HK",
+        "asn": "AS45753",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a26401-41a4-750b-8838-7a3a3920c8b7",
+      "_score": null,
+      "sort": [
+        1796974141814,
+        "01a26401-41a4-750b-8838-7a3a3920c8b7"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a26401-41a4-750b-8838-7a3a3920c8b7/",
+      "screenshot": "https://urlscan.io/screenshots/01a26401-41a4-750b-8838-7a3a3920c8b7.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "supleaderkim.click/channel/PBMP2E/weifile.html"
+        },
+        "page": {
+          "url": "supleaderkim.click/channel/PBMP2E/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "supleaderkim.click",
+        "apexDomain": "supleaderkim.click",
+        "time": "2026-12-11T07:23:07.788Z",
+        "uuid": "01a263fb-d90a-714c-af94-e36d7b6469f3",
+        "url": "https://supleaderkim.click/channel/PBMP2E/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 1,
+        "dataLength": 107937,
+        "encodedDataLength": 45982,
+        "requests": 8
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "ip": "182.16.54.20",
+        "apexDomainAgeDays": 8,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://supleaderkim.click/channel/PBMP2E/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 8,
+        "domainAgeDays": 8,
+        "tlsValidFrom": "2026-12-02T08:30:17.000Z",
+        "domain": "supleaderkim.click",
+        "apexDomain": "supleaderkim.click",
+        "asnname": "NETSEC-HK - Netsec Limited, HK",
+        "asn": "AS45753",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a263fb-d90a-714c-af94-e36d7b6469f3",
+      "_score": null,
+      "sort": [
+        1796973787788,
+        "01a263fb-d90a-714c-af94-e36d7b6469f3"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a263fb-d90a-714c-af94-e36d7b6469f3/",
+      "screenshot": "https://urlscan.io/screenshots/01a263fb-d90a-714c-af94-e36d7b6469f3.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "lihi1.me/w1nTp"
+        },
+        "page": {
+          "url": "supleaderkim.click/channel/PBMP2E/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "lihi1.me",
+        "apexDomain": "lihi1.me",
+        "time": "2026-12-11T07:21:30.647Z",
+        "uuid": "01a263fa-356a-77f7-a4d3-c763f3b7ac00",
+        "url": "https://lihi1.me/w1nTp"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 2,
+        "dataLength": 108001,
+        "encodedDataLength": 47448,
+        "requests": 10
+      },
+      "page": {
+        "country": "HK",
+        "server": "nginx",
+        "redirected": "off-domain",
+        "ip": "182.16.54.20",
+        "apexDomainAgeDays": 8,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://supleaderkim.click/channel/PBMP2E/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 8,
+        "domainAgeDays": 8,
+        "tlsValidFrom": "2026-12-02T08:30:17.000Z",
+        "domain": "supleaderkim.click",
+        "apexDomain": "supleaderkim.click",
+        "asnname": "NETSEC-HK - Netsec Limited, HK",
+        "asn": "AS45753",
+        "tlsIssuer": "YR1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a263fa-356a-77f7-a4d3-c763f3b7ac00",
+      "_score": null,
+      "sort": [
+        1796973690647,
+        "01a263fa-356a-77f7-a4d3-c763f3b7ac00"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a263fa-356a-77f7-a4d3-c763f3b7ac00/",
+      "screenshot": "https://urlscan.io/screenshots/01a263fa-356a-77f7-a4d3-c763f3b7ac00.png"
+    }
+  ],
+  "total": 3,
+  "took": 10,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

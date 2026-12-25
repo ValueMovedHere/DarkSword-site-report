@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T15:47:35Z url=https://internetdb.shodan.io/172.67.147.180 http_status=200
+{"cpes":["cpe:/a:cloudflare:cloudflare"],"hostnames":["bti-biotechnologyinstitute.com","emailing.bti-biotechnologyinstitute.com"],"ip":"172.67.147.180","ports":[80,443,2053,2082,2083,2086,2087,2095,2096,8080,8443,8880],"tags":["cdn","pqc","http3"],"vulns":[]}

@@ -1,0 +1,4 @@
+# queried_at_utc=2026-12-25T15:47:28Z cmd=whois -h whois.cymru.com " -v 156.225.81.133" rc=0 duration_ms=796
+AS      | IP               | BGP Prefix          | CC | Registry | Allocated  | AS Name
+140869  | 156.225.81.133   | 156.225.81.0/24     | SC | afrinic  | 2015-12-22 | TGL-AS-AP - Turing Group Limited, NZ
+

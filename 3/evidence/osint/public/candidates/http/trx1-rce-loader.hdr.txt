@@ -1,0 +1,10 @@
+HTTP/2 200 
+server: nginx/1.24.0 (Ubuntu)
+date: Fri, 25 Dec 2026 15:57:37 GMT
+content-type: application/javascript
+content-length: 35562
+last-modified: Mon, 21 Dec 2026 15:15:34 GMT
+etag: "6b294296-8aea"
+cache-control: no-cache, no-store, must-revalidate
+accept-ranges: bytes
+

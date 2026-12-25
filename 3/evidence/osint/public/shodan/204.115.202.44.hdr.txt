@@ -1,0 +1,16 @@
+HTTP/2 404 
+date: Fri, 25 Dec 2026 15:58:23 GMT
+content-type: application/json
+content-length: 37
+server: cloudflare
+expires: Wed, 30 Dec 2026 15:58:23 GMT
+cache-control: public, max-age=432000
+cf-cache-status: HIT
+vary: accept-encoding
+permissions-policy: interest-cohort=()
+access-control-allow-methods: GET, HEAD
+access-control-allow-origin: *
+access-control-max-age: 3000
+cf-ray: a6f90c05c82a2112-HKG
+alt-svc: h3=":443"; ma=86400
+

@@ -1,0 +1,11 @@
+# queried_at_utc=2026-12-25T15:48:58Z cmd=dig @1.1.1.1 -x 94.74.105.12
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 63246
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+;; ANSWER SECTION:
+12.105.74.94.in-addr.arpa. 300	IN	PTR	ecs-94-74-105-12.compute.hwclouds-dns.com.
+
+

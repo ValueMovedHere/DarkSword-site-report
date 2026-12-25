@@ -1,0 +1,21 @@
+操作者 / 控制方模板、域名、DNS、证书账号的实际控制人未见自然人；疑经商务秘书CT-1613 批量造壳
+atrustdns.com（taurus /murray）第三方共享 DNS，.top/.cn系列共用同一 NS 对
+Rayname / SevenX LLC注册商（链头 gepvh.com侧）
+julydns.com + Gname /share-dns.net灰色域名-DNS生态（同类画像，未并案）
+dzhkfz.cn —— 总控 /调度入口back-main(-hk/-cn)、back-sh-a/e/g/h、ymx-a~gadmin / file / cdn / luodi /agent / tasvr 子域
+main 系列yxmm-main.com /yjxim-main.com /yjx-main.comymxim-main.com /rxt-main.com /xsr-main.comcdnyjx-main.com /cdnmqtmain.com
+sh-a / sh-byjxim-sha.com /ymxim-sha.com /rxt-sha.comxsrmi-tkb.com /cdnyjx-shb.com /cdnymxim-shb.com
+sh-d / sh-eymxim-shd.comyjx-she.com /ymxim-she.com /cdnyjx-she.com
+sh-f / sh-gmixmy-pkf.com /cdnyjx-shf.comyjx-shg.com /mtxgy-epg.com /cdnyjx-shg.com
+sh-hyjx-shh.com /cdnyjx-shh.com
+beian.dzhkfz.cn随州市东健电子商务有限公司
+beian.zxcmnbd.top /beian.hsykfz.cn /beian.sddfgth.top武汉宏泽凯商贸 /武汉莱昌奕商贸 /湖北集动饰科技
+beian.wewrt.top湖北省姜景莎科技有限公司
+华为云 ECS121.91.170.186 /139.159.134.202159.138.x / 119.x /101.44.x /94.74.x（反查干净，自购自持）
+AWS18.162.152.59 /54.179.171.50 /13.215.140.1954.46.62.167 /95.40.1.80（ap-east-1香港）
+阿里云国际 / 新加坡8.217.17.144 /8.217.158.14 /8.138.246.204
+CDN 边缘154.38.80.39（汇聚几乎全部 cdn-* 主机名）207.57.113.68 /137.220.139.183172.65.211.209 /172.67.143.8
+前端主站解析47.246.23.166 / .201 /.204（阿里云 CDN）xzt.sddfgth.top返回主机面板默认页
+落地 / 引流futuregold.xyz（GitHubPages + AWS 香港）dchfhvf.top、vnjawu-e /vnzxm / bsyub-f / anedb-g/ mrtsf-sh-b
+测试 / 支撑域tytysht2.com / tybyshc.xyz/ tytytest2.comytstest.com / kjd-test.com/ ymx-test.comty1026.com /kejidaworker.com /kejiworker.com
+旁证sddfgth.top 与 wewrt.top同秒注册hgdaft.cn（pendingDelete，共用邮箱 ）shebvb.cn（同 NS对，待验证）

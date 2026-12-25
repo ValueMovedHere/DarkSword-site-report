@@ -1,0 +1,22 @@
+[
+	{
+		"id": "17115672684",
+		"tbs_sha256": "54d1bf3ef1fe45843dda6c805baf80f5ac61e52741e9337160ba53c92f15dbaf",
+		"cert_sha256": "23c22f5e8461c5051f26dcf7292026a695a3890964301e3d288d06841914d581",
+		"dns_names": [
+			"baoz3.top",
+			"www.baoz3.top"
+		],
+		"pubkey_sha256": "a8c15d2886c249fe4184cf9d81e6d104de35faf40caaf57e4e4267249fa7d6b6",
+		"issuer": {
+			"friendly_name": "Amazon Trust Services",
+			"pubkey_sha256": "1bd2cd340aa5f3dede818b1a6dab219335024c4264581ce0a04b64f17ffaefc7",
+			"name": "C=US, O=Amazon, CN=Amazon RSA 2048 M04"
+		},
+		"not_before": "2026-09-11T00:00:00Z",
+		"not_after": "2027-03-27T23:59:59Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

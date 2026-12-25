@@ -1,0 +1,1326 @@
+{
+ "collected_start_utc": "2026-12-25T15:59:52.822408Z",
+ "tool": "openssl s_client / x509 (OpenSSL 3.6.5)",
+ "notes": "No SNI for *-default IP probes; SNI otherwise. HTTP used -k; chain verification recorded separately via openssl verify.",
+ "results": [
+  {
+   "alias": "c2-37ole",
+   "group": "c2",
+   "sni": "37ole7no82xtgse.icu",
+   "connect": "37ole7no82xtgse.icu",
+   "started_utc": "2026-12-25T15:59:53.635770Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=37ole7no82xtgse.icu",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "055BE2BCCAAFF56ED6DF82AC08FE4B570856",
+    "notBefore": "Dec 22 16:05:50 2026 GMT",
+    "notAfter": "Mar 22 16:05:49 2027 GMT",
+    "sha256 Fingerprint": "49:B6:E8:78:A5:62:9A:CE:10:E5:BA:1F:49:ED:35:D8:0C:2C:5C:92:4B:20:7D:68:28:E8:8D:4D:9F:13:60:CF",
+    "san": [
+     "DNS:37ole7no82xtgse.icu",
+     "DNS:ryh0o60i5lem3xs.icu"
+    ],
+    "pem_sha256": "e3aae5ef804764855c20240b8b78f8d21185f33fc65f1d0b3e7bf607bd507b8b"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/c2-37ole.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/c2-37ole.pem",
+   "chain_pem_path": "3/evidence/tls/c2-37ole-chain.pem",
+   "x509_text_path": "3/evidence/tls/c2-37ole-x509.txt",
+   "transcript_path": "3/evidence/tls/c2-37ole-sclient.txt"
+  },
+  {
+   "alias": "c2-ryh0",
+   "group": "c2",
+   "sni": "ryh0o60i5lem3xs.icu",
+   "connect": "ryh0o60i5lem3xs.icu",
+   "started_utc": "2026-12-25T15:59:55.376277Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=37ole7no82xtgse.icu",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "055BE2BCCAAFF56ED6DF82AC08FE4B570856",
+    "notBefore": "Dec 22 16:05:50 2026 GMT",
+    "notAfter": "Mar 22 16:05:49 2027 GMT",
+    "sha256 Fingerprint": "49:B6:E8:78:A5:62:9A:CE:10:E5:BA:1F:49:ED:35:D8:0C:2C:5C:92:4B:20:7D:68:28:E8:8D:4D:9F:13:60:CF",
+    "san": [
+     "DNS:37ole7no82xtgse.icu",
+     "DNS:ryh0o60i5lem3xs.icu"
+    ],
+    "pem_sha256": "e3aae5ef804764855c20240b8b78f8d21185f33fc65f1d0b3e7bf607bd507b8b"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/c2-ryh0.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/c2-ryh0.pem",
+   "chain_pem_path": "3/evidence/tls/c2-ryh0-chain.pem",
+   "x509_text_path": "3/evidence/tls/c2-ryh0-x509.txt",
+   "transcript_path": "3/evidence/tls/c2-ryh0-sclient.txt"
+  },
+  {
+   "alias": "c2-asfdgf",
+   "group": "c2",
+   "sni": "asfdgf.kjd-ptd.com",
+   "connect": "asfdgf.kjd-ptd.com",
+   "started_utc": "2026-12-25T15:59:57.261714Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=asfdgf.kjd-ptd.com",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "05D0748F2C7E76324DE72B820FDA9C3D83D5",
+    "notBefore": "Oct 31 10:38:27 2026 GMT",
+    "notAfter": "Jan 29 10:38:26 2027 GMT",
+    "sha256 Fingerprint": "64:EC:6A:D0:7B:D5:3A:17:1A:B7:53:0D:9B:97:5B:AB:88:FD:ED:76:F7:80:58:BA:C7:99:40:BD:88:BA:0F:3C",
+    "san": [
+     "DNS:asfdgf.kjd-ptd.com"
+    ],
+    "pem_sha256": "4c50cd1e80cf5612b719fca31c1a3e86b743c17308d4e7df03e0398f9a07f61f"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/c2-asfdgf.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/c2-asfdgf.pem",
+   "chain_pem_path": "3/evidence/tls/c2-asfdgf-chain.pem",
+   "x509_text_path": "3/evidence/tls/c2-asfdgf-x509.txt",
+   "transcript_path": "3/evidence/tls/c2-asfdgf-sclient.txt"
+  },
+  {
+   "alias": "c2-kjd-back-sh-d-at-c2ip",
+   "group": "c2",
+   "sni": "back-sh-d.kjd-ptd.com",
+   "connect": "3.0.239.81",
+   "started_utc": "2026-12-25T15:59:59.079334Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=asfdgf.kjd-ptd.com",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "05D0748F2C7E76324DE72B820FDA9C3D83D5",
+    "notBefore": "Oct 31 10:38:27 2026 GMT",
+    "notAfter": "Jan 29 10:38:26 2027 GMT",
+    "sha256 Fingerprint": "64:EC:6A:D0:7B:D5:3A:17:1A:B7:53:0D:9B:97:5B:AB:88:FD:ED:76:F7:80:58:BA:C7:99:40:BD:88:BA:0F:3C",
+    "san": [
+     "DNS:asfdgf.kjd-ptd.com"
+    ],
+    "pem_sha256": "4c50cd1e80cf5612b719fca31c1a3e86b743c17308d4e7df03e0398f9a07f61f"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/c2-kjd-back-sh-d-at-c2ip.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/c2-kjd-back-sh-d-at-c2ip.pem",
+   "chain_pem_path": "3/evidence/tls/c2-kjd-back-sh-d-at-c2ip-chain.pem",
+   "x509_text_path": "3/evidence/tls/c2-kjd-back-sh-d-at-c2ip-x509.txt",
+   "transcript_path": "3/evidence/tls/c2-kjd-back-sh-d-at-c2ip-sclient.txt"
+  },
+  {
+   "alias": "c2-kjd-file-sh-d-at-c2ip",
+   "group": "c2",
+   "sni": "file-sh-d.kjd-ptd.com",
+   "connect": "3.0.239.81",
+   "started_utc": "2026-12-25T16:00:02.612429Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=asfdgf.kjd-ptd.com",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "05D0748F2C7E76324DE72B820FDA9C3D83D5",
+    "notBefore": "Oct 31 10:38:27 2026 GMT",
+    "notAfter": "Jan 29 10:38:26 2027 GMT",
+    "sha256 Fingerprint": "64:EC:6A:D0:7B:D5:3A:17:1A:B7:53:0D:9B:97:5B:AB:88:FD:ED:76:F7:80:58:BA:C7:99:40:BD:88:BA:0F:3C",
+    "san": [
+     "DNS:asfdgf.kjd-ptd.com"
+    ],
+    "pem_sha256": "4c50cd1e80cf5612b719fca31c1a3e86b743c17308d4e7df03e0398f9a07f61f"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/c2-kjd-file-sh-d-at-c2ip.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/c2-kjd-file-sh-d-at-c2ip.pem",
+   "chain_pem_path": "3/evidence/tls/c2-kjd-file-sh-d-at-c2ip-chain.pem",
+   "x509_text_path": "3/evidence/tls/c2-kjd-file-sh-d-at-c2ip-x509.txt",
+   "transcript_path": "3/evidence/tls/c2-kjd-file-sh-d-at-c2ip-sclient.txt"
+  },
+  {
+   "alias": "c2-kjd-merww-sh-d-at-c2ip",
+   "group": "c2",
+   "sni": "merww-sh-d.kjd-ptd.com",
+   "connect": "3.0.239.81",
+   "started_utc": "2026-12-25T16:00:04.450123Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=asfdgf.kjd-ptd.com",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "05D0748F2C7E76324DE72B820FDA9C3D83D5",
+    "notBefore": "Oct 31 10:38:27 2026 GMT",
+    "notAfter": "Jan 29 10:38:26 2027 GMT",
+    "sha256 Fingerprint": "64:EC:6A:D0:7B:D5:3A:17:1A:B7:53:0D:9B:97:5B:AB:88:FD:ED:76:F7:80:58:BA:C7:99:40:BD:88:BA:0F:3C",
+    "san": [
+     "DNS:asfdgf.kjd-ptd.com"
+    ],
+    "pem_sha256": "4c50cd1e80cf5612b719fca31c1a3e86b743c17308d4e7df03e0398f9a07f61f"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/c2-kjd-merww-sh-d-at-c2ip.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/c2-kjd-merww-sh-d-at-c2ip.pem",
+   "chain_pem_path": "3/evidence/tls/c2-kjd-merww-sh-d-at-c2ip-chain.pem",
+   "x509_text_path": "3/evidence/tls/c2-kjd-merww-sh-d-at-c2ip-x509.txt",
+   "transcript_path": "3/evidence/tls/c2-kjd-merww-sh-d-at-c2ip-sclient.txt"
+  },
+  {
+   "alias": "c2-ip-3.0.239.81-default",
+   "group": "c2",
+   "sni": null,
+   "connect": "3.0.239.81",
+   "started_utc": "2026-12-25T16:00:06.451081Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=asfdgf.kjd-ptd.com",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "05D0748F2C7E76324DE72B820FDA9C3D83D5",
+    "notBefore": "Oct 31 10:38:27 2026 GMT",
+    "notAfter": "Jan 29 10:38:26 2027 GMT",
+    "sha256 Fingerprint": "64:EC:6A:D0:7B:D5:3A:17:1A:B7:53:0D:9B:97:5B:AB:88:FD:ED:76:F7:80:58:BA:C7:99:40:BD:88:BA:0F:3C",
+    "san": [
+     "DNS:asfdgf.kjd-ptd.com"
+    ],
+    "pem_sha256": "4c50cd1e80cf5612b719fca31c1a3e86b743c17308d4e7df03e0398f9a07f61f"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/c2-ip-3.0.239.81-default.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/c2-ip-3.0.239.81-default.pem",
+   "chain_pem_path": "3/evidence/tls/c2-ip-3.0.239.81-default-chain.pem",
+   "x509_text_path": "3/evidence/tls/c2-ip-3.0.239.81-default-x509.txt",
+   "transcript_path": "3/evidence/tls/c2-ip-3.0.239.81-default-sclient.txt"
+  },
+  {
+   "alias": "c2-kjd-apex",
+   "group": "c2",
+   "sni": "kjd-ptd.com",
+   "connect": "kjd-ptd.com",
+   "started_utc": "2026-12-25T16:00:08.192679Z",
+   "openssl_rc": 1,
+   "cert_count_in_chain": 0,
+   "dns_or_connect_error": "40874EAB8B7F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:No address associated with hostname | connect:errno=22",
+   "leaf": null,
+   "verify": null,
+   "handshake": {},
+   "transcript_path": "3/evidence/tls/c2-kjd-apex-sclient.txt"
+  },
+  {
+   "alias": "c2-ip54-default",
+   "group": "c2",
+   "sni": null,
+   "connect": "54.254.139.54",
+   "started_utc": "2026-12-25T16:00:09.170446Z",
+   "openssl_rc": "timeout",
+   "cert_count_in_chain": 0,
+   "dns_or_connect_error": "",
+   "leaf": null,
+   "verify": null,
+   "handshake": {},
+   "transcript_path": "3/evidence/tls/c2-ip54-default-sclient.txt"
+  },
+  {
+   "alias": "c2-ip54-37ole-sni",
+   "group": "c2",
+   "sni": "37ole7no82xtgse.icu",
+   "connect": "54.254.139.54",
+   "started_utc": "2026-12-25T16:00:23.943914Z",
+   "openssl_rc": "timeout",
+   "cert_count_in_chain": 0,
+   "dns_or_connect_error": "",
+   "leaf": null,
+   "verify": null,
+   "handshake": {},
+   "transcript_path": "3/evidence/tls/c2-ip54-37ole-sni-sclient.txt"
+  },
+  {
+   "alias": "c2-ip54-asfdgf-sni",
+   "group": "c2",
+   "sni": "asfdgf.kjd-ptd.com",
+   "connect": "54.254.139.54",
+   "started_utc": "2026-12-25T16:00:38.888136Z",
+   "openssl_rc": "timeout",
+   "cert_count_in_chain": 0,
+   "dns_or_connect_error": "",
+   "leaf": null,
+   "verify": null,
+   "handshake": {},
+   "transcript_path": "3/evidence/tls/c2-ip54-asfdgf-sni-sclient.txt"
+  },
+  {
+   "alias": "backend-admin-main-hsykfz",
+   "group": "backend",
+   "sni": "admin-main.hsykfz.cn",
+   "connect": "admin-main.hsykfz.cn",
+   "started_utc": "2026-12-25T16:00:54.061898Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=admin-main.hsykfz.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR1",
+    "serial": "058AA423868F78BF02401DF58A5DD305EFFE",
+    "notBefore": "Nov 27 14:20:43 2026 GMT",
+    "notAfter": "Feb 25 14:20:42 2027 GMT",
+    "sha256 Fingerprint": "A0:72:6B:FB:4E:A7:AA:D7:45:94:6A:0D:A1:2B:3A:D8:34:1C:EF:42:D1:21:96:D8:93:3B:BD:2E:FF:D6:A7:03",
+    "san": [
+     "DNS:admin-main.hsykfz.cn"
+    ],
+    "pem_sha256": "cdb9cc8dd58d1eb0b9228587664b5d1de4cd4013971d1cdf4ebc621ffec37cd7"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-admin-main-hsykfz.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-admin-main-hsykfz.pem",
+   "chain_pem_path": "3/evidence/tls/backend-admin-main-hsykfz-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-admin-main-hsykfz-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-admin-main-hsykfz-sclient.txt"
+  },
+  {
+   "alias": "backend-back-main-hsykfz",
+   "group": "backend",
+   "sni": "back-main.hsykfz.cn",
+   "connect": "back-main.hsykfz.cn",
+   "started_utc": "2026-12-25T16:00:56.099705Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=back-main.hsykfz.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "06D65F5F1FCCBE0E04E6C30F6F7D8A3D5299",
+    "notBefore": "Nov 27 14:20:21 2026 GMT",
+    "notAfter": "Feb 25 14:20:20 2027 GMT",
+    "sha256 Fingerprint": "E8:9E:EE:79:E0:EA:84:A2:2E:70:1F:05:5C:5A:2E:3B:0F:C2:BA:95:F7:77:A0:8C:08:D2:CB:A7:81:59:87:31",
+    "san": [
+     "DNS:back-main.hsykfz.cn"
+    ],
+    "pem_sha256": "476296cd1947b9b04109f3e8966cc5ce98bae40a20be306a8da8a3f32004f71f"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-back-main-hsykfz.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-back-main-hsykfz.pem",
+   "chain_pem_path": "3/evidence/tls/backend-back-main-hsykfz-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-back-main-hsykfz-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-back-main-hsykfz-sclient.txt"
+  },
+  {
+   "alias": "backend-admin-sh-a-hsykfz",
+   "group": "backend",
+   "sni": "admin-sh-a.hsykfz.cn",
+   "connect": "admin-sh-a.hsykfz.cn",
+   "started_utc": "2026-12-25T16:00:58.236000Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=admin-sh-a.hsykfz.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "058A0B5CD838D97E2147BA7FF830A088EC36",
+    "notBefore": "Nov 27 14:35:53 2026 GMT",
+    "notAfter": "Feb 25 14:35:52 2027 GMT",
+    "sha256 Fingerprint": "08:55:BD:97:C1:62:72:D4:9C:D8:F3:79:0D:D8:C8:FF:8A:78:49:ED:5D:01:25:99:C3:45:24:72:01:89:C0:81",
+    "san": [
+     "DNS:admin-sh-a.hsykfz.cn"
+    ],
+    "pem_sha256": "c25f166f49e757fe10bdec82679cc3938b4e1470409ff4de455cfaaa261e6bee"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-admin-sh-a-hsykfz.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-admin-sh-a-hsykfz.pem",
+   "chain_pem_path": "3/evidence/tls/backend-admin-sh-a-hsykfz-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-admin-sh-a-hsykfz-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-admin-sh-a-hsykfz-sclient.txt"
+  },
+  {
+   "alias": "backend-back-sh-a-hsykfz",
+   "group": "backend",
+   "sni": "back-sh-a.hsykfz.cn",
+   "connect": "back-sh-a.hsykfz.cn",
+   "started_utc": "2026-12-25T16:00:59.953547Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=back-sh-a.hsykfz.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "06940EEFD58778019A16E62B4D5FB2D290F9",
+    "notBefore": "Nov 27 14:35:32 2026 GMT",
+    "notAfter": "Feb 25 14:35:31 2027 GMT",
+    "sha256 Fingerprint": "56:E9:69:5D:A9:B3:B9:07:1C:99:09:4F:79:DC:97:89:27:59:74:3D:85:E0:EC:0E:53:B0:84:47:E3:64:E3:BB",
+    "san": [
+     "DNS:back-sh-a.hsykfz.cn"
+    ],
+    "pem_sha256": "c364a3ae6b67e05397ce197fbfa4266eab55c9cc5712d23e6c5ef8482a15d28b"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-back-sh-a-hsykfz.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-back-sh-a-hsykfz.pem",
+   "chain_pem_path": "3/evidence/tls/backend-back-sh-a-hsykfz-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-back-sh-a-hsykfz-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-back-sh-a-hsykfz-sclient.txt"
+  },
+  {
+   "alias": "backend-file-sh-a-hsykfz",
+   "group": "backend",
+   "sni": "file-sh-a.hsykfz.cn",
+   "connect": "file-sh-a.hsykfz.cn",
+   "started_utc": "2026-12-25T16:01:01.854621Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=file-sh-a.hsykfz.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR1",
+    "serial": "0608E2D2D095CFBD1FBEC193BD86926EBFA1",
+    "notBefore": "Nov 27 14:36:14 2026 GMT",
+    "notAfter": "Feb 25 14:36:13 2027 GMT",
+    "sha256 Fingerprint": "62:D6:2D:50:2D:85:88:F1:31:6A:93:34:84:5C:68:FA:4A:CA:CE:47:06:FE:6B:97:56:34:EB:6F:55:0C:8C:FB",
+    "san": [
+     "DNS:file-sh-a.hsykfz.cn"
+    ],
+    "pem_sha256": "89ca3c7b5008a88bbeb14d54aa7f53f2765c6dec0b616c3994b5a0e34ab70828"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-file-sh-a-hsykfz.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-file-sh-a-hsykfz.pem",
+   "chain_pem_path": "3/evidence/tls/backend-file-sh-a-hsykfz-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-file-sh-a-hsykfz-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-file-sh-a-hsykfz-sclient.txt"
+  },
+  {
+   "alias": "backend-sgx-hsykfz",
+   "group": "backend",
+   "sni": "sgx.hsykfz.cn",
+   "connect": "sgx.hsykfz.cn",
+   "started_utc": "2026-12-25T16:01:03.686062Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=sgx.hsykfz.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "0662A43AA955C712D611D3D7B414CC6415D9",
+    "notBefore": "Nov 20 05:49:46 2026 GMT",
+    "notAfter": "Feb 18 05:49:45 2027 GMT",
+    "sha256 Fingerprint": "49:6F:C0:37:E5:2B:24:F2:7D:1D:11:73:77:49:CA:97:2A:C7:A3:DA:EE:18:3D:27:88:1D:B2:09:85:79:DB:D3",
+    "san": [
+     "DNS:sgx.hsykfz.cn"
+    ],
+    "pem_sha256": "fd85ec498647561e0255b73ae3e3a607267a57286cf47351ffebfd3c8bd7dd40"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-sgx-hsykfz.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-sgx-hsykfz.pem",
+   "chain_pem_path": "3/evidence/tls/backend-sgx-hsykfz-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-sgx-hsykfz-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-sgx-hsykfz-sclient.txt"
+  },
+  {
+   "alias": "backend-admin-main-shebvb",
+   "group": "backend",
+   "sni": "admin-main.shebvb.cn",
+   "connect": "admin-main.shebvb.cn",
+   "started_utc": "2026-12-25T16:01:06.432471Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=admin-main.shebvb.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "0573839556C11920EFA8E67608C5348C3C96",
+    "notBefore": "Dec 17 20:57:17 2026 GMT",
+    "notAfter": "Mar 17 20:57:16 2027 GMT",
+    "sha256 Fingerprint": "4C:65:E3:53:96:DB:7F:1B:BB:CE:D8:E4:2A:84:1F:C1:4A:F2:E2:4C:2E:9A:CC:05:DD:EA:08:DE:9A:E6:B4:4E",
+    "san": [
+     "DNS:admin-main.shebvb.cn"
+    ],
+    "pem_sha256": "cca787d9ec2122ba8abdb25f8f5c2867ff2811a7a0aacec72f6e9bda090930ba"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-admin-main-shebvb.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-admin-main-shebvb.pem",
+   "chain_pem_path": "3/evidence/tls/backend-admin-main-shebvb-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-admin-main-shebvb-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-admin-main-shebvb-sclient.txt"
+  },
+  {
+   "alias": "backend-back-main-shebvb",
+   "group": "backend",
+   "sni": "back-main.shebvb.cn",
+   "connect": "back-main.shebvb.cn",
+   "started_utc": "2026-12-25T16:01:08.602628Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=back-main.shebvb.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR1",
+    "serial": "06EC5B9E6165252B834C7998189F98734B25",
+    "notBefore": "Dec 17 20:56:23 2026 GMT",
+    "notAfter": "Mar 17 20:56:22 2027 GMT",
+    "sha256 Fingerprint": "59:4E:C0:70:97:3D:80:1C:54:28:81:BC:9F:F4:13:74:71:1C:93:5B:53:FE:1B:A2:05:5F:8B:F6:FB:C2:77:4A",
+    "san": [
+     "DNS:back-main.shebvb.cn"
+    ],
+    "pem_sha256": "d57719b1e45ac8ebc1253f47e279f47afb1115f3b6b784f0c1fa51fa550f1c2c"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-back-main-shebvb.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-back-main-shebvb.pem",
+   "chain_pem_path": "3/evidence/tls/backend-back-main-shebvb-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-back-main-shebvb-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-back-main-shebvb-sclient.txt"
+  },
+  {
+   "alias": "backend-admin-sh-a-shebvb",
+   "group": "backend",
+   "sni": "admin-sh-a.shebvb.cn",
+   "connect": "admin-sh-a.shebvb.cn",
+   "started_utc": "2026-12-25T16:01:10.312339Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=admin-sh-a.shebvb.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "05AA84D68886E463F752DD3B5BE62AD1D595",
+    "notBefore": "Dec 17 21:22:44 2026 GMT",
+    "notAfter": "Mar 17 21:22:43 2027 GMT",
+    "sha256 Fingerprint": "12:AC:83:4D:6A:BC:31:74:08:BF:7E:A7:C8:68:CF:93:F2:B5:84:6B:7B:1B:BF:83:26:2A:2C:BA:06:67:AA:67",
+    "san": [
+     "DNS:admin-sh-a.shebvb.cn"
+    ],
+    "pem_sha256": "09c131c80f7ae34a69ce1d4f610cc405b900ce315ad93ea9553e18767ff660df"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-admin-sh-a-shebvb.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-admin-sh-a-shebvb.pem",
+   "chain_pem_path": "3/evidence/tls/backend-admin-sh-a-shebvb-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-admin-sh-a-shebvb-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-admin-sh-a-shebvb-sclient.txt"
+  },
+  {
+   "alias": "backend-back-sh-a-shebvb",
+   "group": "backend",
+   "sni": "back-sh-a.shebvb.cn",
+   "connect": "back-sh-a.shebvb.cn",
+   "started_utc": "2026-12-25T16:01:12.477173Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=back-sh-a.shebvb.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR1",
+    "serial": "069BCB5E031EA377608D0C73897442D38C22",
+    "notBefore": "Dec 17 21:21:51 2026 GMT",
+    "notAfter": "Mar 17 21:21:50 2027 GMT",
+    "sha256 Fingerprint": "3C:BE:5C:1B:E4:B0:C6:AF:45:95:E9:F8:57:24:F4:E8:CE:5F:ED:5C:42:FA:87:81:11:10:1E:31:E1:E8:94:54",
+    "san": [
+     "DNS:back-sh-a.shebvb.cn"
+    ],
+    "pem_sha256": "b1961a6c2d241a87d61a8876f84c4cc2802d71e8f7507ebba1b9a9583dd74f9c"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-back-sh-a-shebvb.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-back-sh-a-shebvb.pem",
+   "chain_pem_path": "3/evidence/tls/backend-back-sh-a-shebvb-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-back-sh-a-shebvb-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-back-sh-a-shebvb-sclient.txt"
+  },
+  {
+   "alias": "backend-file-sh-a-shebvb",
+   "group": "backend",
+   "sni": "file-sh-a.shebvb.cn",
+   "connect": "file-sh-a.shebvb.cn",
+   "started_utc": "2026-12-25T16:01:14.694420Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=file-sh-a.shebvb.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "054342D3BAC7CDBF6C67524DD8B324EF8604",
+    "notBefore": "Dec 17 21:23:34 2026 GMT",
+    "notAfter": "Mar 17 21:23:33 2027 GMT",
+    "sha256 Fingerprint": "0F:23:F0:F8:35:28:1A:6B:F7:48:F6:C9:22:8E:01:6E:38:0D:38:C7:9F:7D:1A:F7:EF:33:41:E9:41:03:7E:24",
+    "san": [
+     "DNS:file-sh-a.shebvb.cn"
+    ],
+    "pem_sha256": "ebbb2b5ac7b5c57cf90b3c77a1cb1b6b0aaeefdf48bfa743f6a515882aec9e4b"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-file-sh-a-shebvb.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-file-sh-a-shebvb.pem",
+   "chain_pem_path": "3/evidence/tls/backend-file-sh-a-shebvb-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-file-sh-a-shebvb-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-file-sh-a-shebvb-sclient.txt"
+  },
+  {
+   "alias": "backend-sqcdn-wewrt",
+   "group": "backend",
+   "sni": "sqcdn.wewrt.top",
+   "connect": "sqcdn.wewrt.top",
+   "started_utc": "2026-12-25T16:01:17.392196Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 4,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=*.wewrt.top",
+    "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+    "serial": "05C6E34FCE170AA159B433E57B11476EDC15",
+    "notBefore": "Dec 13 09:22:50 2026 GMT",
+    "notAfter": "Mar 13 09:22:49 2027 GMT",
+    "sha256 Fingerprint": "2B:7F:01:BC:75:AB:9D:FC:F2:2C:05:97:21:54:E3:4F:D1:7A:BF:F3:85:A5:38:3B:C9:0D:42:D6:CD:AB:5B:EE",
+    "san": [
+     "DNS:*.wewrt.top",
+     "DNS:wewrt.top"
+    ],
+    "pem_sha256": "cf8fe34e3c54a7c5f3c2b512bba9fa46eae48a8724a97970f419f7858b3d1135"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-sqcdn-wewrt.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "http/1.1",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-sqcdn-wewrt.pem",
+   "chain_pem_path": "3/evidence/tls/backend-sqcdn-wewrt-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-sqcdn-wewrt-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-sqcdn-wewrt-sclient.txt"
+  },
+  {
+   "alias": "backend-ip-119.13.90.233-default",
+   "group": "backend",
+   "sni": null,
+   "connect": "119.13.90.233",
+   "started_utc": "2026-12-25T16:01:19.398235Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=admin-main.hsykfz.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR1",
+    "serial": "058AA423868F78BF02401DF58A5DD305EFFE",
+    "notBefore": "Nov 27 14:20:43 2026 GMT",
+    "notAfter": "Feb 25 14:20:42 2027 GMT",
+    "sha256 Fingerprint": "A0:72:6B:FB:4E:A7:AA:D7:45:94:6A:0D:A1:2B:3A:D8:34:1C:EF:42:D1:21:96:D8:93:3B:BD:2E:FF:D6:A7:03",
+    "san": [
+     "DNS:admin-main.hsykfz.cn"
+    ],
+    "pem_sha256": "cdb9cc8dd58d1eb0b9228587664b5d1de4cd4013971d1cdf4ebc621ffec37cd7"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-ip-119.13.90.233-default.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-ip-119.13.90.233-default.pem",
+   "chain_pem_path": "3/evidence/tls/backend-ip-119.13.90.233-default-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-ip-119.13.90.233-default-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-ip-119.13.90.233-default-sclient.txt"
+  },
+  {
+   "alias": "backend-ip-94.74.105.12-default",
+   "group": "backend",
+   "sni": null,
+   "connect": "94.74.105.12",
+   "started_utc": "2026-12-25T16:01:21.743249Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=admin-sh-a.hsykfz.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "058A0B5CD838D97E2147BA7FF830A088EC36",
+    "notBefore": "Nov 27 14:35:53 2026 GMT",
+    "notAfter": "Feb 25 14:35:52 2027 GMT",
+    "sha256 Fingerprint": "08:55:BD:97:C1:62:72:D4:9C:D8:F3:79:0D:D8:C8:FF:8A:78:49:ED:5D:01:25:99:C3:45:24:72:01:89:C0:81",
+    "san": [
+     "DNS:admin-sh-a.hsykfz.cn"
+    ],
+    "pem_sha256": "c25f166f49e757fe10bdec82679cc3938b4e1470409ff4de455cfaaa261e6bee"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-ip-94.74.105.12-default.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-ip-94.74.105.12-default.pem",
+   "chain_pem_path": "3/evidence/tls/backend-ip-94.74.105.12-default-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-ip-94.74.105.12-default-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-ip-94.74.105.12-default-sclient.txt"
+  },
+  {
+   "alias": "backend-ip-119.13.125.119-default",
+   "group": "backend",
+   "sni": null,
+   "connect": "119.13.125.119",
+   "started_utc": "2026-12-25T16:01:23.517680Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=admin-main.shebvb.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "0573839556C11920EFA8E67608C5348C3C96",
+    "notBefore": "Dec 17 20:57:17 2026 GMT",
+    "notAfter": "Mar 17 20:57:16 2027 GMT",
+    "sha256 Fingerprint": "4C:65:E3:53:96:DB:7F:1B:BB:CE:D8:E4:2A:84:1F:C1:4A:F2:E2:4C:2E:9A:CC:05:DD:EA:08:DE:9A:E6:B4:4E",
+    "san": [
+     "DNS:admin-main.shebvb.cn"
+    ],
+    "pem_sha256": "cca787d9ec2122ba8abdb25f8f5c2867ff2811a7a0aacec72f6e9bda090930ba"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-ip-119.13.125.119-default.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-ip-119.13.125.119-default.pem",
+   "chain_pem_path": "3/evidence/tls/backend-ip-119.13.125.119-default-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-ip-119.13.125.119-default-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-ip-119.13.125.119-default-sclient.txt"
+  },
+  {
+   "alias": "backend-ip-94.74.125.84-default",
+   "group": "backend",
+   "sni": null,
+   "connect": "94.74.125.84",
+   "started_utc": "2026-12-25T16:01:24.898532Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=admin-sh-a.shebvb.cn",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "05AA84D68886E463F752DD3B5BE62AD1D595",
+    "notBefore": "Dec 17 21:22:44 2026 GMT",
+    "notAfter": "Mar 17 21:22:43 2027 GMT",
+    "sha256 Fingerprint": "12:AC:83:4D:6A:BC:31:74:08:BF:7E:A7:C8:68:CF:93:F2:B5:84:6B:7B:1B:BF:83:26:2A:2C:BA:06:67:AA:67",
+    "san": [
+     "DNS:admin-sh-a.shebvb.cn"
+    ],
+    "pem_sha256": "09c131c80f7ae34a69ce1d4f610cc405b900ce315ad93ea9553e18767ff660df"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-ip-94.74.125.84-default.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-ip-94.74.125.84-default.pem",
+   "chain_pem_path": "3/evidence/tls/backend-ip-94.74.125.84-default-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-ip-94.74.125.84-default-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-ip-94.74.125.84-default-sclient.txt"
+  },
+  {
+   "alias": "backend-ip-18.162.152.59-default",
+   "group": "backend",
+   "sni": null,
+   "connect": "18.162.152.59",
+   "started_utc": "2026-12-25T16:01:26.721865Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=jianxiangxianmanage.com",
+    "issuer": "C=US, O=Let's Encrypt, CN=YR2",
+    "serial": "06D7788A04B741765F3F63B3F2C00B6979D1",
+    "notBefore": "Dec 18 17:44:03 2026 GMT",
+    "notAfter": "Mar 18 17:44:02 2027 GMT",
+    "sha256 Fingerprint": "22:87:A8:9E:7A:B1:E3:F4:92:0F:4D:11:8D:70:40:60:F8:3A:1C:19:B2:38:E6:0C:B0:17:F9:5E:C2:44:41:77",
+    "san": [
+     "DNS:jianxiangxianmanage.com",
+     "DNS:www.jianxiangxianmanage.com"
+    ],
+    "pem_sha256": "945892929180c9800cede52628e531b816f2b43c8ec0f251f42020452183e76f"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/backend-ip-18.162.152.59-default.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/backend-ip-18.162.152.59-default.pem",
+   "chain_pem_path": "3/evidence/tls/backend-ip-18.162.152.59-default-chain.pem",
+   "x509_text_path": "3/evidence/tls/backend-ip-18.162.152.59-default-x509.txt",
+   "transcript_path": "3/evidence/tls/backend-ip-18.162.152.59-default-sclient.txt"
+  },
+  {
+   "alias": "legacy-hsylc888",
+   "group": "legacy",
+   "sni": "hsylc888.com",
+   "connect": "hsylc888.com",
+   "started_utc": "2026-12-25T16:01:28.616260Z",
+   "openssl_rc": 1,
+   "cert_count_in_chain": 0,
+   "dns_or_connect_error": "4007079B687F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:Name or service not known | connect:errno=22",
+   "leaf": null,
+   "verify": null,
+   "handshake": {},
+   "transcript_path": "3/evidence/tls/legacy-hsylc888-sclient.txt"
+  },
+  {
+   "alias": "legacy-c2-hsylc888",
+   "group": "legacy",
+   "sni": "c2.hsylc888.com",
+   "connect": "c2.hsylc888.com",
+   "started_utc": "2026-12-25T16:01:29.784116Z",
+   "openssl_rc": 1,
+   "cert_count_in_chain": 0,
+   "dns_or_connect_error": "403747878E7F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:Name or service not known | connect:errno=22",
+   "leaf": null,
+   "verify": null,
+   "handshake": {},
+   "transcript_path": "3/evidence/tls/legacy-c2-hsylc888-sclient.txt"
+  },
+  {
+   "alias": "legacy-admin-hsylc888",
+   "group": "legacy",
+   "sni": "admin.hsylc888.com",
+   "connect": "admin.hsylc888.com",
+   "started_utc": "2026-12-25T16:01:31.013377Z",
+   "openssl_rc": 1,
+   "cert_count_in_chain": 0,
+   "dns_or_connect_error": "40E78939CA7F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:Name or service not known | connect:errno=22",
+   "leaf": null,
+   "verify": null,
+   "handshake": {},
+   "transcript_path": "3/evidence/tls/legacy-admin-hsylc888-sclient.txt"
+  },
+  {
+   "alias": "legacy-www-hsylc888",
+   "group": "legacy",
+   "sni": "www.hsylc888.com",
+   "connect": "www.hsylc888.com",
+   "started_utc": "2026-12-25T16:01:31.960762Z",
+   "openssl_rc": 1,
+   "cert_count_in_chain": 0,
+   "dns_or_connect_error": "40778E4F0F7F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:Name or service not known | connect:errno=22",
+   "leaf": null,
+   "verify": null,
+   "handshake": {},
+   "transcript_path": "3/evidence/tls/legacy-www-hsylc888-sclient.txt"
+  },
+  {
+   "alias": "legacy-sddfgth",
+   "group": "legacy",
+   "sni": "sddfgth.top",
+   "connect": "sddfgth.top",
+   "started_utc": "2026-12-25T16:01:32.968209Z",
+   "openssl_rc": "timeout",
+   "cert_count_in_chain": 0,
+   "dns_or_connect_error": "",
+   "leaf": null,
+   "verify": null,
+   "handshake": {},
+   "transcript_path": "3/evidence/tls/legacy-sddfgth-sclient.txt"
+  },
+  {
+   "alias": "legacy-xzt-sddfgth",
+   "group": "legacy",
+   "sni": "xzt.sddfgth.top",
+   "connect": "xzt.sddfgth.top",
+   "started_utc": "2026-12-25T16:01:48.013325Z",
+   "openssl_rc": "timeout",
+   "cert_count_in_chain": 0,
+   "dns_or_connect_error": "",
+   "leaf": null,
+   "verify": null,
+   "handshake": {},
+   "transcript_path": "3/evidence/tls/legacy-xzt-sddfgth-sclient.txt"
+  },
+  {
+   "alias": "legacy-baoz3",
+   "group": "legacy",
+   "sni": "baoz3.top",
+   "connect": "baoz3.top",
+   "started_utc": "2026-12-25T16:02:02.884217Z",
+   "openssl_rc": 1,
+   "cert_count_in_chain": 0,
+   "dns_or_connect_error": "4007907AB27F0000:error:10080002:BIO routines:BIO_lookup_ex:system lib:../crypto/bio/bio_addr.c:772:Name or service not known | connect:errno=22",
+   "leaf": null,
+   "verify": null,
+   "handshake": {},
+   "transcript_path": "3/evidence/tls/legacy-baoz3-sclient.txt"
+  },
+  {
+   "alias": "legacy-dkj84",
+   "group": "legacy",
+   "sni": "dkj84dkfgljf74.vip",
+   "connect": "dkj84dkfgljf74.vip",
+   "started_utc": "2026-12-25T16:02:04.473469Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=dkj84dkfgljf74.vip",
+    "issuer": "C=CN, O=TrustAsia Technologies, Inc., CN=LiteSSL RSA CA 2025",
+    "serial": "34BED047AFD0C4FCBB74526DF7ADFD5CDD5E7276",
+    "notBefore": "Dec 11 08:00:00 2026 GMT",
+    "notAfter": "Mar 10 10:59:59 2027 GMT",
+    "sha256 Fingerprint": "36:BC:09:29:5D:78:D0:D7:61:39:BE:E3:B1:78:F6:15:8C:FC:8B:BD:5C:69:00:09:56:17:00:B0:61:EE:5D:63",
+    "san": [
+     "DNS:dkj84dkfgljf74.vip",
+     "DNS:baidydk95599.dkj84dkfgljf74.vip",
+     "DNS:jbysopy4tvikh.vip",
+     "DNS:ikfndbhtudhrh.vip",
+     "DNS:fjdorb477k4vsn.vip",
+     "DNS:dfjunf4y6.jbysopy4tvikh.vip",
+     "DNS:fdudkr4j.ikfndbhtudhrh.vip",
+     "DNS:bdsur75.dkj84dkfgljf74.vip",
+     "DNS:dkjhf9i4.itys50ldh68e5795gjk8465d.web.id",
+     "DNS:dfkhg877.priuvm84hdhbg30hdfg.vip",
+     "DNS:baidu.itys50ldh68e5795gjk8465d.eu.cc",
+     "DNS:847fjhkd.fguir749fvjh355cljcgj.shop",
+     "DNS:jfhfnvmd.xdkf74ry9757dfgjl085.xyz",
+     "DNS:www.xdkf74ry9757dfgjl085.xyz",
+     "DNS:www.fguir749fvjh355cljcgj.shop",
+     "DNS:fguir749fvjh355cljcgj.shop",
+     "DNS:www.priuvm84hdhbg30hdfg.vip",
+     "DNS:priuvm84hdhbg30hdfg.vip",
+     "DNS:www.itys50ldh68e5795gjk8465d.web.id",
+     "DNS:itys50ldh68e5795gjk8465d.web.id",
+     "DNS:www.itys50ldh68e5795gjk8465d.eu.cc",
+     "DNS:itys50ldh68e5795gjk8465d.eu.cc",
+     "DNS:xdkf74ry9757dfgjl085.xyz",
+     "DNS:djvkdfmnf.fjdorb477k4vsn.vip",
+     "DNS:dagguawifi.fguir749fvjh355cljcgj.shop",
+     "DNS:nongye-ai.com",
+     "DNS:gongshang-ai.com",
+     "DNS:jianshe-ai.com",
+     "DNS:zhongguo-ai.com",
+     "DNS:nongchun-ai.com",
+     "DNS:fvskhfb37nd.nongye-ai.com",
+     "DNS:longyongfy.gongshang-ai.com",
+     "DNS:7fjdvs.jianshe-ai.com",
+     "DNS:hfu4hcv.zhongguo-ai.com",
+     "DNS:84hflds.nongchun-ai.com",
+     "DNS:www.nongye-ai.com",
+     "DNS:www.gongshang-ai.com",
+     "DNS:www.jianshe-ai.com",
+     "DNS:www.zhongguo-ai.com",
+     "DNS:www.nongchun-ai.com",
+     "DNS:dafa-ai.com",
+     "DNS:yinqian-ai.com",
+     "DNS:libai-ai.com",
+     "DNS:guangdong-ai.com",
+     "DNS:dasu-ai.com",
+     "DNS:www.dafa-ai.com",
+     "DNS:www.yinqian-ai.com",
+     "DNS:www.libai-ai.com",
+     "DNS:www.guangdong-ai.com",
+     "DNS:www.dasu-ai.com"
+    ],
+    "pem_sha256": "5b9dd67f290bd55a12da4037f9c4aa413eead7181fdbe0a46aa29719d544e119"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-dkj84.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "http/1.1",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/legacy-dkj84.pem",
+   "chain_pem_path": "3/evidence/tls/legacy-dkj84-chain.pem",
+   "x509_text_path": "3/evidence/tls/legacy-dkj84-x509.txt",
+   "transcript_path": "3/evidence/tls/legacy-dkj84-sclient.txt"
+  },
+  {
+   "alias": "legacy-99vv89",
+   "group": "legacy",
+   "sni": "99vv89.com",
+   "connect": "99vv89.com",
+   "started_utc": "2026-12-25T16:02:06.625512Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 4,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=99vv89.com",
+    "issuer": "C=US, O=Let's Encrypt, CN=YE1",
+    "serial": "055A20E597E033E84C8A38105253BD9CC5CC",
+    "notBefore": "Nov 28 15:23:39 2026 GMT",
+    "notAfter": "Feb 26 15:23:38 2027 GMT",
+    "sha256 Fingerprint": "45:BE:33:59:5F:8C:DF:01:AF:43:94:7D:96:87:4B:EA:A1:FB:2E:24:42:0D:08:C3:9E:4B:F6:D9:46:49:3F:83",
+    "san": [
+     "DNS:99vv89.com",
+     "DNS:www.99vv89.com"
+    ],
+    "pem_sha256": "c8b848c81525f6531dc9953ea2a16dce1bc1b56e377765d7de52ce08567b5a53"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-99vv89.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/legacy-99vv89.pem",
+   "chain_pem_path": "3/evidence/tls/legacy-99vv89-chain.pem",
+   "x509_text_path": "3/evidence/tls/legacy-99vv89-x509.txt",
+   "transcript_path": "3/evidence/tls/legacy-99vv89-sclient.txt"
+  },
+  {
+   "alias": "legacy-99re",
+   "group": "legacy",
+   "sni": "99re.me",
+   "connect": "99re.me",
+   "started_utc": "2026-12-25T16:02:08.555512Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 4,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=99re.me",
+    "issuer": "C=US, O=Let's Encrypt, CN=YE2",
+    "serial": "0652966E68EE8A98DF8BF407BF5D9016FE37",
+    "notBefore": "Nov  7 15:22:24 2026 GMT",
+    "notAfter": "Feb  5 15:22:23 2027 GMT",
+    "sha256 Fingerprint": "DE:EE:FA:9F:A5:57:75:18:03:37:33:55:DB:33:75:BF:6C:0D:FD:59:97:F9:16:C1:E5:B9:88:3D:44:19:B6:E5",
+    "san": [
+     "DNS:99re.me",
+     "DNS:www.99re.me"
+    ],
+    "pem_sha256": "d736b347a9fa5a4cb49c43bbe54ec43121cbd7c7688651dfbf8ca23f2bb7fc09"
+   },
+   "verify": {
+    "command_rc": 0,
+    "output": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-99re.pem: OK"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "0 (ok)"
+   },
+   "leaf_pem_path": "3/evidence/tls/legacy-99re.pem",
+   "chain_pem_path": "3/evidence/tls/legacy-99re-chain.pem",
+   "x509_text_path": "3/evidence/tls/legacy-99re-x509.txt",
+   "transcript_path": "3/evidence/tls/legacy-99re-sclient.txt"
+  },
+  {
+   "alias": "legacy-ip-156.225.81.133-default",
+   "group": "legacy",
+   "sni": null,
+   "connect": "156.225.81.133",
+   "started_utc": "2026-12-25T16:02:10.782624Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 1,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "CN=default",
+    "issuer": "CN=default",
+    "serial": "7927F2012859A1DB2D496C9470D58B689BE104D9",
+    "notBefore": "Sep 23 06:19:05 2026 GMT",
+    "notAfter": "Sep 20 06:19:05 2036 GMT",
+    "sha256 Fingerprint": "19:40:F8:A6:82:E0:7A:E8:92:8D:FE:10:A9:CB:19:76:8A:1C:FE:2B:67:E0:5A:1E:BB:98:7C:55:07:60:8D:F1",
+    "pem_sha256": "935c7f5acc90cf455dc62d5f8bf115df3867423a0663fbe52baabf086a59ca7d"
+   },
+   "verify": {
+    "command_rc": 2,
+    "output": "CN=default\nerror 18 at 0 depth lookup: self-signed certificate\nerror /home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-ip-156.225.81.133-default.pem: verification failed"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "http/1.1",
+    "verify_return_code": "18 (self-signed certificate)"
+   },
+   "leaf_pem_path": "3/evidence/tls/legacy-ip-156.225.81.133-default.pem",
+   "chain_pem_path": "3/evidence/tls/legacy-ip-156.225.81.133-default-chain.pem",
+   "x509_text_path": "3/evidence/tls/legacy-ip-156.225.81.133-default-x509.txt",
+   "transcript_path": "3/evidence/tls/legacy-ip-156.225.81.133-default-sclient.txt"
+  },
+  {
+   "alias": "legacy-ip-64.32.9.195-default",
+   "group": "legacy",
+   "sni": null,
+   "connect": "64.32.9.195",
+   "started_utc": "2026-12-25T16:02:12.895025Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 1,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain",
+    "issuer": "C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain",
+    "serial": "69BC4E4FABD584C9692A74FC105FA6CA0344CF1B",
+    "notBefore": "Nov 24 08:29:21 2024 GMT",
+    "notAfter": "Nov 24 08:29:21 2025 GMT",
+    "sha256 Fingerprint": "76:0F:3D:2C:15:F5:A9:F0:DC:AB:E0:33:6F:E0:A4:FB:71:4A:63:CB:A0:97:7B:A0:41:B9:34:8B:D8:3C:1A:63",
+    "pem_sha256": "1f95d635f58355a9348577be843a726e23c462c236a362ead3b041f22d2f3df0"
+   },
+   "verify": {
+    "command_rc": 2,
+    "output": "C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain\nerror 18 at 0 depth lookup: self-signed certificate\nC=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain\nerror 10 at 0 depth lookup: certificate has expired\nerror /home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-ip-64.32.9.195-default.pem: verification failed"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "10 (certificate has expired)"
+   },
+   "leaf_pem_path": "3/evidence/tls/legacy-ip-64.32.9.195-default.pem",
+   "chain_pem_path": "3/evidence/tls/legacy-ip-64.32.9.195-default-chain.pem",
+   "x509_text_path": "3/evidence/tls/legacy-ip-64.32.9.195-default-x509.txt",
+   "transcript_path": "3/evidence/tls/legacy-ip-64.32.9.195-default-sclient.txt"
+  },
+  {
+   "alias": "legacy-ip-170.178.180.235-default",
+   "group": "legacy",
+   "sni": null,
+   "connect": "170.178.180.235",
+   "started_utc": "2026-12-25T16:02:15.169779Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 1,
+   "dns_or_connect_error": null,
+   "leaf": {
+    "subject": "C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain",
+    "issuer": "C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain",
+    "serial": "69BC4E4FABD584C9692A74FC105FA6CA0344CF1B",
+    "notBefore": "Nov 24 08:29:21 2024 GMT",
+    "notAfter": "Nov 24 08:29:21 2025 GMT",
+    "sha256 Fingerprint": "76:0F:3D:2C:15:F5:A9:F0:DC:AB:E0:33:6F:E0:A4:FB:71:4A:63:CB:A0:97:7B:A0:41:B9:34:8B:D8:3C:1A:63",
+    "pem_sha256": "1f95d635f58355a9348577be843a726e23c462c236a362ead3b041f22d2f3df0"
+   },
+   "verify": {
+    "command_rc": 2,
+    "output": "C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain\nerror 18 at 0 depth lookup: self-signed certificate\nC=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain\nerror 10 at 0 depth lookup: certificate has expired\nerror /home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-ip-170.178.180.235-default.pem: verification failed"
+   },
+   "handshake": {
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "verify_return_code": "10 (certificate has expired)"
+   },
+   "leaf_pem_path": "3/evidence/tls/legacy-ip-170.178.180.235-default.pem",
+   "chain_pem_path": "3/evidence/tls/legacy-ip-170.178.180.235-default-chain.pem",
+   "x509_text_path": "3/evidence/tls/legacy-ip-170.178.180.235-default-x509.txt",
+   "transcript_path": "3/evidence/tls/legacy-ip-170.178.180.235-default-sclient.txt"
+  }
+ ],
+ "collected_end_utc": "2026-12-25T16:02:16.217173Z",
+ "beian_followup": {
+  "collected_start_utc": "2026-12-25T16:03:08.623367Z",
+  "results": [
+   {
+    "alias": "legacy-beian-ajhsftee",
+    "sni": "beian.ajhsftee.top",
+    "connect": "beian.ajhsftee.top",
+    "started_utc": "2026-12-25T16:03:04.882381Z",
+    "openssl_rc": 0,
+    "cert_count_in_chain": 3,
+    "x509_summary": "subject=CN=beian.ajhsftee.top\nissuer=C=US, O=Let's Encrypt, CN=YR1\nserial=0524136AEE19CA24A4094CFA6A7C94C35A4E\nnotBefore=Dec  6 23:29:48 2026 GMT\nnotAfter=Mar  6 23:29:47 2027 GMT\nsha256 Fingerprint=90:55:EE:76:87:3E:68:C0:1F:D7:FB:9E:11:64:10:7A:FE:AD:F3:DA:79:B5:AB:79:8B:D5:E4:A7:C7:86:86:19\nX509v3 Subject Alternative Name: \n    DNS:beian.ajhsftee.top\n",
+    "leaf_pem_path": "3/evidence/tls/legacy-beian-ajhsftee.pem",
+    "verify": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-beian-ajhsftee.pem: OK"
+   },
+   {
+    "alias": "legacy-ip-95.40.1.80-default",
+    "sni": null,
+    "connect": "95.40.1.80",
+    "started_utc": "2026-12-25T16:03:06.477626Z",
+    "openssl_rc": 0,
+    "cert_count_in_chain": 3,
+    "x509_summary": "subject=CN=beian.ajhsftee.top\nissuer=C=US, O=Let's Encrypt, CN=YR1\nserial=0524136AEE19CA24A4094CFA6A7C94C35A4E\nnotBefore=Dec  6 23:29:48 2026 GMT\nnotAfter=Mar  6 23:29:47 2027 GMT\nsha256 Fingerprint=90:55:EE:76:87:3E:68:C0:1F:D7:FB:9E:11:64:10:7A:FE:AD:F3:DA:79:B5:AB:79:8B:D5:E4:A7:C7:86:86:19\nX509v3 Subject Alternative Name: \n    DNS:beian.ajhsftee.top\n",
+    "leaf_pem_path": "3/evidence/tls/legacy-ip-95.40.1.80-default.pem",
+    "verify": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-ip-95.40.1.80-default.pem: OK"
+   },
+   {
+    "alias": "legacy-ip-95.40.1.80-sni-beian",
+    "sni": "beian.ajhsftee.top",
+    "connect": "95.40.1.80",
+    "started_utc": "2026-12-25T16:03:07.995133Z",
+    "openssl_rc": 0,
+    "cert_count_in_chain": 3,
+    "x509_summary": "subject=CN=beian.ajhsftee.top\nissuer=C=US, O=Let's Encrypt, CN=YR1\nserial=0524136AEE19CA24A4094CFA6A7C94C35A4E\nnotBefore=Dec  6 23:29:48 2026 GMT\nnotAfter=Mar  6 23:29:47 2027 GMT\nsha256 Fingerprint=90:55:EE:76:87:3E:68:C0:1F:D7:FB:9E:11:64:10:7A:FE:AD:F3:DA:79:B5:AB:79:8B:D5:E4:A7:C7:86:86:19\nX509v3 Subject Alternative Name: \n    DNS:beian.ajhsftee.top\n",
+    "leaf_pem_path": "3/evidence/tls/legacy-ip-95.40.1.80-sni-beian.pem",
+    "verify": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-ip-95.40.1.80-sni-beian.pem: OK"
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+[
+	{
+		"id": "18109936974",
+		"tbs_sha256": "b95757d338bb347dac0cb076650575f6a5d3feae40bd4b547fa181d47982b4f5",
+		"cert_sha256": "ec7a29e6fdafe944555c84ebc001f4b891d6441c4d33750ec0fcd38347bc5dfb",
+		"dns_names": [
+			"admin.hsylc888.com",
+			"c2.hsylc888.com",
+			"hsylc888.com",
+			"www.hsylc888.com"
+		],
+		"pubkey_sha256": "deb06a49df0e2d6a960061557fd8700b001e592965ca93ad838039dbe8f51960",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-11-01T13:43:31Z",
+		"not_after": "2027-01-30T13:43:30Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

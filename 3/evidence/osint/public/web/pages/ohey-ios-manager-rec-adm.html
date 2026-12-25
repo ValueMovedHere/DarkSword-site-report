@@ -1,0 +1,459 @@
+<!DOCTYPE html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fdf8ed"><title>IOS-Manager and REC ADM: consoles draining hacked iPhones | Ohey</title><meta name="description" content="Two iPhone exploit consoles behind Coruna and DarkSword: IOS-Manager drains wallets across 27 live endpoints, and REC ADM is the console for the weifile kit."><meta name="robots" content="index, follow, max-image-preview:large"><link rel="canonical" href="https://ohey.ca/research/ios-manager-rec-adm-coruna-darksword-consoles/"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/assets/ohey-signal-192.png"><link rel="icon" type="image/svg+xml" sizes="any" href="/assets/ohey-signal.svg"><link rel="alternate" type="application/rss+xml" title="Ohey research" href="/research/rss.xml"><link rel="alternate" type="application/rss+xml" title="Ohey web threats" href="/threats/rss.xml"><link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin><meta property="og:type" content="article"><meta property="article:published_time" content="2026-12-02"><meta property="article:modified_time" content="2026-12-02"><meta property="og:site_name" content="Ohey"><meta property="og:locale" content="en_CA"><meta property="og:title" content="IOS-Manager and REC ADM: consoles draining hacked iPhones | Ohey"><meta property="og:description" content="Two iPhone exploit consoles behind Coruna and DarkSword: IOS-Manager drains wallets across 27 live endpoints, and REC ADM is the console for the weifile kit."><meta property="og:url" content="https://ohey.ca/research/ios-manager-rec-adm-coruna-darksword-consoles/"><meta property="og:image" content="https://ohey.ca/research/ios-manager-rec-adm-coruna-darksword-consoles/social.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A purple paper browser window feeds two soft lavender tubes into two purple paper consoles on warm cream paper. The front console has three lavender toggle switches and an amber chute pouring paper coins into a main tray and two smaller side trays beside passing paper smartphones. Behind it, the second console sends a paper smartphone down split purple and lavender tracks toward a dark plum command box with three amber lights."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="IOS-Manager and REC ADM: consoles draining hacked iPhones | Ohey"><meta name="twitter:description" content="Two iPhone exploit consoles behind Coruna and DarkSword: IOS-Manager drains wallets across 27 live endpoints, and REC ADM is the console for the weifile kit."><meta name="twitter:image" content="https://ohey.ca/research/ios-manager-rec-adm-coruna-darksword-consoles/social.jpg"><meta name="twitter:image:alt" content="A purple paper browser window feeds two soft lavender tubes into two purple paper consoles on warm cream paper. The front console has three lavender toggle switches and an amber chute pouring paper coins into a main tray and two smaller side trays beside passing paper smartphones. Behind it, the second console sends a paper smartphone down split purple and lavender tracks toward a dark plum command box with three amber lights."><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://ohey.ca/#organization","name":"Ohey","url":"https://ohey.ca/","description":"Evidence-backed web threat intelligence feeds, firewall blocklists, exact-name DNS RPZ, live honeypot telemetry, API and analyst portal.","logo":{"@type":"ImageObject","url":"https://ohey.ca/assets/ohey-signal-192.png","width":192,"height":192},"email":"hey@ohey.ca","founder":{"@type":"Person","@id":"https://ohey.ca/research/authors/kirk/#person","name":"Matt Kirkland","url":"https://ohey.ca/research/authors/kirk/"},"contactPoint":[{"@type":"ContactPoint","contactType":"Customer support","email":"hey@ohey.ca"},{"@type":"ContactPoint","contactType":"Privacy inquiries","email":"privacy@rogueinc.org"}],"parentOrganization":{"@type":"Organization","name":"Rogue Infosec Inc.","url":"https://www.rogueinc.org/","address":{"@type":"PostalAddress","streetAddress":"2967 Dundas St. W. #1644","addressLocality":"Toronto","addressRegion":"ON","postalCode":"M6P 1Z2","addressCountry":"CA"}}},{"@type":"WebSite","@id":"https://ohey.ca/#website","name":"Ohey","url":"https://ohey.ca/","inLanguage":"en-CA","publisher":{"@id":"https://ohey.ca/#organization"},"about":{"@id":"https://ohey.ca/#organization"}},{"@type":"WebPage","@id":"https://ohey.ca/research/ios-manager-rec-adm-coruna-darksword-consoles/#webpage","url":"https://ohey.ca/research/ios-manager-rec-adm-coruna-darksword-consoles/","name":"IOS-Manager and REC ADM: consoles draining hacked iPhones | Ohey","description":"Two iPhone exploit consoles behind Coruna and DarkSword: IOS-Manager drains wallets across 27 live endpoints, and REC ADM is the console for the weifile kit.","inLanguage":"en-CA","isPartOf":{"@id":"https://ohey.ca/#website"},"publisher":{"@id":"https://ohey.ca/#organization"},"breadcrumb":{"@id":"https://ohey.ca/research/ios-manager-rec-adm-coruna-darksword-consoles/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://ohey.ca/research/ios-manager-rec-adm-coruna-darksword-consoles/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://ohey.ca/"},{"@type":"ListItem","position":2,"name":"Research","item":"https://ohey.ca/research/"},{"@type":"ListItem","position":3,"name":"IOS-Manager and REC ADM: consoles draining hacked iPhones","item":"https://ohey.ca/research/ios-manager-rec-adm-coruna-darksword-consoles/"}]}]}</script><!-- A file in <head>, so the page first paints in the chosen theme; the /docs/ CSP allows no inline script. --><script src="/assets/theme.js"></script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","@id":"https://ohey.ca/research/ios-manager-rec-adm-coruna-darksword-consoles/#article","headline":"IOS-Manager and REC ADM: consoles draining hacked iPhones","description":"Two iPhone exploit consoles behind Coruna and DarkSword: IOS-Manager drains wallets across 27 live endpoints, and REC ADM is the console for the weifile kit.","inLanguage":"en-CA","articleSection":"iOS exploit kits","datePublished":"2026-12-02","dateModified":"2026-12-02","author":{"@type":"Person","@id":"https://ohey.ca/research/authors/kirk/#person","name":"Matt Kirkland","url":"https://ohey.ca/research/authors/kirk/"},"publisher":{"@id":"https://ohey.ca/#organization"},"mainEntityOfPage":{"@id":"https://ohey.ca/research/ios-manager-rec-adm-coruna-darksword-consoles/#webpage"},"image":[{"@type":"ImageObject","url":"https://ohey.ca/research/ios-manager-rec-adm-coruna-darksword-consoles/hero.webp","width":1536,"height":1024},{"@type":"ImageObject","url":"https://ohey.ca/research/ios-manager-rec-adm-coruna-darksword-consoles/social.jpg","width":1200,"height":630}]}</script><style>@font-face{font-family:DM Sans;font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/dm-sans-latin-ext.woff2)format("woff2");unicode-range:U+100-2BA,U+2BD-2C5,U+2C7-2CC,U+2CE-2D7,U+2DD-2FF,U+304,U+308,U+329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}@font-face{font-family:DM Sans;font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/dm-sans-latin.woff2)format("woff2");unicode-range:U+??,U+131,U+152-153,U+2BB-2BC,U+2C6,U+2DA,U+2DC,U+304,U+308,U+329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style><link rel="stylesheet" href="/_astro/Layout.jcPVp7mc.css"><link rel="stylesheet" href="/_astro/research.eaAPALJp.css"></head><body><header class="site-header wrap" id="top"><a class="skip-link" href="#main">Skip to content</a> <a class="logo" href="/"><span class="logo-word">ohey.</span> <span class="logo-sub">Threat Intelligence</span><span class="visually-hidden"> home</span></a> <nav aria-label="Main navigation"><details class="nav-dropdown" data-nav-dropdown><summary>Products<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8l5 5 5-5"></path></svg></summary><div class="nav-panel"><a class="nav-panel-overview" href="/products/"><span class="nav-item-title">All products</span><span class="nav-item-desc">Feeds, captured evidence, honeypots and the analyst portal</span></a><a href="/products/blocklists/"><span class="nav-item-title">Blocklists and RPZ</span><span class="nav-item-desc">Hourly firewall blocklists, honeypot exploit IPs and exact-name DNS RPZ</span></a><a href="/products/threat-intelligence/"><span class="nav-item-title">Threat intelligence and API</span><span class="nav-item-desc">Captured scripts, host profiles, verified feed, STIX/TAXII, CVEs and MCP</span></a><a href="/products/scanner/"><span class="nav-item-title">Analyst portal</span><span class="nav-item-desc">Infection walkthroughs, exact-span code viewer, investigations and trackers</span></a><a href="/products/honeypots/"><span class="nav-item-title">Honeypot telemetry</span><span class="nav-item-desc">Live regional exploit sensors, CVE mapping and noise-filtered blocklist IPs</span></a><a class="nav-panel-foot" href="/docs/">API and MCP documentation</a></div></details> <details class="nav-dropdown" data-nav-dropdown><summary class="nav-active">Research<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8l5 5 5-5"></path></svg></summary><div class="nav-panel"><a href="/research/"><span class="nav-item-title">Articles and reports</span><span class="nav-item-desc">Campaign investigations and monthly web threat reports</span></a><a href="/threats/"><span class="nav-item-title">Web threats</span><span class="nav-item-desc">Tracked attack techniques and malware kits</span></a><a href="/threats/clickfix/commands/"><span class="nav-item-title">ClickFix command tracker</span><span class="nav-item-desc">Decoded lure commands from active sites</span></a><a href="/threats/etherhiding/contracts/"><span class="nav-item-title">EtherHiding contract tracker</span><span class="nav-item-desc">Smart contracts and DNS TXT payload pointers</span></a></div></details> <a href="/pricing/">Pricing</a> <a href="/contact/">Contact</a></nav> <div class="header-actions"><a class="header-portal" href="/portal/">Portal</a> <a class="header-cta" href="/trial/?plan=ti">Evaluate Ohey</a> <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to the dark theme"><svg class="theme-moon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 11.5A7 7 0 0 1 8.5 3.5a7 7 0 1 0 8 8z"></path></svg><svg class="theme-sun" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.5"></circle><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.3 4.3l1.5 1.5M14.2 14.2l1.5 1.5M4.3 15.7l1.5-1.5M14.2 5.8l1.5-1.5"></path></svg></button> <details class="menu" data-nav-dropdown><summary>Menu</summary><nav aria-label="Menu"><a class="menu-cta" href="/trial/?plan=ti">Evaluate Ohey</a> <span class="menu-group">Products</span><a href="/products/">All products</a> <a href="/products/blocklists/">Blocklists and RPZ</a> <a href="/products/threat-intelligence/">Threat intelligence and API</a> <a href="/products/scanner/">Analyst portal</a> <a href="/products/honeypots/">Honeypot telemetry</a> <span class="menu-group">Research</span><a href="/research/">Articles and reports</a> <a href="/threats/">Web threats</a> <a href="/threats/clickfix/commands/">ClickFix command tracker</a> <a href="/threats/etherhiding/contracts/">EtherHiding contract tracker</a> <span class="menu-group">More</span><a href="/pricing/">Pricing</a> <a href="/portal/">Portal sign-in</a> <a href="/docs/">API docs</a> <a href="/about/">About Ohey</a> <a href="/contact/">Contact</a></nav></details></div></header><main id="main"><article class="rs-page"><div class="rs-hero rs-hero-art wrap"><div><nav class="rs-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/research/">Research</a><span aria-hidden="true">/</span><a href="/threats/ios-exploits/">iOS exploit kits</a></nav><h1>IOS-Manager and REC ADM: consoles draining hacked iPhones</h1><p class="rs-summary">Two operator consoles sold on source-code markets run behind live Coruna and DarkSword deployments. IOS-Manager pushes Coruna&#39;s PlasmaLoader modules and drains crypto wallets to admin or per-agent addresses across 27 live endpoints. REC ADM is the admin console sold with the weifile.html router kit we tracked across 6,747 sites in November 2026.</p><p class="rs-byline">By <a href="/research/authors/kirk/">Kirk</a>. Published <time datetime="2026-12-02">2 December 2026</time>.</p></div><img src="/research/ios-manager-rec-adm-coruna-darksword-consoles/hero.webp" srcset="/research/ios-manager-rec-adm-coruna-darksword-consoles/hero-768.webp 768w, /research/ios-manager-rec-adm-coruna-darksword-consoles/hero.webp 1536w" sizes="(max-width: 1000px) calc(100vw - 40px), 615px" alt="A purple paper browser window feeds two soft lavender tubes into two purple paper consoles on warm cream paper. The front console has three lavender toggle switches and an amber chute pouring paper coins into a main tray and two smaller side trays beside passing paper smartphones. Behind it, the second console sends a paper smartphone down split purple and lavender tracks toward a dark plum command box with three amber lights." width="1536" height="1024" fetchpriority="high"></div><div class="wrap"><table class="rs-table rs-facts"><tbody><tr><th scope="row">Live IOS-Manager endpoints</th><td>27 endpoints across 25 servers on 2 December 2026 (three builds, four on the agent build)</td></tr><tr><th scope="row">IOS-Manager API</th><td>40 routes under /api/admin/, including PLNetConfig payload push and multi-chain wallet sweeping</td></tr><tr><th scope="row">REC ADM live anchor</th><td>x7v9c2b4n6m8l0k[.]icu and 43.230.168[.]114/adm/login, paired with C2 rvktitgc62zjsq0[.]icu</td></tr><tr><th scope="row">weifile.html C2 spread</th><td>25 live weifile.html builds examined; nine point iOS 18 visitors to rvktitgc62zjsq0[.]icu</td></tr><tr><th scope="row">Shared boxes</th><td>43.242.203[.]109 and 172.93.215[.]43 run IOS-Manager alongside weifile.html</td></tr></tbody></table></div><div class="rs-article-layout wrap"><div class="rs-guide-main"><details class="rs-toc-mobile"><summary>On this page</summary><nav aria-label="On this page"><ul><li><a href="#key-takeaways">Key takeaways</a></li><li><a href="#background">Background</a></li><li><a href="#ios-manager-drives-corunas-plasmaloader-and-sweeps-wallets">IOS-Manager drives Coruna&#39;s PlasmaLoader and sweeps wallets</a></li><li><a href="#rec-adm-runs-the-weifilehtml-router-fleet">REC ADM runs the weifile.html router fleet</a></li><li><a href="#impact">Impact</a></li><li><a href="#indicators-of-compromise-iocs">Indicators of compromise (IOCs)</a></li></ul></nav></details><div class="rs-body"><h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Two operator consoles sold on source-code markets run behind live <a href="/threats/ios-exploits/coruna/">Coruna</a> and <a href="/threats/ios-exploits/darksword/">DarkSword</a> iPhone exploit deployments: <strong>IOS-Manager</strong>, confirmed on 27 live endpoints on 2 December 2026, and <strong>REC ADM</strong>, the admin console sold with the <code>weifile.html</code> router kit matched across 6,747 sites in November.</li>
+<li>IOS-Manager drives Coruna's PlasmaLoader implant, pushing dynamic libraries matched to each phone's installed apps and draining stolen TRON, ETH, BSC and BTC wallets to admin or approved reseller addresses.</li>
+<li>Several IOS-Manager servers sit directly beside Verify exploit gates, debug Coruna builds or "win 1 BTC" crypto survey lures carrying a Meta Pixel, while the base build's source code went on sale on 11 November as "KFC iOS silent system".</li>
+<li>REC ADM pairs a Python and PHP console with photo and note OCR, a 13-command <code>/beacon</code> queue and <code>X.Y.ZZ</code> channel codes; the entry domain pictured in its October listing was still live on 2 December, routing iOS 18 visitors to a DarkSword C2 shared by nine of 25 live <code>weifile.html</code> builds.</li>
+<li>A third console we call <strong>C2C Console</strong> carries REC ADM's menu into a Vue and Element Plus build with 57 API routes, a 16-command task queue and an IPA app builder (<code>/ipa/build</code>) matching REC ADM's "needs app" iOS 26 pitch; 11 hosts are in our feed and 60 appeared in joint tracking since 2 November.</li>
+</ul>
+<p>Acknowledgements: <a href="https://censys.com/blog/darkswords-panel-sprawl/">Censys</a> documented co-hosted DarkSword panels and delivery servers across 27 hosts in July 2026 and an operator's open directory in <a href="https://censys.com/blog/darksword-coruna-open-directory-finding-report/">October 2026</a>. <a href="https://slowmist.medium.com/threat-intelligence-analysis-of-the-darksword-trojan-backend-and-ios-attack-chain-397ecf499fa8">SlowMist</a> documented the rename from <code>IOS-Manager</code> to <code>DK</code>, its UmiJS / Ant Design Pro generation on <code>ad[.]playios[.]net</code>, and the unified Coruna/DarkSword entry paths on 19 October 2026. <a href="https://x.com/GoPlusSecurity/article/2114016661863014650">GoPlus Security</a> surveyed the panel clusters on 24 October 2026, <a href="https://netaskari.substack.com/p/ghostwave-the-rising-commodification">NetAskari</a> reported the <code>coruna-lab-v1</code> panel in July 2026, and <a href="https://cn-sec.com/archives/5624543.html">XingyuSec</a> analyzed four leaked panels including Caishen's TRON sweeping on 29 November 2026. <a href="https://tuxxin.com">Tuxxin</a> (Snoopy) shared host history, passive DNS links, C2C Console page reads and wider IOS-Manager and <code>weifile</code> telemetry.</p>
+<p>When an iPhone is compromised through a malicious webpage, the browser exploit is only the first minute. What happens next runs inside an operator console: pushing app-targeted modules, scanning photos and notes for recovery phrases, draining crypto wallets and splitting the take with resellers. On 2 December 2026 we followed the web routers we tracked through November back to the operator consoles running live in production: <strong>IOS-Manager</strong>, <strong>REC ADM</strong> and its app-building successor, <strong>C2C Console</strong>.</p>
+<p>Everything below comes from our scans, web indexes, public scan archives, passive DNS, registration records, captured listing pages and joint telemetry with Tuxxin collected up to 2 December 2026.</p>
+<h2 id="background">Background</h2>
+<p>An iPhone web attack starts silently inside Safari. A hidden script or one-pixel frame on a compromised website or crypto lure reads the phone's iOS version and launches an exploit chain in the background. The visitor sees an ordinary webpage while the exploit breaks out of Safari's sandbox, escalates privileges on the device and harvests cryptocurrency wallet keys, recovery phrases, notes and photos.</p>
+<p>Two iPhone exploit kits disclosed in March 2026 power most of these web attacks:</p>
+<ul>
+<li><strong><a href="/threats/ios-exploits/coruna/">Coruna</a>:</strong> Targets iOS 13.0 to 17.2.1 (first documented by <a href="https://cloud.google.com/blog/topics/threat-intelligence/coruna-powerful-ios-exploit-kit">Google Threat Intelligence Group</a>) and delivers an implant called PlasmaLoader that loads modules matched to apps installed on the phone.</li>
+<li><strong><a href="/threats/ios-exploits/darksword/">DarkSword</a>:</strong> Targets iOS 18.4 to 18.7.2. Its code leaked days after disclosure, letting operators serve it widely and fork it into <strong><a href="/threats/ios-exploits/ghostwave/">GhostWave</a></strong>, a lab branch testing exploits for iOS 18.7.3 and iOS 26.</li>
+</ul>
+<p>Because no single exploit covers every iPhone, operators place a small router script on hacked sites and crypto lures that sends older iPhones to Coruna and newer ones to DarkSword or GhostWave. Behind those routers sit commercial operator consoles sold on source-code markets: web dashboards that track infected phones, queue commands, sweep stolen crypto wallets and split proceeds with resellers.</p>
+<p>Across our November and December 2026 tracking, four commercial kit lines connect those web routers down to their back-end consoles. In November we documented the first two lines: <a href="/research/darksword-router-ios-26-c10/">Caishen iOS C2 V2</a>, sold for 388 USDT with a FastAPI and Vben Admin panel whose TRON sweeping XingyuSec later analyzed, and the rented <a href="/research/optimjack-iphone-exploit-router-for-rent/">OPTIMJACK</a> router behind the BBC and Zoom vendor wave, whose MCH and AIGO consoles disguise themselves as an encrypted cloud backup service for 31+ channel renters.</p>
+<p>Our 2 December captures cover the other two lines: <strong>IOS-Manager</strong>, sold by the same source-market vendor who listed Caishen V2, and <strong>REC ADM</strong>, the admin console sold with the <code>weifile.html</code> router kit from our <a href="/research/coruna-darksword-philippine-casino-network/">Philippine casino report</a>. Web indexes also held 299 services titled <code>DarkSword Admin</code> on 2 December (Censys documented seven hosts under that title in July 2026), including <code>156.254.7[.]12</code>, which runs the same Verify exploit gate seen beside IOS-Manager.</p>
+<p>The consoles across our November and December tracking:</p>
+<table>
+<thead>
+<tr>
+<th scope="col">Console</th>
+<th scope="col">Stack</th>
+<th scope="col">Primary role</th>
+<th scope="col">Reseller / payout model</th>
+<th scope="col">Ohey coverage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Console">Caishen iOS C2 V2</td>
+<td data-label="Stack">FastAPI + Vben Admin</td>
+<td data-label="Primary role"><code>lp-router.js</code>, OKX fake check, TRON USDT/TRX sweeping</td>
+<td data-label="Reseller / payout model">Source sold for 388 USDT (same seller as IOS-Manager)</td>
+<td data-label="Ohey coverage"><a href="/research/darksword-router-ios-26-c10/">C10 report</a></td>
+</tr>
+<tr>
+<td data-label="Console">MCH + AIGO</td>
+<td data-label="Stack">Web console (cloud-backup disguise)</td>
+<td data-label="Primary role"><code>embed.js</code> / <code>boot.js</code> router, keystore decryption, Keychain theft</td>
+<td data-label="Reseller / payout model">31+ rented channel codes; headquarters one-click login</td>
+<td data-label="Ohey coverage"><a href="/research/optimjack-iphone-exploit-router-for-rent/">OPTIMJACK report</a></td>
+</tr>
+<tr>
+<td data-label="Console">IOS-Manager</td>
+<td data-label="Stack">UmiJS + Ant Design Pro</td>
+<td data-label="Primary role">Coruna PlasmaLoader <code>PLNetConfig</code> push and 4-chain wallet sweeping</td>
+<td data-label="Reseller / payout model">Admin-approved per-agent payout addresses per chain</td>
+<td data-label="Ohey coverage">This report</td>
+</tr>
+<tr>
+<td data-label="Console">REC ADM</td>
+<td data-label="Stack">Python 3.12 + PHP admin</td>
+<td data-label="Primary role">Unified Coruna/DarkSword C2, <code>/beacon</code> command queue, photo/note OCR</td>
+<td data-label="Reseller / payout model">Per-channel <code>X.Y.ZZ</code> promo codes and dedicated Telegram bots</td>
+<td data-label="Ohey coverage"><a href="/research/coruna-darksword-philippine-casino-network/">Casino report</a> + this report</td>
+</tr>
+<tr>
+<td data-label="Console">C2C Console</td>
+<td data-label="Stack">Vue 3 + Element Plus</td>
+<td data-label="Primary role">REC ADM menu plus <code>/ipa/build</code> app builder and 16-command task queue</td>
+<td data-label="Reseller / payout model">Per-token IPA download, online device and heartbeat stats</td>
+<td data-label="Ohey coverage">This report</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ios-manager-drives-corunas-plasmaloader-and-sweeps-wallets">IOS-Manager drives Coruna's PlasmaLoader and sweeps wallets</h2>
+<h3 id="the-console-configures-plasmaloader-by-installed-app">The console configures PlasmaLoader by installed app</h3>
+<p>IOS-Manager exposes 40 client-side routes under <code>/api/admin/</code> and <code>/ios-admin/</code> covering device inventory, installed apps, event logs, payload uploads, fingerprints, configuration requests, heartbeats, encrypted API logs, a decrypt tool, Telegram alerts, wallet sweeping and reseller agents.</p>
+<p>Its JavaScript chunks tie it directly to Coruna's PlasmaLoader implant:</p>
+<ul>
+<li><strong>App-matched payloads:</strong> Operators upload dynamic libraries (dylibs) to push to infected phones. Entries marked <code>is_system</code> go to every device (<code>core</code>, <code>SpringBoard</code>, <code>daemon</code>), while the rest match each phone's installed apps. A payload's category (<code>core</code>, <code>springboard</code>, <code>system</code>, <code>inject</code> or <code>social</code>) determines its block in the <code>PLNetConfig</code> response (<code>core</code>, <code>springboard_entries</code>, <code>entries</code>), PlasmaLoader's configuration format.</li>
+<li><strong>Implant telemetry:</strong> Config-request logs display the <code>PLNetConfig</code> sent to each phone. Event logs record <code>sms_common</code>, <code>sms_version</code>, <code>system_status_check_completed</code>, <code>corepayload_update</code> and <code>injection_success</code>, while fingerprints capture <code>jbsdk_version</code>, UDID, serial number, carrier and kernel version.</li>
+<li><strong>Built-in decryption:</strong> API logs store request and response ciphertext next to plaintext, paired with a decrypt helper keyed on the 13-digit millisecond <code>timestamp</code> header over a Base64 body.</li>
+</ul>
+<p>Public scan archives trace its rollout across 2026: an early "VIP iOS MANAGER" page in April, a Chinese-titled <code>IOS-Manager</code> build with wallet collection and <code>/ios-admin/mnemonics</code> in July, and a build adding <code>/api/admin/images</code> by late August. Every page also includes Google tag <code>G-59NF1VHHPF</code>, which ships in Ant Design Pro's default template and does not link deployments together.</p>
+<h3 id="automated-sweeps-drain-four-blockchains-and-pay-out-agents">Automated sweeps drain four blockchains and pay out agents</h3>
+<p>The panel's collection screen automates draining stolen wallets into an operator's cold wallet or exchange deposit address, using a separate mechanism per chain:</p>
+<table>
+<thead>
+<tr>
+<th scope="col">Chain</th>
+<th scope="col">How IOS-Manager sweeps the wallet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Chain">TRON</td>
+<td data-label="How IOS-Manager sweeps the wallet">Main wallet stakes 500+ TRX for network energy, delegates it to the victim's address, and signs USDT and TRX out. The UI labels this "silent = never touches the wallet app, no push".</td>
+</tr>
+<tr>
+<td data-label="Chain">ETH</td>
+<td data-label="How IOS-Manager sweeps the wallet">Sweeps only when the victim's wallet already holds gas; otherwise the wallet is skipped.</td>
+</tr>
+<tr>
+<td data-label="Chain">BSC</td>
+<td data-label="How IOS-Manager sweeps the wallet">When the victim holds no BNB for gas, the main wallet pays gas inside a Flashbots bundle (a private transaction batch).</td>
+</tr>
+<tr>
+<td data-label="Chain">BTC</td>
+<td data-label="How IOS-Manager sweeps the wallet">Standard UTXO sweep, deducting the transaction fee from the balance.</td>
+</tr>
+</tbody>
+</table>
+<p>Redis-backed Telegram notifications fire on four triggers: new wallet, new recovery phrase, balance above a threshold, and completed sweep.</p>
+<p>The newest build adds a reseller payout layer under <code>/api/admin/agents</code> and <code>/api/admin/agent-collect-addresses</code>. Each agent submits a collection address per chain for admin approval. Once approved, that address overrides the default target for devices attributed to the agent, and sweep records tag each payout as either an agent or "official".</p>
+<h3 id="27-live-endpoints-share-servers-with-exploit-gates-and-crypto-lures">27 live endpoints share servers with exploit gates and crypto lures</h3>
+<p>On 2 December 2026 our scans confirmed 27 live IOS-Manager endpoints across 25 servers: four on the newer agent build, five on the <code>/api/admin/images</code> build, and 18 on the base build. Web indexes also show three additional consoles on non-standard ports (<code>:8080</code> and <code>:8088</code>) sitting beside active lures and entries.</p>
+<p>Four deployments show how operators pair the console with delivery and testing:</p>
+<table>
+<thead>
+<tr>
+<th scope="col">Anchor host</th>
+<th scope="col">Co-hosted beside IOS-Manager</th>
+<th scope="col">What it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Anchor host"><code>185.190.58[.]195</code> (confirmed live)</td>
+<td data-label="Co-hosted beside IOS-Manager">"Verify" exploit gate (<code>AttackChainOrchestrator</code>) on 24 Nov; agent-build console on same root by 2 Dec</td>
+<td data-label="What it shows">Chinese comments dated <code>2026-11-24</code> document live patch work: old Coruna disabled in nginx, iOS 18.4+ and 26.x routed to DarkSword/GhostWave, and a <code>?p=rce</code> / <code>?p=gooll</code> test switch.</td>
+</tr>
+<tr>
+<td data-label="Anchor host"><code>diabeticnewsnow[.]com</code> (<code>213.111.159[.]242</code>) and <code>85.137.60[.]194</code> (web indexes)</td>
+<td data-label="Co-hosted beside IOS-Manager">Identical 28,816-byte "trader habits survey - win 1 BTC" lure on <code>:443</code>, console on <code>:8080</code></td>
+<td data-label="What it shows">Lure carries Meta Pixel <code>1465350222076115</code> and frames Coruna (<code>/35f84f903156092fae6f232cc79fc288.html</code>) then DarkSword (<code>/darksward/next-chain/frame.html</code>). Passive DNS shows two <code>.cfd</code> Coruna domains serving the same 53,926-byte frame moved from <code>85.137.60[.]194</code> to <code>213.111.159[.]242</code> on 19 November, tying both lure boxes to one operation.</td>
+</tr>
+<tr>
+<td data-label="Anchor host"><code>154.12.85[.]27</code> (confirmed live)</td>
+<td data-label="Co-hosted beside IOS-Manager">Debug Coruna build on <code>:8444</code>, console on <code>:8443</code></td>
+<td data-label="What it shows">On-screen <code>[chain]</code> log and <code>/probe</code> beacon show the operator testing directly on the console server.</td>
+</tr>
+<tr>
+<td data-label="Anchor host"><code>103.112.174[.]167</code> (web indexes)</td>
+<td data-label="Co-hosted beside IOS-Manager">Unified Coruna/DarkSword entry beside rebranded console on <code>:8088</code></td>
+<td data-label="What it shows">Same UmiJS panel reskinned as "Da Vinci iOS v7 custom", showing white-label resale.</td>
+</tr>
+</tbody>
+</table>
+<p>Three other hosts in our captures serve the same <code>AttackChainOrchestrator</code> Verify gate (<code>iwatch[.]vip</code> with its <code>cashier.</code> and <code>order.</code> subdomains, <code>154.219.105[.]152</code>, and <code>156.254.7[.]12</code>, which pairs it with <code>DarkSword Admin</code>). Another confirmed host pairs a Coruna loader with IOS-Manager on port 18081, and one base-build server was tied in late November to Indonesian tax-themed hostnames (<code>pajak</code> and <code>coretaxdjp</code>).</p>
+<h3 id="source-markets-sell-the-base-build-as-kfc-ios-silent-system">Source markets sell the base build as "KFC iOS silent system"</h3>
+<p>On 11 November 2026, a source-code market (<code>ymfxw[.]net</code>, listing <code>jp346</code>) posted the base build's source code as "KFC iOS silent system source / iOS silent USDT theft / iOSCoruna system source" for 500 site coins (free for lifetime members; 374 views on 2 December). The same seller's preceding posts were an offline iOS wallet brute-force tool and <a href="/research/darksword-router-ios-26-c10/#the-kit-is-for-sale">Caishen iOS C2 V2</a>.</p>
+<p>The listing's feature table matches IOS-Manager's sidebar one for one, with no agent menu and no BSC Flashbots sweeping, placing the agent build ahead of the leaked source. Its screenshot shows the panel titled <code>IOS-Manager</code> beside a KFC icon, signed in as <code>ProUser</code> on 1 November 2026 with 18 devices, 62 apps, 27 events, 11 fingerprints, 45 heartbeats and 55 API logs (Figure 1).</p>
+<figure><img src="/research/ios-manager-rec-adm-coruna-darksword-consoles/ios-manager-kfc-dashboard.webp" width="1200" height="496" alt="A light-themed Ant Design Pro dashboard titled IOS-Manager with a KFC icon in the top-left corner and user ProUser at top right. The left sidebar lists Dashboard, Device Management, App List, Event Reporting, Payload Management, Device Fingerprints, Config Requests, Heartbeat Records, API Logs, Decrypt Tool, Collection Config, Collection Records, Wallet Management and System Management in Chinese. Seven summary cards dated 2026/11/01 13:37 show 18 devices, 62 apps, 27 events, 11 fingerprints, 45 heartbeats, 0 config requests and 55 API logs." loading="lazy"><figcaption>Figure 1: Seller screenshot from the 11 November 2026 "KFC iOS silent system" source listing, showing the base IOS-Manager build and its sidebar menu. Source: captured listing image, 2 December 2026.</figcaption></figure>
+<p>A separate setup-for-hire storefront (<code>ok888</code>, advertising Telegram support <code>@hod888</code> and channel <code>@HDM6612</code>) shares free source in its channel and charges 1,000 USDT for deployment, claiming operation since July 2026 with support for 16 wallet apps across iOS 14.8 to 17.2.1 and 18.6.1 to 18.6.2. Its advertised TRON, ETH and BTC balance watching and threshold auto-collection match IOS-Manager's collection screen.</p>
+<h2 id="rec-adm-runs-the-weifilehtml-router-fleet">REC ADM runs the weifile.html router fleet</h2>
+<h3 id="october-listings-pitch-a-python-and-php-console-with-photo-ocr">October listings pitch a Python and PHP console with photo OCR</h3>
+<p>A month before the KFC listing, three source-code markets (<code>ymfx[.]net</code>, <code>ymfxw[.]net</code> and <code>k1ym[.]com</code>) carried an identical consignment listing between 7 and 19 October 2026 for a "Coruna+DarkSword" kit priced from 188 CNY to 7,000 site coins. Even the market operator added a disclaimer noting they had not tested it and warning buyers to check its third-party API calls for back doors.</p>
+<p>Its stack is Python 3.12 with a PHP admin console. The listing claims support for iOS 13.0 to 17.2.1, 18.4 to 18.7.1, and 26.0 to 26.0.1 ("needs app"). A 5 October changelog describes a payload update (version 1.0.36) that adds a keyboard hook to capture wallet passwords for imToken, TokenPocket, TronLink, MetaMask and OKX, paired with server-side decryption (including SQLCipher for TokenPocket) and a cracking queue for Tonkeeper, Tonhub, MyTonWallet, Ronin and Coinbase. The same update sets automatic collection to run two minutes after first contact and starts the keyboard hook at six minutes.</p>
+<p>Screenshots attached to those listings show a dark-themed console titled <strong>REC ADM</strong>. Its unified device list tracks both <code>darksword</code> (source <code>beacon</code>) and <code>coruna</code> (source <code>event</code>) compromises together. From each device's detail screen, the operator queues one command for the next <code>/beacon</code> check-in (<code>basic_info</code>, <code>apps</code>, <code>photos</code>, <code>photo_scan</code>, <code>memo_scan</code>, <code>ls</code>, <code>download</code>, <code>execute_command</code>, <code>wallet_scan</code>, <code>war</code>, <code>version</code>, <code>wallet_extract</code>, <code>sleep</code>), after which the implant returns to <code>noop</code> (Figure 2).</p>
+<figure><img src="/research/ios-manager-rec-adm-coruna-darksword-consoles/rec-adm-command-queue.webp" width="1280" height="634" alt="The dark-themed REC ADM Device Details screen on the Next Command tab for an online darksword device running iOS 18.5 on iPhone14,5, with the victim device UUID, IP address and country redacted by solid boxes. An open preset dropdown lists 13 commands: basic_info, apps, photos, photo_scan, memo_scan, ls, download, execute_command, wallet_scan, war, version, wallet_extract and sleep. On the right, a queue and results table dated 2026-09-25 lists a completed photos command returning photos_summary.json, IMG_2618.MOV, IMG_2100.JPG and IMG_2337.HEIC." loading="lazy"><figcaption>Figure 2: REC ADM's per-device command queue and /result log from the October 2026 sales listing, with victim device identifiers redacted. Source: captured listing image, 2 December 2026.</figcaption></figure>
+<p>Stolen photos and notes carry OCR status flags ("pending", "recognized", "suspected recovery phrase"), and recovered seeds derive balances across nine chains (ETH, BNB, POL, ARB, BASE, AVAX, TRX, USDT and SOL). Under channel management, each sub-account gets a promo code in the <code>X.Y.ZZ</code> format, an entry URL and its own Telegram bot and group chat ID (Figure 3). A companion Telegram screenshot shows bot <code>cc_tt_bot</code> posting a new Bitpie recovery phrase from an iPhone on iOS 16.7.2 with balances across 11 chains on 24 September 2026.</p>
+<figure><img src="/research/ios-manager-rec-adm-coruna-darksword-consoles/rec-adm-channel-management.webp" width="1280" height="608" alt="The dark-themed REC ADM Channel Management screen. A top form creates new channel accounts with the note that promo codes are generated in X.Y.ZZ format. Below, a table binds accounts to Telegram bots and group chat IDs: the main admin account carries code L.A.OJ and link hxxps://x7v9c2b4n6m8l0k[.]icu/channel/L.A.OJ/index.html, and admin1 carries code 5.E.Dq and link hxxps://x7v9c2b4n6m8l0k[.]icu/channel/5.E.Dq/index.html." loading="lazy"><figcaption>Figure 3: REC ADM's channel management screen from the October 2026 listing, showing the X.Y.ZZ promo codes and live entry domain x7v9c2b4n6m8l0k[.]icu. Source: captured listing image, 2 December 2026.</figcaption></figure>
+<p>The listing also bundles a 17-step BaoTa deployment guide covering "5 domains, 4 BaoTa sites", DGA seed domain rotation, a Python virtual environment (<code>.venv-war</code>), cron jobs and an 80 GB SSD recommendation for the album OCR model (Figure 4).</p>
+<figure><img src="/research/ios-manager-rec-adm-coruna-darksword-consoles/rec-adm-baota-setup-guide.webp" width="1041" height="910" alt="A Chinese deployment guide headed iOS exploit beginner setup guide and BaoTa deployment guide, subtitled 5 domains, 4 BaoTa sites, full command paths, cron job configuration. A 17-item table of contents includes Generate DGA seed domains, Create 4 sites in BaoTa, Install Python environment (.venv-war), Generate channel files and Change seed / change domain procedure. A server requirements table recommends Ubuntu 22.04 LTS, 2 cores, 4 GB RAM and an 80 GB SSD because the album OCR model is large." loading="lazy"><figcaption>Figure 4: BaoTa server setup guide bundled with the REC ADM listing, detailing its 5-domain layout, DGA seed rotation and .venv-war environment. Source: captured listing image, 2 December 2026.</figcaption></figure>
+<h3 id="the-listings-live-domain-links-rec-adm-to-our-6747-site-weifilehtml-fleet">The listing's live domain links REC ADM to our 6,747-site weifile.html fleet</h3>
+<p>That <code>X.Y.ZZ</code> channel link format is the exact router behind the 6,747 sites we matched framing <code>weifile.html</code> in our <a href="/research/coruna-darksword-philippine-casino-network/">Philippine casino network report</a>, including the 3,821 PH6655 casino domains on channel <code>G.J.LJ</code>. That same kit also pairs with the <a href="/threats/ios-exploits/coruna/#the-operators-portal">Coruna Lab Agent Portal</a> we documented on 26 November: the two consoles are the agent and admin sides of the same system.</p>
+<p>The domain pictured in Figure 3 was still running on 2 December 2026. Registration records show <code>x7v9c2b4n6m8l0k[.]icu</code> and a companion keyboard-walk domain were registered together at GoDaddy on 17 July 2026 and pointed to <code>43.230.168[.]114</code> from 10 September. Two days later, <code>rvktitgc62zjsq0[.]icu</code> was registered and pointed to the same server on 13 September, so the late-September screenshots in the October listing came from a deployment that stayed live two months later.</p>
+<p>On 2 December, <code>x7v9c2b4n6m8l0k[.]icu/channel/L.A.OJ/index.html</code> served a 2,963-byte page titled <code>weifile</code> whose opening Chinese comment translates to: "channel domain is only entry/split; iOS 18 static chain pulled from C2":</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="javascript"><code><span class="line"><span style="color:#F97583">var</span><span style="color:#79B8FF"> C2_CHAIN</span><span style="color:#F97583"> =</span><span style="color:#9ECBFF"> 'hxxps://rvktitgc62zjsq0[.]icu/next-chain'</span><span style="color:#E1E4E8">;</span></span></code></pre>
+<p>For iPhones below iOS 18.1, the page loads a 47,726-byte local <code>index.js</code> (Coruna). For iOS 18.1 to 18.6, it pulls <code>config.js</code> (<code>window.NEWS2_CONFIG</code>, tagged <code>ds:build --c2 rewrites this block</code>) and <code>boot.js</code> from <code>rvktitgc62zjsq0[.]icu/next-chain/</code>, which then calls <code>/api/ds/chain-targets</code>, <code>/api/ds/device/register</code> and <code>/api/ds/log</code> (Figure 5).</p>
+<figure><img src="/research/ios-manager-rec-adm-coruna-darksword-consoles/rec-adm-weifile-split.webp" width="1600" height="695" alt="A flow diagram headed REC ADM / weifile.html split observed live on 2 December 2026. A top box shows channel entry x7v9c2b4n6m8l0k[.]icu/channel/L.A.OJ/index.html (title: weifile) on 43.230.168[.]114, which also hosts /adm/login and admin.p5o3i1u7y9t2r4e[.]icu. Two arrows branch down: iOS below 18.1 goes to Coruna local index.js (47,726 bytes, obChTK module dispatcher on channel host); iOS 18.1 to 18.6 goes to DarkSword C2 rvktitgc62zjsq0[.]icu (/next-chain/config.js and boot.js, NEWS2_CONFIG), which points down to the C2 API (/api/ds/chain-targets, /api/ds/device/register, /api/ds/log) returning DarkSword worker plans and shared by 9 of 25 live weifile builds." loading="lazy"><figcaption>Figure 5: How the live REC ADM deployment on 43.230.168[.]114 separates channel entry pages from its DarkSword C2 and admin console. Source: captured HTML and scripts, 2 December 2026.</figcaption></figure>
+<p>When we queried <code>/api/ds/chain-targets</code> on that C2 across iOS versions from 13.5 to 26.1, the planner answered <code>darksword</code> with 18.x workers (<code>rce_worker_18.4.js</code> through <code>18.7.js</code>, grade <code>A</code>, <code>gated: false</code>) for every version asked, including iOS 26.0.1 and 26.1 despite the listing's iOS 26 sales pitch. The <code>weifile</code> entry page handles the Coruna split before the C2 planner is ever asked. On the same IP (<code>43.230.168[.]114</code>), <code>/adm/login</code> serves the unbranded login page ("independent admin console - /adm"), and passive DNS links the server to a live REC ADM login on <code>admin.p5o3i1u7y9t2r4e[.]icu</code>.</p>
+<p>Across 25 live <code>weifile.html</code> builds we examined on 2 December, nine point <code>C2_CHAIN</code> to <code>rvktitgc62zjsq0[.]icu</code>, while the rest split across eight other C2 domains registered between 14 October and 21 November 2026. One of those (<code>c2.teiwamxz.com[.]cn</code>) still pointed its <code>config.js</code> exfiltration host back at <code>rvktitgc62zjsq0[.]icu</code>, showing a copied build. Broader scans of 180 <code>weifile</code> hosts turned up 49 distinct <code>C2_CHAIN</code> domains (30 still serving <code>NEWS2_CONFIG</code> on 2 December), five more copied builds pointing at a different exfiltration host (including a second copy pointing back at <code>rvktitgc62zjsq0[.]icu</code>), a second channel code (<code>D.I.TE</code>) alongside <code>L.A.OJ</code>, and a second DGA seed (<code>0c6d9e66107519f407ac140a12d32f63</code>).</p>
+<p>A newer server-driven delivery build ("delivery page v6", 10,871 bytes) appeared on <code>2riyvwz3s49aqdz[.]icu</code> (<code>194.32.149[.]111</code>), registered on 21 November and moved across three Brazilian IP addresses within a week. It sends an 18-key device fingerprint to <code>/event</code>, asks <code>/api/ds/chain-targets</code> for the dispatch plan, and routes <code>ghostwave</code>, <code>darksword</code> and <code>coruna</code> from there. Its hard-coded default channel is <code>L.A.OJ</code>, matching the main admin account in Figure 3, so <code>L.A.OJ</code> is the kit's default admin code. Passive DNS links that server to <code>58hs[.]sbs</code>, whose subdomains split the stack by role (<code>admin</code>, <code>agent</code>, <code>c2</code>, <code>ios</code>, <code>dl</code>, <code>client</code>, <code>server</code>), with a live REC ADM login on <code>admin.58hs[.]sbs</code> and Coruna on <code>c2.58hs[.]sbs</code> on 2 December.</p>
+<h3 id="c2c-console-carries-rec-adms-menu-into-a-build-that-makes-iphone-apps">C2C Console carries REC ADM's menu into a build that makes iPhone apps</h3>
+<p>A third console carries the REC ADM menu over to a Vue and Element Plus code base. Its page title is the Chinese word for "Console"; we call it C2C Console after the <code>c2c_agent</code> browser storage key and the <code>ios-c2c</code> hostname on one of its servers. The menu carries over page for page (devices, photos, notes, wallets, mnemonic hits, Telegram, WhatsApp, channels and agents) and adds two pages the October listing does not show: an IPA builder and a task queue.</p>
+<p>Its API module, the same 56,696-byte file on <code>jklo[.]pro</code> and <code>191.124.1[.]36</code>, exposes 57 routes. For each phone, the operator reads the keychain, keyboard log, notes, photos, mnemonic hits, wallets, exploit events and a timeline, decrypts stored fields through <code>/devices/{id}/decrypt/{field}</code>, sets collection rules under <code>/harvest/rules</code>, reveals wallet secrets through <code>/wallets/overview</code> and pulls Telegram and WhatsApp sessions off the phone.</p>
+<p><code>/ipa/build</code> builds an iOS app package. In Tuxxin's read of the authenticated IPA page, it bakes a token, version and implant report URL into the app for one agent channel, then tracks downloads, online devices and heartbeats per token. That fits the "needs app" path for iOS 26.0 to 26.0.1 in REC ADM's October listing. The task page lists 16 commands, including a full keychain dump as JSON, file listing and download under <code>/var/mobile/</code>, targeted app-container collection, running operator-supplied ARM64 machine code and a kill switch that stops the implant until the phone is exploited again. Undelivered tasks resend after 90 seconds.</p>
+<p>Our rule for the API module first matched on 6 November 2026 on <code>43.229.112[.]254</code>. On 2 December our scans confirmed nine live hosts (11 in our feed overall).</p>
+<h3 id="shared-servers-cycle-through-multiple-consoles">Shared servers cycle through multiple consoles</h3>
+<p>IOS-Manager, REC ADM, Caishen and C2C Console are separate codebases, yet their operators reuse the same infrastructure. Two servers we confirmed on 2 December (<code>43.242.203[.]109</code> and <code>172.93.215[.]43</code>) serve both IOS-Manager and <code>weifile.html</code> router pages. Host history shows the same overlap over time: <code>185.190.58[.]195</code> served the Verify gate on 24 November, C2C Console on 30 November alongside a unified entry with <code>/api/agent/hit?code=</code> on <code>linuxinfos[.]icu</code>, and IOS-Manager by 2 December; <code>156.254.7[.]12</code> served both Caishen (<code>cs.y9r8[.]my</code>) and C2C Console (<code>y9r8[.]my</code>) on 17 November alongside its Verify gate and <code>DarkSword Admin</code> login.</p>
+<p>When hunting REC ADM logins across web indexes, the generic Chinese heading on <code>/adm/login</code> ("independent admin console") also turned up on two servers running an unrelated Android RAT console. Counting REC ADM deployments requires matching its <code>REC ADM</code> title or the <code>R</code> logo in the page heading alongside its Coruna and DarkSword delivery endpoints.</p>
+<h2 id="impact">Impact</h2>
+<p>By 2 December 2026, our scans confirmed 27 live IOS-Manager endpoints across 25 servers (with three more consoles on non-standard ports in web indexes), 25 live <code>weifile.html</code> builds across nine DarkSword C2 domains, and 11 C2C Console hosts in our feed, while web indexes held 53 services titled <code>weifile</code> and 68 <code>/adm/login</code> URLs. Two rules we released on 2 December added further coverage: the REC ADM login page matched 31 hosts in our captures, and the C2's <code>/next-chain/config.js</code> matched 19 DarkSword C2 hosts that name themselves as the exfiltration host, plus 10 hosts serving copied builds whose <code>config.js</code> names a different exfiltration host (including 19 of the 30 live C2 hosts from Tuxxin's <code>weifile</code> scan).</p>
+<p>Tuxxin's wider dataset extends that footprint across October and November: 48 additional IOS-Manager consoles (including <code>skfqnk00a[.]sbs</code> live on 2 December, plus <code>154.37.152[.]75</code> and <code>156.225.20[.]163</code>, which our feed already matched for Coruna and <code>gooll</code> delivery) and 60 C2C Console hosts since 2 November.</p>
+<p>Confirmed compromises visible in the listings are smaller than the site footprint: the KFC seller's 1 November screenshot counts 18 infected devices on one base IOS-Manager deployment, and the REC ADM Telegram bot <code>cc_tt_bot</code> alerted on a Bitpie recovery phrase carrying balances across 11 chains. For conversion rates across this ecosystem, SlowMist's 19 October analysis of a single <code>DK</code> deployment recorded a 30-day funnel of 20,187 visits yielding 10 exploit successes and 9 exfiltrations.</p>
+<h2 id="indicators-of-compromise-iocs">Indicators of compromise (IOCs)</h2>
+<h3 id="network-indicators">Network indicators</h3>
+<h4 id="ios-manager-panel-endpoints-confirmed-live-2-december-2026">IOS-Manager panel endpoints (confirmed live 2 December 2026)</h4>
+<table>
+<thead>
+<tr>
+<th scope="col">Indicator</th>
+<th scope="col">Build</th>
+<th scope="col">Context</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Indicator"><code>185.190.58[.]195</code></td>
+<td data-label="Build">Agent build</td>
+<td data-label="Context">Served <code>AttackChainOrchestrator</code> gate on 24 November; IOS-Manager by 2 December</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>202.95.6[.]74</code>, <code>27.124.7[.]98</code>, <code>43.164.137[.]174</code></td>
+<td data-label="Build">Agent build</td>
+<td data-label="Context">Live IOS-Manager endpoints with <code>/api/admin/agent-collect-addresses</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>154.222.23[.]85</code>, <code>m857[.]com</code>, <code>116.213.43[.]183</code>, <code>121.127.254[.]174</code>, <code>45.8.115[.]157</code></td>
+<td data-label="Build"><code>/api/admin/images</code> build</td>
+<td data-label="Context">Live IOS-Manager endpoints (<code>m857[.]com</code> shares <code>156.238.240[.]19</code>)</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>154.12.85[.]27</code></td>
+<td data-label="Build">Base build</td>
+<td data-label="Context">IOS-Manager on <code>:8443</code>; debug Coruna build with <code>[chain]</code> log on <code>:8444</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>169.40.15[.]48:18081</code></td>
+<td data-label="Build">Base build</td>
+<td data-label="Context">Co-hosted with Coruna loader</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>43.242.203[.]109</code>, <code>172.93.215[.]43</code></td>
+<td data-label="Build">Base build</td>
+<td data-label="Context">Co-hosted with <code>weifile.html</code> router pages</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>47.84.140[.]252</code></td>
+<td data-label="Build">Base build</td>
+<td data-label="Context">Linked to <code>pajak.nbceg[.]cc</code> and <code>coretaxdjp.nbceg[.]cc</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>172.245.240[.]145</code>, <code>cq.m857[.]com</code>, <code>156.238.240[.]19</code>, <code>154.12.92[.]101</code>, <code>101.32.181[.]135</code>, <code>107.175.219[.]63</code>, <code>121.43.196[.]30</code>, <code>148.135.98[.]45</code>, <code>154.37.155[.]176</code>, <code>18.143.175[.]191</code>, <code>180.178.51[.]210</code>, <code>64.81.30[.]46</code>, <code>adminw.chinfo[.]cc</code></td>
+<td data-label="Build">Base build</td>
+<td data-label="Context">Live IOS-Manager endpoints confirmed on 2 December 2026</td>
+</tr>
+</tbody>
+</table>
+<h4 id="co-hosted-lures-gates-and-rebranded-panels">Co-hosted lures, gates and rebranded panels</h4>
+<table>
+<thead>
+<tr>
+<th scope="col">Indicator</th>
+<th scope="col">Context</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Indicator"><code>213.111.159[.]242</code>, <code>diabeticnewsnow[.]com</code></td>
+<td data-label="Context">"Win 1 BTC" trader survey lure (Meta Pixel <code>1465350222076115</code>), Coruna + DarkSword frames on <code>:443</code>, IOS-Manager on <code>:8080</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>85.137.60[.]194</code></td>
+<td data-label="Context">Identical 28,816-byte "win 1 BTC" lure and Meta Pixel on <code>:443</code>/<code>:80</code>, IOS-Manager on <code>:8080</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>103.112.174[.]167</code></td>
+<td data-label="Context">Unified Coruna/DarkSword entry and rebranded "Da Vinci iOS v7 custom" IOS-Manager build on <code>:8088</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>156.254.7[.]12</code></td>
+<td data-label="Context"><code>AttackChainOrchestrator</code> Verify gate on <code>:80</code>; <code>DarkSword Admin</code> login on <code>:2000</code> and <code>:8888</code>; <code>cs.y9r8[.]my</code> served Caishen and <code>y9r8[.]my</code> served C2C Console on 17 November</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>iwatch[.]vip</code>, <code>cashier.iwatch[.]vip</code>, <code>order.iwatch[.]vip</code>, <code>154.219.105[.]152</code></td>
+<td data-label="Context"><code>AttackChainOrchestrator</code> Verify gate (<code>rce_loader.js</code>)</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>linuxinfos[.]icu</code>, <code>ac5mms7ajy023k44gvkami[.]cfd</code>, <code>ry6ge3zkmwp97839nh5[.]cfd</code></td>
+<td data-label="Context">Unified entry on <code>185.190.58[.]195</code> and <code>.cfd</code> Coruna domains linking <code>85.137.60[.]194</code> and <code>213.111.159[.]242</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>skfqnk00a[.]sbs</code>, <code>154.37.152[.]75</code>, <code>156.225.20[.]163</code></td>
+<td data-label="Context">Additional IOS-Manager consoles (also matched in our feed for IOS-Manager or Coruna/<code>gooll</code> delivery)</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>beta.icloud-apple[.]us</code></td>
+<td data-label="Context">Historical IOS-Manager <code>/api/admin/images</code> build (28 August 2026)</td>
+</tr>
+</tbody>
+</table>
+<h4 id="rec-adm-consoles-channel-hosts-and-darksword-c2s">REC ADM consoles, channel hosts and DarkSword C2s</h4>
+<table>
+<thead>
+<tr>
+<th scope="col">Indicator</th>
+<th scope="col">Role</th>
+<th scope="col">Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Indicator"><code>43.230.168[.]114</code></td>
+<td data-label="Role">REC ADM server</td>
+<td data-label="Detail">Hosts <code>/adm/login</code>, <code>x7v9c2b4n6m8l0k[.]icu</code>, <code>v8b6n4m2x0z9c7v[.]icu</code>, <code>rvktitgc62zjsq0[.]icu</code>, <code>admin.p5o3i1u7y9t2r4e[.]icu</code>, <code>fqh0pci1cqrw2fp[.]icu</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>x7v9c2b4n6m8l0k[.]icu</code></td>
+<td data-label="Role">Channel entry host</td>
+<td data-label="Detail">Pictured in October sales listing; serves <code>weifile</code> on <code>/channel/L.A.OJ/index.html</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>v8b6n4m2x0z9c7v[.]icu</code>, <code>fqh0pci1cqrw2fp[.]icu</code></td>
+<td data-label="Role">Coruna delivery hosts</td>
+<td data-label="Detail">Co-hosted on <code>43.230.168[.]114</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>admin.p5o3i1u7y9t2r4e[.]icu</code></td>
+<td data-label="Role">REC ADM login</td>
+<td data-label="Detail">Live login on <code>43.230.168[.]114</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>rvktitgc62zjsq0[.]icu</code></td>
+<td data-label="Role">DarkSword C2</td>
+<td data-label="Detail"><code>NEWS2_CONFIG</code>, <code>/api/ds/chain-targets</code>; referenced by 9 of 25 live <code>weifile.html</code> builds</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>194.32.149[.]111</code>, <code>2riyvwz3s49aqdz[.]icu</code></td>
+<td data-label="Role">Delivery page v6</td>
+<td data-label="Detail">Server-driven dispatch (Coruna / DarkSword / GhostWave), default channel <code>L.A.OJ</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>admin.58hs[.]sbs</code>, <code>c2.58hs[.]sbs</code></td>
+<td data-label="Role">REC ADM login and Coruna host</td>
+<td data-label="Detail">Linked to <code>194.32.149[.]111</code></td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>lczhl6un4ljqlxw[.]icu</code>, <code>u7g4p76r7cu1qd6[.]app</code>, <code>nbp8p1tlb3q85vo[.]icu</code>, <code>cczeohco9q21bby[.]app</code>, <code>j1ajyngnbwzezm7[.]icu</code>, <code>w40a7jcd0672s34[.]icu</code>, <code>c2.teiwamxz.com[.]cn</code>, <code>iios[.]win</code></td>
+<td data-label="Role">DarkSword C2 hosts</td>
+<td data-label="Detail">Named in <code>C2_CHAIN</code> across live <code>weifile.html</code> builds on 2 December 2026</td>
+</tr>
+</tbody>
+</table>
+<h4 id="c2c-console-hosts">C2C Console hosts</h4>
+<table>
+<thead>
+<tr>
+<th scope="col">Indicator</th>
+<th scope="col">Context</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Indicator"><code>jklo[.]pro</code>, <code>38.60.236[.]126</code>, <code>143.246.202[.]53</code>, <code>165.227.54[.]161</code>, <code>console.wugangg[.]top</code>, <code>adminer.3ccc[.]xyz</code>, <code>slowmistscan[.]top</code>, <code>sxee[.]help</code>, <code>ccc2xxx.aaac[.]pro</code></td>
+<td data-label="Context">Live C2C Console on 2 December 2026</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>43.229.112[.]254</code>, <code>191.124.1[.]36</code></td>
+<td data-label="Context">C2C Console API module matched on 6 and 25 November 2026</td>
+</tr>
+</tbody>
+</table>
+<h3 id="file-hashes-sha-256">File hashes (SHA-256)</h3>
+<table>
+<thead>
+<tr>
+<th scope="col">SHA-256</th>
+<th scope="col">File</th>
+<th scope="col">Size (bytes)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="SHA-256"><code>53edbb87df5a6c446935a4d87218bc64973e3fbba18e9440486cf82177810481</code></td>
+<td data-label="File">IOS-Manager index page (<code>185.190.58[.]195</code>)</td>
+<td data-label="Size (bytes)">942</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>1f932dccd6f4dc95eaeeeedb5724555c2d0e9004079af6611f7eda59984592df</code></td>
+<td data-label="File">IOS-Manager <code>umi.3a68928f.js</code> (<code>185.190.58[.]195</code>)</td>
+<td data-label="Size (bytes)">10,906</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>d1a6a1503cc3eb1b5970c6ccb56c6b6f0d41b82c4ab3e1a47a15bed580929956</code></td>
+<td data-label="File"><code>x7v9c2b4n6m8l0k[.]icu/channel/L.A.OJ/index.html</code> (<code>weifile</code>)</td>
+<td data-label="Size (bytes)">2,963</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>65f36adef5e3dbbe2dbd81be62085555d8c629dcde581dd809810801db831346</code></td>
+<td data-label="File">Coruna <code>index.js</code> (<code>x7v9c2b4n6m8l0k[.]icu</code>, <code>rvktitgc62zjsq0[.]icu</code>, <code>v8b6n4m2x0z9c7v[.]icu</code>)</td>
+<td data-label="Size (bytes)">47,726</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>0b0a6fcf7f7edf4e204c23c71e8488ebc018401c4e0e4aa1e6d635da53f23ea0</code></td>
+<td data-label="File"><code>rvktitgc62zjsq0[.]icu/next-chain/config.js</code> (<code>NEWS2_CONFIG</code>)</td>
+<td data-label="Size (bytes)">274</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>8a3cc21a4d37c2b3de10d83a20bba9f88de97b43ad1a4c040ef86b738b158830</code></td>
+<td data-label="File"><code>rvktitgc62zjsq0[.]icu/next-chain/boot.js</code></td>
+<td data-label="Size (bytes)">13,619</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>3a3ed6230b8f010a9cb94707e6a3eded40d5584588d570af39d47319047646df</code></td>
+<td data-label="File">Delivery page v6 (<code>194.32.149[.]111</code> / <code>2riyvwz3s49aqdz[.]icu</code>)</td>
+<td data-label="Size (bytes)">10,871</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>0eb8d1b1154d153e25677e5cddadab05f732bb16c709ed7d53a3ef9e32a3a203</code></td>
+<td data-label="File"><code>/adm/login</code> page (<code>43.230.168[.]114</code>)</td>
+<td data-label="Size (bytes)">620</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>1562ff11d8c09f50051105575810f7988f27be60a1058e06849a206bc9343a93</code></td>
+<td data-label="File">C2C Console index page (<code>jklo[.]pro</code>)</td>
+<td data-label="Size (bytes)">2,372</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>d2b076bd851f87fa2d6cf274e127ed8172ecb14cd20ea007fa429e9d7e8f78c4</code></td>
+<td data-label="File">C2C Console <code>index-CklLIGTR.js</code> (<code>jklo[.]pro</code>)</td>
+<td data-label="Size (bytes)">1,208,520</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>5b3a1698a038603a9053cd373a763290ef663c713ac9ef4ce3c6fde67fc89309</code></td>
+<td data-label="File">C2C Console API module (<code>jklo[.]pro</code>, <code>191.124.1[.]36</code>)</td>
+<td data-label="Size (bytes)">56,696</td>
+</tr>
+<tr>
+<td data-label="SHA-256"><code>d11085b79c80b3568585a8218b209a35e8d00cc40eb88aec6ff245f70e8ded7a</code></td>
+<td data-label="File">Coruna frame <code>/35f84f903156092fae6f232cc79fc288.html</code> linking <code>85.137.60[.]194</code> and <code>213.111.159[.]242</code></td>
+<td data-label="Size (bytes)">53,926</td>
+</tr>
+</tbody>
+</table>
+<h3 id="panel-and-script-markers">Panel and script markers</h3>
+<table>
+<thead>
+<tr>
+<th scope="col">Indicator</th>
+<th scope="col">Context</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Indicator"><code>/api/admin/agent-collect-addresses</code>, <code>/api/admin/wallets/collect</code>, <code>/api/admin/tg-notify-settings</code></td>
+<td data-label="Context">IOS-Manager API routes</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>PLNetConfig</code>, <code>springboard_entries</code>, <code>corepayload_update</code>, <code>injection_success</code></td>
+<td data-label="Context">Coruna PlasmaLoader config and event fields inside IOS-Manager</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>AttackChainOrchestrator</code>, <code>/api/chain-event</code></td>
+<td data-label="Context">Co-hosted Verify exploit gate</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>window.NEWS2_CONFIG</code>, <code>ds:build --c2</code>, <code>/api/ds/chain-targets</code>, <code>/api/ds/device/register</code></td>
+<td data-label="Context">REC ADM / DarkSword C2 scripts</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>C2_CHAIN</code>, <code>/channel/L.A.OJ/</code>, <code>/channel/D.I.TE/</code>, <code>944fb35a0fdcd3fa436227025ecfd2a3</code>, <code>0c6d9e66107519f407ac140a12d32f63</code></td>
+<td data-label="Context">REC ADM <code>weifile</code> channels and DGA seeds</td>
+</tr>
+<tr>
+<td data-label="Indicator"><code>c2c_agent</code>, <code>/ipa/build</code>, <code>/harvest/rules</code>, <code>/wallets/overview</code> with <code>reveal</code></td>
+<td data-label="Context">C2C Console API module</td>
+</tr>
+</tbody>
+</table>
+</div></div><aside class="rs-toc"><nav aria-label="On this page"><p class="rs-toc-title">On this page</p><ul><li><a href="#key-takeaways">Key takeaways</a></li><li><a href="#background">Background</a></li><li><a href="#ios-manager-drives-corunas-plasmaloader-and-sweeps-wallets">IOS-Manager drives Coruna&#39;s PlasmaLoader and sweeps wallets</a></li><li><a href="#rec-adm-runs-the-weifilehtml-router-fleet">REC ADM runs the weifile.html router fleet</a></li><li><a href="#impact">Impact</a></li><li><a href="#indicators-of-compromise-iocs">Indicators of compromise (IOCs)</a></li></ul></nav><div class="rs-toc-cta"><p class="rs-toc-cta-title">Live feed</p><p>Track iOS exploit kits hourly in the blocklists, API, portal and MCP.</p><a class="plain-link" href="/trial/?plan=ti">Evaluate Ohey</a></div></aside></div><section class="rs-author wrap" aria-labelledby="rs-author-heading"><img src="/research/authors/kirk.webp" alt="Matt Kirkland" width="400" height="400" loading="lazy"><div><h2 id="rs-author-heading">About the author</h2><p><a href="/research/authors/kirk/">Matt Kirkland (Kirk)</a> is the founder of Ohey and researches malware, compromised websites and the infrastructure behind them.</p></div></section></article><section class="end-note-section end-note-lavender"><div class="end-note wrap"><div><h2>Track iOS exploit kits <em>live.</em></h2></div><div class="end-action-group"><p>Run the live feed, API and analyst portal against your own traffic. You get the same data a customer gets, with a setup link sent once we check your request, usually the same business day.</p><div class="end-note-actions"><a class="end-action" href="/trial/?plan=ti">Evaluate Ohey</a><a class="end-action end-action-outline" href="/pricing/">See plans and pricing</a></div></div></div></section><section class="rs-more wrap" aria-labelledby="rs-more-heading"><h2 id="rs-more-heading">More reading</h2><div class="rs-more-grid"><a class="rs-more-card" href="/research/top-100k-web-threats-december-2026/"><img src="/research/top-100k-web-threats-december-2026/hero-768.webp" alt="" width="768" height="512" loading="lazy"><span class="rs-meta">Research, 13 December 2026</span><strong>We scanned the top 100k websites and found a telecom breach</strong></a><a class="rs-more-card" href="/research/globalso-zmli-ios-exploit-breach/"><img src="/research/globalso-zmli-ios-exploit-breach/hero-768.webp" alt="" width="768" height="512" loading="lazy"><span class="rs-meta">Research, 11 December 2026</span><strong>Globalso breach drives 5,918-host iOS exploit campaign</strong></a><a class="rs-more-card" href="/research/coruna-darksword-philippine-casino-network/"><img src="/research/coruna-darksword-philippine-casino-network/hero-768.webp" alt="" width="768" height="512" loading="lazy"><span class="rs-meta">Research, 25 November 2026</span><strong>3,821 Philippine casino sites frame Coruna and DarkSword</strong></a><a class="rs-more-card" href="/threats/operator-panels/c2cconsole/"><span class="rs-more-panel" aria-hidden="true"><span class="logo">ohey.</span><span>C2C Console</span></span><span class="rs-meta">Kit page</span><strong>C2C Console: iPhone exploit panel with an IPA builder</strong></a><a class="rs-more-card" href="/threats/ios-exploits/coruna/"><span class="rs-more-panel" aria-hidden="true"><span class="logo">ohey.</span><span>Coruna</span></span><span class="rs-meta">Kit page</span><strong>Coruna: iOS 13 to 17 exploit kit in hidden frames</strong></a><a class="rs-more-card" href="/threats/ios-exploits/darksword/"><span class="rs-more-panel" aria-hidden="true"><span class="logo">ohey.</span><span>DarkSword</span></span><span class="rs-meta">Kit page</span><strong>DarkSword: the iOS 18 exploit kit and its routers</strong></a><a class="rs-more-card" href="/threats/ios-exploits/ghostwave/"><span class="rs-more-panel" aria-hidden="true"><span class="logo">ohey.</span><span>GhostWave</span></span><span class="rs-meta">Kit page</span><strong>GhostWave: the DarkSword fork for iOS 18.7 and iOS 26</strong></a><a class="rs-more-card" href="/threats/ios-exploits/"><span class="rs-more-panel" aria-hidden="true"><span class="logo">ohey.</span><span>iOS exploit kits</span></span><span class="rs-meta">Threat page</span><strong>iOS exploit kits: hidden frames, Coruna and DarkSword</strong></a></div></section><dialog class="rs-lightbox" aria-label="Enlarged figure"><form method="dialog"><button>Close</button></form></dialog></main><footer class="site-footer wrap"><div class="footer-grid"><div class="footer-brand"><a class="logo" href="/"><span class="logo-word">ohey.</span> <span class="logo-sub">Threat Intelligence</span><span class="visually-hidden"> home</span></a><p class="footer-tagline">Evidence-backed web threat feeds, honeypot telemetry and analyst tools.</p><a class="back-to-top" href="#top">Back to top</a></div><nav class="footer-col" aria-label="Products"><span class="footer-heading">Products</span><a href="/products/">All products</a> <a href="/products/blocklists/">Blocklists and RPZ</a> <a href="/products/threat-intelligence/">Threat intelligence and API</a> <a href="/products/scanner/">Analyst portal</a> <a href="/products/honeypots/">Honeypot telemetry</a> <a href="/pricing/">Pricing</a></nav><nav class="footer-col" aria-label="Research"><span class="footer-heading">Research</span><a href="/research/">Articles and reports</a> <a href="/threats/">Web threats</a> <a href="/threats/clickfix/commands/">ClickFix command tracker</a> <a href="/threats/etherhiding/contracts/">EtherHiding contract tracker</a> <a class="rss-link rss-link-labeled" href="/research/rss.xml" title="Research RSS feed"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#f78422"></rect><circle cx="6.5" cy="17.5" r="2.2" fill="#fff"></circle><path d="M4.3 10.4a9.3 9.3 0 0 1 9.3 9.3M4.3 5.2a14.5 14.5 0 0 1 14.5 14.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"></path></svg><span>Research RSS</span></a> <a class="rss-link rss-link-labeled" href="/threats/rss.xml" title="Web threats RSS feed"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#f78422"></rect><circle cx="6.5" cy="17.5" r="2.2" fill="#fff"></circle><path d="M4.3 10.4a9.3 9.3 0 0 1 9.3 9.3M4.3 5.2a14.5 14.5 0 0 1 14.5 14.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"></path></svg><span>Web threats RSS</span></a></nav><nav class="footer-col" aria-label="Developers and company"><span class="footer-heading">Access and company</span><a href="/docs/">API docs</a> <a href="/portal/">Portal</a> <a href="/trial/?plan=ti">Evaluate Ohey</a> <a href="/about/">About Ohey</a> <a href="/contact/">Contact</a> <a href="/privacy/">Privacy policy</a> <a href="/terms/">Terms of service</a></nav></div></footer><!-- A file, not inline: the /docs/ CSP allows only same-origin scripts. --><script src="/assets/menu.js" defer></script><!-- Cloudflare Web Analytics: cookieless page views and Core Web Vitals. --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;fe116b46fd8047a2bbcdaac076c4d42e&quot;}"></script></body></html><script type="module" src="/scripts/research-lightbox.js"></script>

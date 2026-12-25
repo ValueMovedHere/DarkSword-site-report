@@ -1,0 +1,282 @@
+{
+  "obs_id": "landingua_zgg77_root_googlebot",
+  "phase": "lure",
+  "timestamp_utc": "2026-12-25T15:53:53Z",
+  "request": {
+    "method": "GET",
+    "url": "https://zgg77.com/",
+    "follow_redirects": true,
+    "user_agent_profile": "googlebot",
+    "referer": null,
+    "notes": "landing extra UA check zgg77_root googlebot"
+  },
+  "hops": [
+    {
+      "hop": 0,
+      "timestamp_utc_start": "2026-12-25T15:53:53Z",
+      "timestamp_utc_end": "2026-12-25T15:53:54Z",
+      "request_url": "https://zgg77.com/",
+      "method": "GET",
+      "status": 301,
+      "status_line": "HTTP/2 301",
+      "headers_file": "3/evidence/http/lure/headers/landingua_zgg77_root_googlebot.hdr",
+      "headers": {
+        "date": [
+          "Fri, 25 Dec 2026 15:53:54 GMT"
+        ],
+        "content-type": [
+          "text/html"
+        ],
+        "location": [
+          "https://www.zgg77.com/"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server-timing": [
+          "cfCacheStatus;desc=\"DYNAMIC\"",
+          "cfEdge;dur=44,cfOrigin;dur=579"
+        ],
+        "report-to": [
+          "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Oy2h7h5nkbJT7oPtk3i92zU2vw4IMKb3WChJsMK0rKuqivl1e4ytFEVyxbuHFXAAYcNGaedZ37BR9O6Y3cFNx5TQhpSrVvp9uR8dNUIUzRNtQ4zys1K8R6y6ODo%3D\"}]}"
+        ],
+        "nel": [
+          "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+        ],
+        "cf-ray": [
+          "a6f905713a4f8554-HKG"
+        ],
+        "alt-svc": [
+          "h3=\":443\"; ma=86400"
+        ]
+      },
+      "http_version": "2",
+      "remote_ip": "104.21.28.7",
+      "remote_port": "443",
+      "ssl_verify_result": "0",
+      "wire_size_download": "529",
+      "body_wire_or_tmp_size": 529,
+      "body_size": 529,
+      "body_sha256": "e5f131d1f9880b49657b500b69e151533da09c829ba285b69bd2efb4710b9981",
+      "content_type": "text/html",
+      "location": "https://www.zgg77.com/",
+      "etag": null,
+      "last_modified": null,
+      "server": "cloudflare",
+      "via": null,
+      "set_cookie": [],
+      "curl": {
+        "curl_rc": 0,
+        "curl_stderr": "",
+        "elapsed_s": 1.546,
+        "method": "GET",
+        "sent_headers": {
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+          "Accept-Language": "en-US,en;q=0.9",
+          "Accept-Encoding": "gzip, deflate, br",
+          "User-Agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+        }
+      },
+      "body_file": "3/evidence/http/lure/ua/landingua_zgg77_root_googlebot_hop0.body",
+      "body_saved": true
+    },
+    {
+      "hop": 1,
+      "timestamp_utc_start": "2026-12-25T15:53:54Z",
+      "timestamp_utc_end": "2026-12-25T15:53:56Z",
+      "request_url": "https://www.zgg77.com/",
+      "method": "GET",
+      "status": 200,
+      "status_line": "HTTP/2 200",
+      "headers_file": "3/evidence/http/lure/headers/landingua_zgg77_root_googlebot_hop1.hdr",
+      "headers": {
+        "date": [
+          "Fri, 25 Dec 2026 15:53:56 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=UTF-8"
+        ],
+        "server": [
+          "cloudflare"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "PHP/5.6.40"
+        ],
+        "set-cookie": [
+          "PHPSESSID=otcqkqb4574imh05gfmsi511g7; path=/; domain=.zgg77.com",
+          "kt_ips=194.29.186.134; expires=Sat, 26-Dec-2026 15:53:55 GMT; Max-Age=86400; path=/; domain=.zgg77.com"
+        ],
+        "expires": [
+          "Thu, 19 Nov 1981 08:52:00 GMT"
+        ],
+        "cache-control": [
+          "no-store, no-cache, must-revalidate, post-check=0, pre-check=0"
+        ],
+        "pragma": [
+          "no-cache"
+        ],
+        "nel": [
+          "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+        ],
+        "cf-cache-status": [
+          "DYNAMIC"
+        ],
+        "server-timing": [
+          "cfCacheStatus;desc=\"DYNAMIC\"",
+          "cfEdge;dur=7,cfOrigin;dur=486"
+        ],
+        "report-to": [
+          "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Gf8AQrRieArQTNVm%2Fpb%2BBKQp5VFvH4PdPWsdMfM0tKnmtQpHpeGs6oAv8zmf5UT4UPYDhIL%2FLb2isjLK0G91942eko%2FOcx2ddwaW%2BmFJVtvW9wh2gYCysOup%2FFVVAayn\"}]}"
+        ],
+        "content-encoding": [
+          "br"
+        ],
+        "cf-ray": [
+          "a6f905791ac403ab-HKG"
+        ],
+        "alt-svc": [
+          "h3=\":443\"; ma=86400"
+        ]
+      },
+      "http_version": "2",
+      "remote_ip": "172.67.170.32",
+      "remote_port": "443",
+      "ssl_verify_result": "0",
+      "wire_size_download": "9550",
+      "body_wire_or_tmp_size": 80550,
+      "body_size": 80550,
+      "body_sha256": "085205ae8f8abb8cee58f737c10637f090b6c8f461dd8ceb5d74e6c8a34a4439",
+      "content_type": "text/html; charset=UTF-8",
+      "location": null,
+      "etag": null,
+      "last_modified": null,
+      "server": "cloudflare",
+      "via": null,
+      "set_cookie": [
+        "PHPSESSID=otcqkqb4574imh05gfmsi511g7; path=/; domain=.zgg77.com",
+        "kt_ips=194.29.186.134; expires=Sat, 26-Dec-2026 15:53:55 GMT; Max-Age=86400; path=/; domain=.zgg77.com"
+      ],
+      "curl": {
+        "curl_rc": 0,
+        "curl_stderr": "",
+        "elapsed_s": 1.33,
+        "method": "GET",
+        "sent_headers": {
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+          "Accept-Language": "en-US,en;q=0.9",
+          "Accept-Encoding": "gzip, deflate, br",
+          "User-Agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+        }
+      },
+      "body_file": "3/evidence/http/lure/ua/landingua_zgg77_root_googlebot.html",
+      "body_saved": true,
+      "body_name": "landingua_zgg77_root_googlebot.html"
+    }
+  ],
+  "final": {
+    "hop": 1,
+    "timestamp_utc_start": "2026-12-25T15:53:54Z",
+    "timestamp_utc_end": "2026-12-25T15:53:56Z",
+    "request_url": "https://www.zgg77.com/",
+    "method": "GET",
+    "status": 200,
+    "status_line": "HTTP/2 200",
+    "headers_file": "3/evidence/http/lure/headers/landingua_zgg77_root_googlebot_hop1.hdr",
+    "headers": {
+      "date": [
+        "Fri, 25 Dec 2026 15:53:56 GMT"
+      ],
+      "content-type": [
+        "text/html; charset=UTF-8"
+      ],
+      "server": [
+        "cloudflare"
+      ],
+      "vary": [
+        "Accept-Encoding"
+      ],
+      "x-powered-by": [
+        "PHP/5.6.40"
+      ],
+      "set-cookie": [
+        "PHPSESSID=otcqkqb4574imh05gfmsi511g7; path=/; domain=.zgg77.com",
+        "kt_ips=194.29.186.134; expires=Sat, 26-Dec-2026 15:53:55 GMT; Max-Age=86400; path=/; domain=.zgg77.com"
+      ],
+      "expires": [
+        "Thu, 19 Nov 1981 08:52:00 GMT"
+      ],
+      "cache-control": [
+        "no-store, no-cache, must-revalidate, post-check=0, pre-check=0"
+      ],
+      "pragma": [
+        "no-cache"
+      ],
+      "nel": [
+        "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+      ],
+      "cf-cache-status": [
+        "DYNAMIC"
+      ],
+      "server-timing": [
+        "cfCacheStatus;desc=\"DYNAMIC\"",
+        "cfEdge;dur=7,cfOrigin;dur=486"
+      ],
+      "report-to": [
+        "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Gf8AQrRieArQTNVm%2Fpb%2BBKQp5VFvH4PdPWsdMfM0tKnmtQpHpeGs6oAv8zmf5UT4UPYDhIL%2FLb2isjLK0G91942eko%2FOcx2ddwaW%2BmFJVtvW9wh2gYCysOup%2FFVVAayn\"}]}"
+      ],
+      "content-encoding": [
+        "br"
+      ],
+      "cf-ray": [
+        "a6f905791ac403ab-HKG"
+      ],
+      "alt-svc": [
+        "h3=\":443\"; ma=86400"
+      ]
+    },
+    "http_version": "2",
+    "remote_ip": "172.67.170.32",
+    "remote_port": "443",
+    "ssl_verify_result": "0",
+    "wire_size_download": "9550",
+    "body_wire_or_tmp_size": 80550,
+    "body_size": 80550,
+    "body_sha256": "085205ae8f8abb8cee58f737c10637f090b6c8f461dd8ceb5d74e6c8a34a4439",
+    "content_type": "text/html; charset=UTF-8",
+    "location": null,
+    "etag": null,
+    "last_modified": null,
+    "server": "cloudflare",
+    "via": null,
+    "set_cookie": [
+      "PHPSESSID=otcqkqb4574imh05gfmsi511g7; path=/; domain=.zgg77.com",
+      "kt_ips=194.29.186.134; expires=Sat, 26-Dec-2026 15:53:55 GMT; Max-Age=86400; path=/; domain=.zgg77.com"
+    ],
+    "curl": {
+      "curl_rc": 0,
+      "curl_stderr": "",
+      "elapsed_s": 1.33,
+      "method": "GET",
+      "sent_headers": {
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Encoding": "gzip, deflate, br",
+        "User-Agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+      }
+    },
+    "body_file": "3/evidence/http/lure/ua/landingua_zgg77_root_googlebot.html",
+    "body_saved": true,
+    "body_name": "landingua_zgg77_root_googlebot.html"
+  },
+  "redirect_chain": [
+    "https://zgg77.com/",
+    "https://www.zgg77.com/"
+  ],
+  "final_url": "https://www.zgg77.com/"
+}

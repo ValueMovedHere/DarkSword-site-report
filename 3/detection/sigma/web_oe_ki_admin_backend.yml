@@ -1,0 +1,73 @@
+title: O.E.KI / DarkSword - operator console and backend admin detections
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000010
+status: experimental
+description: "Detects access to the asfdgf /adm operator console, TSDD/IM backend config, GVA API base and MinIO console on shell-company backend hosts discovered 2026-12-25."
+author: DarkSword site report - lead recon synthesis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/http-c2-backend.md
+  - 3/evidence/derived/lead-notes.md
+  - https://attack.mitre.org/techniques/T1583/001/
+  - https://attack.mitre.org/techniques/T1071/001/
+logsource:
+  category: webserver
+detection:
+  selection_admin_login_path:
+    cs-uri-stem|endswith:
+      - '/adm/login'
+  selection_admin_css:
+    cs-uri-stem|endswith:
+      - '/static/adm.css'
+  selection_tsdd_config:
+    cs-uri-stem|endswith:
+      - '/tsdd-config.js'
+  selection_gva_api:
+    cs-host|contains: 'back-main.'
+    cs-uri-stem|startswith: '/api'
+  selection_minio_console:
+    cs-host|contains:
+      - 'file-sh-a.hsykfz.cn'
+      - 'file-sh-a.shebvb.cn'
+  condition: selection_admin_login_path or selection_admin_css or selection_tsdd_config or selection_gva_api or selection_minio_console
+fields:
+  - cs-host
+  - cs-uri-stem
+  - cs-uri-query
+  - cs-referer
+  - cs-user-agent
+falsepositives:
+  - Authorized incident-response replay or sandbox detonation.
+  - Generic GVA/TSDD/MinIO deployments if host filters are not tuned; correlate host/domain with shell/beian indicators.
+level: high
+tags:
+  - attack.t1583.001
+  - attack.t1583.003
+  - attack.t1071.001
+---
+title: O.E.KI / DarkSword - shell beian template access (beian.* hosts)
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000011
+status: experimental
+description: "Detects GETs for the default page of beian.* shell hosts associated with the CT-1613 template cluster; use as tilt/hunt signal, not standalone block evidence."
+author: DarkSword site report - lead recon synthesis
+date: 2026/12/25
+references:
+  - 3/evidence/opsec/beian/summary.md
+logsource:
+  category: webserver
+detection:
+  selection_beian_root:
+    cs-host|startswith: 'beian.'
+    cs-uri-stem: '/'
+  selection_method:
+    cs-method: 'GET'
+  condition: selection_method and selection_beian_root
+fields:
+  - cs-host
+  - cs-uri-stem
+  - cs-user-agent
+falsepositives:
+  - Legitimate Chinese ICP-filing/beian pages (many unrelated websites use beian.* subdomains). Correlate with domain set, cert, JARM and the CT-1613 template.
+level: medium
+tags:
+  - attack.t1583.001
+  - attack.t1608.003

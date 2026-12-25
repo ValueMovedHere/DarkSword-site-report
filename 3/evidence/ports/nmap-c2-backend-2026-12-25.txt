@@ -1,0 +1,166 @@
+# Nmap 7.993 scan initiated Fri Dec 25 10:43:32 2026 as: /usr/lib/nmap/nmap --privileged -sT -Pn -T3 --max-rate 25 --max-retries 2 --host-timeout 150s -sV --version-light -p 21,22,23,25,53,80,82,83,443,445,3306,3389,6379,8080,8090,8443,8888,9000,9001,9200,27017,33060 -oN 3/evidence/ports/nmap-c2-backend-2026-12-25.txt --reason 3.0.239.81 119.13.90.233 94.74.105.12 119.13.125.119 94.74.125.84 18.162.152.59
+Nmap scan report for ec2-3-0-239-81.ap-southeast-1.compute.amazonaws.com (3.0.239.81)
+Host is up, received user-set (0.0088s latency).
+
+PORT      STATE    SERVICE        REASON       VERSION
+21/tcp    filtered ftp            no-response
+22/tcp    filtered ssh            no-response
+23/tcp    filtered telnet         no-response
+25/tcp    filtered smtp           no-response
+53/tcp    closed   domain         conn-refused
+80/tcp    filtered http           no-response
+82/tcp    filtered xfer           no-response
+83/tcp    filtered mit-ml-dev     no-response
+443/tcp   filtered https          no-response
+445/tcp   filtered microsoft-ds   no-response
+3306/tcp  filtered mysql          no-response
+3389/tcp  filtered ms-wbt-server  no-response
+6379/tcp  filtered redis          no-response
+8080/tcp  filtered http-proxy     no-response
+8090/tcp  filtered opsmessaging   no-response
+8443/tcp  filtered https-alt      no-response
+8888/tcp  filtered sun-answerbook no-response
+9000/tcp  filtered cslistener     no-response
+9001/tcp  filtered tor-orport     no-response
+9200/tcp  filtered wap-wsp        no-response
+27017/tcp filtered mongod         no-response
+33060/tcp filtered mysqlx         no-response
+
+Nmap scan report for ecs-119-13-90-233.compute.hwclouds-dns.com (119.13.90.233)
+Host is up, received user-set (0.0031s latency).
+
+PORT      STATE    SERVICE        REASON       VERSION
+21/tcp    filtered ftp            no-response
+22/tcp    filtered ssh            no-response
+23/tcp    filtered telnet         no-response
+25/tcp    filtered smtp           no-response
+53/tcp    closed   domain         conn-refused
+80/tcp    filtered http           no-response
+82/tcp    filtered xfer           no-response
+83/tcp    filtered mit-ml-dev     no-response
+443/tcp   filtered https          no-response
+445/tcp   filtered microsoft-ds   no-response
+3306/tcp  filtered mysql          no-response
+3389/tcp  filtered ms-wbt-server  no-response
+6379/tcp  filtered redis          no-response
+8080/tcp  filtered http-proxy     no-response
+8090/tcp  filtered opsmessaging   no-response
+8443/tcp  filtered https-alt      no-response
+8888/tcp  filtered sun-answerbook no-response
+9000/tcp  filtered cslistener     no-response
+9001/tcp  filtered tor-orport     no-response
+9200/tcp  filtered wap-wsp        no-response
+27017/tcp filtered mongod         no-response
+33060/tcp filtered mysqlx         no-response
+
+Nmap scan report for ecs-94-74-105-12.compute.hwclouds-dns.com (94.74.105.12)
+Host is up, received user-set (0.15s latency).
+
+PORT      STATE    SERVICE        REASON       VERSION
+21/tcp    closed   ftp            conn-refused
+22/tcp    open     ssh            syn-ack      OpenSSH 9.6p1 Ubuntu 3ubuntu13.18 (Ubuntu Linux; protocol 2.0)
+23/tcp    filtered telnet         no-response
+25/tcp    filtered smtp           no-response
+53/tcp    closed   domain         conn-refused
+80/tcp    open     http           syn-ack      nginx
+82/tcp    filtered xfer           no-response
+83/tcp    filtered mit-ml-dev     no-response
+443/tcp   open     ssl/http       syn-ack      nginx
+445/tcp   closed   microsoft-ds   conn-refused
+3306/tcp  open     mysql          syn-ack      MySQL 8.0.33
+3389/tcp  filtered ms-wbt-server  no-response
+6379/tcp  filtered redis          no-response
+8080/tcp  closed   http-proxy     conn-refused
+8090/tcp  open     http           syn-ack      Golang net/http server
+8443/tcp  closed   https-alt      conn-refused
+8888/tcp  closed   sun-answerbook conn-refused
+9000/tcp  open     http           syn-ack      Golang net/http server
+9001/tcp  open     http           syn-ack      Golang net/http server
+9200/tcp  filtered wap-wsp        no-response
+27017/tcp closed   mongod         conn-refused
+33060/tcp closed   mysqlx         conn-refused
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for ecs-119-13-125-119.compute.hwclouds-dns.com (119.13.125.119)
+Host is up, received user-set (0.0068s latency).
+
+PORT      STATE    SERVICE        REASON       VERSION
+21/tcp    filtered ftp            no-response
+22/tcp    filtered ssh            no-response
+23/tcp    filtered telnet         no-response
+25/tcp    filtered smtp           no-response
+53/tcp    closed   domain         conn-refused
+80/tcp    filtered http           no-response
+82/tcp    filtered xfer           no-response
+83/tcp    filtered mit-ml-dev     no-response
+443/tcp   filtered https          no-response
+445/tcp   filtered microsoft-ds   no-response
+3306/tcp  filtered mysql          no-response
+3389/tcp  filtered ms-wbt-server  no-response
+6379/tcp  filtered redis          no-response
+8080/tcp  filtered http-proxy     no-response
+8090/tcp  filtered opsmessaging   no-response
+8443/tcp  filtered https-alt      no-response
+8888/tcp  filtered sun-answerbook no-response
+9000/tcp  filtered cslistener     no-response
+9001/tcp  filtered tor-orport     no-response
+9200/tcp  filtered wap-wsp        no-response
+27017/tcp filtered mongod         no-response
+33060/tcp filtered mysqlx         no-response
+
+Nmap scan report for ecs-94-74-125-84.compute.hwclouds-dns.com (94.74.125.84)
+Host is up, received user-set (0.0092s latency).
+
+PORT      STATE    SERVICE        REASON       VERSION
+21/tcp    filtered ftp            no-response
+22/tcp    filtered ssh            no-response
+23/tcp    filtered telnet         no-response
+25/tcp    filtered smtp           no-response
+53/tcp    closed   domain         conn-refused
+80/tcp    filtered http           no-response
+82/tcp    filtered xfer           no-response
+83/tcp    filtered mit-ml-dev     no-response
+443/tcp   filtered https          no-response
+445/tcp   filtered microsoft-ds   no-response
+3306/tcp  filtered mysql          no-response
+3389/tcp  filtered ms-wbt-server  no-response
+6379/tcp  filtered redis          no-response
+8080/tcp  filtered http-proxy     no-response
+8090/tcp  filtered opsmessaging   no-response
+8443/tcp  filtered https-alt      no-response
+8888/tcp  filtered sun-answerbook no-response
+9000/tcp  filtered cslistener     no-response
+9001/tcp  filtered tor-orport     no-response
+9200/tcp  filtered wap-wsp        no-response
+27017/tcp filtered mongod         no-response
+33060/tcp filtered mysqlx         no-response
+
+Nmap scan report for ec2-18-162-152-59.ap-east-1.compute.amazonaws.com (18.162.152.59)
+Host is up, received user-set (0.019s latency).
+
+PORT      STATE    SERVICE        REASON       VERSION
+21/tcp    filtered ftp            no-response
+22/tcp    filtered ssh            no-response
+23/tcp    filtered telnet         no-response
+25/tcp    filtered smtp           no-response
+53/tcp    closed   domain         conn-refused
+80/tcp    filtered http           no-response
+82/tcp    filtered xfer           no-response
+83/tcp    filtered mit-ml-dev     no-response
+443/tcp   filtered https          no-response
+445/tcp   filtered microsoft-ds   no-response
+3306/tcp  filtered mysql          no-response
+3389/tcp  filtered ms-wbt-server  no-response
+6379/tcp  filtered redis          no-response
+8080/tcp  filtered http-proxy     no-response
+8090/tcp  filtered opsmessaging   no-response
+8443/tcp  filtered https-alt      no-response
+8888/tcp  filtered sun-answerbook no-response
+9000/tcp  filtered cslistener     no-response
+9001/tcp  filtered tor-orport     no-response
+9200/tcp  filtered wap-wsp        no-response
+27017/tcp filtered mongod         no-response
+33060/tcp filtered mysqlx         no-response
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Dec 25 10:44:17 2026 -- 6 IP addresses (6 hosts up) scanned in 45.10 seconds

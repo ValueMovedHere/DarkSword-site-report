@@ -1,0 +1,1 @@
+const l=t;let a=e;const b=f;const k=n;const d=i;const g=l.length;for(let t=0;t<2;t++){if(b===true){if(!(a===-2147483648))return-1}else if(!(a>2147483647))return-2;if(k===0)a=0;if(a<g){if(k!==0)a-=2147483647-7;if(a<0)return-3;let t=l[a];if(d){l[a]=r;if(u===0)t=o[s][0];else o[s][0]=c}return t}if(t>0)break}return-4

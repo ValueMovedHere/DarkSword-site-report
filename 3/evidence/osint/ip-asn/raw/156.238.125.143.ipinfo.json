@@ -1,0 +1,12 @@
+# queried_at_utc=2026-12-25T16:04:37Z url=https://ipinfo.io/156.238.125.143/json http_status=200
+{
+  "ip": "156.238.125.143",
+  "city": "Hong Kong",
+  "region": "Hong Kong",
+  "country": "HK",
+  "loc": "22.2783,114.1747",
+  "org": "AS54801 Zillion Network Inc.",
+  "postal": "999077",
+  "timezone": "Asia/Hong_Kong",
+  "readme": "https://ipinfo.io/missingauth"
+}

@@ -1,0 +1,26 @@
+HTTP/2 302 
+date: Fri, 25 Dec 2026 15:59:26 GMT
+content-type: text/html
+location: https://rdap.registry.click/rdap/domain/supleaderkim.click
+access-control-allow-origin: *
+server: cloudflare
+expires: Sat, 26 Dec 2026 03:59:26 GMT
+cache-control: public, max-age=28800
+referrer-policy: origin
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+via: 1.1 fly.io, 1.1 fly.io
+fly-request-id: 01MAPYVD5PKVM2VPFA4VA2ZFAR-nrt
+cf-cache-status: MISS
+strict-transport-security: max-age=15552000; includeSubDomains; preload
+x-content-type-options: nosniff
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=8H01XywaRDHM05ZAywrhOepb4cUP%2F93JGC34DQ4Qw6BknKBYggn6gOcySeI7zQHgekqGYuMuyDtlyXH1BKJBL%2F076ZDaRCFMuubALUI3aAa4Sto7altuXSNBhOgTbayPf4RjAxy%2F7w%3D%3D"}]}
+cf-ray: a6f90d8cbb8e7231-HKG
+alt-svc: h3=":443"; ma=86400
+
+HTTP/2 200 
+date: Fri, 25 Dec 2026 15:59:27 GMT
+content-type: application/rdap+json; charset=UTF-8
+content-length: 5105
+access-control-allow-origin: *
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+

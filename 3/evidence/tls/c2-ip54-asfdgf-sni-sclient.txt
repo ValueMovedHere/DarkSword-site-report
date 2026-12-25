@@ -1,0 +1,3 @@
+# started_utc=2026-12-25T16:00:38.888136Z alias=c2-ip54-asfdgf-sni sni=asfdgf.kjd-ptd.com connect=54.254.139.54 rc=timeout
+
+--- STDERR ---

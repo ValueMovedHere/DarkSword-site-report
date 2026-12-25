@@ -1,0 +1,82 @@
+{
+  "obs_id": "favicon_tf_dzhkfz_cn",
+  "timestamp_utc": "2026-12-25T15:54:19Z",
+  "timestamp_utc_end": "2026-12-25T15:54:20Z",
+  "url": "https://tf.dzhkfz.cn/favicon.ico",
+  "status": 404,
+  "headers": {
+    "server": [
+      "ESA"
+    ],
+    "content-type": [
+      "text/html"
+    ],
+    "content-length": [
+      "138"
+    ],
+    "connection": [
+      "keep-alive"
+    ],
+    "set-cookie": [
+      "acw_tc=a3b54ee817982140606643866d88d742fb07708259ebdcb27c6e5b8ecd;path=/;HttpOnly;Max-Age=3600",
+      "cdn_sec_tc=a3b54ee817982140606643866d88d742fb07708259ebdcb27c6e5b8ecd;path=/;HttpOnly;Max-Age=3600"
+    ],
+    "date": [
+      "Fri, 25 Dec 2026 15:54:20 GMT"
+    ],
+    "etag": [
+      "\"6ab6337e-8a\""
+    ],
+    "via": [
+      "ens-cache6.l2hk11[35,0,DP], ens-cache6.l2hk11[36,36,404-1280,M], ens-cache16.l2hk11[38,0], ens-cache23.hk24[39,0,DP], ens-cache23.hk24[41,40,404-1280,M], ens-cache23.hk24[42,0]"
+    ],
+    "x-site-cache-status": [
+      "MISS"
+    ],
+    "ali-swift-global-savetime": [
+      "1798214060"
+    ],
+    "x-swift-error": [
+      "orig response 4XX error"
+    ],
+    "x-swift-savetime": [
+      "Fri, 25 Dec 2026 15:54:20 GMT"
+    ],
+    "x-swift-cachetime": [
+      "1"
+    ],
+    "cache-control": [
+      "no-cache"
+    ],
+    "access-control-allow-origin": [
+      "*"
+    ],
+    "access-control-allow-methods": [
+      "*"
+    ],
+    "access-control-allow-headers": [
+      "*"
+    ],
+    "timing-allow-origin": [
+      "*"
+    ],
+    "eagleid": [
+      "a3b54ee817982140606643866d"
+    ]
+  },
+  "headers_file": "3/evidence/http/delivery/headers/favicon_tf_dzhkfz_cn.hdr",
+  "body_file": "3/evidence/http/delivery/favicon/favicon_tf_dzhkfz_cn.html",
+  "content_type": "text/html",
+  "size": 138,
+  "hashes": {
+    "sha256": "301bd9f16f94feedfae7a946a14bac38cb73c43efe6117bc5586835af03d7d6f",
+    "md5": "7389d931c86b3d7bb6b8af46d8c4172b",
+    "size": 138,
+    "mmh3_shodan": -1484931741,
+    "mmh3_shodan_unsigned": 2810035555,
+    "b64_len": 187
+  },
+  "curl_rc": 0,
+  "curl_stderr": "",
+  "notes": "default /favicon.ico"
+}

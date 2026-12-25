@@ -1,0 +1,10 @@
+HTTP/2 302 
+server: nginx
+date: Fri, 25 Dec 2026 15:50:36 GMT
+content-type: text/html; charset=utf-8
+location: /adm/login
+cache-control: no-cache,must-revalidate
+set-cookie: PHPSESSID=d54f0f3cafeb1974af2c49849bee2c77; expires=Fri, 25 Dec 2026 21:50:36 GMT; Max-Age=21600; path=/
+strict-transport-security: max-age=31536000
+alt-svc: quic=":443"; h3=":443"; h3-29=":443"; h3-27=":443";h3-25=":443"; h3-T050=":443"; h3-Q050=":443";h3-Q049=":443";h3-Q048=":443"; h3-Q046=":443"; h3-Q043=":443"
+

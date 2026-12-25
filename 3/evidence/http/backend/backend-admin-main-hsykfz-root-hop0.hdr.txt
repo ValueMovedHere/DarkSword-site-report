@@ -1,0 +1,11 @@
+HTTP/2 200 
+server: nginx
+date: Fri, 25 Dec 2026 15:53:07 GMT
+content-type: text/html
+last-modified: Mon, 16 Nov 2026 07:27:20 GMT
+vary: Accept-Encoding
+etag: W/"6afab058-2650"
+strict-transport-security: max-age=31536000
+alt-svc: quic=":443"; h3=":443"; h3-29=":443"; h3-27=":443";h3-25=":443"; h3-T050=":443"; h3-Q050=":443";h3-Q049=":443";h3-Q048=":443"; h3-Q046=":443"; h3-Q043=":443"
+content-encoding: gzip
+

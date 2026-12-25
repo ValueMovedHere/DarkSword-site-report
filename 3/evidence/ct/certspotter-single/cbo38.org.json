@@ -1,0 +1,94 @@
+[
+	{
+		"id": "18764416301",
+		"tbs_sha256": "e1138325ec9f2680f82fb9bc884749b4694ca6af57734666b86932c17c23e602",
+		"cert_sha256": "8009372ec0c18429dfbd02dccf8654e52bb16ac8e0be63a6078180a4302ea353",
+		"dns_names": [
+			"*.cbo38.org",
+			"cbo38.org"
+		],
+		"pubkey_sha256": "1f6681cd9ac96531a22bb0b53d21501e6cb6507fecdcab8f295cc42927a49ab5",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-12-02T09:18:11Z",
+		"not_after": "2027-03-02T09:18:10Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18764416835",
+		"tbs_sha256": "1206c181cd0caac0c23550714a92b837aca32b1f864da4c5e574c2433d47612b",
+		"cert_sha256": "3fa56fb794c1a643b3a9cf75e16f49f01cd893f40c3ae53fc8e19b3ba5b14a1b",
+		"dns_names": [
+			"*.cbo38.org",
+			"cbo38.org"
+		],
+		"pubkey_sha256": "4a84269b9a0db219dd0e7bc9c921446aa8b0a98b7eeb344190f02e5b6a113a54",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-12-02T09:16:47Z",
+		"not_after": "2027-03-02T10:14:37Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18764422948",
+		"tbs_sha256": "29363e4e88ec664cf75c964759c26a43634a18019535e7c282c9fd140ddc7da1",
+		"cert_sha256": "2881970eb8395cb1d5a4d8e99fad0deb10e35069b645756222e78cfea437c95d",
+		"dns_names": [
+			"4k57r3yvwvtr928.icu",
+			"65tao0ipkcm8k7f.icu",
+			"cbo38.org",
+			"cc73hh46mmtni92.icu",
+			"cd9emg4g0bnskfx.icu",
+			"hakk75ymdovuwo5.icu",
+			"xso55088.org",
+			"xso55089.org"
+		],
+		"pubkey_sha256": "82fa04a947d656e63807e411a3fa78f24440781df1891bfd6c879ef74368e867",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-02T09:18:40Z",
+		"not_after": "2027-03-02T09:18:39Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18764970756",
+		"tbs_sha256": "643a9c3be284fda49df23883df21bbbc037049c565d8dcfff72edac3348080e0",
+		"cert_sha256": "e652ab8d68450891350874934da39440daf9df3df10ade352b32f0b999f3a177",
+		"dns_names": [
+			"4k57r3yvwvtr928.icu",
+			"65tao0ipkcm8k7f.icu",
+			"cbo38.org",
+			"cc73hh46mmtni92.icu",
+			"cd9emg4g0bnskfx.icu",
+			"hakk75ymdovuwo5.icu",
+			"xso55088.org",
+			"xso55089.org"
+		],
+		"pubkey_sha256": "837064bd0ddfb12ee1b52c6c8ecc7e72bb887fc5b3b8fc4513c1f492e2fd2c91",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-12-02T09:52:40Z",
+		"not_after": "2027-03-02T09:52:39Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

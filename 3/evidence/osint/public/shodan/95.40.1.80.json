@@ -1,0 +1,1 @@
+{"cpes":["cpe:/a:f5:nginx"],"hostnames":["ec2-95-40-1-80.ap-east-1.compute.amazonaws.com"],"ip":"95.40.1.80","ports":[80],"tags":["cloud"],"vulns":[]}

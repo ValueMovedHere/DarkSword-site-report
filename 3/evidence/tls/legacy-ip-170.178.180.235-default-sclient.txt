@@ -1,0 +1,72 @@
+# started_utc=2026-12-25T16:02:15.169779Z alias=legacy-ip-170.178.180.235-default sni=None connect=170.178.180.235 rc=0
+CONNECTED(00000003)
+---
+Certificate chain
+ 0 s:C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain
+   i:C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain
+   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Nov 24 08:29:21 2024 GMT; NotAfter: Nov 24 08:29:21 2025 GMT
+-----BEGIN CERTIFICATE-----
+MIIEWTCCA0GgAwIBAgIUabxOT6vVhMlpKnT8EF+mygNEzxswDQYJKoZIhvcNAQEL
+BQAwgbsxCzAJBgNVBAYTAi0tMRIwEAYDVQQIDAlTb21lU3RhdGUxETAPBgNVBAcM
+CFNvbWVDaXR5MRkwFwYDVQQKDBBTb21lT3JnYW5pemF0aW9uMR8wHQYDVQQLDBZT
+b21lT3JnYW5pemF0aW9uYWxVbml0MR4wHAYDVQQDDBVsb2NhbGhvc3QubG9jYWxk
+b21haW4xKTAnBgkqhkiG9w0BCQEWGnJvb3RAbG9jYWxob3N0LmxvY2FsZG9tYWlu
+MB4XDTI0MTEyNDA4MjkyMVoXDTI1MTEyNDA4MjkyMVowgbsxCzAJBgNVBAYTAi0t
+MRIwEAYDVQQIDAlTb21lU3RhdGUxETAPBgNVBAcMCFNvbWVDaXR5MRkwFwYDVQQK
+DBBTb21lT3JnYW5pemF0aW9uMR8wHQYDVQQLDBZTb21lT3JnYW5pemF0aW9uYWxV
+bml0MR4wHAYDVQQDDBVsb2NhbGhvc3QubG9jYWxkb21haW4xKTAnBgkqhkiG9w0B
+CQEWGnJvb3RAbG9jYWxob3N0LmxvY2FsZG9tYWluMIIBIjANBgkqhkiG9w0BAQEF
+AAOCAQ8AMIIBCgKCAQEAlw1+B7btRedrWCWQGS//qBdGpv4dMLkeANKqtEzQBXZ7
+uinxCxF3xoNnToAuIuiXAzJdhyKSFro3vOPjmhQtVN08OwHchBGXUe/yGtk1Y8cd
+tGQzxLIBNfgx4KaoWx60FQPS7k7ARPy05avwdwGsRVMb/43e4IMXf7OZFUCqSVGL
+l21Qko9gBkIi+3UzBmoXAhBrd3qpiRlA/sOD1m/OgIPqATaUAwAxLzwS/DBNMlku
+xTs0mlPMl5QzZ/7ZBA7DfNWQGr7xVdgrJK4+epUBKTo8H3uDU/OHeBEOQvz58Mzu
+F8XMl1qG4vEh5492Gn5eGMsb+P175dtYxn8kygRDvwIDAQABo1MwUTAdBgNVHQ4E
+FgQUUQekF7BA087oKGwuyiStalfsg54wHwYDVR0jBBgwFoAUUQekF7BA087oKGwu
+yiStalfsg54wDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG9w0BAQsFAAOCAQEAMH2d
+av13CVS23OZu5vmRVcbEMbt1fRCHJIwl6/5ZW1AI88KoYL+PAyxj3aGzH9CSpdpY
+mOsYBmc65ZOp5xU17qplvHqXQJsJaTQxPl4NtddDdGkB8840/LuxYui872s9Fqdu
+l8lsIDE15SxT8vTzJEhDfkRCHmJnB2IxLrLBbrrrix0LqJzYxlgCepNvOeyobc62
+TN66iWUg14nbriGyWZ7S7LjSQ2qqtFczcIeBw658kHqtLu+nyVjeXnOU8MAKN3+s
+GUANAwYtTCu/HBAqy/yD/XPf45rPU1TFw38B5dHVctVBs/ifRTWaDqFhNcGqUNgl
+dp25EtUwP9QkklSsMg==
+-----END CERTIFICATE-----
+---
+Server certificate
+subject=C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain
+issuer=C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain
+---
+No client certificate CA names sent
+Peer signing digest: SHA256
+Peer signature type: rsa_pss_rsae_sha256
+Peer Temp Key: X25519, 253 bits
+---
+SSL handshake has read 1682 bytes and written 1756 bytes
+Verification error: certificate has expired
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
+Server public key is 2048 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+ALPN protocol: h2
+Early data was not sent
+Verify return code: 10 (certificate has expired)
+---
+
+--- STDERR ---
+Connecting to 170.178.180.235
+Can't use SSL_get_servername
+depth=0 C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain
+verify error:num=18:self-signed certificate
+verify return:1
+depth=0 C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain
+verify error:num=10:certificate has expired
+notAfter=Nov 24 08:29:21 2025 GMT
+verify return:1
+depth=0 C=--, ST=SomeState, L=SomeCity, O=SomeOrganization, OU=SomeOrganizationalUnit, CN=localhost.localdomain, emailAddress=root@localhost.localdomain
+notAfter=Nov 24 08:29:21 2025 GMT
+verify return:1
+DONE

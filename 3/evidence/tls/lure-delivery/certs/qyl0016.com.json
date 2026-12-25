@@ -1,0 +1,133 @@
+{
+  "host": "qyl0016.com",
+  "timestamp_utc": "2026-12-25T15:55:07Z",
+  "timestamp_utc_end": "2026-12-25T15:55:07Z",
+  "peer_ipv4_resolved": [
+    "172.67.148.222",
+    "104.21.47.156"
+  ],
+  "resolve_error": null,
+  "openssl_rc": 0,
+  "openssl_stderr": "Connecting to 172.67.148.222\ndepth=2 C=US, O=Google Trust Services LLC, CN=GTS Root R4\nverify return:1\ndepth=1 C=US, O=Google Trust Services, CN=WE1\nverify return:1\ndepth=0 CN=qyl0016.com\nverify return:1\nDONE",
+  "openssl_cmd": "echo | timeout 25 openssl s_client -4 -connect qyl0016.com:443 -servername qyl0016.com -showcerts -trace",
+  "handshake_trace_file": "3/evidence/tls/lure-delivery/handshakes/qyl0016.com_showcerts_trace.txt",
+  "pem_blocks_in_sclient_output": 3,
+  "handshake_summary": {
+    "protocol": "TLSv1.3",
+    "cipher_is": "TLS_AES_256_GCM_SHA384",
+    "cipher_line": null,
+    "verify_return_code": "0 (ok)",
+    "server_temp_key": null
+  },
+  "server_hello": {
+    "trace_lines": [
+      "    ServerHello, Length=1206",
+      "      server_version=0x303 (TLS 1.2)",
+      "      Random:",
+      "        gmt_unix_time=0xD8DA319E",
+      "        random_bytes (len=28): 3722C78E6E2B03E866C689F56C083EED6AF7E497E9E8DD5A926764FB",
+      "      session_id (len=32): 488FF7A75559A9E8484AFAF8D5B3D13A2B53DD8FC12FF40943BC9093CCDC879A",
+      "      cipher_suite {0x13, 0x02} TLS_AES_256_GCM_SHA384",
+      "      compression_method: No Compression (0x00)",
+      "      extensions, length = 1134",
+      "        extension_type=key_share(51), length=1124",
+      "            NamedGroup: X25519MLKEM768 (4588)",
+      "            key_exchange:  (len=1120): ECF9F06B70ADE0BA005778290195FBACF3DA36B39B56049C1DC9B209D44FF319F2C7DBB4DD0682DEECDE3DE199EF2E40AFE92959F4F7EFAB69241D6A75605EACA0741146ECEBE529E6FA2C101F0B4AF6FF2EF27ACBC4E5F751F997070AC871523C09C3F5D42C9DCAC43E438747EA1BC973DD47976BAE702128422E6236B01DD1C88EAE676BF2DDFED8B15F6C93FAE2BD12E3286D3C68EC812C4DC11759D2B33B874A71689ECC2EB3B422D19F7E9F14657C8081F02CFE1959536E9F2D6702B626ECE0C836B6E57D65521FC7A795C3A52145F9A86A21F817339C3FAA576C4616EE30D074761BBDA3A7C8C483E79702F65A3C62F7F994537768911C9BFD66FF499EBA509CDEE19378716658DF1119B83F0B4F24035E7F0A98B49982B0BFD6F3F3C9CFFBA71AE1DA89A2483ECB4442E4C55DDD32AE1267BAA884DB5928222B029BABA470519F96DDA93039409085D875E9301BA2A1A8779591AA6C1202D3A7E1FCBDF709C27738D8C6D18A20FC89EBABA7B32E96A966C393B687C2C03C6C46C9AB0B9A53C59A36E05AD4ECA134C814892045BDB026557938DE81057E4A5490A6AB75F7E5A15D96256D87393B4E488F294D29B65F304E8216D0B561A24A2667E7A7B36FC05C8F8E06442FC00027C0CED13780FD81F80C47F0F97A0AD8E56582CBD1FB85D3C65FACA7B6B836A9E6B0F799D9CDBCE9E0826BDC9386FB436AFD76E200F292FAB747647329369E3C42B3B954A315F3FE23B7BFD77454752C0864D0C5F05E62015B8F41D763B6529F26C067DBB716179FCB0708D40AC05117015ACD216B5FE0967BCA968FA7277201ECE9271E61AD07CD9366E58BFEA652BF949475B27E97563E167A5791AE4091FFC7981FE7C16C984ADFAB67A75500CBBB04F3988D7B087760F711E16DEDC74CBA7B9D3E02B621C2B520C561394506D80717FD4637263322A13AEEC4635F425543513DF0DB05FEC7B73924738451CC1B26FED5B297806D582610C122390C7CE1F15D7EFC13F44F3AB1624564474718E58777B41C2CDB3C51C4A53A86D773BD4532545A31D1628202A45B1404A871700460D44129B8856BEE7F93875D96058E224C28B1233617CC6C025B1395778506A59C054E071036954EEC4C015581A6022141234533BC5A7D75569506BD102F7414C250E107AED6CABCFDCE809765DCCAA7C5299DD6FD95FDAB798BA6A99E9F9BE6A383CAFB2861A3B287B5D70B82AFE5484C03864CB066860A20DF5F2DF4687112DF8E0A223DB3931406DBC20324FDA80B331490D6CA7CA170D0A012567222FEF0A8B6F827CB032D349573C5EBADF8C38B691AC2DD2D64EC9B76E753C1A8443642A31B0A92C747C30684F37FF82199E890DE17B3CFF3C74E623D9EA0F3C15A382F76BDE905D7C3ED753069DA5DEDC069DFA3B69F773D551714FFEFA4699051E8C945689902D09BC5C45C1B22622DC1AA391D5367819AEB06914DA3A8C589D8703B257A5AA3C10E8A39B464F1D368925667DD074A97C9583255892486FDA243006B738C317D88BCA455B416A91EA38FF67607BD77D5EA9CCA0078A482DDC8C06996A8CC632458C60A",
+      "        extension_type=supported_versions(43), length=2",
+      "            TLS 1.3 (772)",
+      "",
+      "Received TLS Record"
+    ],
+    "server_version_hex": "0x303",
+    "server_version_dec": 771,
+    "cipher_hex": "1302",
+    "cipher_dec": 4866,
+    "extension_ids": [
+      51,
+      43
+    ],
+    "extension_names": [
+      "key_share",
+      "supported_versions"
+    ],
+    "grease_excluded": true,
+    "ja3s_full": "771,4866,51-43",
+    "ja3s": "907bf3ecef1c987c889946b737b43de8"
+  },
+  "certificates": [
+    {
+      "subject": "CN=qyl0016.com",
+      "issuer": "CN=WE1,O=Google Trust Services,C=US",
+      "serial_hex": "196BEDF0F072A2C913015D928C68DD2E",
+      "not_before_utc": "2026-11-19T10:06:57Z",
+      "not_after_utc": "2027-02-17T11:06:38Z",
+      "sans": [
+        "qyl0016.com",
+        "*.qyl0016.com"
+      ],
+      "sha256_fingerprint": "BC:F9:A5:44:47:6C:19:78:E6:A5:F3:4F:48:1A:32:E1:83:4E:37:0A:0A:70:B6:1F:79:64:33:D6:ED:2A:2D:94",
+      "sha256_fingerprint_compact": "BCF9A544476C1978E6A5F34F481A32E1834E370A0A70B61F796433D6ED2A2D94",
+      "sha1_fingerprint": "C5:7B:FB:CE:7D:5B:71:6E:2A:9A:0D:79:3C:07:3C:39:2A:4D:9E:EC",
+      "signature_algorithm": "ecdsa-with-SHA256",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": true,
+      "public_key_bits": 256,
+      "basic_constraints_ca": false,
+      "basic_constraints_path_length": null,
+      "extended_key_usage": [
+        "serverAuth"
+      ],
+      "chain_index": 0
+    },
+    {
+      "subject": "CN=WE1,O=Google Trust Services,C=US",
+      "issuer": "CN=GTS Root R4,O=Google Trust Services LLC,C=US",
+      "serial_hex": "7FF31977972C224A76155D13B6D685E3",
+      "not_before_utc": "2023-12-13T09:00:00Z",
+      "not_after_utc": "2029-02-20T14:00:00Z",
+      "sans": [],
+      "sha256_fingerprint": "1D:FC:16:05:FB:AD:35:8D:8B:C8:44:F7:6D:15:20:3F:AC:9C:A5:C1:A7:9F:D4:85:7F:FA:F2:86:4F:BE:BF:96",
+      "sha256_fingerprint_compact": "1DFC1605FBAD358D8BC844F76D15203FAC9CA5C1A79FD4857FFAF2864FBEBF96",
+      "sha1_fingerprint": "10:8F:BF:79:4E:18:EC:53:47:A4:14:E4:37:0C:C4:50:6C:29:7A:B2",
+      "signature_algorithm": "ecdsa-with-SHA384",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": false,
+      "public_key_bits": 256,
+      "basic_constraints_ca": true,
+      "basic_constraints_path_length": 0,
+      "extended_key_usage": [
+        "serverAuth",
+        "clientAuth"
+      ],
+      "chain_index": 1
+    },
+    {
+      "subject": "CN=GTS Root R4,O=Google Trust Services LLC,C=US",
+      "issuer": "CN=GlobalSign Root CA,OU=Root CA,O=GlobalSign nv-sa,C=BE",
+      "serial_hex": "7FE530BF331343BEDD821610493D8A1B",
+      "not_before_utc": "2023-11-15T03:43:21Z",
+      "not_after_utc": "2028-01-28T00:00:42Z",
+      "sans": [],
+      "sha256_fingerprint": "76:B2:7B:80:A5:80:27:DC:3C:F1:DA:68:DA:C1:70:10:ED:93:99:7D:0B:60:3E:2F:AD:BE:85:01:24:93:B5:A7",
+      "sha256_fingerprint_compact": "76B27B80A58027DC3CF1DA68DAC17010ED93997D0B603E2FADBE85012493B5A7",
+      "sha1_fingerprint": "93:2B:ED:33:9A:A6:92:12:C8:93:75:B7:93:04:B4:75:49:0B:89:A0",
+      "signature_algorithm": "sha256WithRSAEncryption",
+      "public_key_type": "ECPublicKey",
+      "version": "v3",
+      "is_leaf": false,
+      "public_key_bits": 384,
+      "basic_constraints_ca": true,
+      "basic_constraints_path_length": null,
+      "extended_key_usage": [
+        "serverAuth",
+        "clientAuth"
+      ],
+      "chain_index": 2
+    }
+  ],
+  "leaf_pem_file": "3/evidence/tls/lure-delivery/certs/qyl0016.com_leaf.pem",
+  "chain_pem_file": "3/evidence/tls/lure-delivery/certs/qyl0016.com_chain.pem",
+  "cert_json_file": "3/evidence/tls/lure-delivery/certs/qyl0016.com.json"
+}

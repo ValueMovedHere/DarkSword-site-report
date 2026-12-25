@@ -1,0 +1,167 @@
+{
+  "obs_id": "landingua_99re_root_googlebot",
+  "phase": "lure",
+  "timestamp_utc": "2026-12-25T15:53:49Z",
+  "request": {
+    "method": "GET",
+    "url": "https://99re.me/",
+    "follow_redirects": true,
+    "user_agent_profile": "googlebot",
+    "referer": null,
+    "notes": "landing extra UA check 99re_root googlebot"
+  },
+  "hops": [
+    {
+      "hop": 0,
+      "timestamp_utc_start": "2026-12-25T15:53:49Z",
+      "timestamp_utc_end": "2026-12-25T15:53:50Z",
+      "request_url": "https://99re.me/",
+      "method": "GET",
+      "status": 200,
+      "status_line": "HTTP/2 200",
+      "headers_file": "3/evidence/http/lure/headers/landingua_99re_root_googlebot.hdr",
+      "headers": {
+        "server": [
+          "nginx"
+        ],
+        "date": [
+          "Fri, 25 Dec 2026 15:53:50 GMT"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "x-powered-by": [
+          "PHP/7.4.33"
+        ],
+        "set-cookie": [
+          "PHPSESSID=d90jvrboemp22kna10evdhon6u; path=/; domain=.99re.me; SameSite=Lax"
+        ],
+        "expires": [
+          "Thu, 19 Nov 1981 08:52:00 GMT"
+        ],
+        "cache-control": [
+          "no-store, no-cache, must-revalidate"
+        ],
+        "pragma": [
+          "no-cache"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "http_version": "2",
+      "remote_ip": "170.178.180.235",
+      "remote_port": "443",
+      "ssl_verify_result": "0",
+      "wire_size_download": "11526",
+      "body_wire_or_tmp_size": 89130,
+      "body_size": 89130,
+      "body_sha256": "3a71be5c2d2170ccef5daacc5823cc099edd4dace1a0dcc90ce2a7a52d3ac95d",
+      "content_type": "text/html; charset=utf-8",
+      "location": null,
+      "etag": null,
+      "last_modified": null,
+      "server": "nginx",
+      "via": null,
+      "set_cookie": [
+        "PHPSESSID=d90jvrboemp22kna10evdhon6u; path=/; domain=.99re.me; SameSite=Lax"
+      ],
+      "curl": {
+        "curl_rc": 0,
+        "curl_stderr": "",
+        "elapsed_s": 1.104,
+        "method": "GET",
+        "sent_headers": {
+          "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+          "Accept-Language": "en-US,en;q=0.9",
+          "Accept-Encoding": "gzip, deflate, br",
+          "User-Agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+        }
+      },
+      "body_file": "3/evidence/http/lure/ua/landingua_99re_root_googlebot.html",
+      "body_saved": true,
+      "body_name": "landingua_99re_root_googlebot.html"
+    }
+  ],
+  "final": {
+    "hop": 0,
+    "timestamp_utc_start": "2026-12-25T15:53:49Z",
+    "timestamp_utc_end": "2026-12-25T15:53:50Z",
+    "request_url": "https://99re.me/",
+    "method": "GET",
+    "status": 200,
+    "status_line": "HTTP/2 200",
+    "headers_file": "3/evidence/http/lure/headers/landingua_99re_root_googlebot.hdr",
+    "headers": {
+      "server": [
+        "nginx"
+      ],
+      "date": [
+        "Fri, 25 Dec 2026 15:53:50 GMT"
+      ],
+      "content-type": [
+        "text/html; charset=utf-8"
+      ],
+      "vary": [
+        "Accept-Encoding"
+      ],
+      "x-powered-by": [
+        "PHP/7.4.33"
+      ],
+      "set-cookie": [
+        "PHPSESSID=d90jvrboemp22kna10evdhon6u; path=/; domain=.99re.me; SameSite=Lax"
+      ],
+      "expires": [
+        "Thu, 19 Nov 1981 08:52:00 GMT"
+      ],
+      "cache-control": [
+        "no-store, no-cache, must-revalidate"
+      ],
+      "pragma": [
+        "no-cache"
+      ],
+      "content-encoding": [
+        "gzip"
+      ]
+    },
+    "http_version": "2",
+    "remote_ip": "170.178.180.235",
+    "remote_port": "443",
+    "ssl_verify_result": "0",
+    "wire_size_download": "11526",
+    "body_wire_or_tmp_size": 89130,
+    "body_size": 89130,
+    "body_sha256": "3a71be5c2d2170ccef5daacc5823cc099edd4dace1a0dcc90ce2a7a52d3ac95d",
+    "content_type": "text/html; charset=utf-8",
+    "location": null,
+    "etag": null,
+    "last_modified": null,
+    "server": "nginx",
+    "via": null,
+    "set_cookie": [
+      "PHPSESSID=d90jvrboemp22kna10evdhon6u; path=/; domain=.99re.me; SameSite=Lax"
+    ],
+    "curl": {
+      "curl_rc": 0,
+      "curl_stderr": "",
+      "elapsed_s": 1.104,
+      "method": "GET",
+      "sent_headers": {
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Encoding": "gzip, deflate, br",
+        "User-Agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+      }
+    },
+    "body_file": "3/evidence/http/lure/ua/landingua_99re_root_googlebot.html",
+    "body_saved": true,
+    "body_name": "landingua_99re_root_googlebot.html"
+  },
+  "redirect_chain": [
+    "https://99re.me/"
+  ],
+  "final_url": "https://99re.me/"
+}

@@ -1,0 +1,217 @@
+{
+ "generated_utc": "2026-12-25T15:46:27Z",
+ "domains": [
+  {
+   "domain": "37ole7no82xtgse.icu",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "ryh0o60i5lem3xs.icu",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "kjd-ptd.com",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "dzhkfz.cn",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "hsykfz.cn",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "shebvb.cn",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "zxcmnbd.top",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "wewrt.top",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "ajhsftee.top",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "sddfgth.top",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "wtyubz.top",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "hsylc888.com",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "baoz3.top",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "dkj84dkfgljf74.vip",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "gepvh.com",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "99vv89.com",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "99vv82.com",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "qyul30.com",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "99jj16.com",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "qyl0016.com",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "99re.me",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "zgg77.com",
+   "group": "tracked_main"
+  },
+  {
+   "domain": "jx9adrpc5z8094di7.net",
+   "group": "jin2"
+  },
+  {
+   "domain": "kfsdljlows.com",
+   "group": "jin2"
+  },
+  {
+   "domain": "unlockbrieff.com",
+   "group": "jin2"
+  },
+  {
+   "domain": "coinexbig.com",
+   "group": "jin2"
+  },
+  {
+   "domain": "kklinkedin.com",
+   "group": "jin2"
+  },
+  {
+   "domain": "linkedin5.com",
+   "group": "jin2"
+  },
+  {
+   "domain": "test6688.net",
+   "group": "jin2"
+  },
+  {
+   "domain": "mncs01.com",
+   "group": "jin2"
+  },
+  {
+   "domain": "sfdflkjjsklfjskdf.icu",
+   "group": "jin2"
+  },
+  {
+   "domain": "walletc.me",
+   "group": "jin2"
+  },
+  {
+   "domain": "scriptcachehub.com",
+   "group": "adjacent"
+  },
+  {
+   "domain": "cloudfff.com",
+   "group": "adjacent"
+  },
+  {
+   "domain": "typescripthub.com",
+   "group": "adjacent"
+  },
+  {
+   "domain": "woyao1688.top",
+   "group": "adjacent"
+  },
+  {
+   "domain": "auuabuub.top",
+   "group": "adjacent"
+  },
+  {
+   "domain": "9ncqaz4ofzqaup7.icu",
+   "group": "adjacent"
+  },
+  {
+   "domain": "f3dlvbk5edo5s57.icu",
+   "group": "adjacent"
+  },
+  {
+   "domain": "0nfbrjhtnxogiho.icu",
+   "group": "adjacent"
+  },
+  {
+   "domain": "supleaderkim.click",
+   "group": "adjacent"
+  },
+  {
+   "domain": "asdf3.xyz",
+   "group": "adjacent"
+  },
+  {
+   "domain": "trxusdtvip.com",
+   "group": "adjacent"
+  },
+  {
+   "domain": "seddatao.shop",
+   "group": "adjacent"
+  },
+  {
+   "domain": "solidgatedomain.com",
+   "group": "adjacent"
+  },
+  {
+   "domain": "abcmakemoney8.com",
+   "group": "adjacent"
+  },
+  {
+   "domain": "cbo38.org",
+   "group": "adjacent"
+  },
+  {
+   "domain": "ayxpg.com",
+   "group": "adjacent"
+  },
+  {
+   "domain": "zqykfz.cn",
+   "group": "context"
+  },
+  {
+   "domain": "gklate.cn",
+   "group": "context"
+  }
+ ],
+ "rdap_endpoints": {
+  "com": "https://rdap.verisign.com/com/v1/domain/",
+  "net": "https://rdap.verisign.com/net/v1/domain/",
+  "icu": "https://rdap.centralnic.com/icu/domain/",
+  "xyz": "https://rdap.centralnic.com/xyz/domain/",
+  "top": "https://rdap.zdnsgtld.com/top/domain/",
+  "vip": "https://rdap.nic.vip/domain/",
+  "click": "https://rdap.registry.click/rdap/domain/",
+  "shop": "https://rdap.gmoregistry.net/rdap/domain/",
+  "me": "https://rdap.identitydigital.services/rdap/domain/",
+  "org": "https://rdap.publicinterestregistry.org/rdap/domain/"
+ }
+}

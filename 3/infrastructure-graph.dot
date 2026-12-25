@@ -1,0 +1,236 @@
+digraph OekiInfra {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=12, labelloc="t", label="O.E.KI / 0/49646-video.html attributed infrastructure graph (2026-12-25) — edge labels: relationship (confidence)
+TLP:AMBER; solid = consists-of/uses/attributed-to; colors = role layer", compound=true, newrank=true, nodesep=0.35, ranksep=0.7, splines=true];
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=9, margin="0.08,0.05"];
+  edge [fontname="Helvetica", fontsize=7, color="#475569"];
+  subgraph cluster_threat { label="Threat actor / campaign"; style="rounded,filled"; color="#94a3b8"; fillcolor="#f3e8ff"; fontsize=11;
+    "threat-actor--55ba6b15-ad16-5e29-acb4-c963c9c2e04e" [label="O.E.KI actor
+(tracking label, unattributed)", fillcolor="#f3e8ff"];
+    "campaign--83e0a96a-e983-5da5-bcd9-2cd833932314" [label="O.E.KI campaign
+(49646-video chain)", fillcolor="#f3e8ff"];
+    "intrusion-set--54da6b32-e9fd-5d64-b856-0cf7ed94a3d4" [label="O.E.KI operation cluster
+(intrusion set)", fillcolor="#f3e8ff"];
+  }
+  subgraph cluster_cluster { label="Clusters"; style="rounded,filled"; color="#94a3b8"; fillcolor="#e0e7ff"; fontsize=11;
+    "infrastructure--63569b30-044d-53da-9cb4-f173b579cac4" [label="O.E.KI Campaign Infrastructure
+(cluster)", fillcolor="#e0e7ff"];
+    "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" [label="Lure & Injection Cluster", fillcolor="#e0e7ff"];
+    "infrastructure--68146357-c1bd-5ecd-b6cf-ff7442ff856a" [label="Delivery Cluster
+(channel O.E.KI)", fillcolor="#e0e7ff"];
+    "infrastructure--27c3f441-2d0a-53ca-bf81-f1147a211a2a" [label="C2 Cluster
+(DarkSword + admin)", fillcolor="#e0e7ff"];
+    "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" [label="Shell & Backend Cluster", fillcolor="#e0e7ff"];
+  }
+  subgraph cluster_lure { label="Lure & injection layer"; style="rounded,filled"; color="#94a3b8"; fillcolor="#fee2e2"; fontsize=11;
+    "infrastructure--5ae7b26c-fc47-5b28-bc6b-d66f1263d821" [label="gepvh.com
+(49646 lure / Telegram)", fillcolor="#fee2e2"];
+    "infrastructure--316d927e-27c7-5758-beac-3fa57284d57a" [label="99vv89.com
+(injected adult site)", fillcolor="#fee2e2", style="rounded,filled,dashed"];
+    "infrastructure--d11a2841-265c-50df-89cb-1cab5d2546f2" [label="99vv82.com
+(injected adult site)", fillcolor="#fee2e2", style="rounded,filled,dashed"];
+    "infrastructure--94527713-8bd7-5401-9944-4ae6999f45a5" [label="qyul30.com
+(injected adult site)", fillcolor="#fee2e2", style="rounded,filled,dashed"];
+    "infrastructure--d9abea63-b73e-5575-a748-ef3324a86e19" [label="99jj16.com
+(injected adult site)", fillcolor="#fee2e2", style="rounded,filled,dashed"];
+    "infrastructure--defa0998-0ffa-56f3-a09f-df3ce86a126a" [label="qyl0016.com
+(injected adult site)", fillcolor="#fee2e2", style="rounded,filled,dashed"];
+    "infrastructure--8521fb8b-1e9d-5f0a-8c4a-e0bd442f299a" [label="99re.me
+(injected adult site)", fillcolor="#fee2e2", style="rounded,filled,dashed"];
+    "infrastructure--f3566506-16d4-504f-914a-c76d16c57b4c" [label="zgg77.com
+(injected adult site)", fillcolor="#fee2e2", style="rounded,filled,dashed"];
+  }
+  subgraph cluster_delivery { label="Redirect & delivery layer"; style="rounded,filled"; color="#94a3b8"; fillcolor="#fef3c7"; fontsize=11;
+    "infrastructure--748dd589-83e9-5df0-9315-23262a878d66" [label="tf.dzhkfz.cn
+(O.E.KI delivery)", fillcolor="#fef3c7"];
+    "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" [label="ttfs.wtyubz.top
+(O.E.KI delivery, default)", fillcolor="#fef3c7"];
+    "infrastructure--0fd16be9-6e5a-50e8-a65c-072750b3ee8b" [label="dzhkfz.cn
+(shell / delivery parent)", fillcolor="#fef3c7"];
+    "infrastructure--ee510d2b-54ef-53c8-88e0-d7de959a6d4d" [label="wtyubz.top
+(reactivated shell)", fillcolor="#fef3c7"];
+  }
+  subgraph cluster_c2 { label="C2 & operator console"; style="rounded,filled"; color="#94a3b8"; fillcolor="#dbeafe"; fontsize=11;
+    "infrastructure--be0c0c38-706c-559c-99f8-b71bba4eca2a" [label="37ole7no82xtgse.icu
++ ryh0o60i5lem3xs.icu", fillcolor="#dbeafe"];
+    "infrastructure--176cd9d8-8121-5056-b351-71b03db49fb5" [label="3.0.239.81
+(AWS SG C2 IP)", fillcolor="#dbeafe"];
+    "infrastructure--335686b6-2900-5271-b8fa-ff56fddf84a4" [label="kjd-ptd.com
+(probable C2 mgmt)", fillcolor="#dbeafe"];
+    "infrastructure--16621eaf-4584-588a-bec2-70a1b0652aca" [label="asfdgf.kjd-ptd.com
+(/adm operator console)", fillcolor="#dbeafe"];
+    "infrastructure--013294d2-e18f-54f2-a6b8-a31086e9bb5a" [label="54.254.139.54
+(historical C2 IP)", fillcolor="#dbeafe"];
+  }
+  subgraph cluster_backend { label="Shell-company & backend layer"; style="rounded,filled"; color="#94a3b8"; fillcolor="#dcfce7"; fontsize=11;
+    "infrastructure--fb6a7092-7467-5800-8f9f-6a9bf91bfd5f" [label="hsykfz.cn
+(shell / backends)", fillcolor="#dcfce7"];
+    "infrastructure--ae49510a-dcfe-5238-a6fd-cd92ca2b015a" [label="shebvb.cn
+(shell / backends)", fillcolor="#dcfce7"];
+    "infrastructure--d02b15fe-a873-5bb0-ab05-feac88ac879e" [label="zxcmnbd.top
+(shell)", fillcolor="#dcfce7"];
+    "infrastructure--eff7ee82-5276-5b0d-afa5-feb66ae2c660" [label="wewrt.top
+(shell / sqcdn)", fillcolor="#dcfce7"];
+    "infrastructure--24841f19-dd5f-5956-a971-9040935ff11d" [label="ajhsftee.top
+(shell)", fillcolor="#dcfce7"];
+    "infrastructure--91b9c521-7072-5022-b81a-6f160b0501ac" [label="sddfgth.top
+(expired/parked)", fillcolor="#dcfce7"];
+    "infrastructure--2e7df80d-105a-5931-81a6-76edae5a627e" [label="119.13.90.233
+(hsykfz admin-main/back-main)", fillcolor="#dcfce7"];
+    "infrastructure--07937538-66b4-55b5-9a47-31e087d28df4" [label="94.74.105.12
+(hsykfz -sh-a / MinIO)", fillcolor="#dcfce7"];
+    "infrastructure--28b59382-8d9a-5794-896a-301dbe6e7078" [label="119.13.125.119
+(shebvb admin-main/back-main)", fillcolor="#dcfce7"];
+    "infrastructure--02c7bfa8-6f13-595e-8dc2-a065772ee57c" [label="94.74.125.84
+(shebvb -sh-a / MinIO)", fillcolor="#dcfce7"];
+    "infrastructure--69dab6a3-3b51-5585-8402-42e8404546df" [label="18.162.152.59 / sgx
+(shared AWS host)", fillcolor="#dcfce7"];
+    "infrastructure--b08fd6b7-7bb0-5d4a-98ad-c940c54caf2d" [label="95.40.1.80
+(beian.ajhsftee.top)", fillcolor="#dcfce7"];
+    "infrastructure--9ce09e0f-3524-5bb9-850b-28d91379f5fd" [label="sqcdn.wewrt.top
+(CDN edge/default)", fillcolor="#dcfce7"];
+  }
+  subgraph cluster_malware { label="Malware"; style="rounded,filled"; color="#94a3b8"; fillcolor="#fce7f3"; fontsize=11;
+    "malware--0706d986-b772-551f-ab3e-13b85d09664b" [label="DarkSword iOS18 chain
+(weifile/next-chain)", fillcolor="#fce7f3"];
+    "malware--45b09f84-2990-503f-8f5b-e5724c95c170" [label="pe_worker.js C2 agent
+(1.0.56)", fillcolor="#fce7f3"];
+    "malware--50b07f03-9277-5b49-a6fc-74c615bfc780" [label="iOS<18 Coruna-style
+package (index+13 modules)", fillcolor="#fce7f3"];
+  }
+  subgraph cluster_indicator { label="Atomic indicators (selected)"; style="rounded,filled"; color="#94a3b8"; fillcolor="#f1f5f9"; fontsize=11;
+    "indicator--ab44b4c6-b2f2-53d4-a299-8823901d8199" [label="IND: C2 domain 37ole7no82xtgse.icu
+[blocklist]", fillcolor="#f1f5f9", shape=note, fontsize=8];
+    "indicator--5b81bbce-9303-5fc2-a878-2bd7aac00a52" [label="IND: C2 operator admin host asfdgf.kjd-ptd.com
+[blocklist]", fillcolor="#f1f5f9", shape=note, fontsize=8];
+    "indicator--47f61b0a-be4c-5c77-bea0-05d063f1c341" [label="IND: C2 IP 3.0.239.81
+[blocklist]", fillcolor="#f1f5f9", shape=note, fontsize=8];
+    "indicator--3f5a3ad4-55c6-59db-9236-968b34d72bcc" [label="IND: C2 leaf certificate SHA-256 (shared SAN)
+[watchlist]", fillcolor="#f1f5f9", shape=note, fontsize=8];
+    "indicator--c69d9fb6-d64a-5ebe-a447-7211604eca1e" [label="IND: Purpose-built lure domain gepvh.com (0/49646-v
+[blocklist]", fillcolor="#f1f5f9", shape=note, fontsize=8];
+    "indicator--9549268b-3897-5355-8e3c-34128e87b45a" [label="IND: O.E.KI weifile URL on ttfs
+[blocklist]", fillcolor="#f1f5f9", shape=note, fontsize=8];
+    "indicator--5efef333-bb6f-5340-ac46-7e869bc54e3c" [label="IND: pe_worker.js current SHA-256
+[blocklist]", fillcolor="#f1f5f9", shape=note, fontsize=8];
+    "indicator--f8e5c753-2953-518c-8cfc-cae07a5a0730" [label="IND: weifile.html current SHA-256
+[blocklist]", fillcolor="#f1f5f9", shape=note, fontsize=8];
+    "indicator--8cdaa8e6-8787-5679-8305-a461c9a7e7fc" [label="IND: Shared WHOIS registrant email 477454251@qq.com
+[watchlist]", fillcolor="#f1f5f9", shape=note, fontsize=8];
+    "indicator--9190217b-fe56-5299-a782-3ab1887ad983" [label="IND: Backend IP 94.74.105.12
+[blocklist]", fillcolor="#f1f5f9", shape=note, fontsize=8];
+    "indicator--bb58dab3-233b-51b9-82af-de3793cc2715" [label="IND: sddfgth.top (expired/autoRenew/parked; watchli
+[watchlist]", fillcolor="#f1f5f9", shape=note, fontsize=8];
+    "indicator--6e8c2f38-5f44-51f1-97e6-7e253259ea38" [label="IND: 99re.me (injected landing; watchlist, repo say
+[watchlist]", fillcolor="#f1f5f9", shape=note, fontsize=8];
+  }
+  "infrastructure--63569b30-044d-53da-9cb4-f173b579cac4" -> "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--63569b30-044d-53da-9cb4-f173b579cac4" -> "infrastructure--68146357-c1bd-5ecd-b6cf-ff7442ff856a" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--63569b30-044d-53da-9cb4-f173b579cac4" -> "infrastructure--27c3f441-2d0a-53ca-bf81-f1147a211a2a" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--63569b30-044d-53da-9cb4-f173b579cac4" -> "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" -> "infrastructure--5ae7b26c-fc47-5b28-bc6b-d66f1263d821" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" -> "infrastructure--316d927e-27c7-5758-beac-3fa57284d57a" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" -> "infrastructure--d11a2841-265c-50df-89cb-1cab5d2546f2" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" -> "infrastructure--94527713-8bd7-5401-9944-4ae6999f45a5" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" -> "infrastructure--d9abea63-b73e-5575-a748-ef3324a86e19" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" -> "infrastructure--defa0998-0ffa-56f3-a09f-df3ce86a126a" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" -> "infrastructure--8521fb8b-1e9d-5f0a-8c4a-e0bd442f299a" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" -> "infrastructure--f3566506-16d4-504f-914a-c76d16c57b4c" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--68146357-c1bd-5ecd-b6cf-ff7442ff856a" -> "infrastructure--748dd589-83e9-5df0-9315-23262a878d66" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--68146357-c1bd-5ecd-b6cf-ff7442ff856a" -> "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--68146357-c1bd-5ecd-b6cf-ff7442ff856a" -> "infrastructure--0fd16be9-6e5a-50e8-a65c-072750b3ee8b" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--68146357-c1bd-5ecd-b6cf-ff7442ff856a" -> "infrastructure--ee510d2b-54ef-53c8-88e0-d7de959a6d4d" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--27c3f441-2d0a-53ca-bf81-f1147a211a2a" -> "infrastructure--be0c0c38-706c-559c-99f8-b71bba4eca2a" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--27c3f441-2d0a-53ca-bf81-f1147a211a2a" -> "infrastructure--176cd9d8-8121-5056-b351-71b03db49fb5" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--27c3f441-2d0a-53ca-bf81-f1147a211a2a" -> "infrastructure--335686b6-2900-5271-b8fa-ff56fddf84a4" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--27c3f441-2d0a-53ca-bf81-f1147a211a2a" -> "infrastructure--16621eaf-4584-588a-bec2-70a1b0652aca" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--27c3f441-2d0a-53ca-bf81-f1147a211a2a" -> "infrastructure--013294d2-e18f-54f2-a6b8-a31086e9bb5a" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" -> "infrastructure--fb6a7092-7467-5800-8f9f-6a9bf91bfd5f" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" -> "infrastructure--ae49510a-dcfe-5238-a6fd-cd92ca2b015a" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" -> "infrastructure--d02b15fe-a873-5bb0-ab05-feac88ac879e" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" -> "infrastructure--eff7ee82-5276-5b0d-afa5-feb66ae2c660" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" -> "infrastructure--24841f19-dd5f-5956-a971-9040935ff11d" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" -> "infrastructure--91b9c521-7072-5022-b81a-6f160b0501ac" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" -> "infrastructure--2e7df80d-105a-5931-81a6-76edae5a627e" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" -> "infrastructure--07937538-66b4-55b5-9a47-31e087d28df4" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" -> "infrastructure--28b59382-8d9a-5794-896a-301dbe6e7078" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" -> "infrastructure--02c7bfa8-6f13-595e-8dc2-a065772ee57c" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" -> "infrastructure--69dab6a3-3b51-5585-8402-42e8404546df" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" -> "infrastructure--b08fd6b7-7bb0-5d4a-98ad-c940c54caf2d" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" -> "infrastructure--9ce09e0f-3524-5bb9-850b-28d91379f5fd" [label="consists-of (92)", color="#64748b", fontcolor="#64748b", style="solid"];
+  "infrastructure--5ae7b26c-fc47-5b28-bc6b-d66f1263d821" -> "infrastructure--748dd589-83e9-5df0-9315-23262a878d66" [label="communicates-with (100)", color="#dc2626", fontcolor="#dc2626", style="solid"];
+  "infrastructure--316d927e-27c7-5758-beac-3fa57284d57a" -> "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" [label="communicates-with (100)", color="#dc2626", fontcolor="#dc2626", style="solid"];
+  "infrastructure--d11a2841-265c-50df-89cb-1cab5d2546f2" -> "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" [label="communicates-with (100)", color="#dc2626", fontcolor="#dc2626", style="solid"];
+  "infrastructure--94527713-8bd7-5401-9944-4ae6999f45a5" -> "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" [label="communicates-with (100)", color="#dc2626", fontcolor="#dc2626", style="solid"];
+  "infrastructure--d9abea63-b73e-5575-a748-ef3324a86e19" -> "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" [label="communicates-with (100)", color="#dc2626", fontcolor="#dc2626", style="solid"];
+  "infrastructure--defa0998-0ffa-56f3-a09f-df3ce86a126a" -> "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" [label="communicates-with (100)", color="#dc2626", fontcolor="#dc2626", style="solid"];
+  "infrastructure--8521fb8b-1e9d-5f0a-8c4a-e0bd442f299a" -> "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" [label="communicates-with (100)", color="#dc2626", fontcolor="#dc2626", style="solid"];
+  "infrastructure--f3566506-16d4-504f-914a-c76d16c57b4c" -> "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" [label="communicates-with (100)", color="#dc2626", fontcolor="#dc2626", style="solid"];
+  "malware--45b09f84-2990-503f-8f5b-e5724c95c170" -> "infrastructure--be0c0c38-706c-559c-99f8-b71bba4eca2a" [label="communicates-with (92)", color="#dc2626", fontcolor="#dc2626", style="solid"];
+  "malware--45b09f84-2990-503f-8f5b-e5724c95c170" -> "infrastructure--176cd9d8-8121-5056-b351-71b03db49fb5" [label="communicates-with (92)", color="#dc2626", fontcolor="#dc2626", style="solid"];
+  "malware--50b07f03-9277-5b49-a6fc-74c615bfc780" -> "infrastructure--748dd589-83e9-5df0-9315-23262a878d66" [label="communicates-with (83)", color="#dc2626", fontcolor="#dc2626", style="solid"];
+  "malware--50b07f03-9277-5b49-a6fc-74c615bfc780" -> "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" [label="communicates-with (83)", color="#dc2626", fontcolor="#dc2626", style="solid"];
+  "infrastructure--16621eaf-4584-588a-bec2-70a1b0652aca" -> "infrastructure--be0c0c38-706c-559c-99f8-b71bba4eca2a" [label="controls (75)", color="#d97706", fontcolor="#d97706", style="solid"];
+  "infrastructure--16621eaf-4584-588a-bec2-70a1b0652aca" -> "infrastructure--176cd9d8-8121-5056-b351-71b03db49fb5" [label="controls (75)", color="#d97706", fontcolor="#d97706", style="solid"];
+  "infrastructure--16621eaf-4584-588a-bec2-70a1b0652aca" -> "infrastructure--335686b6-2900-5271-b8fa-ff56fddf84a4" [label="controls (75)", color="#d97706", fontcolor="#d97706", style="solid"];
+  "infrastructure--335686b6-2900-5271-b8fa-ff56fddf84a4" -> "infrastructure--16621eaf-4584-588a-bec2-70a1b0652aca" [label="controls (83)", color="#d97706", fontcolor="#d97706", style="solid"];
+  "infrastructure--fb6a7092-7467-5800-8f9f-6a9bf91bfd5f" -> "infrastructure--2e7df80d-105a-5931-81a6-76edae5a627e" [label="controls (83)", color="#d97706", fontcolor="#d97706", style="solid"];
+  "infrastructure--fb6a7092-7467-5800-8f9f-6a9bf91bfd5f" -> "infrastructure--07937538-66b4-55b5-9a47-31e087d28df4" [label="controls (83)", color="#d97706", fontcolor="#d97706", style="solid"];
+  "infrastructure--ae49510a-dcfe-5238-a6fd-cd92ca2b015a" -> "infrastructure--28b59382-8d9a-5794-896a-301dbe6e7078" [label="controls (83)", color="#d97706", fontcolor="#d97706", style="solid"];
+  "infrastructure--ae49510a-dcfe-5238-a6fd-cd92ca2b015a" -> "infrastructure--02c7bfa8-6f13-595e-8dc2-a065772ee57c" [label="controls (83)", color="#d97706", fontcolor="#d97706", style="solid"];
+  "infrastructure--eff7ee82-5276-5b0d-afa5-feb66ae2c660" -> "infrastructure--9ce09e0f-3524-5bb9-850b-28d91379f5fd" [label="controls (83)", color="#d97706", fontcolor="#d97706", style="solid"];
+  "infrastructure--24841f19-dd5f-5956-a971-9040935ff11d" -> "infrastructure--b08fd6b7-7bb0-5d4a-98ad-c940c54caf2d" [label="controls (83)", color="#d97706", fontcolor="#d97706", style="solid"];
+  "infrastructure--0fd16be9-6e5a-50e8-a65c-072750b3ee8b" -> "infrastructure--748dd589-83e9-5df0-9315-23262a878d66" [label="controls (83)", color="#d97706", fontcolor="#d97706", style="solid"];
+  "infrastructure--ee510d2b-54ef-53c8-88e0-d7de959a6d4d" -> "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" [label="controls (83)", color="#d97706", fontcolor="#d97706", style="solid"];
+  "campaign--83e0a96a-e983-5da5-bcd9-2cd833932314" -> "infrastructure--63569b30-044d-53da-9cb4-f173b579cac4" [label="uses (92)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "campaign--83e0a96a-e983-5da5-bcd9-2cd833932314" -> "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" [label="uses (92)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "campaign--83e0a96a-e983-5da5-bcd9-2cd833932314" -> "infrastructure--68146357-c1bd-5ecd-b6cf-ff7442ff856a" [label="uses (92)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "campaign--83e0a96a-e983-5da5-bcd9-2cd833932314" -> "infrastructure--27c3f441-2d0a-53ca-bf81-f1147a211a2a" [label="uses (92)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "campaign--83e0a96a-e983-5da5-bcd9-2cd833932314" -> "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" [label="uses (92)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "campaign--83e0a96a-e983-5da5-bcd9-2cd833932314" -> "malware--0706d986-b772-551f-ab3e-13b85d09664b" [label="uses (92)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "campaign--83e0a96a-e983-5da5-bcd9-2cd833932314" -> "malware--45b09f84-2990-503f-8f5b-e5724c95c170" [label="uses (92)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "campaign--83e0a96a-e983-5da5-bcd9-2cd833932314" -> "malware--50b07f03-9277-5b49-a6fc-74c615bfc780" [label="uses (92)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "intrusion-set--54da6b32-e9fd-5d64-b856-0cf7ed94a3d4" -> "infrastructure--63569b30-044d-53da-9cb4-f173b579cac4" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "threat-actor--55ba6b15-ad16-5e29-acb4-c963c9c2e04e" -> "infrastructure--63569b30-044d-53da-9cb4-f173b579cac4" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "intrusion-set--54da6b32-e9fd-5d64-b856-0cf7ed94a3d4" -> "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "threat-actor--55ba6b15-ad16-5e29-acb4-c963c9c2e04e" -> "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "intrusion-set--54da6b32-e9fd-5d64-b856-0cf7ed94a3d4" -> "infrastructure--68146357-c1bd-5ecd-b6cf-ff7442ff856a" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "threat-actor--55ba6b15-ad16-5e29-acb4-c963c9c2e04e" -> "infrastructure--68146357-c1bd-5ecd-b6cf-ff7442ff856a" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "intrusion-set--54da6b32-e9fd-5d64-b856-0cf7ed94a3d4" -> "infrastructure--27c3f441-2d0a-53ca-bf81-f1147a211a2a" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "threat-actor--55ba6b15-ad16-5e29-acb4-c963c9c2e04e" -> "infrastructure--27c3f441-2d0a-53ca-bf81-f1147a211a2a" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "intrusion-set--54da6b32-e9fd-5d64-b856-0cf7ed94a3d4" -> "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "threat-actor--55ba6b15-ad16-5e29-acb4-c963c9c2e04e" -> "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "intrusion-set--54da6b32-e9fd-5d64-b856-0cf7ed94a3d4" -> "malware--0706d986-b772-551f-ab3e-13b85d09664b" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "threat-actor--55ba6b15-ad16-5e29-acb4-c963c9c2e04e" -> "malware--0706d986-b772-551f-ab3e-13b85d09664b" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "intrusion-set--54da6b32-e9fd-5d64-b856-0cf7ed94a3d4" -> "malware--45b09f84-2990-503f-8f5b-e5724c95c170" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "threat-actor--55ba6b15-ad16-5e29-acb4-c963c9c2e04e" -> "malware--45b09f84-2990-503f-8f5b-e5724c95c170" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "intrusion-set--54da6b32-e9fd-5d64-b856-0cf7ed94a3d4" -> "malware--50b07f03-9277-5b49-a6fc-74c615bfc780" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "threat-actor--55ba6b15-ad16-5e29-acb4-c963c9c2e04e" -> "malware--50b07f03-9277-5b49-a6fc-74c615bfc780" [label="uses (83)", color="#2563eb", fontcolor="#2563eb", style="solid"];
+  "campaign--83e0a96a-e983-5da5-bcd9-2cd833932314" -> "intrusion-set--54da6b32-e9fd-5d64-b856-0cf7ed94a3d4" [label="attributed-to (83)", color="#7c3aed", fontcolor="#7c3aed", style="solid"];
+  "campaign--83e0a96a-e983-5da5-bcd9-2cd833932314" -> "threat-actor--55ba6b15-ad16-5e29-acb4-c963c9c2e04e" [label="attributed-to (83)", color="#7c3aed", fontcolor="#7c3aed", style="solid"];
+  "intrusion-set--54da6b32-e9fd-5d64-b856-0cf7ed94a3d4" -> "threat-actor--55ba6b15-ad16-5e29-acb4-c963c9c2e04e" [label="attributed-to (83)", color="#7c3aed", fontcolor="#7c3aed", style="solid"];
+  "infrastructure--68146357-c1bd-5ecd-b6cf-ff7442ff856a" -> "malware--0706d986-b772-551f-ab3e-13b85d09664b" [label="delivers (100)", color="#be185d", fontcolor="#be185d", style="solid"];
+  "infrastructure--68146357-c1bd-5ecd-b6cf-ff7442ff856a" -> "malware--45b09f84-2990-503f-8f5b-e5724c95c170" [label="delivers (100)", color="#be185d", fontcolor="#be185d", style="solid"];
+  "infrastructure--68146357-c1bd-5ecd-b6cf-ff7442ff856a" -> "malware--50b07f03-9277-5b49-a6fc-74c615bfc780" [label="delivers (100)", color="#be185d", fontcolor="#be185d", style="solid"];
+  "infrastructure--748dd589-83e9-5df0-9315-23262a878d66" -> "malware--0706d986-b772-551f-ab3e-13b85d09664b" [label="delivers (100)", color="#be185d", fontcolor="#be185d", style="solid"];
+  "infrastructure--748dd589-83e9-5df0-9315-23262a878d66" -> "malware--45b09f84-2990-503f-8f5b-e5724c95c170" [label="delivers (100)", color="#be185d", fontcolor="#be185d", style="solid"];
+  "infrastructure--748dd589-83e9-5df0-9315-23262a878d66" -> "malware--50b07f03-9277-5b49-a6fc-74c615bfc780" [label="delivers (100)", color="#be185d", fontcolor="#be185d", style="solid"];
+  "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" -> "malware--0706d986-b772-551f-ab3e-13b85d09664b" [label="delivers (100)", color="#be185d", fontcolor="#be185d", style="solid"];
+  "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" -> "malware--45b09f84-2990-503f-8f5b-e5724c95c170" [label="delivers (100)", color="#be185d", fontcolor="#be185d", style="solid"];
+  "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" -> "malware--50b07f03-9277-5b49-a6fc-74c615bfc780" [label="delivers (100)", color="#be185d", fontcolor="#be185d", style="solid"];
+  "infrastructure--5ae7b26c-fc47-5b28-bc6b-d66f1263d821" -> "malware--0706d986-b772-551f-ab3e-13b85d09664b" [label="delivers (92)", color="#be185d", fontcolor="#be185d", style="solid"];
+  "infrastructure--5ae7b26c-fc47-5b28-bc6b-d66f1263d821" -> "malware--50b07f03-9277-5b49-a6fc-74c615bfc780" [label="delivers (92)", color="#be185d", fontcolor="#be185d", style="solid"];
+  "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" -> "malware--0706d986-b772-551f-ab3e-13b85d09664b" [label="delivers (92)", color="#be185d", fontcolor="#be185d", style="solid"];
+  "infrastructure--70941e47-6011-59d3-a684-e8010adbcf26" -> "malware--50b07f03-9277-5b49-a6fc-74c615bfc780" [label="delivers (92)", color="#be185d", fontcolor="#be185d", style="solid"];
+  "indicator--ab44b4c6-b2f2-53d4-a299-8823901d8199" -> "infrastructure--be0c0c38-706c-559c-99f8-b71bba4eca2a" [label="indicates (100)", color="#059669", fontcolor="#059669", style="dashed"];
+  "indicator--5b81bbce-9303-5fc2-a878-2bd7aac00a52" -> "infrastructure--16621eaf-4584-588a-bec2-70a1b0652aca" [label="indicates (100)", color="#059669", fontcolor="#059669", style="dashed"];
+  "indicator--c69d9fb6-d64a-5ebe-a447-7211604eca1e" -> "infrastructure--5ae7b26c-fc47-5b28-bc6b-d66f1263d821" [label="indicates (92)", color="#059669", fontcolor="#059669", style="dashed"];
+  "indicator--9549268b-3897-5355-8e3c-34128e87b45a" -> "infrastructure--ecf72826-f1c6-5d9e-9a15-60c36494b8c5" [label="indicates (100)", color="#059669", fontcolor="#059669", style="dashed"];
+  "indicator--47f61b0a-be4c-5c77-bea0-05d063f1c341" -> "infrastructure--176cd9d8-8121-5056-b351-71b03db49fb5" [label="indicates (92)", color="#059669", fontcolor="#059669", style="dashed"];
+  "indicator--9190217b-fe56-5299-a782-3ab1887ad983" -> "infrastructure--07937538-66b4-55b5-9a47-31e087d28df4" [label="indicates (92)", color="#059669", fontcolor="#059669", style="dashed"];
+  "indicator--6e8c2f38-5f44-51f1-97e6-7e253259ea38" -> "infrastructure--8521fb8b-1e9d-5f0a-8c4a-e0bd442f299a" [label="indicates (83)", color="#059669", fontcolor="#059669", style="dashed"];
+  "indicator--bb58dab3-233b-51b9-82af-de3793cc2715" -> "infrastructure--91b9c521-7072-5022-b81a-6f160b0501ac" [label="indicates (92)", color="#059669", fontcolor="#059669", style="dashed"];
+  "indicator--3f5a3ad4-55c6-59db-9236-968b34d72bcc" -> "infrastructure--be0c0c38-706c-559c-99f8-b71bba4eca2a" [label="indicates (100)", color="#059669", fontcolor="#059669", style="dashed"];
+  "indicator--8cdaa8e6-8787-5679-8305-a461c9a7e7fc" -> "infrastructure--a90a4e6e-3337-51c2-9791-72fba7fe703a" [label="indicates (75)", color="#059669", fontcolor="#059669", style="dashed"];
+  "indicator--5efef333-bb6f-5340-ac46-7e869bc54e3c" -> "malware--45b09f84-2990-503f-8f5b-e5724c95c170" [label="indicates (100)", color="#059669", fontcolor="#059669", style="dashed"];
+  "indicator--f8e5c753-2953-518c-8cfc-cae07a5a0730" -> "malware--0706d986-b772-551f-ab3e-13b85d09664b" [label="indicates (100)", color="#059669", fontcolor="#059669", style="dashed"];
+}

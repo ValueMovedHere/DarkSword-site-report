@@ -1,0 +1,42 @@
+[
+	{
+		"id": "18381605643",
+		"tbs_sha256": "3ab0b22fa82602c9ded52001bbe06e77da234e0a84d1724c6473c390cce01882",
+		"cert_sha256": "84030209ab0a1650142c6b123544d0dc303317ac66dc4b165f9c7a447ed150c1",
+		"dns_names": [
+			"*.shebvb.cn",
+			"shebvb.cn"
+		],
+		"pubkey_sha256": "b2aa04d202f5e9182075338de4e6e9d213eccabacde1872c7bcaae4afe67e642",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-11-14T19:48:40Z",
+		"not_after": "2027-02-12T19:48:39Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18991842860",
+		"tbs_sha256": "9acbdd4632ff58a7c003318eeee471147bc8b228a6b4138ae32fa665dca8afbd",
+		"cert_sha256": "dd88d50d633807ce10400135c08d59a9938eedca2bd9e83a7ba6019189dc8f8f",
+		"dns_names": [
+			"*.shebvb.cn",
+			"shebvb.cn"
+		],
+		"pubkey_sha256": "ad8981842afd149be066835f8e1c7f6dcacbb9ee52039c7bdf677ed871aaaefb",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "b3fb5d00e994cddf2cc9a4eea9f806bc5727e83cc0e4299bf956f2d524fe5376",
+			"name": "C=US, O=Let's Encrypt, CN=YE2"
+		},
+		"not_before": "2026-12-13T09:38:32Z",
+		"not_after": "2027-03-13T09:38:31Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

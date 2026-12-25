@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T15:47:44Z url=https://internetdb.shodan.io/3.0.239.81 http_status=200
+{"cpes":["cpe:/a:f5:nginx"],"hostnames":["ec2-3-0-239-81.ap-southeast-1.compute.amazonaws.com","asfdgf.kjd-ptd.com"],"ip":"3.0.239.81","ports":[80,443],"tags":["pqc","cloud"],"vulns":[]}

@@ -1,0 +1,38 @@
+{
+ "collected_utc": "2026-12-25T16:03:08.625008Z",
+ "results": [
+  {
+   "alias": "legacy-beian-ajhsftee",
+   "sni": "beian.ajhsftee.top",
+   "connect": "beian.ajhsftee.top",
+   "started_utc": "2026-12-25T16:03:04.882381Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "x509_summary": "subject=CN=beian.ajhsftee.top\nissuer=C=US, O=Let's Encrypt, CN=YR1\nserial=0524136AEE19CA24A4094CFA6A7C94C35A4E\nnotBefore=Dec  6 23:29:48 2026 GMT\nnotAfter=Mar  6 23:29:47 2027 GMT\nsha256 Fingerprint=90:55:EE:76:87:3E:68:C0:1F:D7:FB:9E:11:64:10:7A:FE:AD:F3:DA:79:B5:AB:79:8B:D5:E4:A7:C7:86:86:19\nX509v3 Subject Alternative Name: \n    DNS:beian.ajhsftee.top\n",
+   "leaf_pem_path": "3/evidence/tls/legacy-beian-ajhsftee.pem",
+   "verify": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-beian-ajhsftee.pem: OK"
+  },
+  {
+   "alias": "legacy-ip-95.40.1.80-default",
+   "sni": null,
+   "connect": "95.40.1.80",
+   "started_utc": "2026-12-25T16:03:06.477626Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "x509_summary": "subject=CN=beian.ajhsftee.top\nissuer=C=US, O=Let's Encrypt, CN=YR1\nserial=0524136AEE19CA24A4094CFA6A7C94C35A4E\nnotBefore=Dec  6 23:29:48 2026 GMT\nnotAfter=Mar  6 23:29:47 2027 GMT\nsha256 Fingerprint=90:55:EE:76:87:3E:68:C0:1F:D7:FB:9E:11:64:10:7A:FE:AD:F3:DA:79:B5:AB:79:8B:D5:E4:A7:C7:86:86:19\nX509v3 Subject Alternative Name: \n    DNS:beian.ajhsftee.top\n",
+   "leaf_pem_path": "3/evidence/tls/legacy-ip-95.40.1.80-default.pem",
+   "verify": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-ip-95.40.1.80-default.pem: OK"
+  },
+  {
+   "alias": "legacy-ip-95.40.1.80-sni-beian",
+   "sni": "beian.ajhsftee.top",
+   "connect": "95.40.1.80",
+   "started_utc": "2026-12-25T16:03:07.995133Z",
+   "openssl_rc": 0,
+   "cert_count_in_chain": 3,
+   "x509_summary": "subject=CN=beian.ajhsftee.top\nissuer=C=US, O=Let's Encrypt, CN=YR1\nserial=0524136AEE19CA24A4094CFA6A7C94C35A4E\nnotBefore=Dec  6 23:29:48 2026 GMT\nnotAfter=Mar  6 23:29:47 2027 GMT\nsha256 Fingerprint=90:55:EE:76:87:3E:68:C0:1F:D7:FB:9E:11:64:10:7A:FE:AD:F3:DA:79:B5:AB:79:8B:D5:E4:A7:C7:86:86:19\nX509v3 Subject Alternative Name: \n    DNS:beian.ajhsftee.top\n",
+   "leaf_pem_path": "3/evidence/tls/legacy-ip-95.40.1.80-sni-beian.pem",
+   "verify": "/home/kali/cybersec-test/darksword-site-report/3/evidence/tls/legacy-ip-95.40.1.80-sni-beian.pem: OK"
+  }
+ ]
+}

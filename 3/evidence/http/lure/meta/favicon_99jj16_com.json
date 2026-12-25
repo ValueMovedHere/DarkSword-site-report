@@ -1,0 +1,70 @@
+{
+  "obs_id": "favicon_99jj16_com",
+  "timestamp_utc": "2026-12-25T15:54:12Z",
+  "timestamp_utc_end": "2026-12-25T15:54:13Z",
+  "url": "https://99jj16.com/favicon.ico",
+  "status": 200,
+  "headers": {
+    "date": [
+      "Fri, 25 Dec 2026 15:54:13 GMT"
+    ],
+    "content-type": [
+      "image/x-icon"
+    ],
+    "server": [
+      "cloudflare"
+    ],
+    "last-modified": [
+      "Fri, 21 Aug 2015 23:05:19 GMT"
+    ],
+    "nel": [
+      "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}"
+    ],
+    "vary": [
+      "Accept-Encoding",
+      "Accept-Encoding"
+    ],
+    "expires": [
+      "Sun, 24 Jan 2027 12:50:15 GMT"
+    ],
+    "cache-control": [
+      "public, max-age=31536000"
+    ],
+    "pragma": [
+      "public"
+    ],
+    "content-encoding": [
+      "gzip"
+    ],
+    "age": [
+      "11037"
+    ],
+    "cf-cache-status": [
+      "HIT"
+    ],
+    "report-to": [
+      "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://b.nel.cloudflare.com/report?s=v2%3AHIgAq2ds4si7RCLi1tZtPszEA1sRMQbezdpKfIEW7GNbedJwdqEN7MPR%2Fr70NT7yLCeue1kjpTrCwg8TuZVHFI3L1fvrxRrDEISXxPTzdIc9fGDPzVpBezWk8%2FLN\"}]}"
+    ],
+    "cf-ray": [
+      "a6f905ea895c7153-HKG"
+    ],
+    "alt-svc": [
+      "h3=\":443\"; ma=86400"
+    ]
+  },
+  "headers_file": "3/evidence/http/lure/headers/favicon_99jj16_com.hdr",
+  "body_file": "3/evidence/http/lure/favicon/favicon_99jj16_com.ico",
+  "content_type": "image/x-icon",
+  "size": 9662,
+  "hashes": {
+    "sha256": "522bd3175fabb537a622733ddc5ced3e251ad3e9ab92902314c642c9fc26623a",
+    "md5": "173fcdc5e0cd6b2ec713c61229829df1",
+    "size": 9662,
+    "mmh3_shodan": -739665937,
+    "mmh3_shodan_unsigned": 3555301359,
+    "b64_len": 13054
+  },
+  "curl_rc": 0,
+  "curl_stderr": "",
+  "notes": "default /favicon.ico"
+}

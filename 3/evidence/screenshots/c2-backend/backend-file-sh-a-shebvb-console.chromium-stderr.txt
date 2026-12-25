@@ -1,0 +1,3 @@
+[171:171:1225/110603.844921:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.systemd1.Manager.StartTransientUnit: object_path= /org/freedesktop/systemd1: org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+[215:215:1225/110610.154219:ERROR:gpu/command_buffer/service/gles2_cmd_decoder_passthrough.cc:1269] []Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
+317305 bytes written to file /home/kali/cybersec-test/darksword-site-report/3/evidence/screenshots/c2-backend/backend-file-sh-a-shebvb-console.png

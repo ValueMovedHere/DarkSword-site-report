@@ -1,0 +1,22 @@
+HTTP/1.1 200 OK
+Server: ESA
+Content-Type: text/html
+Transfer-Encoding: chunked
+Connection: keep-alive
+Set-Cookie: acw_tc=a3b54ee817982139389456020dcf3cc519610f8b4784688c8b017ec16d;path=/;HttpOnly;Max-Age=3600
+Set-Cookie: cdn_sec_tc=a3b54ee817982139389456020dcf3cc519610f8b4784688c8b017ec16d;path=/;HttpOnly;Max-Age=3600
+Content-Encoding: gzip
+Date: Fri, 25 Dec 2026 15:52:19 GMT
+ETag: W/"6ab63509-c72"
+Last-Modified: Fri, 25 Sep 2026 08:47:05 GMT
+Vary: Accept-Encoding
+via: ens-cache24.l2sg8[1,0,DP], ens-cache34.l2hk7[99,0,DP], ens-cache23.hk24[100,0,DP], ens-cache23.hk24[104,0]
+x-site-cache-status: DYNAMIC
+Strict-Transport-Security: max-age=31536000
+Cache-Control: no-cache
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: *
+Access-Control-Allow-Headers: *
+Timing-Allow-Origin: *
+EagleId: a3b54ee817982139389456020d
+

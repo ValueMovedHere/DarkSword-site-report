@@ -1,0 +1,178 @@
+{
+  "obs_id": "hitsq_5_pe_worker_head_after",
+  "phase": "cloak",
+  "timestamp_utc": "2026-12-25T15:53:01Z",
+  "timestamp_utc_end": "2026-12-25T15:53:01Z",
+  "request": {
+    "method": "HEAD",
+    "url": "https://tf.dzhkfz.cn/next-chain/pe_worker.js",
+    "ua_profile": "iphone_18_7",
+    "cookie_jar": true,
+    "notes": "/hit behaviour sequence with persistent cookie jar (HEAD)"
+  },
+  "hops": [
+    {
+      "hop": 0,
+      "request_url": "https://tf.dzhkfz.cn/next-chain/pe_worker.js",
+      "method": "HEAD",
+      "status": 200,
+      "status_line": "HTTP/1.1 200 OK",
+      "headers_file": "3/evidence/http/delivery/headers/hitsq_5_pe_worker_head_after.hdr",
+      "headers": {
+        "server": [
+          "ESA"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "connection": [
+          "keep-alive"
+        ],
+        "content-encoding": [
+          "gzip"
+        ],
+        "date": [
+          "Fri, 25 Dec 2026 15:53:01 GMT"
+        ],
+        "etag": [
+          "W/\"6b2ba6ab-d68db\""
+        ],
+        "last-modified": [
+          "Wed, 23 Dec 2026 10:47:07 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "via": [
+          "ens-cache16.l2hk11[73,0,DP], ens-cache16.l2hk11[75,75,200-0,M], ens-cache7.l2hk11[77,0], ens-cache18.hk24[79,0,DP], ens-cache18.hk24[80,80,200-0,M], ens-cache14.hk24[82,0]"
+        ],
+        "strict-transport-security": [
+          "max-age=31536000"
+        ],
+        "ali-swift-global-savetime": [
+          "1798213981"
+        ],
+        "x-site-cache-status": [
+          "BYPASS"
+        ],
+        "x-swift-savetime": [
+          "Fri, 25 Dec 2026 15:53:01 GMT"
+        ],
+        "x-swift-cachetime": [
+          "0"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "access-control-allow-origin": [
+          "*"
+        ],
+        "access-control-allow-methods": [
+          "*"
+        ],
+        "access-control-allow-headers": [
+          "*"
+        ],
+        "timing-allow-origin": [
+          "*"
+        ],
+        "eagleid": [
+          "a3b54edb17982139817786089d"
+        ]
+      },
+      "set_cookie": [],
+      "body_file": null,
+      "body_saved": false,
+      "body_size": null,
+      "body_sha256": "af08c865c2d6536491483878093e9b344ef10be91003f3c4dd9ae24887222959",
+      "etag": "W/\"6b2ba6ab-d68db\"",
+      "last_modified": "Wed, 23 Dec 2026 10:47:07 GMT",
+      "content_type": "application/javascript",
+      "curl_rc": 0,
+      "curl_stderr": ""
+    }
+  ],
+  "final": {
+    "hop": 0,
+    "request_url": "https://tf.dzhkfz.cn/next-chain/pe_worker.js",
+    "method": "HEAD",
+    "status": 200,
+    "status_line": "HTTP/1.1 200 OK",
+    "headers_file": "3/evidence/http/delivery/headers/hitsq_5_pe_worker_head_after.hdr",
+    "headers": {
+      "server": [
+        "ESA"
+      ],
+      "content-type": [
+        "application/javascript"
+      ],
+      "connection": [
+        "keep-alive"
+      ],
+      "content-encoding": [
+        "gzip"
+      ],
+      "date": [
+        "Fri, 25 Dec 2026 15:53:01 GMT"
+      ],
+      "etag": [
+        "W/\"6b2ba6ab-d68db\""
+      ],
+      "last-modified": [
+        "Wed, 23 Dec 2026 10:47:07 GMT"
+      ],
+      "vary": [
+        "Accept-Encoding"
+      ],
+      "via": [
+        "ens-cache16.l2hk11[73,0,DP], ens-cache16.l2hk11[75,75,200-0,M], ens-cache7.l2hk11[77,0], ens-cache18.hk24[79,0,DP], ens-cache18.hk24[80,80,200-0,M], ens-cache14.hk24[82,0]"
+      ],
+      "strict-transport-security": [
+        "max-age=31536000"
+      ],
+      "ali-swift-global-savetime": [
+        "1798213981"
+      ],
+      "x-site-cache-status": [
+        "BYPASS"
+      ],
+      "x-swift-savetime": [
+        "Fri, 25 Dec 2026 15:53:01 GMT"
+      ],
+      "x-swift-cachetime": [
+        "0"
+      ],
+      "cache-control": [
+        "no-cache"
+      ],
+      "access-control-allow-origin": [
+        "*"
+      ],
+      "access-control-allow-methods": [
+        "*"
+      ],
+      "access-control-allow-headers": [
+        "*"
+      ],
+      "timing-allow-origin": [
+        "*"
+      ],
+      "eagleid": [
+        "a3b54edb17982139817786089d"
+      ]
+    },
+    "set_cookie": [],
+    "body_file": null,
+    "body_saved": false,
+    "body_size": 0,
+    "body_sha256": null,
+    "etag": "W/\"6b2ba6ab-d68db\"",
+    "last_modified": "Wed, 23 Dec 2026 10:47:07 GMT",
+    "content_type": "application/javascript",
+    "curl_rc": 0,
+    "curl_stderr": "",
+    "body_wire_or_tmp_size": 0,
+    "head_note": "curl --head with -o writes headers to the body temp; discarded; headers are in the .hdr file"
+  },
+  "final_url": "https://tf.dzhkfz.cn/next-chain/pe_worker.js"
+}

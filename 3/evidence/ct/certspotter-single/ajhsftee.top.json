@@ -1,0 +1,22 @@
+[
+	{
+		"id": "18402544887",
+		"tbs_sha256": "10dd0840df4d87377712b2c0b44874cba5f191eb6f0adf4ead868b9c658b3b88",
+		"cert_sha256": "c3241ae33ab9cdf53779ae9578cba4b1513e7e6188df26017f6a985762241f04",
+		"dns_names": [
+			"*.ajhsftee.top",
+			"ajhsftee.top"
+		],
+		"pubkey_sha256": "4427a31ddf2f6c65a1a32741f04c12068cea5e1e82d13560b549d06e5857527c",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "6ebcefb4210b088654a38b03fea3d7d1c711b4fb1ddc363a45f9b1a4e53da01e",
+			"name": "C=US, O=Let's Encrypt, CN=YE1"
+		},
+		"not_before": "2026-11-15T19:24:36Z",
+		"not_after": "2027-02-13T19:24:35Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]

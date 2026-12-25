@@ -1,0 +1,27 @@
+HTTP/2 200 
+access-control-allow-credentials: false
+access-control-allow-headers: Content-Type,Range,User-Agent,X-Requested-With
+access-control-allow-methods: GET, HEAD, OPTIONS, POST
+access-control-allow-origin: *
+access-control-expose-headers: Content-Length,Content-Range,X-Chunked-Output,X-Ipfs-Path,X-Ipfs-Roots,X-Stream-Output
+cache-control: max-age=300, must-revalidate
+clear-site-data: "cookies"
+content-encoding: gzip
+content-security-policy: frame-ancestors 'self';
+content-type: text/html
+cross-origin-resource-policy: cross-origin
+date: Fri, 25 Dec 2026 15:57:07 GMT
+etag: "bafybeifltituldngeldlremawu34356nddbjlaouwd3uuxp42boi3vlgjm-gzip"
+permissions-policy: interest-cohort=()
+referrer-policy: strict-origin-when-cross-origin
+server: eth.limo
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-ipfs-path: /ipfs/bafybeifltituldngeldlremawu34356nddbjlaouwd3uuxp42boi3vlgjm/
+x-ipfs-roots: bafybeifltituldngeldlremawu34356nddbjlaouwd3uuxp42boi3vlgjm
+x-true-host: 99re.eth.limo
+x-xss-protection: 1; mode=block
+content-length: 4011
+

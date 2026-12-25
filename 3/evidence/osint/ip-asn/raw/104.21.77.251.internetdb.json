@@ -1,0 +1,2 @@
+# queried_at_utc=2026-12-25T15:54:23Z url=https://internetdb.shodan.io/104.21.77.251 http_status=200
+{"cpes":["cpe:/a:php:php","cpe:/a:mysql:mysql","cpe:/a:wordpress:wordpress","cpe:/a:cloudflare:cloudflare"],"hostnames":["www.westallisblueprint.com","westallisblueprint.com"],"ip":"104.21.77.251","ports":[80,443,2082,2083,2086,2087,8080,8443,8880],"tags":["cdn","pqc","http3"],"vulns":[]}

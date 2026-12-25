@@ -1,0 +1,31 @@
+key,name,cluster,types,first_seen,last_seen,status,churn_role,lifetime_days,retired_reason,admiralty,confidence
+zgg77,zgg77.com / www.zgg77.com forum-style injection page (YJizz template),cluster-lure,phishing,2026-12-24T05:45:00Z,2026-12-25T16:15:00Z,active,reused,1.44,,A1,100
+be-shebvb-sha,94.74.125.84 shebvb admin-sh-a/back-sh-a/file-sh-a backend host,cluster-shell,"hosting-malware,exfiltration",2026-12-17T21:21:51Z,2026-12-25T16:15:00Z,active,added,7.79,,A1,100
+be-shebvb-main,119.13.125.119 shebvb admin-main/back-main backend host,cluster-shell,hosting-malware,2026-12-17T20:56:23Z,2026-12-25T16:15:00Z,active,added,7.8,,A1,100
+be-sqcdn,sqcdn.wewrt.top CDN/edge subdomain,cluster-shell,"proxy,staging",2026-12-17T08:11:36Z,2026-12-25T16:15:00Z,active,added,8.34,,B2,83
+del-ttfs,ttfs.wtyubz.top O.E.KI delivery host (reactivated wtyubz shell),cluster-delivery,"staging,phishing",2026-12-17T06:55:10Z,2026-12-25T16:15:00Z,active,added,8.39,,A1,100
+be-ajhsftee-95,95.40.1.80 AWS ap-east-1 host for beian.ajhsftee.top,cluster-shell,staging,2026-12-06T23:29:48Z,2026-12-25T16:15:00Z,active,reused,18.7,,A1,100
+be-sgx,18.162.152.59 / sgx.hsykfz.cn shared AWS ap-east-1 host,cluster-shell,hosting-malware,2026-11-20T05:49:46Z,2026-12-25T16:15:00Z,active,added,35.43,,B2,83
+be-hsykfz-sha,94.74.105.12 hsykfz admin-sh-a/back-sh-a/file-sh-a backend host,cluster-shell,"hosting-malware,exfiltration",2026-11-16T07:09:14Z,2026-12-25T16:15:00Z,active,added,39.38,,A1,100
+be-hsykfz-main,119.13.90.233 hsykfz admin-main/back-main backend host,cluster-shell,hosting-malware,2026-11-16T05:18:14Z,2026-12-25T16:15:00Z,active,added,39.46,,A1,100
+c2-admin,asfdgf.kjd-ptd.com operator admin console (/adm),cluster-c2,command-and-control,2026-10-31T10:38:27Z,2026-12-25T16:15:00Z,active,added,55.23,,A1,100
+del-tf,tf.dzhkfz.cn O.E.KI delivery host,cluster-delivery,"staging,phishing",2026-10-29T01:58:40Z,2026-12-25T16:15:00Z,active,reused,57.59,,A1,100
+c2-54,54.254.139.54 historical C2 IP (retired),cluster-c2,command-and-control,2026-10-29T00:00:00Z,2026-12-25T15:55:58Z,retired,retired,57.66,proactive_rotation,A2,92
+99vv89,99vv89.com adult-video/gambling injection page (久久热 template),cluster-lure,phishing,2026-10-29T00:00:00Z,2026-12-25T16:15:00Z,active,reused,57.68,,A1,100
+99vv82,www.99vv82.com adult-video/gambling injection page (久久热 template),cluster-lure,phishing,2026-10-29T00:00:00Z,2026-12-25T16:15:00Z,active,reused,57.68,,A1,100
+qyul30,qyul30.com adult-video/gambling injection page (青娱乐 template),cluster-lure,phishing,2026-10-29T00:00:00Z,2026-12-25T16:15:00Z,active,reused,57.68,,A1,100
+99jj16,99jj16.com adult-video/gambling injection page (久久热 template),cluster-lure,phishing,2026-10-29T00:00:00Z,2026-12-25T16:15:00Z,active,reused,57.68,,A1,100
+qyl0016,qyl0016.com adult-video/gambling injection page (青娱乐 template),cluster-lure,phishing,2026-10-29T00:00:00Z,2026-12-25T16:15:00Z,active,reused,57.68,,A1,100
+99re,99re.me adult-video/gambling injection page (久久热 template),cluster-lure,phishing,2026-10-29T00:00:00Z,2026-12-25T16:15:00Z,active,reused,57.68,,A1,100
+c2-ip,3.0.239.81 AWS Singapore C2 IP (dedicated EC2),cluster-c2,command-and-control,2026-10-29T00:00:00Z,2026-12-25T16:15:00Z,active,reused,57.68,,A1,100
+c2-domains,O.E.KI C2 domains 37ole7no82xtgse.icu + ryh0o60i5lem3xs.icu,cluster-c2,command-and-control,2026-10-23T05:48:17Z,2026-12-25T16:15:00Z,active,reused,63.44,,A1,100
+gepvh,gepvh.com adult-video / Telegram lure (0/49646-video.html anchor),cluster-lure,phishing,2026-09-07T13:30:48Z,2026-12-25T16:15:00Z,active,reused,109.11,,A1,100
+c2-kjd,kjd-ptd.com probable C2 management / shell domain,cluster-c2,"command-and-control,staging",2026-08-20T02:34:01Z,2026-12-25T16:15:00Z,active,added,127.57,,A1,100
+shell-wtyubz,wtyubz.top reactivated shell-company / delivery parent domain,cluster-delivery,"staging,hosting-malware",2026-08-04T05:35:34Z,2026-12-25T16:15:00Z,active,reused,143.44,,A1,100
+shell-hsykfz,hsykfz.cn shell-company / backend cluster,cluster-shell,"hosting-malware,staging",2026-05-20T09:53:42Z,2026-12-25T16:15:00Z,active,reused,219.26,,A1,100
+shell-shebvb,shebvb.cn shell-company / backend cluster,cluster-shell,"hosting-malware,staging",2026-05-20T10:00:54Z,2026-12-25T16:15:00Z,active,reused,219.26,,A1,100
+shell-sddfgth,sddfgth.top lapsed/parked shell-company domain,cluster-shell,staging,2025-12-24T01:17:35Z,2026-12-24T01:17:35Z,retired,retired,365.0,unknown,A1,100
+shell-wewrt,wewrt.top shell-company domain / sqcdn,cluster-shell,"staging,hosting-malware",2025-12-24T00:00:00Z,2026-12-25T16:15:00Z,active,reused,366.68,,A2,92
+shell-ajhsftee,ajhsftee.top shell-company domain / beian on 95.40.1.80,cluster-shell,"staging,hosting-malware",2025-12-18T00:00:00Z,2026-12-25T16:15:00Z,active,reused,372.68,,A1,100
+shell-zxcmnbd,zxcmnbd.top shell-company domain,cluster-shell,"staging,hosting-malware",2025-10-24T00:00:00Z,2026-12-25T16:15:00Z,active,reused,427.68,,A2,92
+shell-dzhkfz,dzhkfz.cn shell-company / delivery parent domain,cluster-delivery,"staging,hosting-malware",2025-07-08T00:00:00Z,2026-12-25T16:15:00Z,active,reused,535.68,,A1,100

@@ -1,0 +1,195 @@
+title: O.E.KI / DarkSword delivery chain - web server detections
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000001
+status: experimental
+description: "Detects requests for the O.E.KI weifile/frame/stage chain and its page-hit telemetry."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+  - https://attack.mitre.org/techniques/T1608/001/
+logsource:
+  category: webserver
+detection:
+  selection_weifile:
+    cs-uri-stem|endswith:
+      - '/channel/O.E.KI/weifile/weifile.html'
+  selection_weifile_generic:
+    cs-uri-stem|re: '^/channel/[0-9A-Za-z]\.[0-9A-Za-z]\.[0-9A-Za-z]{2}/weifile/weifile\.html$'
+  selection_method:
+    cs-method: 'GET'
+  condition: selection_method and (selection_weifile or selection_weifile_generic)
+fields:
+  - cs-host
+  - cs-uri-stem
+  - cs-uri-query
+  - cs-referer
+  - cs-user-agent
+falsepositives:
+  - Security research, sandbox detonation, or incident-response replay using captured IOCs.
+  - The generic /channel/<X.Y.ZZ>/weifile/weifile.html pattern also appears on adjacent same-kit deployments (see 2/adjacent-deployments-2026-12-24.csv).
+level: high
+tags:
+  - attack.t1583.001
+  - attack.t1608.001
+  - attack.t1608.004
+  - attack.t1189
+  - attack.t1204
+---
+title: O.E.KI / DarkSword - /next-chain/ stage file fetch
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000002
+status: experimental
+description: "Detects GETs for the frame, loader, worker, module and PE stage files under /next-chain/."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+logsource:
+  category: webserver
+detection:
+  selection_nextchain:
+    cs-uri-stem|endswith:
+      - '/next-chain/frame.html'
+      - '/next-chain/rce_loader.js'
+      - '/next-chain/rce_module.js'
+      - '/next-chain/rce_worker_18.4.js'
+      - '/next-chain/rce_worker_18.6.js'
+      - '/next-chain/rce_worker_18.7.js'
+      - '/next-chain/rce_module_18.6.js'
+      - '/next-chain/rce_module_18.7.js'
+      - '/next-chain/sbx0_main_18.4.js'
+      - '/next-chain/sbx1_main.js'
+      - '/next-chain/pe_worker.js'
+  selection_method:
+    cs-method: 'GET'
+  condition: selection_method and selection_nextchain
+fields:
+  - cs-host
+  - cs-uri-stem
+  - cs-uri-query
+  - cs-referer
+  - cs-user-agent
+falsepositives:
+  - The same frame.html/rce_loader.js are used by the separate J.I.N2 deployment (kfsdljlows.com) and other same-kit deployments; correlate with host, Referer, and /channel/ paths.
+  - Authorized adversary emulation / lab replay.
+level: high
+tags:
+  - attack.t1608.001
+  - attack.t1189
+  - attack.t1204
+---
+title: O.E.KI / DarkSword - iOS <18 hashed stage module fetch
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000003
+status: experimental
+description: "Detects index.js-derived 40-hex SHA-256-named JavaScript modules fetched from a /channel/<X.Y.ZZ>/weifile/ directory for the iOS <18 branch."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+logsource:
+  category: webserver
+detection:
+  selection_uri:
+    cs-uri-stem|re: '^/channel/[0-9A-Za-z]\.[0-9A-Za-z]\.[0-9A-Za-z]{2}/weifile/[0-9a-f]{40}\.js$'
+  selection_method:
+    cs-method: 'GET'
+  condition: selection_method and selection_uri
+fields:
+  - cs-host
+  - cs-uri-stem
+  - cs-uri-query
+  - cs-referer
+falsepositives:
+  - Rare path pattern; same-kit adjacent deployments may also use hashed module names. Confirm the parent weifile request and directory.
+level: high
+tags:
+  - attack.t1608.001
+  - attack.t1027
+  - attack.t1189
+---
+title: O.E.KI / DarkSword - weifile page-hit telemetry (/hit?k=html)
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000004
+status: experimental
+description: "Detects the current weifile page-hit beacon: /hit?t=<epoch_ms>&k=html[&c=O.E.KI]."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+logsource:
+  category: webserver
+detection:
+  selection_hit:
+    cs-uri-stem|endswith: '/hit'
+  selection_khtml:
+    cs-uri-query|contains: 'k=html'
+  selection_channel:
+    cs-uri-query|contains: 'c=O.E.KI'
+  condition: selection_hit and (selection_khtml or selection_channel)
+fields:
+  - cs-host
+  - cs-uri-stem
+  - cs-uri-query
+  - cs-referer
+  - cs-user-agent
+falsepositives:
+  - Other applications may use a /hit endpoint; combine with k=html and/or c=O.E.KI, or with a preceding /channel/.../weifile/ request.
+level: medium
+tags:
+  - attack.t1071.001
+  - attack.t1583.001
+---
+title: O.E.KI / DarkSword - frame gate cookies on chain requests
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000005
+status: experimental
+description: "Detects O.E.KI frame/PE-lock cookies (_x_pe_done, _x_try, _x_try_ts) sent with /next-chain/ requests."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+logsource:
+  category: webserver
+detection:
+  selection_nextchain:
+    cs-uri-stem|contains: '/next-chain/'
+  selection_cookie:
+    cs-cookie|contains:
+      - '_x_pe_done='
+      - '_x_try='
+      - '_x_try_ts='
+  condition: selection_nextchain and selection_cookie
+fields:
+  - cs-host
+  - cs-uri-stem
+  - cs-cookie
+falsepositives:
+  - Requires Cookie header logging; legitimate traffic is unlikely to carry these O.E.KI-specific cookie names.
+level: medium
+tags:
+  - attack.t1608.001
+---
+title: O.E.KI / DarkSword - worker debug log exfil (/log.html text/id)
+id: 5b0e7d10-1f4a-4c3e-9d21-ae0000000006
+status: experimental
+description: "Detects rce_loader/rce_worker debug logging to /log.html?id=...&text=... when SERVER_LOG or error reporting is active."
+author: DarkSword site report - task-5 payload analysis
+date: 2026/12/25
+references:
+  - 3/evidence/derived/payload-analysis.md
+logsource:
+  category: webserver
+detection:
+  selection_uri:
+    cs-uri-stem|endswith: '/log.html'
+  selection_text:
+    cs-uri-query|contains: 'text='
+  selection_id:
+    cs-uri-query|contains: 'id='
+  condition: selection_uri and selection_text and selection_id
+fields:
+  - cs-host
+  - cs-uri-stem
+  - cs-uri-query
+falsepositives:
+  - Requires query-string logging. Other debug endpoints named /log.html may exist; chain-specific text/id parameter format and host context distinguish this.
+level: medium
+tags:
+  - attack.t1071.001

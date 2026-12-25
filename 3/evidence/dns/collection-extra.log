@@ -1,0 +1,5 @@
+=== supplement start 2026-12-25T16:07:19Z tasks_per_source=40 ===
+2026-12-25T16:08:01Z dig_1.1.1.1: 40/40 last=gklate.cn CAA rcode=NOERROR
+2026-12-25T16:08:01Z doh_google: 40/40 last=gklate.cn CAA rcode=NOERROR
+2026-12-25T16:08:03Z doh_cloudflare: 40/40 last=gklate.cn CAA rcode=NOERROR
+=== supplement done 2026-12-25T16:08:03Z ===

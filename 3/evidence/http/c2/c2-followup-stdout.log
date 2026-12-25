@@ -1,0 +1,25 @@
+REQ asfdgf-login https://asfdgf.kjd-ptd.com/adm/login GET chrome
+  hop 0 200 3.0.239.81 799 None 
+REQ asfdgf-login-head https://asfdgf.kjd-ptd.com/adm/login HEAD chrome
+  hop 0 200 3.0.239.81 0 None 
+REQ asfdgf-login-iphone https://asfdgf.kjd-ptd.com/adm/login GET Mozilla/5.0 (iPhone; CPU
+  hop 0 200 3.0.239.81 799 None 
+REQ asfdgf-login-curl https://asfdgf.kjd-ptd.com/adm/login GET curl/8.24.0
+  hop 0 200 3.0.239.81 799 None 
+REQ asfdgf-login-googlebot https://asfdgf.kjd-ptd.com/adm/login GET Mozilla/5.0 (compatible;
+  hop 0 200 3.0.239.81 799 None 
+REQ asfdgf-login-refchain https://asfdgf.kjd-ptd.com/adm/login GET chrome
+  hop 0 200 3.0.239.81 799 None 
+REQ asfdgf-static-adm-css https://asfdgf.kjd-ptd.com/static/adm.css GET chrome
+  hop 0 200 3.0.239.81 21697 None 
+REQ 37ole-adm-login https://37ole7no82xtgse.icu/adm/login GET chrome
+  hop 0 404 3.0.239.81 138 None 
+REQ ryh0-adm-login https://ryh0o60i5lem3xs.icu/adm/login GET chrome
+  hop 0 404 3.0.239.81 138 None 
+REQ ip-c2-default-https-h11 https://3.0.239.81/ GET chrome
+  hop 0 None 3.0.239.81 0 None curl: (56) OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+REQ ip-c2-unknownhost-https-h11 https://3.0.239.81/ GET chrome
+  hop 0 None 3.0.239.81 0 None curl: (56) OpenSSL SSL_read: OpenSSL/3.6.5: error:0A000126:SSL routines::unexpected eof while reading, errno 0
+REQ ip-c2-unknownhost-http-h11 http://3.0.239.81/ GET chrome
+  hop 0 200 3.0.239.81 138 None 
+DONE 2026-12-25T15:52:55.245222Z total_requests= 114

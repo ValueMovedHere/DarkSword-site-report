@@ -1,0 +1,107 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "0nfbrjhtnxogiho.icu/channel/R.A.UA/weifile/weifile.html"
+        },
+        "page": {
+          "url": "0nfbrjhtnxogiho.icu/channel/R.A.UA/weifile/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "0nfbrjhtnxogiho.icu",
+        "apexDomain": "0nfbrjhtnxogiho.icu",
+        "time": "2026-12-15T15:06:46.235Z",
+        "uuid": "01a27a3d-6db2-753e-a829-971cea9c147c",
+        "url": "http://0nfbrjhtnxogiho.icu/channel/R.A.UA/weifile/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 1,
+        "uniqCountries": 0,
+        "dataLength": 0,
+        "encodedDataLength": 0,
+        "requests": 1
+      },
+      "page": {
+        "domainAgeDays": 35,
+        "domain": "0nfbrjhtnxogiho.icu",
+        "apexDomainAgeDays": 35,
+        "apexDomain": "0nfbrjhtnxogiho.icu",
+        "url": "http://0nfbrjhtnxogiho.icu/channel/R.A.UA/weifile/weifile.html"
+      },
+      "labels": [],
+      "_id": "01a27a3d-6db2-753e-a829-971cea9c147c",
+      "_score": null,
+      "sort": [
+        1797347206235,
+        "01a27a3d-6db2-753e-a829-971cea9c147c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a27a3d-6db2-753e-a829-971cea9c147c/",
+      "screenshot": "https://urlscan.io/screenshots/01a27a3d-6db2-753e-a829-971cea9c147c.png"
+    },
+    {
+      "canonical": {
+        "task": {
+          "url": "demo-safe3.lol"
+        },
+        "page": {
+          "url": "demo-safe3.lol"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "automatic",
+        "domain": "demo-safe3.lol",
+        "apexDomain": "demo-safe3.lol",
+        "time": "2026-12-06T12:36:41.211Z",
+        "source": "certstream-suspicious",
+        "uuid": "01a24b5b-0e45-730f-bead-fe7001f7aaf0",
+        "url": "https://demo-safe3.lol/"
+      },
+      "stats": {
+        "uniqIPs": 3,
+        "uniqCountries": 2,
+        "dataLength": 789836,
+        "encodedDataLength": 784756,
+        "requests": 15
+      },
+      "page": {
+        "country": "HU",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "ip": "195.20.115.18",
+        "apexDomainAgeDays": 190,
+        "language": "de",
+        "mimeType": "text/html",
+        "title": "TRON AIRDROP",
+        "url": "https://demo-safe3.lol/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 0,
+        "ptr": "ruoscinkiatn-dedicated.serverastra.com",
+        "domainAgeDays": 190,
+        "tlsValidFrom": "2026-12-06T10:29:29.000Z",
+        "domain": "demo-safe3.lol",
+        "apexDomain": "demo-safe3.lol",
+        "asnname": "ServerAstra-AS ServerAstra Kft., HU",
+        "asn": "AS56322",
+        "tlsIssuer": "YR2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a24b5b-0e45-730f-bead-fe7001f7aaf0",
+      "_score": null,
+      "sort": [
+        1796560601211,
+        "01a24b5b-0e45-730f-bead-fe7001f7aaf0"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a24b5b-0e45-730f-bead-fe7001f7aaf0/",
+      "screenshot": "https://urlscan.io/screenshots/01a24b5b-0e45-730f-bead-fe7001f7aaf0.png"
+    }
+  ],
+  "total": 2,
+  "took": 86,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

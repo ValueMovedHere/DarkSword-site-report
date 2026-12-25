@@ -1,0 +1,53 @@
+{
+  "obs_id": "favicon_99re_me",
+  "timestamp_utc": "2026-12-25T15:54:15Z",
+  "timestamp_utc_end": "2026-12-25T15:54:16Z",
+  "url": "https://99re.me/favicon.ico",
+  "status": 200,
+  "headers": {
+    "server": [
+      "nginx"
+    ],
+    "date": [
+      "Fri, 25 Dec 2026 15:54:16 GMT"
+    ],
+    "content-type": [
+      "image/x-icon"
+    ],
+    "last-modified": [
+      "Fri, 21 Aug 2015 23:05:19 GMT"
+    ],
+    "vary": [
+      "Accept-Encoding",
+      "Accept-Encoding"
+    ],
+    "expires": [
+      "Sun, 24 Jan 2027 15:54:16 GMT"
+    ],
+    "cache-control": [
+      "max-age=2592000",
+      "max-age=31536000, public"
+    ],
+    "pragma": [
+      "public"
+    ],
+    "content-encoding": [
+      "gzip"
+    ]
+  },
+  "headers_file": "3/evidence/http/lure/headers/favicon_99re_me.hdr",
+  "body_file": "3/evidence/http/lure/favicon/favicon_99re_me.ico",
+  "content_type": "image/x-icon",
+  "size": 9662,
+  "hashes": {
+    "sha256": "522bd3175fabb537a622733ddc5ced3e251ad3e9ab92902314c642c9fc26623a",
+    "md5": "173fcdc5e0cd6b2ec713c61229829df1",
+    "size": 9662,
+    "mmh3_shodan": -739665937,
+    "mmh3_shodan_unsigned": 3555301359,
+    "b64_len": 13054
+  },
+  "curl_rc": 0,
+  "curl_stderr": "",
+  "notes": "default /favicon.ico"
+}

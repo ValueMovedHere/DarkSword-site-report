@@ -1,0 +1,123 @@
+{
+  "results": [
+    {
+      "canonical": {
+        "task": {
+          "url": "asdf3.xyz/channel/8TZ41S/weifile.html"
+        },
+        "page": {
+          "url": "asdf3.xyz/channel/8TZ41S/weifile.html"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "manual",
+        "domain": "asdf3.xyz",
+        "apexDomain": "asdf3.xyz",
+        "time": "2026-12-09T18:28:53.045Z",
+        "uuid": "01a25c10-a12b-76a9-b11a-923d09b79963",
+        "url": "https://asdf3.xyz/channel/8TZ41S/weifile.html"
+      },
+      "stats": {
+        "uniqIPs": 2,
+        "uniqCountries": 1,
+        "dataLength": 107365,
+        "encodedDataLength": 41349,
+        "requests": 6
+      },
+      "page": {
+        "country": "US",
+        "server": "nginx/1.24.0 (Ubuntu)",
+        "ip": "104.238.141.119",
+        "apexDomainAgeDays": 1395,
+        "mimeType": "text/html",
+        "title": "weifile",
+        "url": "https://asdf3.xyz/channel/8TZ41S/weifile.html",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 4,
+        "ptr": "104.238.141.119.vultrusercontent.com",
+        "domainAgeDays": 1395,
+        "tlsValidFrom": "2026-12-05T18:15:11.000Z",
+        "domain": "asdf3.xyz",
+        "apexDomain": "asdf3.xyz",
+        "asnname": "AS-VULTR - The Constant Company, LLC, US",
+        "asn": "AS20473",
+        "tlsIssuer": "YE2",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a25c10-a12b-76a9-b11a-923d09b79963",
+      "_score": null,
+      "sort": [
+        1796840933045,
+        "01a25c10-a12b-76a9-b11a-923d09b79963"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a25c10-a12b-76a9-b11a-923d09b79963/",
+      "screenshot": "https://urlscan.io/screenshots/01a25c10-a12b-76a9-b11a-923d09b79963.png"
+    },
+    {
+      "submitter": {},
+      "canonical": {
+        "task": {
+          "url": "mercadohub.net"
+        },
+        "page": {
+          "url": "mercadohub.net"
+        }
+      },
+      "task": {
+        "visibility": "public",
+        "method": "api",
+        "domain": "mercadohub.net",
+        "apexDomain": "mercadohub.net",
+        "time": "2026-11-26T11:49:46.091Z",
+        "uuid": "01a217b0-8c1c-747d-813b-ffb0bbb48b5c",
+        "url": "http://mercadohub.net/",
+        "tags": [
+          "@ecarlesi",
+          "possiblethreat",
+          "phishing"
+        ]
+      },
+      "stats": {
+        "uniqIPs": 10,
+        "uniqCountries": 4,
+        "dataLength": 6781591,
+        "encodedDataLength": 3313867,
+        "requests": 69
+      },
+      "page": {
+        "server": "cloudflare",
+        "redirected": "https-only",
+        "ip": "104.21.61.22",
+        "apexDomainAgeDays": 1,
+        "mimeType": "text/html",
+        "title": "Spend Less, Earn More",
+        "url": "https://mercadohub.net/",
+        "tlsValidDays": 89,
+        "tlsAgeDays": 1,
+        "domainAgeDays": 1,
+        "tlsValidFrom": "2026-11-24T19:40:17.000Z",
+        "domain": "mercadohub.net",
+        "apexDomain": "mercadohub.net",
+        "asnname": "CLOUDFLARENET - Cloudflare, Inc., US",
+        "asn": "AS13335",
+        "tlsIssuer": "YE1",
+        "status": "200"
+      },
+      "labels": [],
+      "_id": "01a217b0-8c1c-747d-813b-ffb0bbb48b5c",
+      "_score": null,
+      "sort": [
+        1795693786091,
+        "01a217b0-8c1c-747d-813b-ffb0bbb48b5c"
+      ],
+      "result": "https://urlscan.io/api/v1/result/01a217b0-8c1c-747d-813b-ffb0bbb48b5c/",
+      "screenshot": "https://urlscan.io/screenshots/01a217b0-8c1c-747d-813b-ffb0bbb48b5c.png"
+    }
+  ],
+  "total": 2,
+  "took": 15,
+  "has_more": false,
+  "search_date_limit_days": 30
+}

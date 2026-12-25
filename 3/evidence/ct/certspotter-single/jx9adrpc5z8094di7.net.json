@@ -1,0 +1,147 @@
+[
+	{
+		"id": "17607150821",
+		"tbs_sha256": "28f338277bb501de99c3fef796519011e0b2cb4a3ad97b2cb6e9630b8521e6a1",
+		"cert_sha256": "a7b47359da47f8ace194d44718926e9ec74f1ce9e9d91346a2477e62e2cb379c",
+		"dns_names": [
+			"3llqm27abwpzmfd.icu",
+			"admin.capssk888.com",
+			"jx9adrpc5z8094di7.net",
+			"kfsdljlows.com",
+			"mnskal.cc",
+			"user.capssk888.com",
+			"www.jx9adrpc5z8094di7.net",
+			"zydrlfynoptx9aw.icu"
+		],
+		"pubkey_sha256": "17f49ebba2ca8895029e0f65985c68cfebf1a3f2129450900ad03cea3557518d",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "2e8307068b6db620e4a39d068b5dee5d6ef5788cbb2c0b6d23ead84fcc17178c",
+			"name": "C=US, O=Let's Encrypt, CN=YR1"
+		},
+		"not_before": "2026-10-05T20:56:11Z",
+		"not_after": "2027-01-03T20:56:10Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17648686956",
+		"tbs_sha256": "559e306f190aa583f343bf615bb47c0d1527fabb91311ab7e33d2b8886a7cd6c",
+		"cert_sha256": "d3a80bf3135598138defd167b51fda50f7dc36231a1a272e55c7e96cd9a52b70",
+		"dns_names": [
+			"*.jx9adrpc5z8094di7.net",
+			"jx9adrpc5z8094di7.net"
+		],
+		"pubkey_sha256": "b47d0a41dc5da9e3831ae40accc0072bca870754cf856bf552bc3015aa910072",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-10-07T20:48:04Z",
+		"not_after": "2027-01-05T21:45:48Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "17852929590",
+		"tbs_sha256": "646193603d63c7cfef6509091631057b853611d96d4399a7591c0a18af9a2351",
+		"cert_sha256": "b2a44dd59930d88adcebbc14df7a62eadb88d3fc2b9cccc722539983c5825bcf",
+		"dns_names": [
+			"1whl5ukv-r46tz61y.cc",
+			"3llqm27abwpzmfd.icu",
+			"admin.capssk888.com",
+			"jx9adrpc5z8094di7.net",
+			"kfsdljlows.com",
+			"mnskal.cc",
+			"user.capssk888.com",
+			"www.1whl5ukv-r46tz61y.cc",
+			"www.jx9adrpc5z8094di7.net",
+			"zydrlfynoptx9aw.icu"
+		],
+		"pubkey_sha256": "6a2e0b81d9bbf8519d441bced81dfaea1e511c84470ea74177301e47a352522c",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-10-18T14:17:55Z",
+		"not_after": "2027-01-16T14:17:54Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18006684052",
+		"tbs_sha256": "adda2c328019376fac0094721ae1d57fef630532136afd2c2fc65693ace01155",
+		"cert_sha256": "c7a8e1a3939c23e5e6a0553fad4a21d743eb073adf9886bef753cfea651370ba",
+		"dns_names": [
+			"*.jx9adrpc5z8094di7.net",
+			"jx9adrpc5z8094di7.net"
+		],
+		"pubkey_sha256": "4b08bf24a94b8df25d922294fc47d07d4a5b7c37a76d1115609b66c1e4507ca5",
+		"issuer": {
+			"friendly_name": "SSL.com",
+			"pubkey_sha256": "1959e38fb7d3fc16bee5e20e834e2c6667bf0e9e6b9806b86bd40a6d66c716d0",
+			"name": "C=US, O=SSL Corporation, CN=Cloudflare TLS Issuing ECC CA 4"
+		},
+		"not_before": "2026-10-27T03:33:36Z",
+		"not_after": "2027-01-21T21:46:26Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18134545412",
+		"tbs_sha256": "132a25d2ab49a8f9d24413b93efb7bb24b34ab0a18b806e5cc237c2c938b1f62",
+		"cert_sha256": "85b649595faa0c0c5d84d29cb1e03532ecb3afd0563d779922d6fdf101433606",
+		"dns_names": [
+			"1whl5ukv-r46tz61y.cc",
+			"3llqm27abwpzmfd.icu",
+			"abcpskstatic.com",
+			"admin.capssk888.com",
+			"admin.kusodhqadmin.xyz",
+			"jx9adrpc5z8094di7.net",
+			"kfsdljlows.com",
+			"mnskal.cc",
+			"user.capssk888.com",
+			"user.hjslqeqagent.xyz",
+			"www.1whl5ukv-r46tz61y.cc",
+			"www.jx9adrpc5z8094di7.net",
+			"zydrlfynoptx9aw.icu"
+		],
+		"pubkey_sha256": "ee914ba1221cb721a468ff1be1bc7f885d9494b90f487e8948af6c28c5808e8d",
+		"issuer": {
+			"friendly_name": "Let's Encrypt",
+			"pubkey_sha256": "9d637b3d27a9e570d07607b9ccadb80a70915c7af72afce12841b1b1da825fd1",
+			"name": "C=US, O=Let's Encrypt, CN=YR2"
+		},
+		"not_before": "2026-11-02T19:38:49Z",
+		"not_after": "2027-01-31T19:38:48Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	},
+	{
+		"id": "18841689664",
+		"tbs_sha256": "3bd14c0759f8c51639e186f2a6f48a1043f1cd282f60658ab512bbe7586c6d7b",
+		"cert_sha256": "f25299a5d26dead970c87b6c1d2e45e54ea2b9c2bbd038cc4999fd93eb469684",
+		"dns_names": [
+			"*.jx9adrpc5z8094di7.net",
+			"jx9adrpc5z8094di7.net"
+		],
+		"pubkey_sha256": "c7986cc4cd691abeac443340d05fe7fffb3dd84951eb7fbe5c186d0029b3adab",
+		"issuer": {
+			"friendly_name": "Google Trust Services",
+			"pubkey_sha256": "908769e8d34477cc2cba0632c88605b22d7294c0840f78596d247c645b1afc0e",
+			"name": "C=US, O=Google Trust Services, CN=WE1"
+		},
+		"not_before": "2026-12-05T23:30:58Z",
+		"not_after": "2027-03-06T00:29:36Z",
+		"ca": false,
+		"server_auth": true,
+		"revoked": false
+	}
+]
